@@ -1,0 +1,150 @@
+{
+  "ticker": "ADBE",
+  "market": "us",
+  "bundle": {
+    "market": "us",
+    "ticker": "ADBE",
+    "company_name": "ADOBE INC.",
+    "quarterly": {
+      "market": "us",
+      "ticker": "ADBE",
+      "company_name": "ADOBE INC.",
+      "cik": "0000796343",
+      "source_type": "sec-companyfacts",
+      "source_confidence": "official",
+      "form_type": "10-Q",
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-02-27",
+      "filed_at": "2026-03-25",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000056/adbe-20260227.htm",
+      "report_kind": "quarterly",
+      "revenue": 6398000000.0,
+      "monthly_revenue": null,
+      "net_income": 1889000000.0,
+      "operating_income": 2418000000.0,
+      "gross_profit": 5734000000.0,
+      "gross_margin": 0.8962175679899969,
+      "operating_margin": 0.3779306033135355,
+      "eps_diluted": 4.6,
+      "operating_cash_flow": 2958000000.0,
+      "capex": 37000000.0,
+      "free_cash_flow": 2921000000.0,
+      "guidance_summary": "We include adjusted or constant currency revenue growth rates to provide a framework for assessing how our underlying businesses have performed or are expected to perform on a year-over-year basis, excluding the effects of foreign currency ",
+      "filing_excerpt": "We believe that it is useful to investors to understand the impact of the application of accounting standards pertaining to stock-based compensation to our operational performance, liquidity and our ability to invest in research and develop",
+      "payload_json": "{\"submissions\": {\"form_type\": \"10-Q\", \"filed_at\": \"2026-03-25\", \"period_end\": \"2026-02-27\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/796343/000079634326000056/adbe-20260227.htm\"}, \"anchor_fact\": {\"start\": \"2025-11-29\", \"end\": \"2026-02-27\", \"val\": 6398000000, \"accn\": \"0000796343-26-000056\", \"fy\": 2026, \"fp\": \"Q1\", \"form\": \"10-Q\", \"filed\": \"2026-03-25\", \"frame\": \"CY2026Q1\"}}"
+    },
+    "monthly_revenue": null,
+    "latest_transcript": null,
+    "recent_insider_summary": null,
+    "latest_13f": null,
+    "short_interest": null
+  },
+  "transcripts": [],
+  "insider": [],
+  "short_interest": [],
+  "holdings": [],
+  "recent_news": [],
+  "general_news": [
+    {
+      "title": "Adobe: Do Not Touch This AI Show-Me Story (NASDAQ:ADBE) - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSXhLRHN5clVMQVREWElNUnZUdVJzNTh4SlpCNFFqTUY2UTdDUHN3R2pGOEtSTlpIM0QxdlFidFNPMjgwU2RrWXBtU3JJTmRjQU1JbGJhRVdzUlUxWUxfdlBjTm1WUlVEMVNlTlVkQ3l4dWRzbWtzZWZpTUxOTjZtd2ViUjdHSVZy?oc=5",
+      "source": "Seeking Alpha Earnings Transcripts (Google News)",
+      "category": "🏛️ 法說與 IR 材料",
+      "published": "2026-06-12T23:48:22+08:00",
+      "summary": "Adobe: Do Not Touch This AI Show-Me Story (NASDAQ:ADBE)&nbsp;&nbsp;Seeking Alpha",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "ADBE"
+      ],
+      "companies": []
+    },
+    {
+      "title": "Adobe Inc. (ADBE): Michael Burry Maintains Position",
+      "link": "https://www.insidermonkey.com/blog/adobe-inc-adbe-michael-burry-maintains-position-1765821",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-05-21T06:11:32+08:00",
+      "summary": "We just covered the Michael Burry Stock Portfolio: Top 8 Stock Picks in 2026 and Adobe Inc. (NASDAQ:ADBE) ranks 2nd on this list. In a post on Substack in April, Michael Burry confirmed to his followers that he had maintained a position in Adobe Inc. (NASDAQ:ADBE) stock as part of a larger bet on struggling [&#8230;]",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "ADBE"
+      ],
+      "companies": []
+    }
+  ],
+  "history": [
+    {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-02-27",
+      "filed_at": "2026-03-25",
+      "source_type": "sec-companyfacts",
+      "form_type": "10-Q",
+      "revenue": 6398000000.0,
+      "monthly_revenue": null,
+      "net_income": 1889000000.0,
+      "operating_income": 2418000000.0,
+      "gross_profit": 5734000000.0,
+      "eps_diluted": 4.6,
+      "operating_cash_flow": 2958000000.0,
+      "capex": 37000000.0,
+      "free_cash_flow": 2921000000.0,
+      "guidance_summary": "We include adjusted or constant currency revenue growth rates to provide a framework for assessing how our underlying businesses have performed or are expected to perform on a year-over-year basis, excluding the effects of foreign currency "
+    }
+  ],
+  "fundamentals": {
+    "ticker": "ADBE",
+    "market": "us",
+    "company_name": "ADOBE INC.",
+    "latest": {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "revenue": 6398000000.0,
+      "gross_profit": 5734000000.0,
+      "operating_income": 2418000000.0,
+      "net_income": 1889000000.0,
+      "eps": 4.6,
+      "fcf": 2921000000.0,
+      "ocf": 2958000000.0,
+      "capex": 37000000.0,
+      "gross_margin": 0.8962175679899969,
+      "op_margin": 0.3779306033135355,
+      "net_margin": 0.2952485151609878,
+      "fcf_margin": 0.4565489215379806,
+      "capex_intensity": 0.00578305720537668,
+      "rev_yoy": null,
+      "eps_yoy": null,
+      "op_income_yoy": null,
+      "rev_qoq": null,
+      "prior_rev_yoy": null,
+      "rev_yoy_accel": null
+    },
+    "history": [
+      {
+        "fiscal_year": 2026,
+        "fiscal_period": "Q1",
+        "revenue": 6398000000.0,
+        "gross_profit": 5734000000.0,
+        "operating_income": 2418000000.0,
+        "net_income": 1889000000.0,
+        "eps_diluted": 4.6,
+        "fcf": 2921000000.0,
+        "ocf": 2958000000.0,
+        "capex": 37000000.0,
+        "company_name": "ADOBE INC."
+      }
+    ],
+    "health": {
+      "tier": "steady",
+      "label": "穩健",
+      "summary": "營益率 38% 業界頂尖・FCF margin 46% 現金力強",
+      "icon": "🔵",
+      "score": 3
+    }
+  },
+  "co_mentions": [],
+  "generated_at": "2026-06-25T04:13:06Z"
+}

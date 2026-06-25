@@ -1,0 +1,136 @@
+{
+  "ticker": "MGY",
+  "market": "us",
+  "bundle": {
+    "market": "us",
+    "ticker": "MGY",
+    "company_name": "Magnolia Oil & Gas Corp",
+    "quarterly": {
+      "market": "us",
+      "ticker": "MGY",
+      "company_name": "Magnolia Oil & Gas Corp",
+      "cik": "0001698990",
+      "source_type": "sec-companyfacts",
+      "source_confidence": "official",
+      "form_type": "10-Q",
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-03-31",
+      "filed_at": "2026-05-07",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1698990/000169899026000010/mgy-20260331.htm",
+      "report_kind": "quarterly",
+      "revenue": 358511000.0,
+      "monthly_revenue": null,
+      "net_income": 99825000.0,
+      "operating_income": 127764000.0,
+      "gross_profit": null,
+      "gross_margin": null,
+      "operating_margin": 0.35637400247133283,
+      "eps_diluted": 0.24,
+      "operating_cash_flow": 197616000.0,
+      "capex": 48825000.0,
+      "free_cash_flow": 148791000.0,
+      "guidance_summary": "",
+      "filing_excerpt": "",
+      "payload_json": "{\"submissions\": {\"form_type\": \"10-Q\", \"filed_at\": \"2026-05-07\", \"period_end\": \"2026-03-31\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1698990/000169899026000010/mgy-20260331.htm\"}, \"anchor_fact\": {\"start\": \"2026-01-01\", \"end\": \"2026-03-31\", \"val\": 358511000, \"accn\": \"0001698990-26-000010\", \"fy\": 2026, \"fp\": \"Q1\", \"form\": \"10-Q\", \"filed\": \"2026-05-07\", \"frame\": \"CY2026Q1\"}}"
+    },
+    "monthly_revenue": null,
+    "latest_transcript": null,
+    "recent_insider_summary": null,
+    "latest_13f": null,
+    "short_interest": null
+  },
+  "transcripts": [],
+  "insider": [],
+  "short_interest": [],
+  "holdings": [],
+  "recent_news": [],
+  "general_news": [
+    {
+      "title": "5 Most Profitable Energy Stocks to Buy Now",
+      "link": "https://www.insidermonkey.com/blog/5-most-profitable-energy-stocks-to-buy-now-1779114",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-06-12T08:32:15+08:00",
+      "summary": "In this article, we will take a look at the 5 Cash-Rich Stocks to Buy Right Now. For a deeper discussion and analysis, please refer to the 10 Most Profitable Energy Stocks to Buy Now. 5. Magnolia Oil &#38; Gas Corporation (NYSE:MGY) Net Profit Margin: 25.11% Magnolia Oil &#38; Gas Corporation (NYSE:MGY) is an independent [&#8230;]",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "MGY"
+      ],
+      "companies": []
+    }
+  ],
+  "history": [
+    {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-03-31",
+      "filed_at": "2026-05-07",
+      "source_type": "sec-companyfacts",
+      "form_type": "10-Q",
+      "revenue": 358511000.0,
+      "monthly_revenue": null,
+      "net_income": 99825000.0,
+      "operating_income": 127764000.0,
+      "gross_profit": null,
+      "eps_diluted": 0.24,
+      "operating_cash_flow": 197616000.0,
+      "capex": 48825000.0,
+      "free_cash_flow": 148791000.0,
+      "guidance_summary": ""
+    }
+  ],
+  "fundamentals": {
+    "ticker": "MGY",
+    "market": "us",
+    "company_name": "Magnolia Oil & Gas Corp",
+    "latest": {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "revenue": 358511000.0,
+      "gross_profit": null,
+      "operating_income": 127764000.0,
+      "net_income": 99825000.0,
+      "eps": 0.24,
+      "fcf": 148791000.0,
+      "ocf": 197616000.0,
+      "capex": 48825000.0,
+      "gross_margin": null,
+      "op_margin": 0.35637400247133283,
+      "net_margin": 0.2784433392559782,
+      "fcf_margin": 0.4150249225267844,
+      "capex_intensity": 0.1361882898990547,
+      "rev_yoy": null,
+      "eps_yoy": null,
+      "op_income_yoy": null,
+      "rev_qoq": null,
+      "prior_rev_yoy": null,
+      "rev_yoy_accel": null
+    },
+    "history": [
+      {
+        "fiscal_year": 2026,
+        "fiscal_period": "Q1",
+        "revenue": 358511000.0,
+        "gross_profit": null,
+        "operating_income": 127764000.0,
+        "net_income": 99825000.0,
+        "eps_diluted": 0.24,
+        "fcf": 148791000.0,
+        "ocf": 197616000.0,
+        "capex": 48825000.0,
+        "company_name": "Magnolia Oil & Gas Corp"
+      }
+    ],
+    "health": {
+      "tier": "steady",
+      "label": "穩健",
+      "summary": "營益率 36% 業界頂尖・FCF margin 42% 現金力強",
+      "icon": "🔵",
+      "score": 3
+    }
+  },
+  "co_mentions": [],
+  "generated_at": "2026-06-25T04:13:10Z"
+}

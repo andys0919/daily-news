@@ -1,0 +1,136 @@
+{
+  "ticker": "XYZ",
+  "market": "us",
+  "bundle": {
+    "market": "us",
+    "ticker": "XYZ",
+    "company_name": "Block, Inc.",
+    "quarterly": {
+      "market": "us",
+      "ticker": "XYZ",
+      "company_name": "Block, Inc.",
+      "cik": "0001512673",
+      "source_type": "sec-companyfacts",
+      "source_confidence": "official",
+      "form_type": "10-Q",
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-03-31",
+      "filed_at": "2026-05-07",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1512673/000162828026032200/xyz-20260331.htm",
+      "report_kind": "quarterly",
+      "revenue": 6056847000.0,
+      "monthly_revenue": null,
+      "net_income": -308681000.0,
+      "operating_income": -171990000.0,
+      "gross_profit": 2909239000.0,
+      "gross_margin": 0.4803223525375497,
+      "operating_margin": -0.028395962453732115,
+      "eps_diluted": -0.52,
+      "operating_cash_flow": 965595000.0,
+      "capex": 30574000.0,
+      "free_cash_flow": 935021000.0,
+      "guidance_summary": "",
+      "filing_excerpt": "",
+      "payload_json": "{\"submissions\": {\"form_type\": \"10-Q\", \"filed_at\": \"2026-05-07\", \"period_end\": \"2026-03-31\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1512673/000162828026032200/xyz-20260331.htm\"}, \"anchor_fact\": {\"start\": \"2026-01-01\", \"end\": \"2026-03-31\", \"val\": 6056847000, \"accn\": \"0001628280-26-032200\", \"fy\": 2026, \"fp\": \"Q1\", \"form\": \"10-Q\", \"filed\": \"2026-05-07\", \"frame\": \"CY2026Q1\"}}"
+    },
+    "monthly_revenue": null,
+    "latest_transcript": null,
+    "recent_insider_summary": null,
+    "latest_13f": null,
+    "short_interest": null
+  },
+  "transcripts": [],
+  "insider": [],
+  "short_interest": [],
+  "holdings": [],
+  "recent_news": [],
+  "general_news": [
+    {
+      "title": "5 Most Undervalued Stocks to Buy and Hold for 2 Years",
+      "link": "https://www.insidermonkey.com/blog/5-most-undervalued-stocks-to-buy-and-hold-for-2-years-1776223",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-06-07T05:12:04+08:00",
+      "summary": "In this article, we will list the 5 Most Undervalued Stocks to Buy and Hold for 2 Years. Please visit 10 Most Undervalued Stocks to Buy and Hold for 2 Years to see the extended list and the methodology behind it. 5. Block Inc. (NYSE:XYZ) Number of Hedge Fund Holders: 63 Block Inc. (NYSE:XYZ) is [&#8230;]",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "XYZ"
+      ],
+      "companies": []
+    }
+  ],
+  "history": [
+    {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-03-31",
+      "filed_at": "2026-05-07",
+      "source_type": "sec-companyfacts",
+      "form_type": "10-Q",
+      "revenue": 6056847000.0,
+      "monthly_revenue": null,
+      "net_income": -308681000.0,
+      "operating_income": -171990000.0,
+      "gross_profit": 2909239000.0,
+      "eps_diluted": -0.52,
+      "operating_cash_flow": 965595000.0,
+      "capex": 30574000.0,
+      "free_cash_flow": 935021000.0,
+      "guidance_summary": ""
+    }
+  ],
+  "fundamentals": {
+    "ticker": "XYZ",
+    "market": "us",
+    "company_name": "Block, Inc.",
+    "latest": {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "revenue": 6056847000.0,
+      "gross_profit": 2909239000.0,
+      "operating_income": -171990000.0,
+      "net_income": -308681000.0,
+      "eps": -0.52,
+      "fcf": 935021000.0,
+      "ocf": 965595000.0,
+      "capex": 30574000.0,
+      "gross_margin": 0.4803223525375497,
+      "op_margin": -0.028395962453732115,
+      "net_margin": -0.050963975150767386,
+      "fcf_margin": 0.15437421483488026,
+      "capex_intensity": 0.005047840898077828,
+      "rev_yoy": null,
+      "eps_yoy": null,
+      "op_income_yoy": null,
+      "rev_qoq": null,
+      "prior_rev_yoy": null,
+      "rev_yoy_accel": null
+    },
+    "history": [
+      {
+        "fiscal_year": 2026,
+        "fiscal_period": "Q1",
+        "revenue": 6056847000.0,
+        "gross_profit": 2909239000.0,
+        "operating_income": -171990000.0,
+        "net_income": -308681000.0,
+        "eps_diluted": -0.52,
+        "fcf": 935021000.0,
+        "ocf": 965595000.0,
+        "capex": 30574000.0,
+        "company_name": "Block, Inc."
+      }
+    ],
+    "health": {
+      "tier": "watch",
+      "label": "觀望",
+      "summary": "營益率 -3% 偏弱",
+      "icon": "🟡",
+      "score": -1
+    }
+  },
+  "co_mentions": [],
+  "generated_at": "2026-06-25T04:13:12Z"
+}

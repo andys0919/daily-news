@@ -54,9 +54,9 @@
       "summary": "Twist Bioscience Corporation (NASDAQ:TWST) is one of the best performing healthcare stocks so far in 2026. Twist Bioscience Corporation (NASDAQ:TWST) announced its fiscal Q2 2026 financial results and business highlights on May 4, reporting solid performance in the first half of 2026. It ended fiscal Q2 with its 13th consecutive quarter of growth, with total [&#8230;]",
       "body_text": "Twist Bioscience Corporation (NASDAQ: TWST ) is one of the best performing healthcare stocks so far in 2026 . Twist Bioscience Corporation (NASDAQ:TWST) announced its fiscal Q2 2026 financial results and business highlights on May 4, reporting solid performance in the first half of 2026. It ended fiscal Q2 with its 13th consecutive quarter of growth, with total revenue for the quarter reaching $11",
       "event_type": "earnings",
+      "publisher": "Insider Monkey",
       "tickers": [
-        "TWST",
-        "BRK-B"
+        "TWST"
       ],
       "companies": [
         "Google",
@@ -136,11 +136,6 @@
       "score": 0
     }
   },
-  "co_mentions": [
-    {
-      "ticker": "BRK-B",
-      "count": 1
-    }
-  ],
-  "generated_at": "2026-05-12T03:24:37Z"
+  "co_mentions": [],
+  "generated_at": "2026-06-25T04:13:08Z"
 }

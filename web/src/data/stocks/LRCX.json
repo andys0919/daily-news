@@ -1,0 +1,136 @@
+{
+  "ticker": "LRCX",
+  "market": "us",
+  "bundle": {
+    "market": "us",
+    "ticker": "LRCX",
+    "company_name": "LAM RESEARCH CORP",
+    "quarterly": {
+      "market": "us",
+      "ticker": "LRCX",
+      "company_name": "LAM RESEARCH CORP",
+      "cik": "0000707549",
+      "source_type": "sec-companyfacts",
+      "source_confidence": "official",
+      "form_type": "10-Q",
+      "fiscal_year": 2026,
+      "fiscal_period": "Q3",
+      "period_end": "2026-03-29",
+      "filed_at": "2026-04-23",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000022/lrcx-20260329.htm",
+      "report_kind": "quarterly",
+      "revenue": 16510452000.0,
+      "monthly_revenue": null,
+      "net_income": 4988114000.0,
+      "operating_income": 5686307000.0,
+      "gross_profit": 8246568000.0,
+      "gross_margin": 0.4994756049077275,
+      "operating_margin": 0.34440650080324875,
+      "eps_diluted": 3.95,
+      "operating_cash_flow": 4400429000.0,
+      "capex": 84720000.0,
+      "free_cash_flow": 4315709000.0,
+      "guidance_summary": "",
+      "filing_excerpt": "",
+      "payload_json": "{\"submissions\": {\"form_type\": \"10-Q\", \"filed_at\": \"2026-04-23\", \"period_end\": \"2026-03-29\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/707549/000070754926000022/lrcx-20260329.htm\"}, \"anchor_fact\": {\"start\": \"2025-06-30\", \"end\": \"2026-03-29\", \"val\": 16510452000, \"accn\": \"0000707549-26-000022\", \"fy\": 2026, \"fp\": \"Q3\", \"form\": \"10-Q\", \"filed\": \"2026-04-23\"}}"
+    },
+    "monthly_revenue": null,
+    "latest_transcript": null,
+    "recent_insider_summary": null,
+    "latest_13f": null,
+    "short_interest": null
+  },
+  "transcripts": [],
+  "insider": [],
+  "short_interest": [],
+  "holdings": [],
+  "recent_news": [],
+  "general_news": [
+    {
+      "title": "5 Best AI Memory Stocks to Buy in 2026",
+      "link": "https://www.insidermonkey.com/blog/5-best-ai-memory-stocks-to-buy-in-2026-1785407",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-06-21T08:13:24+08:00",
+      "summary": "In this article, we will list the 5 Best AI Memory Stocks to Buy in 2026. Please visit 10 Best AI Memory Stocks to Buy in 2026 if you would like to see the extended list and the methodology behind it. 5. Lam Research Corporation (NASDAQ:LRCX) Number of Hedge Fund Holders: 123 Lam Research Corporation (NASDAQ:LRCX) [&#8230;]",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "LRCX"
+      ],
+      "companies": []
+    }
+  ],
+  "history": [
+    {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q3",
+      "period_end": "2026-03-29",
+      "filed_at": "2026-04-23",
+      "source_type": "sec-companyfacts",
+      "form_type": "10-Q",
+      "revenue": 16510452000.0,
+      "monthly_revenue": null,
+      "net_income": 4988114000.0,
+      "operating_income": 5686307000.0,
+      "gross_profit": 8246568000.0,
+      "eps_diluted": 3.95,
+      "operating_cash_flow": 4400429000.0,
+      "capex": 84720000.0,
+      "free_cash_flow": 4315709000.0,
+      "guidance_summary": ""
+    }
+  ],
+  "fundamentals": {
+    "ticker": "LRCX",
+    "market": "us",
+    "company_name": "LAM RESEARCH CORP",
+    "latest": {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q3",
+      "revenue": 16510452000.0,
+      "gross_profit": 8246568000.0,
+      "operating_income": 5686307000.0,
+      "net_income": 4988114000.0,
+      "eps": 3.95,
+      "fcf": 4315709000.0,
+      "ocf": 4400429000.0,
+      "capex": 84720000.0,
+      "gross_margin": 0.4994756049077275,
+      "op_margin": 0.34440650080324875,
+      "net_margin": 0.30211856101819623,
+      "fcf_margin": 0.2613925409189282,
+      "capex_intensity": 0.005131295012395784,
+      "rev_yoy": null,
+      "eps_yoy": null,
+      "op_income_yoy": null,
+      "rev_qoq": null,
+      "prior_rev_yoy": null,
+      "rev_yoy_accel": null
+    },
+    "history": [
+      {
+        "fiscal_year": 2026,
+        "fiscal_period": "Q3",
+        "revenue": 16510452000.0,
+        "gross_profit": 8246568000.0,
+        "operating_income": 5686307000.0,
+        "net_income": 4988114000.0,
+        "eps_diluted": 3.95,
+        "fcf": 4315709000.0,
+        "ocf": 4400429000.0,
+        "capex": 84720000.0,
+        "company_name": "LAM RESEARCH CORP"
+      }
+    ],
+    "health": {
+      "tier": "steady",
+      "label": "穩健",
+      "summary": "營益率 34% 業界頂尖・FCF margin 26% 現金力強",
+      "icon": "🔵",
+      "score": 3
+    }
+  },
+  "co_mentions": [],
+  "generated_at": "2026-06-25T04:13:10Z"
+}

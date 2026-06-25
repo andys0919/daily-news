@@ -1,0 +1,136 @@
+{
+  "ticker": "GTLB",
+  "market": "us",
+  "bundle": {
+    "market": "us",
+    "ticker": "GTLB",
+    "company_name": "Gitlab Inc.",
+    "quarterly": {
+      "market": "us",
+      "ticker": "GTLB",
+      "company_name": "Gitlab Inc.",
+      "cik": "0001653482",
+      "source_type": "sec-companyfacts",
+      "source_confidence": "official",
+      "form_type": "10-Q",
+      "fiscal_year": 2026,
+      "fiscal_period": "Q3",
+      "period_end": "2025-10-31",
+      "filed_at": "2025-12-03",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1653482/000162828025054840/gtlb-20251031.htm",
+      "report_kind": "quarterly",
+      "revenue": 694822000.0,
+      "monthly_revenue": null,
+      "net_income": -53359000.0,
+      "operating_income": -65317000.0,
+      "gross_profit": 609061000.0,
+      "gross_margin": 0.8765712657342456,
+      "operating_margin": -0.09400537115980784,
+      "eps_diluted": -0.32,
+      "operating_cash_flow": 187099000.0,
+      "capex": 6854000.0,
+      "free_cash_flow": 180245000.0,
+      "guidance_summary": "",
+      "filing_excerpt": "",
+      "payload_json": "{\"submissions\": {\"form_type\": \"10-Q\", \"filed_at\": \"2025-12-03\", \"period_end\": \"2025-10-31\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1653482/000162828025054840/gtlb-20251031.htm\"}, \"anchor_fact\": {\"start\": \"2025-02-01\", \"end\": \"2025-10-31\", \"val\": 694822000, \"accn\": \"0001628280-25-054840\", \"fy\": 2026, \"fp\": \"Q3\", \"form\": \"10-Q\", \"filed\": \"2025-12-03\"}}"
+    },
+    "monthly_revenue": null,
+    "latest_transcript": null,
+    "recent_insider_summary": null,
+    "latest_13f": null,
+    "short_interest": null
+  },
+  "transcripts": [],
+  "insider": [],
+  "short_interest": [],
+  "holdings": [],
+  "recent_news": [],
+  "general_news": [
+    {
+      "title": "5 Best Low Priced Growth Stocks to Invest In Now",
+      "link": "https://www.insidermonkey.com/blog/5-best-low-priced-growth-stocks-to-invest-in-now-1765171",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-05-21T05:45:02+08:00",
+      "summary": "In this article, we will list the 5 Best Low Priced Growth Stocks to Invest In Now. Please visit 12 Best Low Priced Growth Stocks to Invest In Now to see the extended list and the methodology behind it. 5. Gitlab Inc. (NASDAQ:GTLB) Number of Hedge Fund Holders: 59 Gitlab Inc. (NASDAQ:GTLB) is one of [&#8230;]",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "GTLB"
+      ],
+      "companies": []
+    }
+  ],
+  "history": [
+    {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q3",
+      "period_end": "2025-10-31",
+      "filed_at": "2025-12-03",
+      "source_type": "sec-companyfacts",
+      "form_type": "10-Q",
+      "revenue": 694822000.0,
+      "monthly_revenue": null,
+      "net_income": -53359000.0,
+      "operating_income": -65317000.0,
+      "gross_profit": 609061000.0,
+      "eps_diluted": -0.32,
+      "operating_cash_flow": 187099000.0,
+      "capex": 6854000.0,
+      "free_cash_flow": 180245000.0,
+      "guidance_summary": ""
+    }
+  ],
+  "fundamentals": {
+    "ticker": "GTLB",
+    "market": "us",
+    "company_name": "Gitlab Inc.",
+    "latest": {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q3",
+      "revenue": 694822000.0,
+      "gross_profit": 609061000.0,
+      "operating_income": -65317000.0,
+      "net_income": -53359000.0,
+      "eps": -0.32,
+      "fcf": 180245000.0,
+      "ocf": 187099000.0,
+      "capex": 6854000.0,
+      "gross_margin": 0.8765712657342456,
+      "op_margin": -0.09400537115980784,
+      "net_margin": -0.07679520798132472,
+      "fcf_margin": 0.25941176301268526,
+      "capex_intensity": 0.00986439692467999,
+      "rev_yoy": null,
+      "eps_yoy": null,
+      "op_income_yoy": null,
+      "rev_qoq": null,
+      "prior_rev_yoy": null,
+      "rev_yoy_accel": null
+    },
+    "history": [
+      {
+        "fiscal_year": 2026,
+        "fiscal_period": "Q3",
+        "revenue": 694822000.0,
+        "gross_profit": 609061000.0,
+        "operating_income": -65317000.0,
+        "net_income": -53359000.0,
+        "eps_diluted": -0.32,
+        "fcf": 180245000.0,
+        "ocf": 187099000.0,
+        "capex": 6854000.0,
+        "company_name": "Gitlab Inc."
+      }
+    ],
+    "health": {
+      "tier": "watch",
+      "label": "觀望",
+      "summary": "營益率 -9% 偏弱・FCF margin 26% 現金力強",
+      "icon": "🟡",
+      "score": 0
+    }
+  },
+  "co_mentions": [],
+  "generated_at": "2026-06-25T04:13:10Z"
+}

@@ -1,0 +1,138 @@
+{
+  "ticker": "5340",
+  "market": "tw",
+  "bundle": {
+    "market": "tw",
+    "ticker": "5340",
+    "company_name": "建榮工業材料股份有限公司",
+    "quarterly": {
+      "market": "tw",
+      "ticker": "5340",
+      "company_name": "建榮工業材料股份有限公司",
+      "cik": "",
+      "source_type": "tpex-finance-report",
+      "source_confidence": "official-tpex",
+      "form_type": "TPEX-Q",
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026Q1",
+      "filed_at": "2026Q1",
+      "source_url": "https://dsp.tpex.org.tw/storage/finance_report/company_finance_report.php",
+      "report_kind": "quarterly",
+      "revenue": 629408.0,
+      "monthly_revenue": null,
+      "net_income": 89358.0,
+      "operating_income": null,
+      "gross_profit": null,
+      "gross_margin": null,
+      "operating_margin": null,
+      "eps_diluted": 0.46,
+      "operating_cash_flow": 70467.0,
+      "capex": null,
+      "free_cash_flow": null,
+      "guidance_summary": "會計師意見：標準式無保留核閱報告（2026Q1）",
+      "filing_excerpt": "投資活動現金流量 -195,906、籌資活動現金流量 -2,176",
+      "payload_json": "{\"company\": {\"COMPANY_TEL\": \"03-4754728\", \"PRESIDENT_NAME_E\": \"Sato Eiji\", \"INTERNET_ADDRESS\": \"http://www.baotek.com.tw\", \"LAWSUIT_EADR\": \"\", \"COMPANY_ADDRESS\": \"桃園巿楊梅區民豐路277號\", \"CHAIRMAN_NAME_E\": \"Yoshida&#160; Kohichi\", \"ENGLISH_NAME\": \"BAOTEK INDUSTRIAL MATERIALS LTD.\", \"CHAIRMAN_NAME\": \"吉田浩一\", \"MAR_KIND\": \"otc\", \"LAWSUIT_CADR\": \"\", \"LAWSUIT_TEL\": \"\", \"CAPITAL_AMT\": \"1948939640\", \"COMPANY_ID\": \"5340\", \"SPOKENMAN\": \"劉純珍\", \"ENAME\": \"Electronic Parts/Components\", \"INVO_NO\": \"86691377\", \"ENGLISH_ABBR_NAME\": \"BAOTEK\", \"ESTABLISH_DATE\": \"19920812\", \"STK_ASSIGN_ORG\": \"中國信託商業銀行代理部\", \"LAWSUIT_CNAME\": \"\", \"PSB_RISK\": \"\", \"FIN_CODE\": \"\", \"SPOKENMAN_E\": \"Liu chun-chen\", \"STK_ASSIGN_TEL\": \"02-66365566\", \"NAME\": \"電子零組件業\", \"GDR_NUM\": \"新台幣                 10.0000元\", \"PRESIDENT_NAME\": \"佐藤&#26628;二\", \"MAIN_BUSINESS3\": \"前項有關產品之進出口及國內外廠商有關產品之代理經銷投標報價。\", \"LAWSUIT_ENAME\": \"\", \"MAIN_BUSINESS2\": \"前項有關之原材料、零配組件、製成品之製造加工買賣業務。\", \"COMPANY_NAME\": \"建榮工業材料股份有限公司\", \"CODE\": \"28\", \"PSB_FLAG\": \"\", \"COMPANY_ABBR_NAME\": \"建榮\", \"MAIN_BUSINESS4\": \"Baotek was established in 1992 and began to make and supply glass fabrics of \\nvarious types use in copper clad laminates supplied to both local and foreign \\nmarkets. Our mission is to timely provide our customers with consistent \\nguality \\nand reasonably priced products with service and support needed by our \\ncustomers \\nto compete in their competitive markets.\", \"CUR_ID\": \"NTD\", \"ENGLISH_ADDRESS_2\": \"Yang Mei District, Taoyuan City, Taiwan\", \"MAIN_BUSINESS1\": \"印刷電路基層板、玻璃布之製造加工、買賣業務。\", \"GDR_NUM_2\": \"10.0000\", \"ENGLISH_ADDRESS_1\": \"No.277, Ming Fong Rd.,\", \"LISTING_DATE\": \"19980120\"}, \"finance\": {\"AccOp\": [{\"accYear\": 2026, \"accRptKind\": 1, \"accType\": [{\"type27\": \"N\", \"type26\": \"N\", \"type25\": \"N\", \"type24\": \"N\", \"type23\": \"N\", \"type22\": \"N\", \"type21\": \"N\", \"type1\": \"3 \", \"type28\": \"N\"}], \"accSeason\": 1}], \"Bank_Code\": \"1\", \"Company_ID\": \"5340\", \"Data\": [{\"BookValue\": \"11.63\", \"ReportKind\": \"A\", \"year\": 2026, \"detail\": [{\"Account_ID_X\": \"11XX\", \"Amont\": 1583773, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"15XX\", \"Amont\": 1399921, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"1XXX\", \"Amont\": 2983694, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"21XX\", \"Amont\": 709921, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"25XX\", \"Amont\": 7318, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"2XXX\", \"Amont\": 717239, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3100\", \"Amont\": 1948940, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3110\", \"Amont\": 1948940, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3300\", \"Amont\": 317515, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3998\", \"Amont\": 0, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3999\", \"Amont\": 0, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3XXX\", \"Amont\": 2266455, \"Date_Kind\": \"A\"}], \"Season\": 1}, {\"ReportKind\": \"B\", \"year\": 2026, \"detail\": [{\"Account_ID_X\": \"4000\", \"Amont\": 629408, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"5000\", \"Amont\": 496031, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"5950\", \"Amont\": 133377, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"6000\", \"Amont\": 30617, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"6900\", \"Amont\": 102760, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"7000\", \"Amont\": 8937, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"7900\", \"Amont\": 111697, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"7950\", \"Amont\": 22339, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"8000\", \"Amont\": 89358, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"8200\", \"Amont\": 89358, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"8500\", \"Amont\": 89358, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"9750\", \"Amont\": 0.46, \"Date_Kind\": \"A\"}], \"Season\": 1}, {\"ReportKind\": \"C\", \"year\": 2026, \"detail\": [{\"Account_ID_X\": \"AAAA\", \"Report_Kind\": \"C\", \"Report_Type\": \"C\", \"Amont\": 70467, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"BBBB\", \"Report_Kind\": \"C\", \"Report_Type\": \"C\", \"Amont\": -195906, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"CCCC\", \"Report_Kind\": \"C\", \"Report_Type\": \"C\", \"Amont\": -2176, \"Date_Kind\": \"F\"}], \"Season\": 1}, {\"BookValue\": \"11.77\", \"ReportKind\": \"A\", \"year\": 2025, \"detail\": [{\"Account_ID_X\": \"11XX\", \"Amont\": 1490145, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"15XX\", \"Amont\": 1410935, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"1XXX\", \"Amont\": 2901080, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"21XX\", \"Amont\": 598722, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"25XX\", \"Amont\": 8325, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"2XXX\", \"Amont\": 607047, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3100\", \"Amont\": 1948940, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3110\", \"Amont\": 1948940, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3300\", \"Amont\": 345093, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3998\", \"Amont\": 0, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3999\", \"Amont\": 0, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3XXX\", \"Amont\": 2294033, \"Date_Kind\": \"A\"}], \"Season\": 4}, {\"ReportKind\": \"B\", \"year\": 2025, \"detail\": [{\"Account_ID_X\": \"4000\", \"Amont\": 2277939, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"5000\", \"Amont\": 1855160, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"5950\", \"Amont\": 422779, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"6000\", \"Amont\": 115520, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"6900\", \"Amont\": 307259, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"7000\", \"Amont\": -15309, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"9750\", \"Amont\": 1.19, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"7900\", \"Amont\": 291950, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"7950\", \"Amont\": 59615, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"8000\", \"Amont\": 232335, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"8200\", \"Amont\": 232335, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"8300\", \"Amont\": 900, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"8500\", \"Amont\": 233235, \"Date_Kind\": \"F\"}], \"Season\": 4}, {\"ReportKind\": \"C\", \"year\": 2025, \"detail\": [{\"Account_ID_X\": \"AAAA\", \"Report_Kind\": \"C\", \"Report_Type\": \"C\", \"Amont\": 390083, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"BBBB\", \"Report_Kind\": \"C\", \"Report_Type\": \"C\", \"Amont\": -184831, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"CCCC\", \"Report_Kind\": \"C\", \"Report_Type\": \"C\", \"Amont\": -47524, \"Date_Kind\": \"F\"}], \"Season\": 4}, {\"BookValue\": \"11.35\", \"ReportKind\": \"A\", \"year\": 2025, \"detail\": [{\"Account_ID_X\": \"11XX\", \"Amont\": 1332634, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"15XX\", \"Amont\": 1380475, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"1XXX\", \"Amont\": 2713109, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"21XX\", \"Amont\": 490693, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"25XX\", \"Amont\": 9408, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"2XXX\", \"Amont\": 500101, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3100\", \"Amont\": 1948940, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3110\", \"Amont\": 1948940, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3300\", \"Amont\": 264068, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3998\", \"Amont\": 0, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3999\", \"Amont\": 0, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3XXX\", \"Amont\": 2213008, \"Date_Kind\": \"A\"}], \"Season\": 3}, {\"ReportKind\": \"B\", \"year\": 2025, \"detail\": [{\"Account_ID_X\": \"4000\", \"Amont\": 1676750, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"5000\", \"Amont\": 1374815, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"5950\", \"Amont\": 301935, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"6000\", \"Amont\": 85127, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"6900\", \"Amont\": 216808, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"7000\", \"Amont\": -25039, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"7900\", \"Amont\": 191769, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"7950\", \"Amont\": 39559, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"8000\", \"Amont\": 152210, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"8200\", \"Amont\": 152210, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"8500\", \"Amont\": 152210, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"9750\", \"Amont\": 0.78, \"Date_Kind\": \"F\"}], \"Season\": 3}, {\"ReportKind\": \"C\", \"year\": 2025, \"detail\": [{\"Account_ID_X\": \"AAAA\", \"Report_Kind\": \"C\", \"Report_Type\": \"C\", \"Amont\": 229006, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"BBBB\", \"Report_Kind\": \"C\", \"Report_Type\": \"C\", \"Amont\": -131685, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"CCCC\", \"Report_Kind\": \"C\", \"Report_Type\": \"C\", \"Amont\": -45360, \"Date_Kind\": \"F\"}], \"Season\": 3}, {\"BookValue\": \"10.95\", \"ReportKind\": \"A\", \"year\": 2025, \"detail\": [{\"Account_ID_X\": \"11XX\", \"Amont\": 1322356, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"15XX\", \"Amont\": 1374182, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"1XXX\", \"Amont\": 2696538, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"21XX\", \"Amont\": 551295, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"25XX\", \"Amont\": 11440, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"2XXX\", \"Amont\": 562735, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3100\", \"Amont\": 1948940, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3110\", \"Amont\": 1948940, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3300\", \"Amont\": 184863, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3998\", \"Amont\": 0, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3999\", \"Amont\": 0, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3XXX\", \"Amont\": 2133803, \"Date_Kind\": \"A\"}], \"Season\": 2}, {\"ReportKind\": \"B\", \"year\": 2025, \"detail\": [{\"Account_ID_X\": \"4000\", \"Amont\": 1103478, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"5000\", \"Amont\": 921265, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"5950\", \"Amont\": 182213, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"6000\", \"Amont\": 56125, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"6900\", \"Amont\": 126088, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"7000\", \"Amont\": -33325, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"7900\", \"Amont\": 92763, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"7950\", \"Amont\": 19758, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"8000\", \"Amont\": 73005, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"8200\", \"Amont\": 73005, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"8500\", \"Amont\": 73005, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"9750\", \"Amont\": 0.37, \"Date_Kind\": \"F\"}], \"Season\": 2}, {\"ReportKind\": \"C\", \"year\": 2025, \"detail\": [{\"Account_ID_X\": \"AAAA\", \"Report_Kind\": \"C\", \"Report_Type\": \"C\", \"Amont\": 122761, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"BBBB\", \"Report_Kind\": \"C\", \"Report_Type\": \"C\", \"Amont\": -90393, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"CCCC\", \"Report_Kind\": \"C\", \"Report_Type\": \"C\", \"Amont\": -4242, \"Date_Kind\": \"F\"}], \"Season\": 2}]}}"
+    },
+    "monthly_revenue": null,
+    "latest_transcript": null,
+    "recent_insider_summary": null,
+    "latest_13f": null,
+    "short_interest": null
+  },
+  "transcripts": [],
+  "insider": [],
+  "short_interest": [],
+  "holdings": [],
+  "recent_news": [
+    {
+      "title": "(5340) 建榮工業材料法說會 2026/05、建榮財報、建榮展望、建榮財報投資亮點｜理柴知道:法說最速報! - 方格子 - Vocus",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9iZk9VMll6RnJDcHpTMzkyTzlRREdQcHJIVmlKeXkwbUdhTzIwbzZaQ0ZqWVhUTnhVMXprdS1LdUxOZ19UN2Z1aEVMTUlnRGU0ZHRjSWwtU1VveDh6elHSAWNBVV95cUxNUm0zTGJqeHZCZUpjRkdyV0pHVm1LdDJDR2VUQnZxdEg5Yld3T0ZxRkpWOWhKNUpobUZxWTBXcWlacjltRjJsdVdKVTIwVzhRZmJRRnpfWFhJNHRZekhnS1ZMTlU",
+      "source": "台股法說會 (Google News)",
+      "category": "🏛️ 法說與 IR 材料",
+      "published": "2026-05-16T19:19:23+08:00",
+      "summary": "(5340) 建榮工業材料法說會 2026/05、建榮財報、建榮展望、建榮財報投資亮點｜理柴知道:法說最速報! - 方格子&nbsp;&nbsp;Vocus",
+      "body_text": "",
+      "event_type": "earnings",
+      "publisher": "Google News",
+      "tickers": [
+        "5340"
+      ],
+      "companies": [],
+      "guidance_direction": null
+    }
+  ],
+  "general_news": [],
+  "history": [
+    {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026Q1",
+      "filed_at": "2026Q1",
+      "source_type": "tpex-finance-report",
+      "form_type": "TPEX-Q",
+      "revenue": 629408.0,
+      "monthly_revenue": null,
+      "net_income": 89358.0,
+      "operating_income": null,
+      "gross_profit": null,
+      "eps_diluted": 0.46,
+      "operating_cash_flow": 70467.0,
+      "capex": null,
+      "free_cash_flow": null,
+      "guidance_summary": "會計師意見：標準式無保留核閱報告（2026Q1）"
+    }
+  ],
+  "fundamentals": {
+    "ticker": "5340",
+    "market": "tw",
+    "company_name": "建榮工業材料股份有限公司",
+    "latest": {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "revenue": 629408.0,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 89358.0,
+      "eps": 0.46,
+      "fcf": null,
+      "ocf": 70467.0,
+      "capex": null,
+      "gross_margin": null,
+      "op_margin": null,
+      "net_margin": 0.1419715033809548,
+      "fcf_margin": null,
+      "capex_intensity": null,
+      "rev_yoy": null,
+      "eps_yoy": null,
+      "op_income_yoy": null,
+      "rev_qoq": null,
+      "prior_rev_yoy": null,
+      "rev_yoy_accel": null
+    },
+    "history": [
+      {
+        "fiscal_year": 2026,
+        "fiscal_period": "Q1",
+        "revenue": 629408.0,
+        "gross_profit": null,
+        "operating_income": null,
+        "net_income": 89358.0,
+        "eps_diluted": 0.46,
+        "fcf": null,
+        "ocf": 70467.0,
+        "capex": null,
+        "company_name": "建榮工業材料股份有限公司"
+      }
+    ],
+    "health": {
+      "tier": "watch",
+      "label": "觀望",
+      "summary": "資料不足",
+      "icon": "🟡",
+      "score": 0
+    }
+  },
+  "co_mentions": [],
+  "generated_at": "2026-06-25T04:13:07Z"
+}

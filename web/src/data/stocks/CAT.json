@@ -1,0 +1,136 @@
+{
+  "ticker": "CAT",
+  "market": "us",
+  "bundle": {
+    "market": "us",
+    "ticker": "CAT",
+    "company_name": "CATERPILLAR INC",
+    "quarterly": {
+      "market": "us",
+      "ticker": "CAT",
+      "company_name": "CATERPILLAR INC",
+      "cik": "0000018230",
+      "source_type": "sec-companyfacts",
+      "source_confidence": "official",
+      "form_type": "10-Q",
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-03-31",
+      "filed_at": "2026-05-06",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000021/cat-20260331.htm",
+      "report_kind": "quarterly",
+      "revenue": 17415000000.0,
+      "monthly_revenue": null,
+      "net_income": 3381000000.0,
+      "operating_income": 3085000000.0,
+      "gross_profit": 2786000000.0,
+      "gross_margin": 0.15997703129486074,
+      "operating_margin": 0.17714613838644847,
+      "eps_diluted": 5.47,
+      "operating_cash_flow": 1870000000.0,
+      "capex": 728000000.0,
+      "free_cash_flow": 1142000000.0,
+      "guidance_summary": "",
+      "filing_excerpt": "On June 10, 2026, the Board of Directors declared a quarterly cash dividend of one dollar and sixty-three cents ($1.63) per share of Company common stock, payable on August 19, 2026 to shareholders of record at the close of business on July",
+      "payload_json": "{\"submissions\": {\"form_type\": \"10-Q\", \"filed_at\": \"2026-05-06\", \"period_end\": \"2026-03-31\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/18230/000001823026000021/cat-20260331.htm\"}, \"anchor_fact\": {\"start\": \"2026-01-01\", \"end\": \"2026-03-31\", \"val\": 17415000000, \"accn\": \"0000018230-26-000021\", \"fy\": 2026, \"fp\": \"Q1\", \"form\": \"10-Q\", \"filed\": \"2026-05-06\", \"frame\": \"CY2026Q1\"}}"
+    },
+    "monthly_revenue": null,
+    "latest_transcript": null,
+    "recent_insider_summary": null,
+    "latest_13f": null,
+    "short_interest": null
+  },
+  "transcripts": [],
+  "insider": [],
+  "short_interest": [],
+  "holdings": [],
+  "recent_news": [],
+  "general_news": [
+    {
+      "title": "Top 5 Blue Chip Stocks with Growing Dividends",
+      "link": "https://www.insidermonkey.com/blog/top-5-blue-chip-stocks-with-growing-dividends-1788736",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-06-25T06:22:09+08:00",
+      "summary": "In this article, we will take a look at the Top 5 Blue Chip Stocks with Growing Dividends. For deeper discussion and analysis, read Top 10 Blue Chip Stocks with Growing Dividends. 5. Caterpillar Inc. (NYSE:CAT) Number of Hedge Fund Holders: 87 On June 23, Wells Fargo raised its price recommendation on Caterpillar Inc. (NYSE:CAT) [&#8230;]",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "CAT"
+      ],
+      "companies": []
+    }
+  ],
+  "history": [
+    {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-03-31",
+      "filed_at": "2026-05-06",
+      "source_type": "sec-companyfacts",
+      "form_type": "10-Q",
+      "revenue": 17415000000.0,
+      "monthly_revenue": null,
+      "net_income": 3381000000.0,
+      "operating_income": 3085000000.0,
+      "gross_profit": 2786000000.0,
+      "eps_diluted": 5.47,
+      "operating_cash_flow": 1870000000.0,
+      "capex": 728000000.0,
+      "free_cash_flow": 1142000000.0,
+      "guidance_summary": ""
+    }
+  ],
+  "fundamentals": {
+    "ticker": "CAT",
+    "market": "us",
+    "company_name": "CATERPILLAR INC",
+    "latest": {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "revenue": 17415000000.0,
+      "gross_profit": 2786000000.0,
+      "operating_income": 3085000000.0,
+      "net_income": 3381000000.0,
+      "eps": 5.47,
+      "fcf": 1142000000.0,
+      "ocf": 1870000000.0,
+      "capex": 728000000.0,
+      "gross_margin": 0.15997703129486074,
+      "op_margin": 0.17714613838644847,
+      "net_margin": 0.1941429801894918,
+      "fcf_margin": 0.0655756531725524,
+      "capex_intensity": 0.04180304335343095,
+      "rev_yoy": null,
+      "eps_yoy": null,
+      "op_income_yoy": null,
+      "rev_qoq": null,
+      "prior_rev_yoy": null,
+      "rev_yoy_accel": null
+    },
+    "history": [
+      {
+        "fiscal_year": 2026,
+        "fiscal_period": "Q1",
+        "revenue": 17415000000.0,
+        "gross_profit": 2786000000.0,
+        "operating_income": 3085000000.0,
+        "net_income": 3381000000.0,
+        "eps_diluted": 5.47,
+        "fcf": 1142000000.0,
+        "ocf": 1870000000.0,
+        "capex": 728000000.0,
+        "company_name": "CATERPILLAR INC"
+      }
+    ],
+    "health": {
+      "tier": "watch",
+      "label": "觀望",
+      "summary": "營益率 18% 健康",
+      "icon": "🟡",
+      "score": 1
+    }
+  },
+  "co_mentions": [],
+  "generated_at": "2026-06-25T04:13:09Z"
+}

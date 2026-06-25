@@ -1,12 +1,121 @@
 {
   "ticker": "MU",
   "market": "us",
-  "bundle": null,
+  "bundle": {
+    "market": "us",
+    "ticker": "MU",
+    "company_name": "MICRON TECHNOLOGY INC",
+    "quarterly": {
+      "market": "us",
+      "ticker": "MU",
+      "company_name": "MICRON TECHNOLOGY INC",
+      "cik": "0000723125",
+      "source_type": "sec-companyfacts",
+      "source_confidence": "official",
+      "form_type": "10-Q",
+      "fiscal_year": 2026,
+      "fiscal_period": "Q2",
+      "period_end": "2026-02-26",
+      "filed_at": "2026-03-19",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000006/mu-20260226.htm",
+      "report_kind": "quarterly",
+      "revenue": 37503000000.0,
+      "monthly_revenue": null,
+      "net_income": 19025000000.0,
+      "operating_income": 22271000000.0,
+      "gross_profit": 25401000000.0,
+      "gross_margin": 0.6773058155347572,
+      "operating_margin": 0.59384582566728,
+      "eps_diluted": 16.68,
+      "operating_cash_flow": 20314000000.0,
+      "capex": 11776000000.0,
+      "free_cash_flow": 8538000000.0,
+      "guidance_summary": "",
+      "filing_excerpt": "",
+      "payload_json": "{\"submissions\": {\"form_type\": \"10-Q\", \"filed_at\": \"2026-03-19\", \"period_end\": \"2026-02-26\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/723125/000072312526000006/mu-20260226.htm\"}, \"anchor_fact\": {\"start\": \"2025-08-29\", \"end\": \"2026-02-26\", \"val\": 37503000000, \"accn\": \"0000723125-26-000006\", \"fy\": 2026, \"fp\": \"Q2\", \"form\": \"10-Q\", \"filed\": \"2026-03-19\"}}"
+    },
+    "monthly_revenue": null,
+    "latest_transcript": null,
+    "recent_insider_summary": null,
+    "latest_13f": null,
+    "short_interest": null
+  },
   "transcripts": [],
   "insider": [],
   "short_interest": [],
   "holdings": [],
   "recent_news": [
+    {
+      "title": "Everyone talks about Nvidia but Micron just revealed the next phase of the AI trade. Phase 3. $MU reported $41.46B in revenue. One year ago, it did $9.3B. That's more than 4x growth in 12 months. Micron also projected about $50B in revenue next quarter. Th - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ENkpNM3R6aDVUWV8xeWJ5M180TFlIajBKWTVVMjhLQVk4TFlrNTkzdml6ZkZTVWVObzI1WGd3MmNjMVB1Mnc5YjdkOHhQX1dXbFdxUlNqSGhBZ3drMk9oQXFrYkR2eDA",
+      "source": "X @NVIDIA",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-25T06:57:01+08:00",
+      "summary": "Everyone talks about Nvidia but Micron just revealed the next phase of the AI trade. Phase 3. $MU reported $41.46B in revenue. One year ago, it did $9.3B. That's more than 4x growth in 12 months. Micron also projected about $50B in revenue next quarter. Th&nbsp;&nbsp;x.com",
+      "body_text": "",
+      "event_type": "earnings",
+      "publisher": "Google News",
+      "tickers": [
+        "MU",
+        "NVDA"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Micron (NASDAQ: MU) Stock Price Plunges 13% As South Korea Memory Selloff Clouds Earnings Outlook - foreignpolicyjournal.com",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbkhjTDYzLV9keEhzOUs2MUFtblFzWHlpbEUyNjF1aFF0R3B1OTlsM2plaEV5Tk9YU29yYkFxdExLeUtoLTA5cFpQMmxGc3E2TUZHUl9sOHBUUDdsT3BOdHFlazNJb1Z6QVFXczhuQXgyNG5WLUY0dWhnYWVYTjN2bTRNTzdGcXZZWHduZzJpVkxuZHkycGpHOENfaE83bklYaVhFZlVwd2p5VnRCa205dUVzdUdaQnVDN1JVU05mTzlyaXlQaTV5MTFGd2M4VC1BVVZCVmVjVXNGdw?oc=5",
+      "source": "記憶體產業",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-24T06:35:33+08:00",
+      "summary": "Micron (NASDAQ: MU) Stock Price Plunges 13% As South Korea Memory Selloff Clouds Earnings Outlook&nbsp;&nbsp;foreignpolicyjournal.com",
+      "body_text": "",
+      "event_type": "earnings",
+      "publisher": "",
+      "tickers": [
+        "MU"
+      ],
+      "companies": [],
+      "guidance_direction": null
+    },
+    {
+      "title": "Mizuho Raises Micron (MU) Price Target to $1,150, Keeps Outperform Rating",
+      "link": "https://www.insidermonkey.com/blog/mizuho-raises-micron-mu-price-target-to-1150-keeps-outperform-rating-1772689",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-06-02T07:05:19+08:00",
+      "summary": "Micron Technology, Inc. (NASDAQ:MU) is one of the 12 Stocks Most Bought by Hedge Funds in Q1 2026. On May 27, Mizuho lifted its price target on Micron Technology, Inc. (NASDAQ:MU) from $800 to $1,150 while keeping an Outperform rating. The new price target represents 5.3 times Mizuho’s fiscal 2027 price-to-book estimate, compared with the [&#8230;]",
+      "body_text": "Micron Technology, Inc. (NASDAQ: MU ) is one of the 12 Stocks Most Bought by Hedge Funds in Q1 2026 . On May 27, Mizuho lifted its price target on Micron Technology, Inc. (NASDAQ:MU) from $800 to $1,150 while keeping an Outperform rating.\nThe new price target represents 5.3 times Mizuho’s fiscal 2027 price-to-book estimate, compared with the earlier 3.8 times multiple. On a price-to-earnings basis",
+      "event_type": "earnings",
+      "publisher": "Insider Monkey",
+      "tickers": [
+        "MU"
+      ],
+      "companies": [
+        "Google",
+        "Berkshire"
+      ],
+      "guidance_direction": "up"
+    },
+    {
+      "title": "AI Capex Hits $800B As Goldman Lifts 2026 Call - Intel (NASDAQ:INTC), Micron Technology (NASDAQ:MU) - Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWTJXRHgxY05GLWdfbFc4X3A1cDFkVnZISkxlZ1hCZ3p3R2Y2cmN0NV9mZ0lNbkxZTVF2UWMzc0NCY3NhOTRvQmJvU2VETHhGLUhjZEdtMXhRYTlyOGZ4bHJZVGU4MXpPZXpROWZKTjJnQkdvR3VUOVlRcVZwdHNfdFVrZW9uVjNnRHNSVm5rTUhDZEFHcmxnR1Z0eUNYMDlmOWFWc2VxZUQyd05rT0RTNjVaMjVUMmlJTkE",
+      "source": "AI 產業化與投資信號",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-05-26T22:09:04+08:00",
+      "summary": "AI Capex Hits $800B As Goldman Lifts 2026 Call - Intel (NASDAQ:INTC), Micron Technology (NASDAQ:MU)&nbsp;&nbsp;Benzinga",
+      "body_text": "",
+      "event_type": "capex",
+      "publisher": "Google News",
+      "tickers": [
+        "INTC",
+        "MU"
+      ],
+      "companies": [],
+      "guidance_direction": null
+    },
     {
       "title": "$MU CEO said it directly after last earnings—the company can only supply 50% to 65% of what customers are asking for. 2026 HBM supply is already sold out. Multiyear volume and pricing agreements are already locked in. This is not a demand forecast. This - x.com",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBxWm9KUjdkMC1qUW9MR09lbS12aGROZ0o4Tl8xQ3poanlhaVZvSDRHVFhKcjJKVXRfdVNPVHdpVkdXcnRiWkh4QWtDaUZNODIwc1dVZ2VXWEN6TWI5c3NYSGN1UG9xa2M",
@@ -16,6 +125,7 @@
       "summary": "$MU CEO said it directly after last earnings—the company can only supply 50% to 65% of what customers are asking for. 2026 HBM supply is already sold out. Multiyear volume and pricing agreements are already locked in. This is not a demand forecast. This&nbsp;&nbsp;x.com",
       "body_text": "",
       "event_type": "earnings",
+      "publisher": "Google News",
       "tickers": [
         "MU"
       ],
@@ -31,6 +141,7 @@
       "summary": "$MU 目標價遭Citi 調降 Citi 將 $MU 的目標價由$510 下調至$425，主因是自該晶片製造商於三月公布第二季財報以來，主流 DDR5 16GB DRAM 產品價格已下跌約6%。 $UNH 獲調升評級，看好獲利增長空間 Raymond James 將 $UNH 的評級由「符合市場表現」上調&nbsp;&nbsp;x.com",
       "body_text": "",
       "event_type": "earnings",
+      "publisher": "Google News",
       "tickers": [
         "MU",
         "UNH"
@@ -41,6 +152,241 @@
   ],
   "general_news": [
     {
+      "title": "Micron’s AI opportunity extends well beyond HBM. On @SchwabNetwork's 𝘕𝘦𝘹𝘵 𝘎𝘦𝘯 𝘐𝘯𝘷𝘦𝘴𝘵𝘪𝘯𝘨, @TheFuturumGroup’s @BrendanBurkeX discussed why @MicronTech ($MU) could see stronger growth as demand builds across DRAM, NAND, and low- - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aRC15TEZLSnJsZXFjV3BWVndsUnRER0k2a2NvSEpvQTJZY3RKMldGS1QtOENrVmU4aERuQUp2Sk9BQTRka0piWVp4RFVkRWZaUm1xRTYtSVk3R1lTa0MtZ3Q3TTlfVTg",
+      "source": "X @swyx",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-25T06:56:41+08:00",
+      "summary": "Micron’s AI opportunity extends well beyond HBM. On @SchwabNetwork's 𝘕𝘦𝘹𝘵 𝘎𝘦𝘯 𝘐𝘯𝘷𝘦𝘴𝘵𝘪𝘯𝘨, @TheFuturumGroup’s @BrendanBurkeX discussed why @MicronTech ($MU) could see stronger growth as demand builds across DRAM, NAND, and low-&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "MU"
+      ],
+      "companies": []
+    },
+    {
+      "title": "US technology stocks are driving historic market gains: The MSCI USA Momentum Factor ETF, $MTUM, has surged +38.2% year-to-date, more than 4 times the S&P 500’s equal-weighted index gain of +9.2%. The fund’s top holdings include Micron, $MU, Intel, - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE53aDBLRFc2R3VNZTViMm1NNDEwenNiSzIzN1dOelNXWmtCbUotNGFxSzcyZnZEVFN5ZmtzaFNPcU5FV1VLeGxzYkczZ0syRng0aFVJV3FoVXhYNUt6czV3UlgxR3JUZw?oc=5",
+      "source": "X @AMD",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-24T06:56:46+08:00",
+      "summary": "US technology stocks are driving historic market gains: The MSCI USA Momentum Factor ETF, $MTUM, has surged +38.2% year-to-date, more than 4 times the S&amp;P 500’s equal-weighted index gain of +9.2%. The fund’s top holdings include Micron, $MU, Intel,&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "MTUM",
+        "MU"
+      ],
+      "companies": []
+    },
+    {
+      "title": "Micron Technology (NASDAQ:MU): Is AI Memory Driving Focus? - Kalkine Media",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOG5KQ2NYZHVuNnhTVHVSVjdPdDlsYmJGYWNvdDBtREx0azJZWmpmMnB6NElSbzZzbFhXYjliUlg1RjRwMUNFUDhmcE9nc3VfbFlrbXlyN1RUTVpHODRrRjBXWGVyVEN5UWU0aHpQeDZiTnAzTVJNUnpwQ3VnNkstMDN5ZkZGWFROOElTX0ZvQmlUMTAwTXZLQWRyT19pQVpI?oc=5",
+      "source": "記憶體產業",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-23T05:06:00+08:00",
+      "summary": "Micron Technology (NASDAQ:MU): Is AI Memory Driving Focus?&nbsp;&nbsp;Kalkine Media",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "MU"
+      ],
+      "companies": []
+    },
+    {
+      "title": "When you buy $10,000 of the Invesco QQQ Trust $QQQ, here's how much of EVERY stock you're buying: $812 of Nvidia $NVDA $693 of Apple $AAPL $558 of Micron Technology $MU $447 of Microsoft $MSFT $416 of Amazon $AMZN $383 of Advanced Micr - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NM2pSRHlGdkYzdjgyYnJqazRvNXRrZkpqZ05qMG1CdHlOT2Izclg2LVZiQjgtemRONFM2TWJIQ1ZnNXpkSS1neUN4SjhrY0FJVEpRT0tkcUdjYnZfZng2dHNRX18",
+      "source": "X @NVIDIA",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-21T07:01:26+08:00",
+      "summary": "When you buy $10,000 of the Invesco QQQ Trust $QQQ, here's how much of EVERY stock you're buying: $812 of Nvidia $NVDA $693 of Apple $AAPL $558 of Micron Technology $MU $447 of Microsoft $MSFT $416 of Amazon $AMZN $383 of Advanced Micr&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "QQQ",
+        "NVDA",
+        "AAPL",
+        "MU",
+        "MSFT",
+        "AMZN"
+      ],
+      "companies": [
+        "NVIDIA",
+        "Apple",
+        "Microsoft",
+        "Amazon"
+      ]
+    },
+    {
+      "title": "Micron Technology Stock: Agentic AI Customer Agreements Bull Case Compelling (NASDAQ:MU) - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWZBcGlZb2ZNUVZ1LUlkRGZ3UGFyM2NhQlpGV3N1Rl9KMHp4MDlVLUU2R0JPOUpzTC1mbUpqVmR1a09FNHhoV2tnangwT1EwZElKNzlTbmVUOWk5ZDJtbXgwb0RWMlhIaHprck9SUV81WXAydVZvc2lYRnRjeWJoTDROMGh3enkzbEltMGhHdXNvY0NXYlpxa0ljYmNoemRzUGE1UDA4SzZrZUxnUzRrOEFIMGwyTk5EZVBsRQ?oc=5",
+      "source": "LLM 應用與商用化",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-06-18T08:50:43+08:00",
+      "summary": "Micron Technology Stock: Agentic AI Customer Agreements Bull Case Compelling (NASDAQ:MU)&nbsp;&nbsp;Seeking Alpha",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "MU"
+      ],
+      "companies": []
+    },
+    {
+      "title": "$MU: David Tepper's biggest winner is Micron 📊 • Micron shows a gain of more than 150% • TSMC is up over 23% in the portfolio • Nvidia remains one of Tepper's largest semiconductor positions Dive into the holdings below 🧠 $NVDA $BABA - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tc3ZnbkhIcVp2SWwzUUg2VWlfaWhjcjBqSVZzQi1nQzZPWmdCcVpSLVpLUy05bUt5b3FFUlNQS1Z4SThrUS1OQ21iOE9qVG9rNlE0TmdNTF9SZmRZMkF3",
+      "source": "X @NVIDIA",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-15T06:33:13+08:00",
+      "summary": "$MU: David Tepper's biggest winner is Micron 📊 • Micron shows a gain of more than 150% • TSMC is up over 23% in the portfolio • Nvidia remains one of Tepper's largest semiconductor positions Dive into the holdings below 🧠 $NVDA $BABA&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "MU",
+        "NVDA",
+        "BABA"
+      ],
+      "companies": [
+        "TSMC",
+        "NVIDIA"
+      ]
+    },
+    {
+      "title": "Here is every stock in the S&P 500 that has more than doubled so far in 2026 Sandisk $SNDK +734%🟢 Micron $MU +244%🟢 Seagate $STX +238%🟢 Intel $INTC +238%🟢 Western Digital $WDC +227%🟢 $DELL +214%🟢 Lumentum $LITE +150%🟢 $AMD +1 - x.com",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5BZDF3T0pRUklBNnRvOTRxeDI1UUxLaGYwZXpWTVh6elZwSUwzUk03dGZyZVpSeV92bjMySTlmR2gxRlhsQ3VWNWlBa3BxNmJKckx2dDRtSl9SUGlhM2lpTXdCRjR4ZjgzdkJsQkJzTks?oc=5",
+      "source": "X @AMD",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-14T05:51:52+08:00",
+      "summary": "Here is every stock in the S&amp;P 500 that has more than doubled so far in 2026 Sandisk $SNDK +734%🟢 Micron $MU +244%🟢 Seagate $STX +238%🟢 Intel $INTC +238%🟢 Western Digital $WDC +227%🟢 $DELL +214%🟢 Lumentum $LITE +150%🟢 $AMD +1&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "SNDK",
+        "MU",
+        "STX",
+        "INTC",
+        "WDC",
+        "DELL",
+        "LITE",
+        "AMD"
+      ],
+      "companies": []
+    },
+    {
+      "title": "Why I'm Still Holding Every Micron Share (NASDAQ:MU) - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdzAwSXI4NllzenZjdWd2OWNIUEdrcmt4SHh4cUJ1X0hxUUMtS0FESEtJV290NkNJT2lSalRENERVOEQ4YUNhV0drd0llYmotdFE2cEdKSnlKalBDODQ0ckE5bTY5bmVFRnNVZzlQQlM0cXpFNmNlMGhnR2hmSEozNG5Hb3BXZW8",
+      "source": "記憶體產業",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-13T21:00:21+08:00",
+      "summary": "Why I'm Still Holding Every Micron Share (NASDAQ:MU)&nbsp;&nbsp;Seeking Alpha",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "MU"
+      ],
+      "companies": []
+    },
+    {
+      "title": "Micron's Parabolic Run May Have More Room To Go (NASDAQ:MU) - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdmhxZmQ0LXFhSl9lTzBCMWViazZUYWJ2NmRDWm1GeDlKQWdaRWV5V0hleWZ1and1VlEzVk9yVEJTbWVGbTBnMzNZeEhmbDNubzNjS2s5RDVGRllDT1dMNWE5M2hRQlRZckpwNlJNS25BRm00UFBxTTM5blZzQ3dvZVMtbk5HcnA1SERacEw0b3k?oc=5",
+      "source": "記憶體產業",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-11T01:22:16+08:00",
+      "summary": "Micron's Parabolic Run May Have More Room To Go (NASDAQ:MU)&nbsp;&nbsp;Seeking Alpha",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "MU"
+      ],
+      "companies": []
+    },
+    {
+      "title": "Micron: Hot, And With Good Reason (Rating Upgrade) (NASDAQ:MU) - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQekxYbnFmdVFUU2RtUExncS1CYVluTHlrM1BpWjJsRFE1VGxVVmFqUjh3SnNBZjVRM3F4TjllWGtaOTkyWmZVVHhGNnNFUTVPOXNTbHpsZTBUckVpaGJNR21yUnhPc1NjM0YzMU82TUtYbDdNZkZDalQ1eVFEUXV6NFNkUXpoSU44Y0o3dmhGLUo?oc=5",
+      "source": "記憶體產業",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-10T23:44:53+08:00",
+      "summary": "Micron: Hot, And With Good Reason (Rating Upgrade) (NASDAQ:MU)&nbsp;&nbsp;Seeking Alpha",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "MU"
+      ],
+      "companies": []
+    },
+    {
+      "title": "Micron's Growth Spurt Likely Won't Last (Rating Downgrade) (NASDAQ:MU) - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcG93cFUtc1Iwd2tOSnpNcTVUZ19KRFJ4N2dtZ1J6V2VDM3dUbFVqblMyTVBUNHFJLWZvZDB4S2VuR0lGMy1tMGZBckRvcFRjUTBsaGFVenN5YlRpdE9iblduTVYwY0ZUZkFqejdiNTJVcHpycWgtTmVPcDZIaVp0WFBpQW84ZTB0dlRUWEgzcDF2a1BJYkZLTFdsYw?oc=5",
+      "source": "記憶體產業",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-10T22:36:11+08:00",
+      "summary": "Micron's Growth Spurt Likely Won't Last (Rating Downgrade) (NASDAQ:MU)&nbsp;&nbsp;Seeking Alpha",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "MU"
+      ],
+      "companies": [],
+      "breaking": true
+    },
+    {
+      "title": "Micron: Forget The Memory Supercycle - Market Share Is My Biggest Concern (NASDAQ:MU) - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTlVDZDVYbzdkaEx1Z2JNa29jdG4zWFBqaG9kbk82VEh1TFZ0SU41dlRmakZBU2ItWHpMODJhNGFKTnB4aUdNVFRJSkx1WUpqWmhlQmlnT2RnTG9lbXB2Ymt6clVMNERPWURlbkYzUXF2QzgxN0ZYaUVfd0loejY0LW44N255QUl1am1EUXFLYmJFNG5SUEhWYzF3MGVOWkFna3RFX1RTeklDNW1neThCMQ",
+      "source": "記憶體產業",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-02T07:13:55+08:00",
+      "summary": "Micron: Forget The Memory Supercycle - Market Share Is My Biggest Concern (NASDAQ:MU)&nbsp;&nbsp;Seeking Alpha",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "MU"
+      ],
+      "companies": []
+    },
+    {
+      "title": "If $MU can reach a $1T+ MC just from being critical to AI memory.. I don’t see why $AMD can’t reach that too implying $600+ soon.. - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rLWJPZ1JkRE5vMDhJMmNzZlVEQXBBbjlBT2szR1dESmpQSWNSZVlTeVl4M19hc1R6Umprd01GbFMzMlBfRHdVbF93ZGZPSWxNakN3VHpvYUZLZldF?oc=5",
+      "source": "X @AMD",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-05-27T19:44:00+08:00",
+      "summary": "If $MU can reach a $1T+ MC just from being critical to AI memory.. I don’t see why $AMD can’t reach that too implying $600+ soon..&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "MU",
+        "AMD"
+      ],
+      "companies": []
+    },
+    {
+      "title": "Micron: The Easy Money In This Cycle Is Behind Us (NASDAQ:MU) - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVVB3NWhDaHc4UUlsUndqSWtmWjJQSVdjQktacnJWajhDTEdYWWVLb2xRR2doQ2RBSkkzS0p2UjJOa0FLby10TWpneTQwV3J3TV9VdElUWS1rdzIwVDhFSXMweFdrdURiSjNwaGRTT3VpYWJfX0dNTlJ3N1Z2QTdzUnJwUnhScklrMWVTdnNEN2xONTQ",
+      "source": "記憶體產業",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-05-21T05:29:56+08:00",
+      "summary": "Micron: The Easy Money In This Cycle Is Behind Us (NASDAQ:MU)&nbsp;&nbsp;Seeking Alpha",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "MU"
+      ],
+      "companies": []
+    },
+    {
+      "title": "How Micron (MU) Is Targeting AI Data Centers With Higher-Capacity Server Memory",
+      "link": "https://www.insidermonkey.com/blog/how-micron-mu-is-targeting-ai-data-centers-with-higher-capacity-server-memory-1765231",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-05-20T04:25:16+08:00",
+      "summary": "Micron Technology, Inc. (NASDAQ:MU) is one of the best stocks to buy for next-gen data centers. On May 12, the company announced that it had sampled 256GB DDR5 registered dual in-line memory modules to key server ecosystem partners. The module is built on Micron’s 1-gamma DRAM technology and is capable of speeds up to 9,200 [&#8230;]",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "MU"
+      ],
+      "companies": []
+    },
+    {
       "title": "Nvidia vs Memory Stocks: SNDK, WDC, STX, MU Lead Chip Rally - Micron Technology (NASDAQ:MU), NVIDIA (NASD - Benzinga",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObFlMM01wcFhKVHRGdE9YakdjZVhMSnJQajdTbGtQWFhCS3JORFhfUDU2RkdyamVhamdWYWZnNThQMnhRVURobjZuUURKTXBFWVpRa1NGdUpSS0VCMFZUQ2dLYm5RLUlIM29Wdm5ld0doTGhwb0tUX1AzTjhWa0Ffd0RpQllFdUdaNWxUX1htRF96VVQ3amhZUTRjT2llSnNmOVBKQVRuRmhQQ2Z1?oc=5",
       "source": "記憶體產業",
@@ -48,9 +394,13 @@
       "published": "2026-04-15T04:48:36+08:00",
       "summary": "Nvidia vs Memory Stocks: SNDK, WDC, STX, MU Lead Chip Rally - Micron Technology (NASDAQ:MU), NVIDIA (NASD&nbsp;&nbsp;Benzinga",
       "event_type": "news",
+      "publisher": "",
       "tickers": [
         "MU",
         "NVDA"
+      ],
+      "companies": [
+        "NVIDIA"
       ]
     },
     {
@@ -61,9 +411,11 @@
       "published": "2026-04-14T05:27:15+08:00",
       "summary": "AI Memory: Ignore The FUD - This Is A Supercycle (NASDAQ:MU)&nbsp;&nbsp;Seeking Alpha",
       "event_type": "news",
+      "publisher": "Google News",
       "tickers": [
         "MU"
-      ]
+      ],
+      "companies": []
     },
     {
       "title": "Ingested SP500 9.4M total facts across 4844 filings. 9.4M total facts across 4,844 filings 65.3% overall dimensioned (corpus-wide) All of this will be available for instant query in stock equity first research assistance. Why this matters? When you search for $MU, - x.com",
@@ -73,10 +425,12 @@
       "published": "2026-04-06T03:27:23+08:00",
       "summary": "Ingested SP500 9.4M total facts across 4844 filings. 9.4M total facts across 4,844 filings 65.3% overall dimensioned (corpus-wide) All of this will be available for instant query in stock equity first research assistance. Why this matters? When you search for $MU,&nbsp;&nbsp;x.com",
       "event_type": "news",
+      "publisher": "Google News",
       "tickers": [
         "MU",
         "4844"
-      ]
+      ],
+      "companies": []
     },
     {
       "title": "TurboQuant Fears Overblown, Micron Deserves A Buy (NASDAQ:MU) - Seeking Alpha",
@@ -86,9 +440,11 @@
       "published": "2026-04-04T21:26:42+08:00",
       "summary": "TurboQuant Fears Overblown, Micron Deserves A Buy (NASDAQ:MU)&nbsp;&nbsp;Seeking Alpha",
       "event_type": "news",
+      "publisher": "",
       "tickers": [
         "MU"
-      ]
+      ],
+      "companies": []
     },
     {
       "title": "$MU $SNDK $GOOG $GOOGL Mizuho 對 $MU $SNDK 均維持「跑贏大盤」評級，目標價分別定為530 美元與710 美元，Mizuho 指出「記憶體封頂」擔憂過度 市場對「記憶體需求見頂」的恐懼過於誇大，目前正是買入$MU $SNDK 股票的時機。 Mizuho 提到，$GOOGL - x.com",
@@ -98,12 +454,14 @@
       "published": "2026-04-04T05:41:49+08:00",
       "summary": "$MU $SNDK $GOOG $GOOGL Mizuho 對 $MU $SNDK 均維持「跑贏大盤」評級，目標價分別定為530 美元與710 美元，Mizuho 指出「記憶體封頂」擔憂過度 市場對「記憶體需求見頂」的恐懼過於誇大，目前正是買入$MU $SNDK 股票的時機。 Mizuho 提到，$GOOGL&nbsp;&nbsp;x.com",
       "event_type": "news",
+      "publisher": "Google News",
       "tickers": [
         "MU",
         "SNDK",
         "GOOG",
         "GOOGL"
-      ]
+      ],
+      "companies": []
     },
     {
       "title": "Micron: Don't Fall For The Low P/E - It's A Value Trap $MU $MU:CA #economy #stocks #stockmarket - x.com",
@@ -113,9 +471,11 @@
       "published": "2026-03-31T06:10:04+08:00",
       "summary": "Micron: Don't Fall For The Low P/E - It's A Value Trap $MU $MU:CA #economy #stocks #stockmarket&nbsp;&nbsp;x.com",
       "event_type": "news",
+      "publisher": "Google News",
       "tickers": [
         "MU"
-      ]
+      ],
+      "companies": []
     },
     {
       "title": "The AI data center bottlenecks map: Demand: $MSFT, $GOOGL, $META, $AMZN, and foundational AI models. • Layer 1 - Systems & colocation: $DELL, $HPQ, $SMCI, $EQIX, $DLR • Layer 2A - Memory: $MU, $HYNSE, $SMSD • Layer 2B - Networking & optic - x.com",
@@ -125,6 +485,7 @@
       "published": "2026-03-29T04:01:00+08:00",
       "summary": "The AI data center bottlenecks map: Demand: $MSFT, $GOOGL, $META, $AMZN, and foundational AI models. • Layer 1 - Systems & colocation: $DELL, $HPQ, $SMCI, $EQIX, $DLR • Layer 2A - Memory: $MU, $HYNSE, $SMSD • Layer 2B - Networking & optic&nbsp;&nbsp;x.com",
       "event_type": "news",
+      "publisher": "Google News",
       "tickers": [
         "MSFT",
         "GOOGL",
@@ -138,6 +499,9 @@
         "MU",
         "HYNSE",
         "SMSD"
+      ],
+      "companies": [
+        "Meta"
       ]
     },
     {
@@ -148,10 +512,12 @@
       "published": "2026-03-29T03:50:02+08:00",
       "summary": "Micron: AI Memory Paradox Could Send Demand Exploding Despite Margin Risks $MU $MU:CA $ZMIC:CA #economy #markets #stocks&nbsp;&nbsp;x.com",
       "event_type": "news",
+      "publisher": "",
       "tickers": [
         "MU",
         "ZMIC"
-      ]
+      ],
+      "companies": []
     },
     {
       "title": "Micron: AI Memory Paradox Could Send Demand Exploding Despite Margin Risks (NASDAQ:MU) - Seeking Alpha",
@@ -161,18 +527,96 @@
       "published": "2026-03-28T23:55:07+08:00",
       "summary": "Micron: AI Memory Paradox Could Send Demand Exploding Despite Margin Risks (NASDAQ:MU)&nbsp;&nbsp;Seeking Alpha",
       "event_type": "news",
+      "publisher": "Google News",
       "tickers": [
         "MU"
-      ]
+      ],
+      "companies": []
     }
   ],
-  "history": [],
-  "fundamentals": null,
+  "history": [
+    {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q2",
+      "period_end": "2026-02-26",
+      "filed_at": "2026-03-19",
+      "source_type": "sec-companyfacts",
+      "form_type": "10-Q",
+      "revenue": 37503000000.0,
+      "monthly_revenue": null,
+      "net_income": 19025000000.0,
+      "operating_income": 22271000000.0,
+      "gross_profit": 25401000000.0,
+      "eps_diluted": 16.68,
+      "operating_cash_flow": 20314000000.0,
+      "capex": 11776000000.0,
+      "free_cash_flow": 8538000000.0,
+      "guidance_summary": ""
+    }
+  ],
+  "fundamentals": {
+    "ticker": "MU",
+    "market": "us",
+    "company_name": "MICRON TECHNOLOGY INC",
+    "latest": {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q2",
+      "revenue": 37503000000.0,
+      "gross_profit": 25401000000.0,
+      "operating_income": 22271000000.0,
+      "net_income": 19025000000.0,
+      "eps": 16.68,
+      "fcf": 8538000000.0,
+      "ocf": 20314000000.0,
+      "capex": 11776000000.0,
+      "gross_margin": 0.6773058155347572,
+      "op_margin": 0.59384582566728,
+      "net_margin": 0.5072927499133403,
+      "fcf_margin": 0.22766178705703544,
+      "capex_intensity": 0.3140015465429432,
+      "rev_yoy": null,
+      "eps_yoy": null,
+      "op_income_yoy": null,
+      "rev_qoq": null,
+      "prior_rev_yoy": null,
+      "rev_yoy_accel": null
+    },
+    "history": [
+      {
+        "fiscal_year": 2026,
+        "fiscal_period": "Q2",
+        "revenue": 37503000000.0,
+        "gross_profit": 25401000000.0,
+        "operating_income": 22271000000.0,
+        "net_income": 19025000000.0,
+        "eps_diluted": 16.68,
+        "fcf": 8538000000.0,
+        "ocf": 20314000000.0,
+        "capex": 11776000000.0,
+        "company_name": "MICRON TECHNOLOGY INC"
+      }
+    ],
+    "health": {
+      "tier": "steady",
+      "label": "穩健",
+      "summary": "營益率 59% 業界頂尖・FCF margin 23% 現金力強",
+      "icon": "🔵",
+      "score": 3
+    }
+  },
   "co_mentions": [
+    {
+      "ticker": "NVDA",
+      "count": 1
+    },
+    {
+      "ticker": "INTC",
+      "count": 1
+    },
     {
       "ticker": "UNH",
       "count": 1
     }
   ],
-  "generated_at": "2026-05-12T03:24:37Z"
+  "generated_at": "2026-06-25T04:13:05Z"
 }

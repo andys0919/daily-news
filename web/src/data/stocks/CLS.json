@@ -1,0 +1,153 @@
+{
+  "ticker": "CLS",
+  "market": "us",
+  "bundle": {
+    "market": "us",
+    "ticker": "CLS",
+    "company_name": "CELESTICA INC",
+    "quarterly": {
+      "market": "us",
+      "ticker": "CLS",
+      "company_name": "CELESTICA INC",
+      "cik": "0001030894",
+      "source_type": "sec-companyfacts",
+      "source_confidence": "official",
+      "form_type": "10-Q",
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-03-31",
+      "filed_at": "2026-04-27",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1030894/000103089426000032/cls-20260331.htm",
+      "report_kind": "quarterly",
+      "revenue": 4047000000.0,
+      "monthly_revenue": null,
+      "net_income": 212300000.0,
+      "operating_income": 272100000.0,
+      "gross_profit": 437200000.0,
+      "gross_margin": 0.10803063998023227,
+      "operating_margin": 0.06723498888065234,
+      "eps_diluted": 1.83,
+      "operating_cash_flow": 356300000.0,
+      "capex": 108100000.0,
+      "free_cash_flow": 248200000.0,
+      "guidance_summary": "",
+      "filing_excerpt": "",
+      "payload_json": "{\"submissions\": {\"form_type\": \"10-Q\", \"filed_at\": \"2026-04-27\", \"period_end\": \"2026-03-31\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1030894/000103089426000032/cls-20260331.htm\"}, \"anchor_fact\": {\"start\": \"2026-01-01\", \"end\": \"2026-03-31\", \"val\": 4047000000, \"accn\": \"0001030894-26-000032\", \"fy\": 2026, \"fp\": \"Q1\", \"form\": \"10-Q\", \"filed\": \"2026-04-27\", \"frame\": \"CY2026Q1\"}}"
+    },
+    "monthly_revenue": null,
+    "latest_transcript": null,
+    "recent_insider_summary": null,
+    "latest_13f": null,
+    "short_interest": null
+  },
+  "transcripts": [],
+  "insider": [],
+  "short_interest": [],
+  "holdings": [],
+  "recent_news": [
+    {
+      "title": "Celestica: A Bet On AI CapEx Growth (NYSE:CLS) - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeU5zN29SMWp1RE1vd2N4S3pXMUUzaThtamZJRzBZSFFuYXhKeEFFYWJ1eFNYNVV0SldncWNmaWE3djV5VzFfWFlMOTdFVG9YdHdMRFNvV041anF4XzdsM3RBb0ppSVNqSEpqTElWeWJLSUJyendXMU9UaVhsek9DeE5yU2Z1QQ?oc=5",
+      "source": "AI 產業化與投資信號",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-05-06T16:51:18+08:00",
+      "summary": "Celestica: A Bet On AI CapEx Growth (NYSE:CLS)&nbsp;&nbsp;Seeking Alpha",
+      "body_text": "",
+      "event_type": "capex",
+      "publisher": "",
+      "tickers": [
+        "CLS"
+      ],
+      "companies": [],
+      "guidance_direction": null
+    }
+  ],
+  "general_news": [
+    {
+      "title": "Celestica: The Broadcom Scare Looks Overdone (NYSE:CLS) - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYXhUV291eGozUTRiT2RxaDhlYUEzaXhqOVlLdTNCQkJrT1oyenlRODBvYy1xTnNTekxmWklVbkVLbXphLUpoS1ZrQnQ3MnRnN1dvVTRFa3VrMUd6X0x1TnFXTkpfbFAydVhXem5vT1BWdW1Ra3Fzam1SZVBHS1dVZWw2bTJpT044QXpGQg?oc=5",
+      "source": "Broadcom News",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-10T21:47:30+08:00",
+      "summary": "Celestica: The Broadcom Scare Looks Overdone (NYSE:CLS)&nbsp;&nbsp;Seeking Alpha",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "CLS"
+      ],
+      "companies": []
+    }
+  ],
+  "history": [
+    {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-03-31",
+      "filed_at": "2026-04-27",
+      "source_type": "sec-companyfacts",
+      "form_type": "10-Q",
+      "revenue": 4047000000.0,
+      "monthly_revenue": null,
+      "net_income": 212300000.0,
+      "operating_income": 272100000.0,
+      "gross_profit": 437200000.0,
+      "eps_diluted": 1.83,
+      "operating_cash_flow": 356300000.0,
+      "capex": 108100000.0,
+      "free_cash_flow": 248200000.0,
+      "guidance_summary": ""
+    }
+  ],
+  "fundamentals": {
+    "ticker": "CLS",
+    "market": "us",
+    "company_name": "CELESTICA INC",
+    "latest": {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "revenue": 4047000000.0,
+      "gross_profit": 437200000.0,
+      "operating_income": 272100000.0,
+      "net_income": 212300000.0,
+      "eps": 1.83,
+      "fcf": 248200000.0,
+      "ocf": 356300000.0,
+      "capex": 108100000.0,
+      "gross_margin": 0.10803063998023227,
+      "op_margin": 0.06723498888065234,
+      "net_margin": 0.05245861131702496,
+      "fcf_margin": 0.06132937978749691,
+      "capex_intensity": 0.026711144057326414,
+      "rev_yoy": null,
+      "eps_yoy": null,
+      "op_income_yoy": null,
+      "rev_qoq": null,
+      "prior_rev_yoy": null,
+      "rev_yoy_accel": null
+    },
+    "history": [
+      {
+        "fiscal_year": 2026,
+        "fiscal_period": "Q1",
+        "revenue": 4047000000.0,
+        "gross_profit": 437200000.0,
+        "operating_income": 272100000.0,
+        "net_income": 212300000.0,
+        "eps_diluted": 1.83,
+        "fcf": 248200000.0,
+        "ocf": 356300000.0,
+        "capex": 108100000.0,
+        "company_name": "CELESTICA INC"
+      }
+    ],
+    "health": {
+      "tier": "watch",
+      "label": "觀望",
+      "summary": "營益率 7% 偏低",
+      "icon": "🟡",
+      "score": 0
+    }
+  },
+  "co_mentions": [],
+  "generated_at": "2026-06-25T04:13:06Z"
+}

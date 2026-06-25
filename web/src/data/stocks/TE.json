@@ -1,0 +1,159 @@
+{
+  "ticker": "TE",
+  "market": "us",
+  "bundle": {
+    "market": "us",
+    "ticker": "TE",
+    "company_name": "T1 Energy Inc.",
+    "quarterly": {
+      "market": "us",
+      "ticker": "TE",
+      "company_name": "T1 Energy Inc.",
+      "cik": "0001992243",
+      "source_type": "sec-companyfacts",
+      "source_confidence": "official",
+      "form_type": "10-Q",
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-03-31",
+      "filed_at": "2026-05-12",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1992243/000199224326000014/t1-20260331.htm",
+      "report_kind": "quarterly",
+      "revenue": 177647000.0,
+      "monthly_revenue": null,
+      "net_income": -83005000.0,
+      "operating_income": -22505000.0,
+      "gross_profit": 29084000.0,
+      "gross_margin": 0.16371793500593873,
+      "operating_margin": -0.12668381678272078,
+      "eps_diluted": -0.08,
+      "operating_cash_flow": -72874000.0,
+      "capex": 60724000.0,
+      "free_cash_flow": -133598000.0,
+      "guidance_summary": "",
+      "filing_excerpt": "",
+      "payload_json": "{\"submissions\": {\"form_type\": \"10-Q\", \"filed_at\": \"2026-05-12\", \"period_end\": \"2026-03-31\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1992243/000199224326000014/t1-20260331.htm\"}, \"anchor_fact\": {\"start\": \"2026-01-01\", \"end\": \"2026-03-31\", \"val\": 177647000, \"accn\": \"0001992243-26-000014\", \"fy\": 2026, \"fp\": \"Q1\", \"form\": \"10-Q\", \"filed\": \"2026-05-12\", \"frame\": \"CY2026Q1\"}}"
+    },
+    "monthly_revenue": null,
+    "latest_transcript": null,
+    "recent_insider_summary": null,
+    "latest_13f": null,
+    "short_interest": null
+  },
+  "transcripts": [],
+  "insider": [],
+  "short_interest": [],
+  "holdings": [],
+  "recent_news": [
+    {
+      "title": "T1 Energy (TE) Powers to 3-Year High on Strong Q2 Hopes",
+      "link": "https://www.insidermonkey.com/blog/t1-energy-te-powers-to-3-year-high-on-strong-q2-hopes-1774093",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-06-03T08:01:20+08:00",
+      "summary": "Wolfspeed Inc. (NYSE:WOLF) is one of the 10 Stocks Delivering Massive Returns. T1 Energy snapped a three-day losing streak on Tuesday to hit a new three-year high, as investors resumed buying positions on expectations of a strong second-quarter performance across the broader sector. In intra-day trading, T1 Energy Inc. (NYSE:TE) jumped to a record high [&#8230;]",
+      "body_text": "",
+      "event_type": "earnings",
+      "publisher": "",
+      "tickers": [
+        "WOLF",
+        "TE"
+      ],
+      "companies": [],
+      "guidance_direction": null
+    }
+  ],
+  "general_news": [
+    {
+      "title": "T1 Energy Inc. (TE): Leopold Aschenbrenner Reveals New Bet",
+      "link": "https://www.insidermonkey.com/blog/t1-energy-inc-te-leopold-aschenbrenner-reveals-new-bet-1772188",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-06-01T05:38:43+08:00",
+      "summary": "We just covered From Fired Researcher to $13.7 Billion King: How Leopold Aschenbrenner Broke the Hedge Fund World and T1 Energy Inc. (NYSE:TE) ranks 19th on this list. T1 Energy Inc. (NYSE:TE) is a new addition to the 13F portfolio of Situational Awareness LP. The fund declared a new stake in the company in filings [&#8230;]",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "TE"
+      ],
+      "companies": []
+    }
+  ],
+  "history": [
+    {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-03-31",
+      "filed_at": "2026-05-12",
+      "source_type": "sec-companyfacts",
+      "form_type": "10-Q",
+      "revenue": 177647000.0,
+      "monthly_revenue": null,
+      "net_income": -83005000.0,
+      "operating_income": -22505000.0,
+      "gross_profit": 29084000.0,
+      "eps_diluted": -0.08,
+      "operating_cash_flow": -72874000.0,
+      "capex": 60724000.0,
+      "free_cash_flow": -133598000.0,
+      "guidance_summary": ""
+    }
+  ],
+  "fundamentals": {
+    "ticker": "TE",
+    "market": "us",
+    "company_name": "T1 Energy Inc.",
+    "latest": {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "revenue": 177647000.0,
+      "gross_profit": 29084000.0,
+      "operating_income": -22505000.0,
+      "net_income": -83005000.0,
+      "eps": -0.08,
+      "fcf": -133598000.0,
+      "ocf": -72874000.0,
+      "capex": 60724000.0,
+      "gross_margin": 0.16371793500593873,
+      "op_margin": -0.12668381678272078,
+      "net_margin": -0.4672468434592197,
+      "fcf_margin": -0.7520419708748248,
+      "capex_intensity": 0.3418239542463425,
+      "rev_yoy": null,
+      "eps_yoy": null,
+      "op_income_yoy": null,
+      "rev_qoq": null,
+      "prior_rev_yoy": null,
+      "rev_yoy_accel": null
+    },
+    "history": [
+      {
+        "fiscal_year": 2026,
+        "fiscal_period": "Q1",
+        "revenue": 177647000.0,
+        "gross_profit": 29084000.0,
+        "operating_income": -22505000.0,
+        "net_income": -83005000.0,
+        "eps_diluted": -0.08,
+        "fcf": -133598000.0,
+        "ocf": -72874000.0,
+        "capex": 60724000.0,
+        "company_name": "T1 Energy Inc."
+      }
+    ],
+    "health": {
+      "tier": "warn",
+      "label": "警示",
+      "summary": "營益率 -13% 偏弱・FCF margin -75% 燒錢中",
+      "icon": "🔴",
+      "score": -2
+    }
+  },
+  "co_mentions": [
+    {
+      "ticker": "WOLF",
+      "count": 1
+    }
+  ],
+  "generated_at": "2026-06-25T04:13:07Z"
+}

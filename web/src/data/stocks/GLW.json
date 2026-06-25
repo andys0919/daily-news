@@ -54,11 +54,10 @@
       "summary": "NVIDIA (NASDAQ: NVDA) and Corning Incorporated (NYSE: GLW) today announced a multiyear commercial and technology partnership to dramatically expand U.S.-based manufacturing of the advanced optical connectivity solutions needed to power next-generation AI infrastructure.",
       "body_text": "NVIDIA's Endeavor building in Santa Clara, Calif.\nNVIDIA (NASDAQ: NVDA) and Corning Incorporated (NYSE: GLW) today announced a multiyear commercial and technology partnership to dramatically expand U.S.-based manufacturing of the advanced optical connectivity solutions needed to power next-generation AI infrastructure.\nCorning will increase its U.S.-based optical connectivity manufacturing capacit",
       "event_type": "earnings",
+      "publisher": "NVIDIA Newsroom",
       "tickers": [
         "NVDA",
-        "GLW",
-        "1933",
-        "1934"
+        "GLW"
       ],
       "companies": [
         "NVIDIA"
@@ -141,15 +140,7 @@
     {
       "ticker": "NVDA",
       "count": 1
-    },
-    {
-      "ticker": "1933",
-      "count": 1
-    },
-    {
-      "ticker": "1934",
-      "count": 1
     }
   ],
-  "generated_at": "2026-05-12T03:24:37Z"
+  "generated_at": "2026-06-25T04:13:10Z"
 }

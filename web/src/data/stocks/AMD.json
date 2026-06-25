@@ -13,26 +13,26 @@
       "source_type": "sec-companyfacts",
       "source_confidence": "official",
       "form_type": "10-Q",
-      "fiscal_year": 2025,
-      "fiscal_period": "Q3",
-      "period_end": "2025-09-27",
-      "filed_at": "2025-11-05",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000166/amd-20250927.htm",
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-03-28",
+      "filed_at": "2026-05-06",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000076/amd-20260328.htm",
       "report_kind": "quarterly",
-      "revenue": 24369000000.0,
+      "revenue": 10253000000.0,
       "monthly_revenue": null,
-      "net_income": 2824000000.0,
-      "operating_income": 1942000000.0,
-      "gross_profit": 11575000000.0,
-      "gross_margin": 0.47498871517091384,
-      "operating_margin": 0.07969141121917189,
-      "eps_diluted": 1.73,
-      "operating_cash_flow": 5109000000.0,
-      "capex": 752000000.0,
-      "free_cash_flow": 4357000000.0,
-      "guidance_summary": "Generally Accepted Accounting Principles (“GAAP”) basis, contains certain non-GAAP financial information and forward-looking financial guidance.",
-      "filing_excerpt": "Generally Accepted Accounting Principles (“GAAP”) basis, contains certain non-GAAP financial information and forward-looking financial guidance.",
-      "payload_json": "{\"submissions\": {\"form_type\": \"10-Q\", \"filed_at\": \"2025-11-05\", \"period_end\": \"2025-09-27\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/2488/000000248825000166/amd-20250927.htm\"}, \"anchor_fact\": {\"start\": \"2024-12-29\", \"end\": \"2025-09-27\", \"val\": 24369000000, \"accn\": \"0000002488-25-000166\", \"fy\": 2025, \"fp\": \"Q3\", \"form\": \"10-Q\", \"filed\": \"2025-11-05\"}}"
+      "net_income": 1383000000.0,
+      "operating_income": 1476000000.0,
+      "gross_profit": 5416000000.0,
+      "gross_margin": 0.5282356383497513,
+      "operating_margin": 0.14395786599044183,
+      "eps_diluted": 0.84,
+      "operating_cash_flow": 2955000000.0,
+      "capex": 389000000.0,
+      "free_cash_flow": 2566000000.0,
+      "guidance_summary": "",
+      "filing_excerpt": "",
+      "payload_json": "{\"submissions\": {\"form_type\": \"10-Q\", \"filed_at\": \"2026-05-06\", \"period_end\": \"2026-03-28\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/2488/000000248826000076/amd-20260328.htm\"}, \"anchor_fact\": {\"start\": \"2025-12-28\", \"end\": \"2026-03-28\", \"val\": 10253000000, \"accn\": \"0000002488-26-000076\", \"fy\": 2026, \"fp\": \"Q1\", \"form\": \"10-Q\", \"filed\": \"2026-05-06\", \"frame\": \"CY2026Q1\"}}"
     },
     "monthly_revenue": null,
     "latest_transcript": null,
@@ -46,6 +46,38 @@
   "holdings": [],
   "recent_news": [
     {
+      "title": "$AMD CFO expects meaningful AI accelerator revenue acceleration beginning in 2H26 “We'll see a pretty significant jump in the fourth quarter of revenue and a fairly significant jump in Q1. And then we'll kind of go from there. So it is wood, so -- touch wood, ev - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1lbi16eTBKN05qbktYUjFOWUsycTdHUG5ROUNxZkxJZk9TU0hJdEwzWllnY25KRVAzRkM5Q1lsTlNzN1QxYVVlSWlJNXBvOUd4aXg2Mmt6VDE4eFlFUnpOLXU4Sm5QQQ",
+      "source": "X @AMD",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-20T07:00:01+08:00",
+      "summary": "$AMD CFO expects meaningful AI accelerator revenue acceleration beginning in 2H26 “We'll see a pretty significant jump in the fourth quarter of revenue and a fairly significant jump in Q1. And then we'll kind of go from there. So it is wood, so -- touch wood, ev&nbsp;&nbsp;x.com",
+      "body_text": "",
+      "event_type": "earnings",
+      "publisher": "Google News",
+      "tickers": [
+        "AMD"
+      ],
+      "companies": [],
+      "guidance_direction": null
+    },
+    {
+      "title": "$AMD CFO: Demand remains constrained primarily by available supply rather than customer interest “We have been planning for this ramp since last year. So if you look at the Q1 performance and the Q2 guidance, when we guide year-over-year 70% increas - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5VeUxjYml4NXQ0RUdLemNzb1FReUVKMFhUQkx3M2VYZjNfZ0FBdEVwZ3pWeHg2RjVxX19INEJGNnlSV0VDV0pCenpLZzlyMlM2eG1HeGs0WkZrMkYtTktMaXh5ZGk2QQ",
+      "source": "X @AMD",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-15T07:00:01+08:00",
+      "summary": "$AMD CFO: Demand remains constrained primarily by available supply rather than customer interest “We have been planning for this ramp since last year. So if you look at the Q1 performance and the Q2 guidance, when we guide year-over-year 70% increas&nbsp;&nbsp;x.com",
+      "body_text": "",
+      "event_type": "earnings",
+      "publisher": "Google News",
+      "tickers": [
+        "AMD"
+      ],
+      "companies": [],
+      "guidance_direction": null
+    },
+    {
       "title": "AMD (NASDAQ:AMD) Surges After Strong Q1 Earnings Beat and Upbeat AI-Driven Forecast - ChartMill",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcE5GTjRTUVV3ODJBRnYydG1jT3VRN0YwV3hzZV9lRFMybkRyWkpsZmNoTkw4czR6Ujh3LVJXQVpWMy1nRGwtZFl5RHRjYUJkc2JiWHl5WGpRcEZmblVPeGdKa2VsX0xDMENjMjZaVG9GNFVTa0o5YlFTakoyWWxRaEl0QlA5ZjZjelBfS3lLaml0dG11WXpZR2o0YWE0Q1EwOFFodVpLTjdOY21KamJITENDZ2I5R2xGX08wcmgtWTVpM29xMTNKYUs1UQ?oc=5",
       "source": "AMD News",
@@ -54,6 +86,7 @@
       "summary": "AMD (NASDAQ:AMD) Surges After Strong Q1 Earnings Beat and Upbeat AI-Driven Forecast&nbsp;&nbsp;ChartMill",
       "body_text": "",
       "event_type": "earnings",
+      "publisher": "",
       "tickers": [
         "AMD"
       ],
@@ -69,6 +102,7 @@
       "summary": "$AMD reports First Quarter 2026 financial results. View non-GAAP financial measures reconciliation &amp; cautionary statement: https://ir.amd.com/news-events/press-releases/detail/1284/amd-reports-first-quarter-2026-financial-results",
       "body_text": "",
       "event_type": "earnings",
+      "publisher": "",
       "tickers": [
         "AMD",
         "1284"
@@ -85,6 +119,7 @@
       "summary": "🚨 Get Ready for Another Explosive Week of Trading with our Weekly Calendar of Market Moving Events Be Ready!! 🏛️ Fed Speakers All Week 🔥 Huge Earnings $PLTR $AMD $SMCI $NET $CRWV $COIN $MCD $UBER $RKLB & many more 📊 NFP, Average&nbsp;&nbsp;x.com",
       "body_text": "",
       "event_type": "earnings",
+      "publisher": "Google News",
       "tickers": [
         "PLTR",
         "AMD",
@@ -108,6 +143,7 @@
       "summary": "Here is the earnings calendar for the week ... we are still in the thick of earnings season We will have earnings from companies including Palantir $PLTR Shopify $SHOP $AMD Disney $DIS $UBER and much more ... get ready!&nbsp;&nbsp;x.com",
       "body_text": "",
       "event_type": "earnings",
+      "publisher": "",
       "tickers": [
         "PLTR",
         "SHOP",
@@ -121,6 +157,179 @@
   ],
   "general_news": [
     {
+      "title": "UBS lifts $AMD to $670 from $455 Analyst Timothy Arcuri sees EPYC CPU racks gaining strong adoption, citing: • AMD’s edge in core count • Strong multithreading performance • The strength of the x86 software ecosystem He expects AMD to take outsized inc - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1nSHVsX0Z1M3BVRlBIQ1JQODM0TjhxUGh0WHRlOTdleDVxY1RfY1FiYzRvX3l2RFBabXZMTl9vTlhIQUZfWHU2Z3NwZUYxeWVQTWR1Qmh1ZGZNX193VnBCdWdDZ1BoRWM?oc=5",
+      "source": "X @AMD",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-25T09:11:36+08:00",
+      "summary": "UBS lifts $AMD to $670 from $455 Analyst Timothy Arcuri sees EPYC CPU racks gaining strong adoption, citing: • AMD’s edge in core count • Strong multithreading performance • The strength of the x86 software ecosystem He expects AMD to take outsized inc&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "AMD"
+      ],
+      "companies": []
+    },
+    {
+      "title": "Over 40 Analysts Back Advanced Micro Devices (NASDAQ: AMD) As A Buy With $586 Price Target In Sight - foreignpolicyjournal.com",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZHBDTjA1bWwyZUNLWUFDR0RzTzJDS18zQlQ1LUk3RG9wTDZGaGdQM1VrcmxsU19WZEVPcUZsWDZmc3NlUzhVQkVfUXVnUlNTWHoyV045aWZtT2FPZ2JGZW1JZ2lYbnFaMlc1aWtZWVNYRzhWenlRSVZzQnY4YVNQcEFuRFc0MzhlcWVlQlhaelMxbmhVR1Zyc1FWUW9RMmZ1QlRvZkpYSjVqVmowSkhVNllpWDh4QXRUMFQwSHZrWVhZUUtFOUgtWU9neF9tcjQ4Q1BPZjdTVm5HSkx5",
+      "source": "AMD News",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-24T07:36:00+08:00",
+      "summary": "Over 40 Analysts Back Advanced Micro Devices (NASDAQ: AMD) As A Buy With $586 Price Target In Sight&nbsp;&nbsp;foreignpolicyjournal.com",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "AMD"
+      ],
+      "companies": []
+    },
+    {
+      "title": "$AMD| @perplexity_ai CEO explained why @MikeLongTerm is right about @AMD long term for years. AMD has monopoly on Agentic AI and gaining share on Training. And Everyone is trying to copy AMD NPU for personal AI. Video source: youtube.com/watc - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0yanFYTWtHNF9XLXB6aXB2UktrcVRrM2xLM2Z1TmVnNFJIVG9ZMHpWbWtyTVFBMnBtVlVzZzhJMDU5Nk9MVENOQzZ1MDI1cGl5MHNmRGVUamFZYk9HamRZczNjbw?oc=5",
+      "source": "X @perplexity_ai",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-21T07:02:30+08:00",
+      "summary": "$AMD| @perplexity_ai CEO explained why @MikeLongTerm is right about @AMD long term for years. AMD has monopoly on Agentic AI and gaining share on Training. And Everyone is trying to copy AMD NPU for personal AI. Video source: youtube.com/watc&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "AMD"
+      ],
+      "companies": []
+    },
+    {
+      "title": "$AMD - Why AMDs Recent Acquisition Makes the Stock Even More Attractive 2026-06-18 04:54:00 ET Advanced Micro Devices (NASDAQ: AMD) has been one of the market's hottest stocks over the past year, and the announcement that it is set to acq… - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9IUHZnSFRudjRnaS0wOWo0N3F4SHN2akRtME5MY1Q4ZnNIU1pyWXFEWHVrb3J2NkF5dHBDa09taHQ3bWhRNzdkS1FINldNT2ZKc0ExdW9FdE1PX2VGRHdFLUlBbEI0dw?oc=5",
+      "source": "X @AMD",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-19T05:09:21+08:00",
+      "summary": "$AMD - Why AMDs Recent Acquisition Makes the Stock Even More Attractive 2026-06-18 04:54:00 ET Advanced Micro Devices (NASDAQ: AMD) has been one of the market's hottest stocks over the past year, and the announcement that it is set to acq…&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "AMD"
+      ],
+      "companies": []
+    },
+    {
+      "title": "Here is every stock in the S&P 500 that has more than doubled so far in 2026 Sandisk $SNDK +734%🟢 Micron $MU +244%🟢 Seagate $STX +238%🟢 Intel $INTC +238%🟢 Western Digital $WDC +227%🟢 $DELL +214%🟢 Lumentum $LITE +150%🟢 $AMD +1 - x.com",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5BZDF3T0pRUklBNnRvOTRxeDI1UUxLaGYwZXpWTVh6elZwSUwzUk03dGZyZVpSeV92bjMySTlmR2gxRlhsQ3VWNWlBa3BxNmJKckx2dDRtSl9SUGlhM2lpTXdCRjR4ZjgzdkJsQkJzTks?oc=5",
+      "source": "X @AMD",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-14T05:51:52+08:00",
+      "summary": "Here is every stock in the S&amp;P 500 that has more than doubled so far in 2026 Sandisk $SNDK +734%🟢 Micron $MU +244%🟢 Seagate $STX +238%🟢 Intel $INTC +238%🟢 Western Digital $WDC +227%🟢 $DELL +214%🟢 Lumentum $LITE +150%🟢 $AMD +1&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "SNDK",
+        "MU",
+        "STX",
+        "INTC",
+        "WDC",
+        "DELL",
+        "LITE",
+        "AMD"
+      ],
+      "companies": []
+    },
+    {
+      "title": "AMD (NASDAQ: AMD) And Qualcomm (NASDAQ: QCOM) Shares Surge As Trump's Iran Peace Deal Eases Rate Pressure On Semiconductors - foreignpolicyjournal.com",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxObThDcjJaZDc1NnhyQ1lJQ3lVTS1IZFpmdGU0a1FMR21fcUVSZlYwMkp4ZTB2UWxNMUpWNFpLZEdnXzJNN2tBMHhFWEVGaDdsRUdsWDlodFN5YldnR3FmMlRWTVptQkwydHp0R3dTM0h3RjBMX3hDOUs0ejVXUS1tUjl5akpweE9WamMzenV3cmotVi1KMmhVM24tZFZNR25ydXV1V1lVV0ZjLTU2NFRxZ01XdkJ3NVc4RUItc2QwTUlaVjRXRHhBbHU2M1lFYXA1bGktTTNxWWpBNXNxR25pZC1tSENBT2U0SlpGNHFaemdRbjJBUnVhUQ?oc=5",
+      "source": "Qualcomm/Arm",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-13T04:08:00+08:00",
+      "summary": "AMD (NASDAQ: AMD) And Qualcomm (NASDAQ: QCOM) Shares Surge As Trump's Iran Peace Deal Eases Rate Pressure On Semiconductors&nbsp;&nbsp;foreignpolicyjournal.com",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "AMD",
+        "QCOM"
+      ],
+      "companies": []
+    },
+    {
+      "title": "Nvidia is reportedly testing Intel’s 18A for manufacturing a new design integrating four GPU dies into a single package. $NVDA $INTC $TSM $AMD - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPb0pGR1lRSGxZZ2M0TGhPZExISDBxMlpraVBUQWdoSmphdmpFS3RsN0Y2YWNrc0pSUTdjNlNsekRwNWhRVERxejMtN3pidUJFaEJvUG9udHU5MjhVNXZad293",
+      "source": "X @NVIDIA",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-12T08:10:00+08:00",
+      "summary": "Nvidia is reportedly testing Intel’s 18A for manufacturing a new design integrating four GPU dies into a single package. $NVDA $INTC $TSM $AMD&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "NVDA",
+        "INTC",
+        "TSM",
+        "AMD"
+      ],
+      "companies": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "title": "Super Micro Computer Launches AMD (NASDAQ: AMD) Helios Rack Platform At Computex 2026 To Challenge Nvidia (NASDAQ: NVDA) - foreignpolicyjournal.com",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNQmplYXh0WVlOb1BtT0dtV08xRjgzSGpkNUpaR2J3bGFhc3ZpYVhzbF9YbFNIUWF5Q3hRNEpvLTVxN1RRZ041YmVSdUp5TTNiR1ZzUEd6NXdMR2lIYl93bGRrRmNqS2M5NVpfNUk2VjJkaGE3MDhUMTV4VnNvdHNZOWlieGNaVXhNR1JNTDM1STdPX2dPTGs4UGNIOVJ4WWZ4ZEdmbEVXNVhVN0FLTGFvbXR0US1xQlB5NFF3ZmppTUxBYVNXSGZNekhXemtsMmE3M2FvU2JMaThONDRMMXJobzZPX3pTai1lOEJlc1VyMk5LUTJud2c",
+      "source": "AMD News",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-04T06:19:00+08:00",
+      "summary": "Super Micro Computer Launches AMD (NASDAQ: AMD) Helios Rack Platform At Computex 2026 To Challenge Nvidia (NASDAQ: NVDA)&nbsp;&nbsp;foreignpolicyjournal.com",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "AMD",
+        "NVDA"
+      ],
+      "companies": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "title": "If $MU can reach a $1T+ MC just from being critical to AI memory.. I don’t see why $AMD can’t reach that too implying $600+ soon.. - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rLWJPZ1JkRE5vMDhJMmNzZlVEQXBBbjlBT2szR1dESmpQSWNSZVlTeVl4M19hc1R6Umprd01GbFMzMlBfRHdVbF93ZGZPSWxNakN3VHpvYUZLZldF?oc=5",
+      "source": "X @AMD",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-05-27T19:44:00+08:00",
+      "summary": "If $MU can reach a $1T+ MC just from being critical to AI memory.. I don’t see why $AMD can’t reach that too implying $600+ soon..&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "MU",
+        "AMD"
+      ],
+      "companies": []
+    },
+    {
+      "title": "Is $AMD really overpriced right now? 👀 Maybe the market just isn't looking far enough ahead. Goldman Sachs thinks AI-agent token usage will grow 24x by 2030. Jensen Huang says inference demand could jump a billion times. Right now, $NVDA is clearly th - x.com",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xb0tYSmhaV1IwNXJnN2ZqSkxXbi1pRTdZc1RSeVk0dVdEYjN6Z3NRd0NEcmcyUkJkZnYza3NRd1pJc0FESnI3SWctZ0ZMQkJUVFJyMkd6NlBsR1FQVHFQUGtZanRRR1AwaXhv",
+      "source": "X @vllm_project",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-05-27T18:05:39+08:00",
+      "summary": "Is $AMD really overpriced right now? 👀 Maybe the market just isn't looking far enough ahead. Goldman Sachs thinks AI-agent token usage will grow 24x by 2030. Jensen Huang says inference demand could jump a billion times. Right now, $NVDA is clearly th&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "AMD",
+        "NVDA"
+      ],
+      "companies": []
+    },
+    {
+      "title": "Is $AMD really overvalued right now? 👀 Maybe the market is not looking far enough. Goldman Sachs expects AI-agent token usage to grow 24x by 2030. Jensen Huang says inference demand could rise by a billion times. Right now, $NVDA is clearly the king - x.com",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9lSjdocXdkS1ZpU2xWMEVQUlRXdlFtYmp0WWsyWFhhUnI1aUhfZ3cyRm9fNzVqckJfc0NvYXZzSmZjMllhTVJqMXE5eFE5bTJnbW1iWHN4T1NOZXZSLUhXalBXb0F1Mzl1N1FhU1R3bTI?oc=5",
+      "source": "X @vllm_project",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-05-27T17:42:43+08:00",
+      "summary": "Is $AMD really overvalued right now? 👀 Maybe the market is not looking far enough. Goldman Sachs expects AI-agent token usage to grow 24x by 2030. Jensen Huang says inference demand could rise by a billion times. Right now, $NVDA is clearly the king&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "AMD",
+        "NVDA"
+      ],
+      "companies": []
+    },
+    {
       "title": "BREAKING $AMD is the Premier AI 2026-2027🚀 Bank of America analysts have identified @AMD @nvidia , @Broadcom as their preferred investments within the artificial intelligence computing space, establishing specific price objectives and evaluating pote - x.com",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5OaDNqakRvUEpaMG5Fb0Q1SVRiMGNvYUlIS2lfaWhxTFZseWszTlMyUWpob1Q0ak40dW83UWt4ZXZWLUpmRXQzTkZicVpibzItMEg3c045TW5mSUp3S0lUMmh3Zw?oc=5",
       "source": "X 半導體供應鏈熱議",
@@ -128,9 +337,13 @@
       "published": "2026-03-31T05:27:43+08:00",
       "summary": "BREAKING $AMD is the Premier AI 2026-2027🚀 Bank of America analysts have identified @AMD @nvidia , @Broadcom as their preferred investments within the artificial intelligence computing space, establishing specific price objectives and evaluating pote&nbsp;&nbsp;x.com",
       "event_type": "news",
+      "publisher": "",
       "tickers": [
         "AMD",
         "NVDA"
+      ],
+      "companies": [
+        "NVIDIA"
       ]
     },
     {
@@ -141,15 +354,37 @@
       "published": "2026-03-29T06:22:27+08:00",
       "summary": "TSMC is reportedly preparing to begin 3nm mass production as early as the 2H 2027 at its Arizona fab, with all overseas capacity expected to account for 20% of its total capacity by 2028. $TSM $NVDA $AMD $AVGO&nbsp;&nbsp;x.com",
       "event_type": "news",
+      "publisher": "Google News",
       "tickers": [
         "TSM",
         "NVDA",
         "AMD",
         "AVGO"
+      ],
+      "companies": [
+        "TSMC"
       ]
     }
   ],
   "history": [
+    {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-03-28",
+      "filed_at": "2026-05-06",
+      "source_type": "sec-companyfacts",
+      "form_type": "10-Q",
+      "revenue": 10253000000.0,
+      "monthly_revenue": null,
+      "net_income": 1383000000.0,
+      "operating_income": 1476000000.0,
+      "gross_profit": 5416000000.0,
+      "eps_diluted": 0.84,
+      "operating_cash_flow": 2955000000.0,
+      "capex": 389000000.0,
+      "free_cash_flow": 2566000000.0,
+      "guidance_summary": ""
+    },
     {
       "fiscal_year": 2025,
       "fiscal_period": "Q3",
@@ -174,29 +409,42 @@
     "market": "us",
     "company_name": "ADVANCED MICRO DEVICES INC",
     "latest": {
-      "fiscal_year": 2025,
-      "fiscal_period": "Q3",
-      "revenue": 24369000000.0,
-      "gross_profit": 11575000000.0,
-      "operating_income": 1942000000.0,
-      "net_income": 2824000000.0,
-      "eps": 1.73,
-      "fcf": 4357000000.0,
-      "ocf": 5109000000.0,
-      "capex": 752000000.0,
-      "gross_margin": 0.47498871517091384,
-      "op_margin": 0.07969141121917189,
-      "net_margin": 0.11588493577906356,
-      "fcf_margin": 0.17879272846649433,
-      "capex_intensity": 0.030858878082810126,
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "revenue": 10253000000.0,
+      "gross_profit": 5416000000.0,
+      "operating_income": 1476000000.0,
+      "net_income": 1383000000.0,
+      "eps": 0.84,
+      "fcf": 2566000000.0,
+      "ocf": 2955000000.0,
+      "capex": 389000000.0,
+      "gross_margin": 0.5282356383497513,
+      "op_margin": 0.14395786599044183,
+      "net_margin": 0.1348873500438896,
+      "fcf_margin": 0.25026821418121525,
+      "capex_intensity": 0.03794011508826685,
       "rev_yoy": null,
       "eps_yoy": null,
       "op_income_yoy": null,
-      "rev_qoq": null,
+      "rev_qoq": -57.926053592679224,
       "prior_rev_yoy": null,
       "rev_yoy_accel": null
     },
     "history": [
+      {
+        "fiscal_year": 2026,
+        "fiscal_period": "Q1",
+        "revenue": 10253000000.0,
+        "gross_profit": 5416000000.0,
+        "operating_income": 1476000000.0,
+        "net_income": 1383000000.0,
+        "eps_diluted": 0.84,
+        "fcf": 2566000000.0,
+        "ocf": 2955000000.0,
+        "capex": 389000000.0,
+        "company_name": "ADVANCED MICRO DEVICES INC"
+      },
       {
         "fiscal_year": 2025,
         "fiscal_period": "Q3",
@@ -214,9 +462,9 @@
     "health": {
       "tier": "watch",
       "label": "觀望",
-      "summary": "營益率 8% 偏低",
+      "summary": "營益率 14% 偏低・FCF margin 25% 現金力強",
       "icon": "🟡",
-      "score": 0
+      "score": 1
     }
   },
   "co_mentions": [
@@ -261,5 +509,5 @@
       "count": 1
     }
   ],
-  "generated_at": "2026-05-12T03:24:37Z"
+  "generated_at": "2026-06-25T04:13:05Z"
 }

@@ -1,0 +1,136 @@
+{
+  "ticker": "SACH",
+  "market": "us",
+  "bundle": {
+    "market": "us",
+    "ticker": "SACH",
+    "company_name": "Sachem Capital Corp.",
+    "quarterly": {
+      "market": "us",
+      "ticker": "SACH",
+      "company_name": "Sachem Capital Corp.",
+      "cik": "0001682220",
+      "source_type": "sec-companyfacts",
+      "source_confidence": "official",
+      "form_type": "10-Q",
+      "fiscal_year": 2025,
+      "fiscal_period": "Q3",
+      "period_end": "2025-09-30",
+      "filed_at": "2025-11-05",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1682220/000168222025000070/sach-20250930.htm",
+      "report_kind": "quarterly",
+      "revenue": 34217000.0,
+      "monthly_revenue": null,
+      "net_income": 3788000.0,
+      "operating_income": 1728000.0,
+      "gross_profit": null,
+      "gross_margin": null,
+      "operating_margin": 0.05050121284741503,
+      "eps_diluted": 0.01,
+      "operating_cash_flow": 5624000.0,
+      "capex": 722487.0,
+      "free_cash_flow": 4901513.0,
+      "guidance_summary": "Prior to the closing of the transactions contemplated by the Contribution Agreement (the “Closing”), which is expected to close by the end of 2026, Sachem will complete a series of pre-closing reorganization steps (the “Pre-Closing Reorgani",
+      "filing_excerpt": "The Class B Shares will have no economic rights (including no rights to dividends, distributions or assets upon liquidation), but will, in the aggregate, initially represent 51% of the total voting power of all outstanding shares of Sachem ",
+      "payload_json": "{\"submissions\": {\"form_type\": \"10-Q\", \"filed_at\": \"2025-11-05\", \"period_end\": \"2025-09-30\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1682220/000168222025000070/sach-20250930.htm\"}, \"anchor_fact\": {\"start\": \"2025-01-01\", \"end\": \"2025-09-30\", \"val\": 34217000, \"accn\": \"0001682220-25-000070\", \"fy\": 2025, \"fp\": \"Q3\", \"form\": \"10-Q\", \"filed\": \"2025-11-05\"}}"
+    },
+    "monthly_revenue": null,
+    "latest_transcript": null,
+    "recent_insider_summary": null,
+    "latest_13f": null,
+    "short_interest": null
+  },
+  "transcripts": [],
+  "insider": [],
+  "short_interest": [],
+  "holdings": [],
+  "recent_news": [],
+  "general_news": [
+    {
+      "title": "Sachem outlines year-end 2026 close for IRG deal creating a $3.4B industrial REIT (NYSE:SACH) - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOckxtQ2lGV3BtWWRlUE5qVHdlQkp0UGxqYjhEVXJTdkl2MnUteno2RVZkalB5LXhCeGpTZHNQQW9Pa0JNYWMzWWdSaTA1RnVYQS04cjZKazhvdWZWclI0WC0xZkhmZ2xkTEdiaF9WMVBDY2gtZWZ5QUQwZHpCZW9WY0NaZk8zQXMtTnluQkFIaGNIakJ2cnRzZGI2V2M1NDJTNzRKYWdaVFowNUw2c0t4UEVRN3FFT19QZ2c?oc=5",
+      "source": "Seeking Alpha Earnings Transcripts (Google News)",
+      "category": "🏛️ 法說與 IR 材料",
+      "published": "2026-05-18T21:58:36+08:00",
+      "summary": "Sachem outlines year-end 2026 close for IRG deal creating a $3.4B industrial REIT (NYSE:SACH)&nbsp;&nbsp;Seeking Alpha",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "SACH"
+      ],
+      "companies": []
+    }
+  ],
+  "history": [
+    {
+      "fiscal_year": 2025,
+      "fiscal_period": "Q3",
+      "period_end": "2025-09-30",
+      "filed_at": "2025-11-05",
+      "source_type": "sec-companyfacts",
+      "form_type": "10-Q",
+      "revenue": 34217000.0,
+      "monthly_revenue": null,
+      "net_income": 3788000.0,
+      "operating_income": 1728000.0,
+      "gross_profit": null,
+      "eps_diluted": 0.01,
+      "operating_cash_flow": 5624000.0,
+      "capex": 722487.0,
+      "free_cash_flow": 4901513.0,
+      "guidance_summary": "Prior to the closing of the transactions contemplated by the Contribution Agreement (the “Closing”), which is expected to close by the end of 2026, Sachem will complete a series of pre-closing reorganization steps (the “Pre-Closing Reorgani"
+    }
+  ],
+  "fundamentals": {
+    "ticker": "SACH",
+    "market": "us",
+    "company_name": "Sachem Capital Corp.",
+    "latest": {
+      "fiscal_year": 2025,
+      "fiscal_period": "Q3",
+      "revenue": 34217000.0,
+      "gross_profit": null,
+      "operating_income": 1728000.0,
+      "net_income": 3788000.0,
+      "eps": 0.01,
+      "fcf": 4901513.0,
+      "ocf": 5624000.0,
+      "capex": 722487.0,
+      "gross_margin": null,
+      "op_margin": 0.05050121284741503,
+      "net_margin": 0.110705205015051,
+      "fcf_margin": 0.14324788847648828,
+      "capex_intensity": 0.02111485518894117,
+      "rev_yoy": null,
+      "eps_yoy": null,
+      "op_income_yoy": null,
+      "rev_qoq": null,
+      "prior_rev_yoy": null,
+      "rev_yoy_accel": null
+    },
+    "history": [
+      {
+        "fiscal_year": 2025,
+        "fiscal_period": "Q3",
+        "revenue": 34217000.0,
+        "gross_profit": null,
+        "operating_income": 1728000.0,
+        "net_income": 3788000.0,
+        "eps_diluted": 0.01,
+        "fcf": 4901513.0,
+        "ocf": 5624000.0,
+        "capex": 722487.0,
+        "company_name": "Sachem Capital Corp."
+      }
+    ],
+    "health": {
+      "tier": "watch",
+      "label": "觀望",
+      "summary": "營益率 5% 偏低",
+      "icon": "🟡",
+      "score": 0
+    }
+  },
+  "co_mentions": [],
+  "generated_at": "2026-06-25T04:13:08Z"
+}

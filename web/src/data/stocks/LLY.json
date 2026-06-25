@@ -1,0 +1,167 @@
+{
+  "ticker": "LLY",
+  "market": "us",
+  "bundle": {
+    "market": "us",
+    "ticker": "LLY",
+    "company_name": "ELI LILLY & Co",
+    "quarterly": {
+      "market": "us",
+      "ticker": "LLY",
+      "company_name": "ELI LILLY & Co",
+      "cik": "0000059478",
+      "source_type": "sec-companyfacts",
+      "source_confidence": "official",
+      "form_type": "10-Q",
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-03-31",
+      "filed_at": "2026-04-30",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000045/lly-20260331.htm",
+      "report_kind": "quarterly",
+      "revenue": 19799000000.0,
+      "monthly_revenue": null,
+      "net_income": 7396000000.0,
+      "operating_income": null,
+      "gross_profit": null,
+      "gross_margin": null,
+      "operating_margin": null,
+      "eps_diluted": 8.26,
+      "operating_cash_flow": 5333000000.0,
+      "capex": null,
+      "free_cash_flow": null,
+      "guidance_summary": "",
+      "filing_excerpt": "",
+      "payload_json": "{\"submissions\": {\"form_type\": \"10-Q\", \"filed_at\": \"2026-04-30\", \"period_end\": \"2026-03-31\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/59478/000005947826000045/lly-20260331.htm\"}, \"anchor_fact\": {\"start\": \"2026-01-01\", \"end\": \"2026-03-31\", \"val\": 19799000000, \"accn\": \"0000059478-26-000045\", \"fy\": 2026, \"fp\": \"Q1\", \"form\": \"10-Q\", \"filed\": \"2026-04-30\", \"frame\": \"CY2026Q1\"}}"
+    },
+    "monthly_revenue": null,
+    "latest_transcript": null,
+    "recent_insider_summary": null,
+    "latest_13f": null,
+    "short_interest": null
+  },
+  "transcripts": [],
+  "insider": [],
+  "short_interest": [],
+  "holdings": [],
+  "recent_news": [
+    {
+      "title": "Barclays Raises Target on Eli Lilly (LLY) After Strong Tirzepatide Growth",
+      "link": "https://www.insidermonkey.com/blog/barclays-raises-target-on-eli-lilly-lly-after-strong-tirzepatide-growth-1769492",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-05-27T18:28:02+08:00",
+      "summary": "Eli Lilly &#38; Company (NYSE:LLY) ranks among the best stocks for a couch potato portfolio. Following worries over hepatic safety, RBC Capital reaffirmed its Outperform rating and $1,250 price target for Eli Lilly &#38; Company (NYSE:LLY) on May 4. The FDA’s claim of a major hepatic failure case linked to Eli Lilly’s Foundayo was found [&#8230;]",
+      "body_text": "",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "LLY"
+      ],
+      "companies": [],
+      "guidance_direction": "up"
+    }
+  ],
+  "general_news": [
+    {
+      "title": "Eli Lilly and Company (LLY) CEO on How GLP-1s Will Reshape America",
+      "link": "https://www.insidermonkey.com/blog/eli-lilly-and-company-lly-ceo-on-how-glp-1s-will-reshape-america-1787770",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-06-24T03:55:30+08:00",
+      "summary": "Eli Lilly and Company (NYSE:LLY) is among the Best Pharmaceutical Stocks. On June 5, Eli Lilly and Company (NYSE:LLY) CEO David Ricks said on The Prof G Pod that GLP-1 drugs “will turn out to be a more transformative technology than artificial intelligence.” He called artificial intelligence “overhyped” and GLP-1s “underhyped,” according to the interview. Ricks [&#8230;]",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "LLY"
+      ],
+      "companies": []
+    },
+    {
+      "title": "Billionaire Ken Fisher’s Top 5 High-Growth Stock Picks",
+      "link": "https://www.insidermonkey.com/blog/billionaire-ken-fishers-top-5-high-growth-stock-picks-1780806",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-06-16T05:44:21+08:00",
+      "summary": "In this article, we will list the Billionaire Ken Fisher&#8217;s Top 5 High-Growth Stock Picks. Please visit Billionaire Ken Fisher&#8217;s Top 12 High-Growth Stock Picks if you would like to see the extended list and the methodology behind it. 5. Eli Lilly and Co (NYSE:LLY) Fisher Asset Management’s Stake: $4.5 Billion Number of Hedge Fund [&#8230;]",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "LLY"
+      ],
+      "companies": []
+    }
+  ],
+  "history": [
+    {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-03-31",
+      "filed_at": "2026-04-30",
+      "source_type": "sec-companyfacts",
+      "form_type": "10-Q",
+      "revenue": 19799000000.0,
+      "monthly_revenue": null,
+      "net_income": 7396000000.0,
+      "operating_income": null,
+      "gross_profit": null,
+      "eps_diluted": 8.26,
+      "operating_cash_flow": 5333000000.0,
+      "capex": null,
+      "free_cash_flow": null,
+      "guidance_summary": ""
+    }
+  ],
+  "fundamentals": {
+    "ticker": "LLY",
+    "market": "us",
+    "company_name": "ELI LILLY & Co",
+    "latest": {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "revenue": 19799000000.0,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 7396000000.0,
+      "eps": 8.26,
+      "fcf": null,
+      "ocf": 5333000000.0,
+      "capex": null,
+      "gross_margin": null,
+      "op_margin": null,
+      "net_margin": 0.37355421991009646,
+      "fcf_margin": null,
+      "capex_intensity": null,
+      "rev_yoy": null,
+      "eps_yoy": null,
+      "op_income_yoy": null,
+      "rev_qoq": null,
+      "prior_rev_yoy": null,
+      "rev_yoy_accel": null
+    },
+    "history": [
+      {
+        "fiscal_year": 2026,
+        "fiscal_period": "Q1",
+        "revenue": 19799000000.0,
+        "gross_profit": null,
+        "operating_income": null,
+        "net_income": 7396000000.0,
+        "eps_diluted": 8.26,
+        "fcf": null,
+        "ocf": 5333000000.0,
+        "capex": null,
+        "company_name": "ELI LILLY & Co"
+      }
+    ],
+    "health": {
+      "tier": "watch",
+      "label": "觀望",
+      "summary": "資料不足",
+      "icon": "🟡",
+      "score": 0
+    }
+  },
+  "co_mentions": [],
+  "generated_at": "2026-06-25T04:13:06Z"
+}

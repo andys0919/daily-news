@@ -1,0 +1,136 @@
+{
+  "ticker": "SHLS",
+  "market": "us",
+  "bundle": {
+    "market": "us",
+    "ticker": "SHLS",
+    "company_name": "Shoals Technologies Group, Inc.",
+    "quarterly": {
+      "market": "us",
+      "ticker": "SHLS",
+      "company_name": "Shoals Technologies Group, Inc.",
+      "cik": "0001831651",
+      "source_type": "sec-companyfacts",
+      "source_confidence": "official",
+      "form_type": "10-Q",
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-03-31",
+      "filed_at": "2026-05-05",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1831651/000183165126000083/shls-20260331.htm",
+      "report_kind": "quarterly",
+      "revenue": 140557000.0,
+      "monthly_revenue": null,
+      "net_income": -297000.0,
+      "operating_income": 7718000.0,
+      "gross_profit": 41010000.0,
+      "gross_margin": 0.2917677525843608,
+      "operating_margin": 0.05491010764316256,
+      "eps_diluted": 0.0,
+      "operating_cash_flow": -41448000.0,
+      "capex": 7648000.0,
+      "free_cash_flow": -49096000.0,
+      "guidance_summary": "",
+      "filing_excerpt": "",
+      "payload_json": "{\"submissions\": {\"form_type\": \"10-Q\", \"filed_at\": \"2026-05-05\", \"period_end\": \"2026-03-31\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1831651/000183165126000083/shls-20260331.htm\"}, \"anchor_fact\": {\"start\": \"2026-01-01\", \"end\": \"2026-03-31\", \"val\": 140557000, \"accn\": \"0001831651-26-000083\", \"fy\": 2026, \"fp\": \"Q1\", \"form\": \"10-Q\", \"filed\": \"2026-05-05\", \"frame\": \"CY2026Q1\"}}"
+    },
+    "monthly_revenue": null,
+    "latest_transcript": null,
+    "recent_insider_summary": null,
+    "latest_13f": null,
+    "short_interest": null
+  },
+  "transcripts": [],
+  "insider": [],
+  "short_interest": [],
+  "holdings": [],
+  "recent_news": [],
+  "general_news": [
+    {
+      "title": "5 Best Renewable Energy Stocks to Buy According to Billionaires",
+      "link": "https://www.insidermonkey.com/blog/5-best-renewable-energy-stocks-to-buy-according-to-billionaires-1775191",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-06-05T08:20:02+08:00",
+      "summary": "In this article, we will take a look at the 5 Best Renewable Energy Stocks to Buy According to Billionaires. For a deeper discussion and analysis, please refer to the 10 Best Renewable Energy Stocks to Buy According to Billionaires. 5. Shoals Technologies Group, Inc. (NASDAQ:SHLS) Number of Billionaire Holders: 16 Shoals Technologies Group, Inc. (NASDAQ:SHLS) [&#8230;]",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "SHLS"
+      ],
+      "companies": []
+    }
+  ],
+  "history": [
+    {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-03-31",
+      "filed_at": "2026-05-05",
+      "source_type": "sec-companyfacts",
+      "form_type": "10-Q",
+      "revenue": 140557000.0,
+      "monthly_revenue": null,
+      "net_income": -297000.0,
+      "operating_income": 7718000.0,
+      "gross_profit": 41010000.0,
+      "eps_diluted": 0.0,
+      "operating_cash_flow": -41448000.0,
+      "capex": 7648000.0,
+      "free_cash_flow": -49096000.0,
+      "guidance_summary": ""
+    }
+  ],
+  "fundamentals": {
+    "ticker": "SHLS",
+    "market": "us",
+    "company_name": "Shoals Technologies Group, Inc.",
+    "latest": {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "revenue": 140557000.0,
+      "gross_profit": 41010000.0,
+      "operating_income": 7718000.0,
+      "net_income": -297000.0,
+      "eps": 0.0,
+      "fcf": -49096000.0,
+      "ocf": -41448000.0,
+      "capex": 7648000.0,
+      "gross_margin": 0.2917677525843608,
+      "op_margin": 0.05491010764316256,
+      "net_margin": -0.002113021763412708,
+      "fcf_margin": -0.3492960151397654,
+      "capex_intensity": 0.05441208904572522,
+      "rev_yoy": null,
+      "eps_yoy": null,
+      "op_income_yoy": null,
+      "rev_qoq": null,
+      "prior_rev_yoy": null,
+      "rev_yoy_accel": null
+    },
+    "history": [
+      {
+        "fiscal_year": 2026,
+        "fiscal_period": "Q1",
+        "revenue": 140557000.0,
+        "gross_profit": 41010000.0,
+        "operating_income": 7718000.0,
+        "net_income": -297000.0,
+        "eps_diluted": 0.0,
+        "fcf": -49096000.0,
+        "ocf": -41448000.0,
+        "capex": 7648000.0,
+        "company_name": "Shoals Technologies Group, Inc."
+      }
+    ],
+    "health": {
+      "tier": "watch",
+      "label": "觀望",
+      "summary": "營益率 5% 偏低・FCF margin -35% 燒錢中",
+      "icon": "🟡",
+      "score": -1
+    }
+  },
+  "co_mentions": [],
+  "generated_at": "2026-06-25T04:13:11Z"
+}

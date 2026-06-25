@@ -1,0 +1,160 @@
+{
+  "ticker": "SE",
+  "market": "us",
+  "bundle": {
+    "market": "us",
+    "ticker": "SE",
+    "company_name": "Sea Ltd",
+    "quarterly": {
+      "market": "us",
+      "ticker": "SE",
+      "company_name": "Sea Ltd",
+      "cik": "0001703399",
+      "source_type": "sec-companyfacts",
+      "source_confidence": "official",
+      "form_type": "20-F",
+      "fiscal_year": 2025,
+      "fiscal_period": "FY",
+      "period_end": "2025-12-31",
+      "filed_at": "2026-04-17",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1703399/000114036126015366/ef20067274_20f.htm",
+      "report_kind": "quarterly",
+      "revenue": 19625021000.0,
+      "monthly_revenue": null,
+      "net_income": 1578149000.0,
+      "operating_income": 1985306000.0,
+      "gross_profit": 10243737000.0,
+      "gross_margin": 0.5219733013279323,
+      "operating_margin": 0.1011619809222115,
+      "eps_diluted": 2.52,
+      "operating_cash_flow": 5024523000.0,
+      "capex": 513809000.0,
+      "free_cash_flow": 4510714000.0,
+      "guidance_summary": "",
+      "filing_excerpt": "",
+      "payload_json": "{\"submissions\": {\"form_type\": \"20-F\", \"filed_at\": \"2026-04-17\", \"period_end\": \"2025-12-31\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1703399/000114036126015366/ef20067274_20f.htm\"}, \"anchor_fact\": {\"start\": \"2025-01-01\", \"end\": \"2025-12-31\", \"val\": 19625021000, \"accn\": \"0001140361-26-015366\", \"fy\": 2025, \"fp\": \"FY\", \"form\": \"20-F\", \"filed\": \"2026-04-17\", \"frame\": \"CY2025\"}}"
+    },
+    "monthly_revenue": null,
+    "latest_transcript": null,
+    "recent_insider_summary": null,
+    "latest_13f": null,
+    "short_interest": null
+  },
+  "transcripts": [],
+  "insider": [],
+  "short_interest": [],
+  "holdings": [],
+  "recent_news": [
+    {
+      "title": "Sea Limited (SE) Shows How Shopee’s Order Growth Is Keeping Its E-Commerce Engine Strong",
+      "link": "https://www.insidermonkey.com/blog/sea-limited-se-shows-how-shopees-order-growth-is-keeping-its-e-commerce-engine-strong-1781664",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-06-15T04:04:00+08:00",
+      "summary": "Sea Limited (NYSE:SE) is one of the best e-commerce stocks to buy as global sales hit records. The Singapore-based company’s core e-commerce asset, Shopee, remains its biggest growth engine, and its latest quarterly numbers show why the stock fits this list. On May 12, Sea Limited reported that Shopee generated 4.0 billion gross orders in [&#8230;]",
+      "body_text": "Sea Limited (NYSE:SE) is one of the best e-commerce stocks to buy as global sales hit records . The Singapore-based company’s core e-commerce asset, Shopee, remains its biggest growth engine, and its latest quarterly numbers show why the stock fits this list. On May 12, Sea Limited reported that Shopee generated 4.0 billion gross orders in the first quarter of 2026, up 29.3% year-over-year, while ",
+      "event_type": "earnings",
+      "publisher": "Insider Monkey",
+      "tickers": [
+        "SE"
+      ],
+      "companies": [
+        "Google",
+        "Berkshire"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Sea Ltd (SE) Climbs 13% on Strong Q1",
+      "link": "https://www.insidermonkey.com/blog/sea-ltd-se-climbs-13-on-strong-q1-1760445",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-05-13T07:24:05+08:00",
+      "summary": "Sea Ltd. (NYSE:SE) is one of the 10 Stocks With Stunning Gains. Shopee operator Sea Ltd. snapped a three-day losing streak on Tuesday, soaring 13.14 percent to close at $96.02 as investors cheered its strong earnings performance in the first quarter of the year. In an updated report, Sea Ltd. (NYSE:SE) grew its net income [&#8230;]",
+      "body_text": "Sea Ltd. (NYSE:SE) is one of the 10 Stocks With Stunning Gains.\nShopee operator Sea Ltd. snapped a three-day losing streak on Tuesday, soaring 13.14 percent to close at $96.02 as investors cheered its strong earnings performance in the first quarter of the year.\nIn an updated report, Sea Ltd. (NYSE:SE) grew its net income by 6.7 percent to $438.2 million from $410.8 million in the same period last",
+      "event_type": "earnings",
+      "publisher": "Insider Monkey",
+      "tickers": [
+        "SE"
+      ],
+      "companies": [
+        "Google",
+        "Berkshire"
+      ],
+      "guidance_direction": null
+    }
+  ],
+  "general_news": [],
+  "history": [
+    {
+      "fiscal_year": 2025,
+      "fiscal_period": "FY",
+      "period_end": "2025-12-31",
+      "filed_at": "2026-04-17",
+      "source_type": "sec-companyfacts",
+      "form_type": "20-F",
+      "revenue": 19625021000.0,
+      "monthly_revenue": null,
+      "net_income": 1578149000.0,
+      "operating_income": 1985306000.0,
+      "gross_profit": 10243737000.0,
+      "eps_diluted": 2.52,
+      "operating_cash_flow": 5024523000.0,
+      "capex": 513809000.0,
+      "free_cash_flow": 4510714000.0,
+      "guidance_summary": ""
+    }
+  ],
+  "fundamentals": {
+    "ticker": "SE",
+    "market": "us",
+    "company_name": "Sea Ltd",
+    "latest": {
+      "fiscal_year": 2025,
+      "fiscal_period": "FY",
+      "revenue": 19625021000.0,
+      "gross_profit": 10243737000.0,
+      "operating_income": 1985306000.0,
+      "net_income": 1578149000.0,
+      "eps": 2.52,
+      "fcf": 4510714000.0,
+      "ocf": 5024523000.0,
+      "capex": 513809000.0,
+      "gross_margin": 0.5219733013279323,
+      "op_margin": 0.1011619809222115,
+      "net_margin": 0.08041514961945773,
+      "fcf_margin": 0.22984505341421035,
+      "capex_intensity": 0.026181322302788874,
+      "rev_yoy": null,
+      "eps_yoy": null,
+      "op_income_yoy": null,
+      "rev_qoq": null,
+      "prior_rev_yoy": null,
+      "rev_yoy_accel": null
+    },
+    "history": [
+      {
+        "fiscal_year": 2025,
+        "fiscal_period": "FY",
+        "revenue": 19625021000.0,
+        "gross_profit": 10243737000.0,
+        "operating_income": 1985306000.0,
+        "net_income": 1578149000.0,
+        "eps_diluted": 2.52,
+        "fcf": 4510714000.0,
+        "ocf": 5024523000.0,
+        "capex": 513809000.0,
+        "company_name": "Sea Ltd"
+      }
+    ],
+    "health": {
+      "tier": "watch",
+      "label": "觀望",
+      "summary": "營益率 10% 偏低・FCF margin 23% 現金力強",
+      "icon": "🟡",
+      "score": 1
+    }
+  },
+  "co_mentions": [],
+  "generated_at": "2026-06-25T04:13:07Z"
+}

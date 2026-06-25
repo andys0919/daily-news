@@ -1,0 +1,141 @@
+{
+  "ticker": "KEEL",
+  "market": "us",
+  "bundle": {
+    "market": "us",
+    "ticker": "KEEL",
+    "company_name": "Keel Infrastructure Corp.",
+    "quarterly": {
+      "market": "us",
+      "ticker": "KEEL",
+      "company_name": "Keel Infrastructure Corp.",
+      "cik": "0001812477",
+      "source_type": "sec-companyfacts",
+      "source_confidence": "official",
+      "form_type": "10-Q",
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-03-31",
+      "filed_at": "2026-05-11",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1812477/000121390026054166/ea0288134-10q_keel.htm",
+      "report_kind": "quarterly",
+      "revenue": 36992000.0,
+      "monthly_revenue": null,
+      "net_income": -145353000.0,
+      "operating_income": -98388000.0,
+      "gross_profit": -26305000.0,
+      "gross_margin": -0.7110996972318339,
+      "operating_margin": -2.6597102076124566,
+      "eps_diluted": -0.24,
+      "operating_cash_flow": -64687000.0,
+      "capex": null,
+      "free_cash_flow": null,
+      "guidance_summary": "",
+      "filing_excerpt": "",
+      "payload_json": "{\"submissions\": {\"form_type\": \"10-Q\", \"filed_at\": \"2026-05-11\", \"period_end\": \"2026-03-31\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1812477/000121390026054166/ea0288134-10q_keel.htm\"}, \"anchor_fact\": {\"start\": \"2026-01-01\", \"end\": \"2026-03-31\", \"val\": 36992000, \"accn\": \"0001213900-26-054166\", \"fy\": 2026, \"fp\": \"Q1\", \"form\": \"10-Q\", \"filed\": \"2026-05-11\", \"frame\": \"CY2026Q1\"}}"
+    },
+    "monthly_revenue": null,
+    "latest_transcript": null,
+    "recent_insider_summary": null,
+    "latest_13f": null,
+    "short_interest": null
+  },
+  "transcripts": [],
+  "insider": [],
+  "short_interest": [],
+  "holdings": [],
+  "recent_news": [
+    {
+      "title": "Keel Infrastructure Corp. (KEEL): Leopold Aschenbrenner Is Buying This Stock",
+      "link": "https://www.insidermonkey.com/blog/keel-infrastructure-corp-keel-leopold-aschenbrenner-is-buying-this-stock-1772183",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-06-01T05:39:45+08:00",
+      "summary": "We just covered From Fired Researcher to $13.7 Billion King: How Leopold Aschenbrenner Broke the Hedge Fund World and Keel Infrastructure Corp. (NASDAQ:KEEL) ranks 20th on this list. Keel Infrastructure Corp. (NASDAQ:KEEL) first appeared in the 13F portfolio of Situational Awareness LP. in the fourth quarter of 2025. Back then, this position comprised close to [&#8230;]",
+      "body_text": "We just covered From Fired Researcher to $13.7 Billion King: How Leopold Aschenbrenner Broke the Hedge Fund World and Keel Infrastructure Corp. (NASDAQ:KEEL) ranks 20th on this list.\nKeel Infrastructure Corp. (NASDAQ:KEEL) first appeared in the 13F portfolio of Situational Awareness LP. in the fourth quarter of 2025. Back then, this position comprised close to 7 million shares. Filings for the fir",
+      "event_type": "earnings",
+      "publisher": "Insider Monkey",
+      "tickers": [
+        "KEEL"
+      ],
+      "companies": [
+        "Google",
+        "Berkshire"
+      ],
+      "guidance_direction": null
+    }
+  ],
+  "general_news": [],
+  "history": [
+    {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-03-31",
+      "filed_at": "2026-05-11",
+      "source_type": "sec-companyfacts",
+      "form_type": "10-Q",
+      "revenue": 36992000.0,
+      "monthly_revenue": null,
+      "net_income": -145353000.0,
+      "operating_income": -98388000.0,
+      "gross_profit": -26305000.0,
+      "eps_diluted": -0.24,
+      "operating_cash_flow": -64687000.0,
+      "capex": null,
+      "free_cash_flow": null,
+      "guidance_summary": ""
+    }
+  ],
+  "fundamentals": {
+    "ticker": "KEEL",
+    "market": "us",
+    "company_name": "Keel Infrastructure Corp.",
+    "latest": {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "revenue": 36992000.0,
+      "gross_profit": -26305000.0,
+      "operating_income": -98388000.0,
+      "net_income": -145353000.0,
+      "eps": -0.24,
+      "fcf": null,
+      "ocf": -64687000.0,
+      "capex": null,
+      "gross_margin": -0.7110996972318339,
+      "op_margin": -2.6597102076124566,
+      "net_margin": -3.9293090397923875,
+      "fcf_margin": null,
+      "capex_intensity": null,
+      "rev_yoy": null,
+      "eps_yoy": null,
+      "op_income_yoy": null,
+      "rev_qoq": null,
+      "prior_rev_yoy": null,
+      "rev_yoy_accel": null
+    },
+    "history": [
+      {
+        "fiscal_year": 2026,
+        "fiscal_period": "Q1",
+        "revenue": 36992000.0,
+        "gross_profit": -26305000.0,
+        "operating_income": -98388000.0,
+        "net_income": -145353000.0,
+        "eps_diluted": -0.24,
+        "fcf": null,
+        "ocf": -64687000.0,
+        "capex": null,
+        "company_name": "Keel Infrastructure Corp."
+      }
+    ],
+    "health": {
+      "tier": "watch",
+      "label": "觀望",
+      "summary": "營益率 -266% 偏弱",
+      "icon": "🟡",
+      "score": -1
+    }
+  },
+  "co_mentions": [],
+  "generated_at": "2026-06-25T04:13:08Z"
+}

@@ -1,0 +1,78 @@
+{
+  "ticker": "SPCX",
+  "market": "us",
+  "bundle": null,
+  "transcripts": [],
+  "insider": [],
+  "short_interest": [],
+  "holdings": [],
+  "recent_news": [
+    {
+      "title": "Hi @grok based on everything we know what is your guess for SpaceX Q2 2026 revenue ?? Mine is $6.2B $SPCX - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBsMUQ2UEkzX1hNdEpFanBRNm9TSlBiVks4c3NVSi1KOTlmbnprMzUxM1hicUZ4a3hiTHcyQk1LOThXM3p3ZWdQWi1VOHpjUjAza1luOEF0RVY2T2Zf",
+      "source": "X @xai",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-23T06:24:23+08:00",
+      "summary": "Hi @grok based on everything we know what is your guess for SpaceX Q2 2026 revenue ?? Mine is $6.2B $SPCX&nbsp;&nbsp;x.com",
+      "body_text": "",
+      "event_type": "earnings",
+      "publisher": "Google News",
+      "tickers": [
+        "SPCX"
+      ],
+      "companies": [],
+      "guidance_direction": null
+    }
+  ],
+  "general_news": [
+    {
+      "title": "Should Elon Musk Give It Away? How Many In Poll Said 'It's His Money' - SpaceX (NASDAQ:SPCX) - Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQa2d4Z3RtV3Nfd3M0aC1IUlpxdGFHWHU2TlJQWVE2REVKQmRBc2YwX1FBSDdYVS1oaHBSS3NLbldUWHZUdnFXYmRWd2xoV2VSS3RQNVVXVF9TX2J3TnYzdV9pdTNTY29VRG96YmNabzRPY3NNcG11MzhfbXhGSWx2SnJlcWllSG5lejVOZUNKYTYzSU8wc3hSeFJ0X1JZbUlKOHNMa0hZbEdBYjZsQzdfTXRkQmhqRDlpUE02TWtPSGdCcUtGaUplbHN6c0Y5SktCYVpzdzJ1cXlwMnduaV9Vdkxud1IyYmc4T1BVR3h5WVQ3N2VLMVFoTlZJbENTVzh2?oc=5",
+      "source": "Tesla/SpaceX",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-24T06:07:08+08:00",
+      "summary": "Should Elon Musk Give It Away? How Many In Poll Said 'It's His Money' - SpaceX (NASDAQ:SPCX)&nbsp;&nbsp;Benzinga",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "SPCX"
+      ],
+      "companies": []
+    },
+    {
+      "title": "Nvidia Isn't The Only Potential Winner From SpaceX's $85 Billion IPO. $SPCX - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9XczlscXZxWFk1ejg3aUM0TktvWWx1QUNOT3d3OUlsUHA1UTdHVHc3bXlWaWNxaUxKYVFjR1BOUldmQVFrLXhKZEVHMjZPdkp6Vmxnb0xqM0d5M1lsVEE",
+      "source": "X @NVIDIA",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-23T06:30:00+08:00",
+      "summary": "Nvidia Isn't The Only Potential Winner From SpaceX's $85 Billion IPO. $SPCX&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "SPCX",
+        "NVDA"
+      ],
+      "companies": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "title": "Elon Musk Loses Uber-Sized Fortune In One Day: New Net Worth Revealed - SpaceX (NASDAQ:SPCX) - Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTkROSENPSV9ja25hMElQbEdyM3N6VTJPeGRNN2RJUEhWSU8wTF9NNVZqWVA2bFFZOXJEaV9sT1NQdTNDeURteWw3emllaGdYYnp6TlM4MXVaNUl5aWhhRUg3dHlKX1gtcXhNYUtGUEJXSTJjZ3NwVU1OS1pVczVsVlQ4cnN2dGRWbTI2OUlqSlFKN0RYSi11c1lncFBuLVBhbGliSnNwdU5LZ2ozb3J5VzdXYnd1bVp2V2pIUmkyX0FGcUVQdzEtZmFOdEJRLTVhT2FGOEdNbUtBcV9pMndj?oc=5",
+      "source": "Tesla/SpaceX",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-23T06:13:38+08:00",
+      "summary": "Elon Musk Loses Uber-Sized Fortune In One Day: New Net Worth Revealed - SpaceX (NASDAQ:SPCX)&nbsp;&nbsp;Benzinga",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "SPCX"
+      ],
+      "companies": []
+    }
+  ],
+  "history": [],
+  "fundamentals": null,
+  "co_mentions": [],
+  "generated_at": "2026-06-25T04:13:12Z"
+}

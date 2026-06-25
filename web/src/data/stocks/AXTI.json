@@ -1,0 +1,152 @@
+{
+  "ticker": "AXTI",
+  "market": "us",
+  "bundle": {
+    "market": "us",
+    "ticker": "AXTI",
+    "company_name": "AXT INC",
+    "quarterly": {
+      "market": "us",
+      "ticker": "AXTI",
+      "company_name": "AXT INC",
+      "cik": "0001051627",
+      "source_type": "sec-companyfacts",
+      "source_confidence": "official",
+      "form_type": "10-Q",
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-03-31",
+      "filed_at": "2026-05-14",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1051627/000143774926017054/axti20260331_10q.htm",
+      "report_kind": "quarterly",
+      "revenue": 26924000.0,
+      "monthly_revenue": null,
+      "net_income": -1620000.0,
+      "operating_income": -1585000.0,
+      "gross_profit": 7978000.0,
+      "gross_margin": 0.29631555489526074,
+      "operating_margin": -0.058869410191650574,
+      "eps_diluted": -0.03,
+      "operating_cash_flow": -11684000.0,
+      "capex": 1372000.0,
+      "free_cash_flow": -13056000.0,
+      "guidance_summary": "",
+      "filing_excerpt": "",
+      "payload_json": "{\"submissions\": {\"form_type\": \"10-Q\", \"filed_at\": \"2026-05-14\", \"period_end\": \"2026-03-31\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1051627/000143774926017054/axti20260331_10q.htm\"}, \"anchor_fact\": {\"start\": \"2026-01-01\", \"end\": \"2026-03-31\", \"val\": 26924000, \"accn\": \"0001437749-26-017054\", \"fy\": 2026, \"fp\": \"Q1\", \"form\": \"10-Q\", \"filed\": \"2026-05-14\", \"frame\": \"CY2026Q1\"}}"
+    },
+    "monthly_revenue": null,
+    "latest_transcript": null,
+    "recent_insider_summary": null,
+    "latest_13f": null,
+    "short_interest": null
+  },
+  "transcripts": [],
+  "insider": [],
+  "short_interest": [],
+  "holdings": [],
+  "recent_news": [],
+  "general_news": [
+    {
+      "title": "5 Stocks Stealing the Spotlight from Wall Street Giants",
+      "link": "https://www.insidermonkey.com/blog/5-stocks-stealing-the-spotlight-from-wall-street-giants-1782262",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-06-16T07:35:44+08:00",
+      "summary": "In this article, we deep dive into the 5 stocks with the highest gains on Monday. For a deeper discussion and an extended list, please see 10 Stocks Stealing the Spotlight from Wall Street Giants. 5. AXT Inc. (NASDAQ:AXTI) AXT Inc. saw its share prices jump by 13.95 percent on Monday to close at $110.74 [&#8230;]",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "AXTI"
+      ],
+      "companies": []
+    },
+    {
+      "title": "Barely posted today. I'm calm. Because this is only just getting started. $AMPG is still a sub $1B company. Check the company value, not the stock price. To me, this is what it looks like to catch a name like $AXTI or $SIVE early. Before the crowd, while it's still q - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9KbDdwMlB5WnkyMzI0XzFGVUdxRHZ0NnZmOXNFNFh3TDRPNG8tQWNtRXk0MFpIemNHNHNpNmpienRpeDR4eUV2M2xpdnBlWGxBTFJGSUI5MFVWdDJKNjhRMm9rTQ?oc=5",
+      "source": "X @ylecun",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-12T04:40:06+08:00",
+      "summary": "Barely posted today. I'm calm. Because this is only just getting started. $AMPG is still a sub $1B company. Check the company value, not the stock price. To me, this is what it looks like to catch a name like $AXTI or $SIVE early. Before the crowd, while it's still q&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "AMPG",
+        "AXTI",
+        "SIVE"
+      ],
+      "companies": []
+    }
+  ],
+  "history": [
+    {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-03-31",
+      "filed_at": "2026-05-14",
+      "source_type": "sec-companyfacts",
+      "form_type": "10-Q",
+      "revenue": 26924000.0,
+      "monthly_revenue": null,
+      "net_income": -1620000.0,
+      "operating_income": -1585000.0,
+      "gross_profit": 7978000.0,
+      "eps_diluted": -0.03,
+      "operating_cash_flow": -11684000.0,
+      "capex": 1372000.0,
+      "free_cash_flow": -13056000.0,
+      "guidance_summary": ""
+    }
+  ],
+  "fundamentals": {
+    "ticker": "AXTI",
+    "market": "us",
+    "company_name": "AXT INC",
+    "latest": {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "revenue": 26924000.0,
+      "gross_profit": 7978000.0,
+      "operating_income": -1585000.0,
+      "net_income": -1620000.0,
+      "eps": -0.03,
+      "fcf": -13056000.0,
+      "ocf": -11684000.0,
+      "capex": 1372000.0,
+      "gross_margin": 0.29631555489526074,
+      "op_margin": -0.058869410191650574,
+      "net_margin": -0.06016936562175011,
+      "fcf_margin": -0.4849205170108453,
+      "capex_intensity": 0.050958252859901944,
+      "rev_yoy": null,
+      "eps_yoy": null,
+      "op_income_yoy": null,
+      "rev_qoq": null,
+      "prior_rev_yoy": null,
+      "rev_yoy_accel": null
+    },
+    "history": [
+      {
+        "fiscal_year": 2026,
+        "fiscal_period": "Q1",
+        "revenue": 26924000.0,
+        "gross_profit": 7978000.0,
+        "operating_income": -1585000.0,
+        "net_income": -1620000.0,
+        "eps_diluted": -0.03,
+        "fcf": -13056000.0,
+        "ocf": -11684000.0,
+        "capex": 1372000.0,
+        "company_name": "AXT INC"
+      }
+    ],
+    "health": {
+      "tier": "warn",
+      "label": "警示",
+      "summary": "營益率 -6% 偏弱・FCF margin -48% 燒錢中",
+      "icon": "🔴",
+      "score": -2
+    }
+  },
+  "co_mentions": [],
+  "generated_at": "2026-06-25T04:13:09Z"
+}

@@ -1,0 +1,141 @@
+{
+  "ticker": "VVX",
+  "market": "us",
+  "bundle": {
+    "market": "us",
+    "ticker": "VVX",
+    "company_name": "V2X, Inc.",
+    "quarterly": {
+      "market": "us",
+      "ticker": "VVX",
+      "company_name": "V2X, Inc.",
+      "cik": "0001601548",
+      "source_type": "sec-companyfacts",
+      "source_confidence": "official",
+      "form_type": "10-Q",
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-04-03",
+      "filed_at": "2026-05-04",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1601548/000160154826000025/vec-20260403.htm",
+      "report_kind": "quarterly",
+      "revenue": 1254128000.0,
+      "monthly_revenue": null,
+      "net_income": 18925000.0,
+      "operating_income": 44090000.0,
+      "gross_profit": 35686000.0,
+      "gross_margin": 0.02845483076687547,
+      "operating_margin": 0.03515590115203552,
+      "eps_diluted": 0.6,
+      "operating_cash_flow": -129910000.0,
+      "capex": 1510000.0,
+      "free_cash_flow": -131420000.0,
+      "guidance_summary": "",
+      "filing_excerpt": "",
+      "payload_json": "{\"submissions\": {\"form_type\": \"10-Q\", \"filed_at\": \"2026-05-04\", \"period_end\": \"2026-04-03\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1601548/000160154826000025/vec-20260403.htm\"}, \"anchor_fact\": {\"start\": \"2026-01-01\", \"end\": \"2026-04-03\", \"val\": 1254128000, \"accn\": \"0001601548-26-000025\", \"fy\": 2026, \"fp\": \"Q1\", \"form\": \"10-Q\", \"filed\": \"2026-05-04\", \"frame\": \"CY2026Q1\"}}"
+    },
+    "monthly_revenue": null,
+    "latest_transcript": null,
+    "recent_insider_summary": null,
+    "latest_13f": null,
+    "short_interest": null
+  },
+  "transcripts": [],
+  "insider": [],
+  "short_interest": [],
+  "holdings": [],
+  "recent_news": [
+    {
+      "title": "Is V2X, Inc. (VVX) an Undervalued Aerospace and Defense Stock to Buy on Expected Growth?",
+      "link": "https://www.insidermonkey.com/blog/is-v2x-inc-vvx-an-undervalued-aerospace-and-defense-stock-to-buy-on-expected-growth-1763500",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-05-17T02:07:30+08:00",
+      "summary": "V2X, Inc. (NYSE:VVX) is one of the undervalued aerospace and defense stocks to buy. On May 5, analysts at Truist Securities reiterated a Hold rating on V2X, Inc. (NYSE:VVX) and hiked the price target to $70 from $68. The price target hikes come on the heels of the company delivering impressive first-quarter results and hiking [&#8230;]",
+      "body_text": "V2X, Inc. (NYSE: VVX ) is one of the undervalued aerospace and defense stocks to buy . On May 5, analysts at Truist Securities reiterated a Hold rating on V2X, Inc. (NYSE:VVX) and hiked the price target to $70 from $68.\nPhoto by Cibi Chakravarthi on Unsplash\nThe price target hikes come on the heels of the company delivering impressive first-quarter results and hiking guidance due to incremental wo",
+      "event_type": "earnings",
+      "publisher": "Insider Monkey",
+      "tickers": [
+        "VVX"
+      ],
+      "companies": [
+        "Google",
+        "Berkshire"
+      ],
+      "guidance_direction": null
+    }
+  ],
+  "general_news": [],
+  "history": [
+    {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-04-03",
+      "filed_at": "2026-05-04",
+      "source_type": "sec-companyfacts",
+      "form_type": "10-Q",
+      "revenue": 1254128000.0,
+      "monthly_revenue": null,
+      "net_income": 18925000.0,
+      "operating_income": 44090000.0,
+      "gross_profit": 35686000.0,
+      "eps_diluted": 0.6,
+      "operating_cash_flow": -129910000.0,
+      "capex": 1510000.0,
+      "free_cash_flow": -131420000.0,
+      "guidance_summary": ""
+    }
+  ],
+  "fundamentals": {
+    "ticker": "VVX",
+    "market": "us",
+    "company_name": "V2X, Inc.",
+    "latest": {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "revenue": 1254128000.0,
+      "gross_profit": 35686000.0,
+      "operating_income": 44090000.0,
+      "net_income": 18925000.0,
+      "eps": 0.6,
+      "fcf": -131420000.0,
+      "ocf": -129910000.0,
+      "capex": 1510000.0,
+      "gross_margin": 0.02845483076687547,
+      "op_margin": 0.03515590115203552,
+      "net_margin": 0.015090166235025453,
+      "fcf_margin": -0.10478994169654134,
+      "capex_intensity": 0.0012040238316982,
+      "rev_yoy": null,
+      "eps_yoy": null,
+      "op_income_yoy": null,
+      "rev_qoq": null,
+      "prior_rev_yoy": null,
+      "rev_yoy_accel": null
+    },
+    "history": [
+      {
+        "fiscal_year": 2026,
+        "fiscal_period": "Q1",
+        "revenue": 1254128000.0,
+        "gross_profit": 35686000.0,
+        "operating_income": 44090000.0,
+        "net_income": 18925000.0,
+        "eps_diluted": 0.6,
+        "fcf": -131420000.0,
+        "ocf": -129910000.0,
+        "capex": 1510000.0,
+        "company_name": "V2X, Inc."
+      }
+    ],
+    "health": {
+      "tier": "warn",
+      "label": "警示",
+      "summary": "營益率 4% 偏弱・FCF margin -10% 燒錢中",
+      "icon": "🔴",
+      "score": -2
+    }
+  },
+  "co_mentions": [],
+  "generated_at": "2026-06-25T04:13:08Z"
+}

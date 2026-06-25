@@ -1,0 +1,136 @@
+{
+  "ticker": "TMO",
+  "market": "us",
+  "bundle": {
+    "market": "us",
+    "ticker": "TMO",
+    "company_name": "THERMO FISHER SCIENTIFIC INC.",
+    "quarterly": {
+      "market": "us",
+      "ticker": "TMO",
+      "company_name": "THERMO FISHER SCIENTIFIC INC.",
+      "cik": "0000097745",
+      "source_type": "sec-companyfacts",
+      "source_confidence": "official",
+      "form_type": "10-Q",
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-03-28",
+      "filed_at": "2026-05-01",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000092/tmo-20260328.htm",
+      "report_kind": "quarterly",
+      "revenue": 11005000000.0,
+      "monthly_revenue": null,
+      "net_income": 1651000000.0,
+      "operating_income": 1863000000.0,
+      "gross_profit": 3035000000.0,
+      "gross_margin": 0.2757837346660609,
+      "operating_margin": 0.16928668786915038,
+      "eps_diluted": 4.43,
+      "operating_cash_flow": 1192000000.0,
+      "capex": 376000000.0,
+      "free_cash_flow": 816000000.0,
+      "guidance_summary": "",
+      "filing_excerpt": "",
+      "payload_json": "{\"submissions\": {\"form_type\": \"10-Q\", \"filed_at\": \"2026-05-01\", \"period_end\": \"2026-03-28\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/97745/000009774526000092/tmo-20260328.htm\"}, \"anchor_fact\": {\"start\": \"2026-01-01\", \"end\": \"2026-03-28\", \"val\": 11005000000, \"accn\": \"0000097745-26-000092\", \"fy\": 2026, \"fp\": \"Q1\", \"form\": \"10-Q\", \"filed\": \"2026-05-01\", \"frame\": \"CY2026Q1\"}}"
+    },
+    "monthly_revenue": null,
+    "latest_transcript": null,
+    "recent_insider_summary": null,
+    "latest_13f": null,
+    "short_interest": null
+  },
+  "transcripts": [],
+  "insider": [],
+  "short_interest": [],
+  "holdings": [],
+  "recent_news": [],
+  "general_news": [
+    {
+      "title": "5 Best S&P 500 Stocks to Buy Now According to Analysts",
+      "link": "https://www.insidermonkey.com/blog/5-best-sp-500-stocks-to-buy-now-according-to-analysts-1781722",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-06-16T07:44:57+08:00",
+      "summary": "In this article, we will take a look at the 5 Best S&#38;P 500 Stocks to Buy Now According to Analysts. For a deeper discussion and analysis, please refer to the 14 Best S&#38;P 500 Stocks to Buy Now According to Analysts. 5. Thermo Fisher Scientific Inc. (NYSE:TMO) Upside Potential as of June 14: 27.84% Thermo [&#8230;]",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "TMO"
+      ],
+      "companies": []
+    }
+  ],
+  "history": [
+    {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-03-28",
+      "filed_at": "2026-05-01",
+      "source_type": "sec-companyfacts",
+      "form_type": "10-Q",
+      "revenue": 11005000000.0,
+      "monthly_revenue": null,
+      "net_income": 1651000000.0,
+      "operating_income": 1863000000.0,
+      "gross_profit": 3035000000.0,
+      "eps_diluted": 4.43,
+      "operating_cash_flow": 1192000000.0,
+      "capex": 376000000.0,
+      "free_cash_flow": 816000000.0,
+      "guidance_summary": ""
+    }
+  ],
+  "fundamentals": {
+    "ticker": "TMO",
+    "market": "us",
+    "company_name": "THERMO FISHER SCIENTIFIC INC.",
+    "latest": {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "revenue": 11005000000.0,
+      "gross_profit": 3035000000.0,
+      "operating_income": 1863000000.0,
+      "net_income": 1651000000.0,
+      "eps": 4.43,
+      "fcf": 816000000.0,
+      "ocf": 1192000000.0,
+      "capex": 376000000.0,
+      "gross_margin": 0.2757837346660609,
+      "op_margin": 0.16928668786915038,
+      "net_margin": 0.15002271694684235,
+      "fcf_margin": 0.07414811449341209,
+      "capex_intensity": 0.03416628805088596,
+      "rev_yoy": null,
+      "eps_yoy": null,
+      "op_income_yoy": null,
+      "rev_qoq": null,
+      "prior_rev_yoy": null,
+      "rev_yoy_accel": null
+    },
+    "history": [
+      {
+        "fiscal_year": 2026,
+        "fiscal_period": "Q1",
+        "revenue": 11005000000.0,
+        "gross_profit": 3035000000.0,
+        "operating_income": 1863000000.0,
+        "net_income": 1651000000.0,
+        "eps_diluted": 4.43,
+        "fcf": 816000000.0,
+        "ocf": 1192000000.0,
+        "capex": 376000000.0,
+        "company_name": "THERMO FISHER SCIENTIFIC INC."
+      }
+    ],
+    "health": {
+      "tier": "watch",
+      "label": "觀望",
+      "summary": "營益率 17% 健康",
+      "icon": "🟡",
+      "score": 1
+    }
+  },
+  "co_mentions": [],
+  "generated_at": "2026-06-25T04:13:11Z"
+}

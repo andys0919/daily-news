@@ -1,34 +1,47 @@
 {
-  "generated_at": "2026-05-12T03:24:35Z",
+  "generated_at": "2026-06-25T04:13:01Z",
   "tickers": [
     {
       "ticker": "NVDA",
       "market": "us",
       "company_name": "NVIDIA CORP",
       "latest": {
-        "fiscal_year": 2026,
-        "fiscal_period": "Q3",
-        "revenue": 147811000000.0,
-        "gross_profit": 102370000000.0,
-        "operating_income": 86088000000.0,
-        "net_income": 77107000000.0,
-        "eps": 3.14,
-        "fcf": 65740000000.0,
-        "ocf": 66530000000.0,
-        "capex": 790000000.0,
-        "gross_margin": 0.692573624425787,
-        "op_margin": 0.5824194410429535,
-        "net_margin": 0.5216594164169108,
-        "fcf_margin": 0.44475715609799,
-        "capex_intensity": 0.005344663117088715,
+        "fiscal_year": 2027,
+        "fiscal_period": "Q1",
+        "revenue": 81615000000.0,
+        "gross_profit": 61157000000.0,
+        "operating_income": 53536000000.0,
+        "net_income": 58321000000.0,
+        "eps": 2.39,
+        "fcf": 49244000000.0,
+        "ocf": 50344000000.0,
+        "capex": 1100000000.0,
+        "gross_margin": 0.749335293757275,
+        "op_margin": 0.6559578508852539,
+        "net_margin": 0.7145867793910433,
+        "fcf_margin": 0.603369478649758,
+        "capex_intensity": 0.013477914599032042,
         "rev_yoy": null,
         "eps_yoy": null,
         "op_income_yoy": null,
-        "rev_qoq": null,
+        "rev_qoq": -44.78421768339298,
         "prior_rev_yoy": null,
         "rev_yoy_accel": null
       },
       "history": [
+        {
+          "fiscal_year": 2027,
+          "fiscal_period": "Q1",
+          "revenue": 81615000000.0,
+          "gross_profit": 61157000000.0,
+          "operating_income": 53536000000.0,
+          "net_income": 58321000000.0,
+          "eps_diluted": 2.39,
+          "fcf": 49244000000.0,
+          "ocf": 50344000000.0,
+          "capex": 1100000000.0,
+          "company_name": "NVIDIA CORP"
+        },
         {
           "fiscal_year": 2026,
           "fiscal_period": "Q3",
@@ -46,14 +59,14 @@
       "health": {
         "tier": "steady",
         "label": "穩健",
-        "summary": "營益率 58% 業界頂尖・FCF margin 44% 現金力強",
+        "summary": "營益率 66% 業界頂尖・FCF margin 60% 現金力強",
         "icon": "🔵",
         "score": 3
       },
       "guidance": {
         "up": 0,
-        "down": 0,
-        "net": 0
+        "down": 1,
+        "net": -1
       }
     },
     {
@@ -68,8 +81,8 @@
       },
       "guidance": {
         "up": 0,
-        "down": 0,
-        "net": 0
+        "down": 1,
+        "net": -1
       }
     },
     {
@@ -77,29 +90,42 @@
       "market": "tw",
       "company_name": "台灣積體電路製造股份有限公司",
       "latest": {
-        "fiscal_year": 2025,
-        "fiscal_period": "Q4",
-        "revenue": 3809054272.0,
+        "fiscal_year": 2026,
+        "fiscal_period": "Q1",
+        "revenue": 1134103440.0,
         "gross_profit": null,
         "operating_income": null,
-        "net_income": 1715396780.0,
-        "eps": 66.26,
+        "net_income": 572801304.0,
+        "eps": 22.08,
         "fcf": null,
-        "ocf": 2274975625.0,
+        "ocf": 698976265.0,
         "capex": null,
         "gross_margin": null,
         "op_margin": null,
-        "net_margin": 0.45034716165892424,
+        "net_margin": 0.505069717450112,
         "fcf_margin": null,
         "capex_intensity": null,
         "rev_yoy": null,
         "eps_yoy": null,
         "op_income_yoy": null,
-        "rev_qoq": 37.86116928824054,
+        "rev_qoq": -70.22611496148302,
         "prior_rev_yoy": null,
         "rev_yoy_accel": null
       },
       "history": [
+        {
+          "fiscal_year": 2026,
+          "fiscal_period": "Q1",
+          "revenue": 1134103440.0,
+          "gross_profit": null,
+          "operating_income": null,
+          "net_income": 572801304.0,
+          "eps_diluted": 22.08,
+          "fcf": null,
+          "ocf": 698976265.0,
+          "capex": null,
+          "company_name": "台灣積體電路製造股份有限公司"
+        },
         {
           "fiscal_year": 2025,
           "fiscal_period": "Q4",
@@ -127,6 +153,19 @@
           "company_name": "台灣積體電路製造股份有限公司"
         },
         {
+          "fiscal_year": 115,
+          "fiscal_period": "Q1",
+          "revenue": 1134103440.0,
+          "gross_profit": 751295421.0,
+          "operating_income": 658966142.0,
+          "net_income": 572801304.0,
+          "eps_diluted": 22.08,
+          "fcf": null,
+          "ocf": 698976265.0,
+          "capex": 350762799.0,
+          "company_name": "台積電"
+        },
+        {
           "fiscal_year": 114,
           "fiscal_period": "Q4",
           "revenue": 3809054272.0,
@@ -148,9 +187,9 @@
         "score": 0
       },
       "guidance": {
-        "up": 1,
+        "up": 0,
         "down": 0,
-        "net": 1
+        "net": 0
       }
     },
     {
@@ -443,29 +482,42 @@
       "market": "us",
       "company_name": "ADVANCED MICRO DEVICES INC",
       "latest": {
-        "fiscal_year": 2025,
-        "fiscal_period": "Q3",
-        "revenue": 24369000000.0,
-        "gross_profit": 11575000000.0,
-        "operating_income": 1942000000.0,
-        "net_income": 2824000000.0,
-        "eps": 1.73,
-        "fcf": 4357000000.0,
-        "ocf": 5109000000.0,
-        "capex": 752000000.0,
-        "gross_margin": 0.47498871517091384,
-        "op_margin": 0.07969141121917189,
-        "net_margin": 0.11588493577906356,
-        "fcf_margin": 0.17879272846649433,
-        "capex_intensity": 0.030858878082810126,
+        "fiscal_year": 2026,
+        "fiscal_period": "Q1",
+        "revenue": 10253000000.0,
+        "gross_profit": 5416000000.0,
+        "operating_income": 1476000000.0,
+        "net_income": 1383000000.0,
+        "eps": 0.84,
+        "fcf": 2566000000.0,
+        "ocf": 2955000000.0,
+        "capex": 389000000.0,
+        "gross_margin": 0.5282356383497513,
+        "op_margin": 0.14395786599044183,
+        "net_margin": 0.1348873500438896,
+        "fcf_margin": 0.25026821418121525,
+        "capex_intensity": 0.03794011508826685,
         "rev_yoy": null,
         "eps_yoy": null,
         "op_income_yoy": null,
-        "rev_qoq": null,
+        "rev_qoq": -57.926053592679224,
         "prior_rev_yoy": null,
         "rev_yoy_accel": null
       },
       "history": [
+        {
+          "fiscal_year": 2026,
+          "fiscal_period": "Q1",
+          "revenue": 10253000000.0,
+          "gross_profit": 5416000000.0,
+          "operating_income": 1476000000.0,
+          "net_income": 1383000000.0,
+          "eps_diluted": 0.84,
+          "fcf": 2566000000.0,
+          "ocf": 2955000000.0,
+          "capex": 389000000.0,
+          "company_name": "ADVANCED MICRO DEVICES INC"
+        },
         {
           "fiscal_year": 2025,
           "fiscal_period": "Q3",
@@ -483,9 +535,9 @@
       "health": {
         "tier": "watch",
         "label": "觀望",
-        "summary": "營益率 8% 偏低",
+        "summary": "營益率 14% 偏低・FCF margin 25% 現金力強",
         "icon": "🟡",
-        "score": 0
+        "score": 1
       },
       "guidance": {
         "up": 0,
@@ -499,28 +551,41 @@
       "company_name": "Broadcom Inc.",
       "latest": {
         "fiscal_year": 2026,
-        "fiscal_period": "Q1",
-        "revenue": 19311000000.0,
-        "gross_profit": 13157000000.0,
-        "operating_income": 8563000000.0,
+        "fiscal_period": "Q2",
+        "revenue": 41498000000.0,
+        "gross_profit": 28572000000.0,
+        "operating_income": 19351000000.0,
         "net_income": 1877000000.0,
-        "eps": 1.5,
-        "fcf": 8010000000.0,
-        "ocf": 8260000000.0,
-        "capex": 250000000.0,
-        "gross_margin": 0.681321526591062,
-        "op_margin": 0.44342602661695407,
-        "net_margin": 0.09719848790844596,
-        "fcf_margin": 0.41478949821345346,
-        "capex_intensity": 0.01294598933250479,
+        "eps": 3.41,
+        "fcf": 18272000000.0,
+        "ocf": 18753000000.0,
+        "capex": 481000000.0,
+        "gross_margin": 0.6885151091618873,
+        "op_margin": 0.4663116294761193,
+        "net_margin": 0.0452310954744807,
+        "fcf_margin": 0.4403103764036821,
+        "capex_intensity": 0.011590920044339486,
         "rev_yoy": null,
         "eps_yoy": null,
         "op_income_yoy": null,
-        "rev_qoq": null,
+        "rev_qoq": 114.89306612811352,
         "prior_rev_yoy": null,
         "rev_yoy_accel": null
       },
       "history": [
+        {
+          "fiscal_year": 2026,
+          "fiscal_period": "Q2",
+          "revenue": 41498000000.0,
+          "gross_profit": 28572000000.0,
+          "operating_income": 19351000000.0,
+          "net_income": 1877000000.0,
+          "eps_diluted": 3.41,
+          "fcf": 18272000000.0,
+          "ocf": 18753000000.0,
+          "capex": 481000000.0,
+          "company_name": "Broadcom Inc."
+        },
         {
           "fiscal_year": 2026,
           "fiscal_period": "Q1",
@@ -538,14 +603,14 @@
       "health": {
         "tier": "steady",
         "label": "穩健",
-        "summary": "營益率 44% 業界頂尖・FCF margin 41% 現金力強",
+        "summary": "營益率 47% 業界頂尖・FCF margin 44% 現金力強",
         "icon": "🔵",
         "score": 3
       },
       "guidance": {
-        "up": 1,
+        "up": 0,
         "down": 0,
-        "net": 1
+        "net": 0
       }
     },
     {
@@ -553,29 +618,42 @@
       "market": "tw",
       "company_name": "聯發科技股份有限公司",
       "latest": {
-        "fiscal_year": 2025,
-        "fiscal_period": "Q4",
-        "revenue": 595965682.0,
+        "fiscal_year": 2026,
+        "fiscal_period": "Q1",
+        "revenue": 149150510.0,
         "gross_profit": null,
         "operating_income": null,
-        "net_income": 106117575.0,
-        "eps": 66.16,
+        "net_income": 24376384.0,
+        "eps": 15.17,
         "fcf": null,
-        "ocf": 162792872.0,
+        "ocf": -17656664.0,
         "capex": null,
         "gross_margin": null,
         "op_margin": null,
-        "net_margin": 0.17805987526644193,
+        "net_margin": 0.16343480153034676,
         "fcf_margin": null,
         "capex_intensity": null,
         "rev_yoy": null,
         "eps_yoy": null,
         "op_income_yoy": null,
-        "rev_qoq": 33.69123655883779,
+        "rev_qoq": -74.97330559379424,
         "prior_rev_yoy": null,
         "rev_yoy_accel": null
       },
       "history": [
+        {
+          "fiscal_year": 2026,
+          "fiscal_period": "Q1",
+          "revenue": 149150510.0,
+          "gross_profit": null,
+          "operating_income": null,
+          "net_income": 24376384.0,
+          "eps_diluted": 15.17,
+          "fcf": null,
+          "ocf": -17656664.0,
+          "capex": null,
+          "company_name": "聯發科技股份有限公司"
+        },
         {
           "fiscal_year": 2025,
           "fiscal_period": "Q4",
@@ -603,6 +681,19 @@
           "company_name": "聯發科技股份有限公司"
         },
         {
+          "fiscal_year": 115,
+          "fiscal_period": "Q1",
+          "revenue": 149150510.0,
+          "gross_profit": 69055353.0,
+          "operating_income": 22890845.0,
+          "net_income": 24153980.0,
+          "eps_diluted": 15.17,
+          "fcf": null,
+          "ocf": null,
+          "capex": null,
+          "company_name": "聯發科"
+        },
+        {
           "fiscal_year": 114,
           "fiscal_period": "Q4",
           "revenue": 595965682.0,
@@ -624,9 +715,9 @@
         "score": 0
       },
       "guidance": {
-        "up": 3,
+        "up": 0,
         "down": 0,
-        "net": 3
+        "net": 0
       }
     }
   ]

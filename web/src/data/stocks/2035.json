@@ -1,378 +1,152 @@
 {
   "ticker": "2035",
   "market": "tw",
-  "bundle": null,
+  "bundle": {
+    "market": "tw",
+    "ticker": "2035",
+    "company_name": "唐榮公司",
+    "quarterly": {
+      "market": "tw",
+      "ticker": "2035",
+      "company_name": "唐榮公司",
+      "cik": "",
+      "source_type": "mops-api",
+      "source_confidence": "official-mops",
+      "form_type": "MOPS-Q",
+      "fiscal_year": 115,
+      "fiscal_period": "Q1",
+      "period_end": "115Q1",
+      "filed_at": "115Q1",
+      "source_url": "https://mops.twse.com.tw/mops/api/t164sb04",
+      "report_kind": "quarterly",
+      "revenue": 2473778.0,
+      "monthly_revenue": null,
+      "net_income": 114121.0,
+      "operating_income": 30886.0,
+      "gross_profit": null,
+      "gross_margin": null,
+      "operating_margin": null,
+      "eps_diluted": 0.33,
+      "operating_cash_flow": -506413.0,
+      "capex": 53949.0,
+      "free_cash_flow": null,
+      "guidance_summary": "",
+      "filing_excerpt": "",
+      "payload_json": "{\"income\": {\"code\": 200, \"message\": \"查詢成功\", \"result\": {\"reportType\": \"個別\", \"year\": \"115\", \"reportList\": [[\"營業收入合計\", \"2,473,778\", \"100.00\", \"2,527,745\", \"100.00\"], [\"營業成本合計\", \"2,369,240\", \"95.77\", \"2,816,579\", \"111.43\"], [\"營業毛利（毛損）\", \"104,538\", \"4.23\", \"-288,834\", \"-11.43\"], [\"營業毛利（毛損）淨額\", \"104,538\", \"4.23\", \"-288,834\", \"-11.43\"], [\"營業費用\", \"\", \"\", \"\", \"\"], [\"　　推銷費用\", \"30,936\", \"1.25\", \"31,589\", \"1.25\"], [\"　　管理費用\", \"40,724\", \"1.65\", \"43,408\", \"1.72\"], [\"　　研究發展費用\", \"1,992\", \"0.08\", \"2,140\", \"0.08\"], [\"　營業費用合計\", \"73,652\", \"2.98\", \"77,137\", \"3.05\"], [\"營業利益（損失）\", \"30,886\", \"1.25\", \"-365,971\", \"-14.48\"], [\"營業外收入及支出\", \"\", \"\", \"\", \"\"], [\"　　利息收入\", \"69\", \"0.00\", \"11\", \"0.00\"], [\"　　其他收入\", \"79,130\", \"3.20\", \"77,220\", \"3.05\"], [\"　　其他利益及損失淨額\", \"53,951\", \"2.18\", \"-90,610\", \"-3.58\"], [\"　　財務成本淨額\", \"54,930\", \"2.22\", \"48,549\", \"1.92\"], [\"　　採用權益法認列之關聯企業及合資損益之份額淨額\", \"3,066\", \"0.12\", \"977\", \"0.04\"], [\"　營業外收入及支出合計\", \"81,286\", \"3.29\", \"-60,951\", \"-2.41\"], [\"稅前淨利（淨損）\", \"112,172\", \"4.53\", \"-426,922\", \"-16.89\"], [\"所得稅費用（利益）合計\", \"-1,949\", \"-0.08\", \"0\", \"0.00\"], [\"繼續營業單位本期淨利（淨損）\", \"114,121\", \"4.61\", \"-426,922\", \"-16.89\"], [\"停業單位損益\", \"\", \"\", \"\", \"\"], [\"本期淨利（淨損）\", \"114,121\", \"4.61\", \"-426,922\", \"-16.89\"], [\"　　　透過其他綜合損益按公允價值衡量之權益工具投資未實現評價損益\", \"-369\", \"-0.01\", \"4,145\", \"0.16\"], [\"　　　與不重分類之項目相關之所得稅\", \"0\", \"0.00\", \"0\", \"0.00\"], [\"　不重分類至損益之項目：\", \"-369\", \"-0.01\", \"4,145\", \"0.16\"], [\"　　　採用權益法認列之關聯企業及合資之其他綜合損益之份額-可能重分類至損益之項目\", \"-99\", \"0.00\", \"-1,893\", \"-0.07\"], [\"　　　與可能重分類之項目相關之所得稅\", \"0\", \"0.00\", \"0\", \"0.00\"], [\"　後續可能重分類至損益之項目：\", \"-99\", \"0.00\", \"-1,893\", \"-0.07\"], [\"　其他綜合損益（淨額）\", \"-468\", \"-0.02\", \"2,252\", \"0.09\"], [\"本期綜合損益總額\", \"113,653\", \"4.59\", \"-424,670\", \"-16.80\"], [\"基本每股盈餘\", \"\", \"\", \"\", \"\"], [\"　基本每股盈餘\", \"0.33\", \"\", \"-1.22\", \"\"], [\"稀釋每股盈餘\", \"\", \"\", \"\", \"\"], [\"　稀釋每股盈餘\", \"0.33\", \"\", \"-1.22\", \"\"]], \"season\": \"1\", \"urlList\": [{\"url\": \"https://mopsov.twse.com.tw/server-java/t164sb01?step=1&CO_ID=2035&SYEAR=2026&SSEASON=1&REPORT_ID=A\", \"name\": \"XBRL資訊平台\"}, {\"url\": \"http://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=2035&year=115&mtype=A\", \"name\": \"電子書查詢\"}], \"titles\": [{\"sub\": [], \"main\": \"會計項目\"}, {\"sub\": [{\"sub\": [], \"main\": \"金額\"}, {\"sub\": [], \"main\": \"%\"}], \"main\": \"115年01月01日至115年03月31日\"}, {\"sub\": [{\"sub\": [], \"main\": \"金額\"}, {\"sub\": [], \"main\": \"%\"}], \"main\": \"114年01月01日至114年03月31日\"}], \"fiscalYear\": \" \", \"subsidiary\": [], \"companyAbbreviation\": \"唐榮公司\"}, \"datetime\": \"115/06/19 09:05:38\"}, \"balance\": {\"code\": 200, \"message\": \"查詢成功\", \"result\": {\"reportType\": \"個別\", \"year\": \"115\", \"reportList\": [[\"　流動資產\", \"\", \"\", \"\", \"\", \"\", \"\"], [\"　　　現金及約當現金\", \"102,642\", \"0.58\", \"222,302\", \"1.27\", \"131,102\", \"0.72\"], [\"　　　應收帳款淨額\", \"93,778\", \"0.53\", \"82,948\", \"0.48\", \"83,481\", \"0.46\"], [\"　　　其他應收款淨額\", \"138,626\", \"0.78\", \"27,345\", \"0.16\", \"16,611\", \"0.09\"], [\"　　　存貨\", \"2,906,122\", \"16.31\", \"2,311,426\", \"13.24\", \"3,345,883\", \"18.45\"], [\"　　　預付款項\", \"491,286\", \"2.76\", \"713,485\", \"4.09\", \"435,747\", \"2.40\"], [\"　　　待出售非流動資產（或處分群組）淨額\", \"0\", \"0.00\", \"9,398\", \"0.05\", \"0\", \"0.00\"], [\"　　　其他流動資產\", \"34\", \"0.00\", \"356\", \"0.00\", \"699\", \"0.00\"], [\"　　流動資產合計\", \"3,732,488\", \"20.95\", \"3,367,260\", \"19.29\", \"4,013,523\", \"22.13\"], [\"　非流動資產\", \"\", \"\", \"\", \"\", \"\", \"\"], [\"　　　透過其他綜合損益按公允價值衡量之金融資產－非流動\", \"128,121\", \"0.72\", \"128,490\", \"0.74\", \"137,040\", \"0.76\"], [\"　　　採用權益法之投資\", \"389,952\", \"2.19\", \"386,985\", \"2.22\", \"387,398\", \"2.14\"], [\"　　　不動產、廠房及設備\", \"3,471,865\", \"19.49\", \"3,471,393\", \"19.89\", \"3,487,793\", \"19.24\"], [\"　　　投資性不動產淨額\", \"10,015,486\", \"56.21\", \"10,017,583\", \"57.40\", \"10,024,202\", \"55.28\"], [\"　　　無形資產\", \"6,857\", \"0.04\", \"7,893\", \"0.05\", \"9,685\", \"0.05\"], [\"　　　其他非流動資產\", \"72,282\", \"0.41\", \"72,282\", \"0.41\", \"72,382\", \"0.40\"], [\"　　非流動資產合計\", \"14,084,563\", \"79.05\", \"14,084,626\", \"80.71\", \"14,118,500\", \"77.87\"], [\"　資產總額\", \"17,817,051\", \"100.00\", \"17,451,886\", \"100.00\", \"18,132,023\", \"100.00\"], [\"　流動負債\", \"\", \"\", \"\", \"\", \"\", \"\"], [\"　　　短期借款\", \"2,845,619\", \"15.97\", \"2,476,565\", \"14.19\", \"2,917,314\", \"16.09\"], [\"　　　應付短期票券\", \"0\", \"0.00\", \"0\", \"0.00\", \"299,617\", \"1.65\"], [\"　　　合約負債－流動\", \"18,012\", \"0.10\", \"16,694\", \"0.10\", \"22,769\", \"0.13\"], [\"　　　應付帳款\", \"140,346\", \"0.79\", \"144,122\", \"0.83\", \"135,346\", \"0.75\"], [\"　　　應付帳款－關係人\", \"5,032\", \"0.03\", \"21,325\", \"0.12\", \"4,503\", \"0.02\"], [\"　　　其他應付款\", \"282,553\", \"1.59\", \"307,760\", \"1.76\", \"274,498\", \"1.51\"], [\"　　　負債準備－流動\", \"6,898\", \"0.04\", \"57,638\", \"0.33\", \"9,801\", \"0.05\"], [\"　　　其他流動負債\", \"9,463\", \"0.05\", \"12,890\", \"0.07\", \"10,037\", \"0.06\"], [\"　　流動負債合計\", \"3,307,923\", \"18.57\", \"3,036,994\", \"17.40\", \"3,673,885\", \"20.26\"], [\"　非流動負債\", \"\", \"\", \"\", \"\", \"\", \"\"], [\"　　　長期借款\", \"8,450,000\", \"47.43\", \"8,470,000\", \"48.53\", \"7,250,000\", \"39.98\"], [\"　　　遞延所得稅負債\", \"3,541,238\", \"19.88\", \"3,543,187\", \"20.30\", \"3,543,187\", \"19.54\"], [\"　　　其他非流動負債\", \"128,334\", \"0.72\", \"125,802\", \"0.72\", \"263,018\", \"1.45\"], [\"　　非流動負債合計\", \"12,119,572\", \"68.02\", \"12,138,989\", \"69.56\", \"11,056,205\", \"60.98\"], [\"　負債總額\", \"15,427,495\", \"86.59\", \"15,175,983\", \"86.96\", \"14,730,090\", \"81.24\"], [\"　股本\", \"\", \"\", \"\", \"\", \"\", \"\"], [\"　　　普通股股本\", \"3,500,000\", \"19.64\", \"3,500,000\", \"20.06\", \"3,500,000\", \"19.30\"], [\"　　股本合計\", \"3,500,000\", \"19.64\", \"3,500,000\", \"20.06\", \"3,500,000\", \"19.30\"], [\"　資本公積\", \"\", \"\", \"\", \"\", \"\", \"\"], [\"　　資本公積合計\", \"46\", \"0.00\", \"46\", \"0.00\", \"46\", \"0.00\"], [\"　保留盈餘\", \"\", \"\", \"\", \"\", \"\", \"\"], [\"　　保留盈餘合計\", \"-1,214,087\", \"-6.81\", \"-1,328,208\", \"-7.61\", \"-212,832\", \"-1.17\"], [\"　其他權益\", \"\", \"\", \"\", \"\", \"\", \"\"], [\"　　其他權益合計\", \"103,597\", \"0.58\", \"104,065\", \"0.60\", \"114,719\", \"0.63\"], [\"　權益總額\", \"2,389,556\", \"13.41\", \"2,275,903\", \"13.04\", \"3,401,933\", \"18.76\"], [\"　負債及權益總計\", \"17,817,051\", \"100.00\", \"17,451,886\", \"100.00\", \"18,132,023\", \"100.00\"], [\"　預收股款（權益項下）之約當發行股數（單位：股）\", \"0\", \"\", \"0\", \"\", \"0\", \"\"], [\"　母公司暨子公司所持有之母公司庫藏股股數（單位：股）\", \"0\", \"\", \"0\", \"\", \"0\", \"\"]], \"season\": \"1\", \"urlList\": [{\"url\": \"https://mopsov.twse.com.tw/server-java/t164sb01?step=1&CO_ID=2035&SYEAR=2026&SSEASON=1&REPORT_ID=A\", \"name\": \"XBRL資訊平台\"}, {\"url\": \"http://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=2035&year=115&mtype=A\", \"name\": \"電子書查詢\"}], \"titles\": [{\"sub\": [], \"main\": \"會計項目\"}, {\"sub\": [{\"sub\": [], \"main\": \"金額\"}, {\"sub\": [], \"main\": \"%\"}], \"main\": \"115年03月31日\"}, {\"sub\": [{\"sub\": [], \"main\": \"金額\"}, {\"sub\": [], \"main\": \"%\"}], \"main\": \"114年12月31日\"}, {\"sub\": [{\"sub\": [], \"main\": \"金額\"}, {\"sub\": [], \"main\": \"%\"}], \"main\": \"114年03月31日\"}], \"fiscalYear\": \" \", \"subsidiary\": [], \"companyAbbreviation\": \"唐榮公司\"}, \"datetime\": \"115/06/19 09:05:38\"}, \"cashflow\": {\"code\": 200, \"message\": \"查詢成功\", \"result\": {\"reportType\": \"個別\", \"year\": \"115\", \"reportList\": [[\"營業活動之現金流量－間接法\", \"\", \"\"], [\"　繼續營業單位稅前淨利（淨損）\", \"112,172\", \"-426,922\"], [\"　本期稅前淨利（淨損）\", \"112,172\", \"-426,922\"], [\"　　　折舊費用\", \"53,447\", \"54,524\"], [\"　　　攤銷費用\", \"1,036\", \"1,027\"], [\"　　　利息費用\", \"54,930\", \"48,549\"], [\"　　　利息收入\", \"-69\", \"-11\"], [\"　　　採用權益法認列之關聯企業及合資損失（利益）之份額\", \"-3,066\", \"-977\"], [\"　　　處分及報廢不動產、廠房及設備損失（利益）\", \"30\", \"87\"], [\"　　　處分待出售非流動資產損失（利益）\", \"-76,558\", \"0\"], [\"　　　其他項目\", \"-49,275\", \"-3,692\"], [\"　　　收益費損項目合計\", \"-19,525\", \"99,507\"], [\"　　　　應收帳款（增加）減少\", \"-10,830\", \"-54,411\"], [\"　　　　其他應收款（增加）減少\", \"-111,506\", \"-610\"], [\"　　　　存貨減少（增加）之調整數\", \"-594,696\", \"-241,748\"], [\"　　　　預付款項（增加）減少\", \"222,199\", \"-73,940\"], [\"　　　　其他流動資產（增加）減少\", \"322\", \"-665\"], [\"　　　　與營業活動相關之資產之淨變動合計\", \"-494,511\", \"-371,374\"], [\"　　　　合約負債增加（減少）\", \"1,318\", \"14,093\"], [\"　　　　應付帳款增加（減少）\", \"-20,069\", \"24,283\"], [\"　　　　其他應付款增加（減少）\", \"-25,206\", \"-44,054\"], [\"　　　　負債準備增加（減少）\", \"632\", \"6,909\"], [\"　　　　其他流動負債增加（減少）\", \"-3,427\", \"-2,709\"], [\"　　　　淨確定福利負債增加（減少）\", \"-3,160\", \"-1,717\"], [\"　　　　與營業活動相關之負債之淨變動合計\", \"-49,912\", \"-3,195\"], [\"　　　與營業活動相關之資產及負債之淨變動合計\", \"-544,423\", \"-374,569\"], [\"　　調整項目合計\", \"-563,948\", \"-275,062\"], [\"　營運產生之現金流入（流出）\", \"-451,776\", \"-701,984\"], [\"　收取之利息\", \"327\", \"11\"], [\"　支付之利息\", \"-54,931\", \"-48,932\"], [\"　退還（支付）之所得稅\", \"-33\", \"-1\"], [\"營業活動之淨現金流入（流出）\", \"-506,413\", \"-750,906\"], [\"投資活動之現金流量\", \"\", \"\"], [\"　處分待出售非流動資產\", \"85,956\", \"0\"], [\"　取得不動產、廠房及設備\", \"-53,949\", \"-54,221\"], [\"　存出保證金增加\", \"0\", \"-19,251\"], [\"　取得無形資產\", \"0\", \"-1,611\"], [\"　投資活動之淨現金流入（流出）\", \"32,007\", \"-75,083\"], [\"籌資活動之現金流量\", \"\", \"\"], [\"　短期借款增加\", \"400,000\", \"1,200,000\"], [\"　短期借款減少\", \"-30,946\", \"-757,092\"], [\"　應付短期票券增加\", \"0\", \"305,000\"], [\"　應付短期票券減少\", \"0\", \"-5,000\"], [\"　舉借長期借款\", \"2,150,000\", \"1,900,000\"], [\"　償還長期借款\", \"-2,170,000\", \"-1,800,000\"], [\"　存入保證金增加\", \"5,692\", \"14\"], [\"　籌資活動之淨現金流入（流出）\", \"354,746\", \"842,922\"], [\"本期現金及約當現金增加（減少）數\", \"-119,660\", \"16,933\"], [\"期初現金及約當現金餘額\", \"222,302\", \"114,169\"], [\"期末現金及約當現金餘額\", \"102,642\", \"131,102\"], [\"　資產負債表帳列之現金及約當現金\", \"102,642\", \"131,102\"]], \"season\": \"1\", \"urlList\": [{\"url\": \"https://mopsov.twse.com.tw/server-java/t164sb01?step=1&CO_ID=2035&SYEAR=2026&SSEASON=1&REPORT_ID=A\", \"name\": \"XBRL資訊平台\"}, {\"url\": \"http://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=2035&year=115&mtype=A\", \"name\": \"電子書查詢\"}], \"titles\": [{\"sub\": [], \"main\": \"會計項目\"}, {\"sub\": [{\"sub\": [], \"main\": \"金額\"}], \"main\": \"115年01月01日至115年03月31日\"}, {\"sub\": [{\"sub\": [], \"main\": \"金額\"}], \"main\": \"114年01月01日至114年03月31日\"}], \"fiscalYear\": \" \", \"subsidiary\": [], \"companyAbbreviation\": \"唐榮公司\"}, \"datetime\": \"115/06/19 09:05:39\"}}"
+    },
+    "monthly_revenue": null,
+    "latest_transcript": null,
+    "recent_insider_summary": null,
+    "latest_13f": null,
+    "short_interest": null
+  },
   "transcripts": [],
   "insider": [],
   "short_interest": [],
   "holdings": [],
-  "recent_news": [
+  "recent_news": [],
+  "general_news": [],
+  "history": [
     {
-      "title": "TSMC taps wind power as AI chip demand soars, Taiwan feels energy crunch",
-      "link": "https://arstechnica.com/gadgets/2026/05/tsmc-taps-wind-power-as-ai-chip-demand-soars-taiwan-feels-energy-crunch",
-      "source": "Ars Technica AI",
-      "category": "🛠️ AI 工具與實戰",
-      "published": "2026-05-07T05:47:27+08:00",
-      "summary": "TSMC backs renewables during record demand for energy-hungry chip manufacturing.",
-      "body_text": "TSMC backs renewables during record demand for energy-hungry chip manufacturing.\nTaiwanese chipmaker TSMC is raking in record profits during the AI boom—but it is also racing to help Taiwan develop wind power and other energy alternatives to fossil fuels amid a global energy crisis.\nThe chipmaker has signed a 30-year corporate power purchase agreement for 100 percent of the power produced by the H",
-      "event_type": "earnings",
-      "tickers": [
-        "2035",
-        "2040"
-      ],
-      "companies": [
-        "TSMC"
-      ],
-      "guidance_direction": null
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026Q1",
+      "filed_at": "2026Q1",
+      "source_type": "tpex-finance-report",
+      "form_type": "TPEX-Q",
+      "revenue": 2473778.0,
+      "monthly_revenue": null,
+      "net_income": 114121.0,
+      "operating_income": null,
+      "gross_profit": null,
+      "eps_diluted": 0.33,
+      "operating_cash_flow": -506413.0,
+      "capex": null,
+      "free_cash_flow": null,
+      "guidance_summary": "會計師意見：標準式無保留核閱報告（2026Q1）"
     },
     {
-      "title": "Is xAI a neocloud now?",
-      "link": "https://techcrunch.com/2026/05/06/is-xai-a-neocloud-now",
-      "source": "TechCrunch AI",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-05-07T05:32:55+08:00",
-      "summary": "xAI's real business may be more about building data centers than training AI models.",
-      "body_text": "The first StrictlyVC of 2026 hits SF on April 30. Tickets are going fast. Register now.\nBuy one Disrupt pass, and get the second at 50% off. Ends May 8. Register now.\nOn Wednesday, xAI and Anthropic announced a surprise partnership that has the Claude-maker buying out “all of the compute capacity at [xAI’s] Colossus 1 data center,” roughly 300MW that allowed Anthropic to immediately raise its usag",
-      "event_type": "earnings",
-      "tickers": [
-        "2035"
-      ],
-      "companies": [
-        "Google",
-        "Meta",
-        "NVIDIA"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Looming Quantum Threat as PQC Market Expands",
-      "link": "https://www.eetimes.com/looming-quantum-threat-as-pqc-market-expands",
-      "source": "EE Times",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-05-05T19:37:53+08:00",
-      "summary": "PQC market will expand from $1.2 billion in 2026 to $13 billion by 2035, driven by \"Harvest Now, Decrypt Later.\" The post Looming Quantum Threat as PQC Market Expands appeared first on EE Times.",
-      "body_text": "A recent study by Juniper Research projects that the post-quantum cryptography (PQC) market will expand from $1.2 billion in 2026 to $13 billion by 2035, with a compound annual growth rate of 30%.\nThis growth is driven by emerging regulations and sustained R&D aimed at preparing for “ Q-Day ,” when quantum computers could break current encryption. The study examines technology adoption across 61 c",
-      "event_type": "earnings",
-      "tickers": [
-        "2035"
-      ],
-      "companies": [],
-      "guidance_direction": null
-    },
-    {
-      "title": "The Real Threat to Taiwan",
-      "link": "https://www.foreignaffairs.com/china/real-threat-taiwan",
-      "source": "Foreign Affairs",
-      "category": "🧭 深度觀點與分析",
-      "published": "2026-04-29T12:00:00+08:00",
-      "summary": "America Is preparing for the wrong kind of crisis",
-      "body_text": "EYCK FREYMANN is a Hoover Fellow at Stanford University, Nonresident Research Fellow at the U.S. Naval War College, and Director of Indo-Pacific at Greenmantle. He is the author of Defending Taiwan: A Strategy to Prevent War with China .\nAmerica Is Preparing for the Wrong Kind of Crisis\nEyck Freymann\nIt begins not with missiles but with cutter ships. One morning, dozens of Chinese coast guard vess",
-      "event_type": "earnings",
-      "tickers": [
-        "2049",
-        "1914",
-        "2035"
-      ],
-      "companies": [
-        "TSMC"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Western Union eyeing stablecoin launch to settle global transactions without SWIFT, CEO says",
-      "link": "https://www.coindesk.com/business/2026/04/27/western-union-eyeing-stablecoin-launch-to-settle-global-transactions-without-swift-ceo-says",
-      "source": "CoinDesk",
-      "category": "💰 財經與總經",
-      "published": "2026-04-28T04:35:56+08:00",
-      "summary": "",
-      "body_text": "Western Union (WU) is preparing to roll out a stablecoin strategy that could reshape how the 175-year-old money-transfer company settles payments across its global network.\nCEO Devin McGranahan said on the company's first-quarter earnings call that Western Union’s U.S. dollar stablecoin (USDPT) is in the final stages of readiness and is expected to launch next month. The firm announced in October ",
-      "event_type": "earnings",
-      "tickers": [
-        "2035"
-      ],
-      "companies": [],
-      "guidance_direction": null
-    },
-    {
-      "title": "Allbirds abandons clothes, pivots to \"AI compute infrastructure\"",
-      "link": "https://arstechnica.com/ai/2026/04/bubble-watch-fashion-brand-allbirds-pivots-hard-to-become-ai-services-company",
-      "source": "Ars Technica AI",
-      "category": "🛠️ AI 工具與實戰",
-      "published": "2026-04-15T23:26:56+08:00",
-      "summary": "Desperate stock-boosting move recalls 2017's \"Long Island Blockchain\" frenzy.",
-      "body_text": "Desperate stock-boosting move recalls 2017’s “Long Island Blockchain” frenzy.\nIf you know the name Allbirds, it’s probably for the company’s longstanding stated commitment to “sustainable shoes and apparel.” Going forward, though, the corporate entity wants to be known for its “long-term vision to become a fully integrated GPU-as-a-Service (GPUaaS) and AI-native cloud solutions provider.”\nIn a new",
-      "event_type": "earnings",
-      "tickers": [
-        "2035"
-      ],
-      "companies": [],
-      "guidance_direction": null
-    },
-    {
-      "title": "PQC Timelines Provide Direction, but Not Action",
-      "link": "https://www.eetimes.com/pqc-timelines-provide-direction-but-not-action",
-      "source": "EE Times",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-04-10T16:22:48+08:00",
-      "summary": "U.K. and EU PQC adoption timelines provide direction but lack regulatory teeth. Learn why delaying migration creates critical security risks. The post PQC Timelines Provide Direction, but Not Action appeared first on EE Times.",
-      "body_text": "Current post-quantum cryptography (PQC) adoption timelines in the U.K. and the European Union provide direction, but they do not compel action. That distinction is becoming one of the most important and underappreciated risks in cybersecurity today.\nIn the U.K., the National Cyber Security Centre (NCSC) has set out a clear roadmap: discovery and planning by 2028, priority system migration by 2031,",
-      "event_type": "earnings",
-      "tickers": [
-        "2035"
-      ],
-      "companies": [
-        "Google"
-      ],
-      "guidance_direction": null
+      "fiscal_year": 115,
+      "fiscal_period": "Q1",
+      "period_end": "115Q1",
+      "filed_at": "115Q1",
+      "source_type": "mops-api",
+      "form_type": "MOPS-Q",
+      "revenue": 2473778.0,
+      "monthly_revenue": null,
+      "net_income": 114121.0,
+      "operating_income": 30886.0,
+      "gross_profit": null,
+      "eps_diluted": 0.33,
+      "operating_cash_flow": -506413.0,
+      "capex": 53949.0,
+      "free_cash_flow": null,
+      "guidance_summary": ""
     }
   ],
-  "general_news": [
-    {
-      "title": "The latest GHG protocol proposal raises the bar for “100% renewable” reporting in data centers",
-      "link": "https://www.datacenterdynamics.com/en/opinions/the-latest-ghg-protocol-proposal-raises-the-bar-for-100-renewable-reporting-in-data-centers",
-      "source": "Data Center Dynamics",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-05-10T21:00:28+08:00",
-      "summary": "Hourly data highlights where renewable coverage still falls short",
-      "event_type": "news",
-      "tickers": [
-        "2035"
-      ]
+  "fundamentals": {
+    "ticker": "2035",
+    "market": "tw",
+    "company_name": "唐榮鐵工廠股份有限公司",
+    "latest": {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "revenue": 2473778.0,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 114121.0,
+      "eps": 0.33,
+      "fcf": null,
+      "ocf": -506413.0,
+      "capex": null,
+      "gross_margin": null,
+      "op_margin": null,
+      "net_margin": 0.046132272176403866,
+      "fcf_margin": null,
+      "capex_intensity": null,
+      "rev_yoy": null,
+      "eps_yoy": null,
+      "op_income_yoy": null,
+      "rev_qoq": 0.0,
+      "prior_rev_yoy": null,
+      "rev_yoy_accel": null
     },
-    {
-      "title": "Govt bets on five local semiconductor companies capturing 7% of global advanced packaging market by 2035 - The Edge Malaysia",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9tTnctNXg0cFQ3eTBucjUzVURTdUpVN1pIbmN4eGhoN3F1ZjlPS2d5cTVaaHkyWW1vUmg0T3k2dzNfbVg2dTdnMmVfdFd6YkRB?oc=5",
-      "source": "HBM/先進封裝",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-05-08T15:33:36+08:00",
-      "summary": "Govt bets on five local semiconductor companies capturing 7% of global advanced packaging market by 2035&nbsp;&nbsp;The Edge Malaysia",
-      "event_type": "news",
-      "tickers": [
-        "2035"
-      ]
-    },
-    {
-      "title": "Malaysia wants 7% of the global advanced packaging market by 2035. Right now, it has zero. - Tech Wire Asia",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcVIxVnZ5NXV5aE1TVHpYNEZfQUV5Q28wQVRyOEJxbHVJOHNka09nOEp1VHFTRktmbndfTmRaWmoyMC10NU8zak1iS1JwS2hXN2k2SEx3RGREMVJoVHRDbTJUaDVLbWtUYlJycWNSNEdPY2I1MHJUSkRnMUNPQTViMzdkZUg2NkpGTm1pdzVB",
-      "source": "HBM/先進封裝",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-05-07T18:00:42+08:00",
-      "summary": "Malaysia wants 7% of the global advanced packaging market by 2035. Right now, it has zero.&nbsp;&nbsp;Tech Wire Asia",
-      "event_type": "news",
-      "tickers": [
-        "2035"
-      ]
-    },
-    {
-      "title": "Asian Development Bank's $70 billion energy and digital infra push puts Southeast Asia center stage",
-      "link": "https://www.cnbc.com/2026/05/07/adb-70-billion-plan-southeast-asia-digital-infrastructure-power.html",
-      "source": "CNBC Finance",
-      "category": "💰 財經與總經",
-      "published": "2026-05-07T13:47:25+08:00",
-      "summary": "Southeast Asia to benefit significantly from Asian Development Bank's $70 billion new energy and digital infrastructure plan in Asia and the Pacific by 2035.",
-      "event_type": "news",
-      "tickers": [
-        "2035"
-      ]
-    },
-    {
-      "title": "AI agents becoming more relevant than humans by 2035 has Big Tech 'terrified', says Hoskinson",
-      "link": "https://www.coindesk.com/business/2026/05/06/ai-agents-will-become-more-relevant-than-humans-by-2035-says-charles-hoskinson",
-      "source": "CoinDesk",
-      "category": "💰 財經與總經",
-      "published": "2026-05-07T06:35:57+08:00",
-      "summary": "",
-      "event_type": "news",
-      "tickers": [
-        "2035"
-      ]
-    },
-    {
-      "title": "It’s time to make a plan for nuclear waste",
-      "link": "https://www.technologyreview.com/2026/04/29/1136659/plan-nuclear-waste",
-      "source": "MIT Technology Review",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-04-29T16:00:00+08:00",
-      "summary": "Today, nuclear energy enjoys a rare moment of support across the political spectrum in the US. Interest from tech companies that are scrambling to meet demand for massive data centers has sparked a resurgence of money and attention in the industry. That newfound interest is exactly why it’s time to talk about an old problem:&#8230;",
-      "event_type": "news",
-      "tickers": [
-        "2035",
-        "1987"
-      ]
-    },
-    {
-      "title": "Cross-border B2B stablecoin payments to hit $5 trillion by 2035, says Juniper Research",
-      "link": "https://www.coindesk.com/business/2026/04/27/cross-border-b2b-stablecoin-payments-to-rise-by-over-37-000-to-usd5t-by-2035",
-      "source": "CoinDesk",
-      "category": "💰 財經與總經",
-      "published": "2026-04-27T23:49:01+08:00",
-      "summary": "",
-      "event_type": "news",
-      "tickers": [
-        "2035"
-      ]
-    },
-    {
-      "title": "Future of Advanced Packaging Semiconductor Market (2026-2035) - openPR.com",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdkk3QVdDOG5XQlhwTS1tSUt1U1ZVbHZtc1BCMk9QYzhvY21WcTBEMlZPeHFuOVZQWlVLazZMc3dDTWRBel9CTGZiQzZVR0lKUGk1NDA3REo1ZVFVa2pmZnNPSElzc0dzOXRsblo4dGFERXJkSkUwVzByeWRYUmMzdlRaQUUwSzFQLU1ma2RVRGJzSS03UHkzNGtYQQ?oc=5",
-      "source": "HBM/先進封裝",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-04-24T19:42:10+08:00",
-      "summary": "Future of Advanced Packaging Semiconductor Market (2026-2035)&nbsp;&nbsp;openPR.com",
-      "event_type": "news",
-      "tickers": [
-        "2035"
-      ]
-    },
-    {
-      "title": "Electronic Thermal Materials Market Fueled by Advanced Packaging Demands, Analysis to 2035 - News and Statistics - IndexBox",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQY3FaMDBRd1Bacy1YT0RtemxXTFZYYnlyaDFFSzVESFluVDhIYzItR2dFcEhrV3ZPOFBRSS1kZTM1cEJJcThvY3Y0MFAya0dmTXlxVktjQU5Hc1h5M3UwUXJqamdrSVhvYW15UFBjTXBSV0p0Sm5wdDFtd3I4RG1MS19rT1VXTzZ3Q1FtaWxCaEl6VDJIS3pNR2Z5NTNqSjZGX21YTzB6M3JEdVYxWTR3QzJtZDZidDQzdEpr",
-      "source": "HBM/先進封裝",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-04-20T16:16:05+08:00",
-      "summary": "Electronic Thermal Materials Market Fueled by Advanced Packaging Demands, Analysis to 2035 - News and Statistics&nbsp;&nbsp;IndexBox",
-      "event_type": "news",
-      "tickers": [
-        "2035"
-      ]
-    },
-    {
-      "title": "中國目標 2035 前非化石能源拚翻倍：加速再生能源發展，今年 7 座核電上線",
-      "link": "https://technews.tw/2026/04/17/china-clean-energy-nuclear-green",
-      "source": "科技新報",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-04-17T15:40:47+08:00",
-      "summary": "中國正同步加快核能與非化石能源布局。根據彭博社報導，今年預計將有 7 座核電反應爐完工並投入運轉；同時，官方也 [&#8230;]",
-      "event_type": "news",
-      "tickers": [
-        "2035"
-      ]
-    },
-    {
-      "title": "Humanoids Hit the Factory Floor",
-      "link": "https://www.eetimes.com/humanoids-hit-the-factory-floor",
-      "source": "EE Times",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-04-14T01:00:00+08:00",
-      "summary": "Humanoid robots have reached manufacturing lines. Success now hinges on power, production-level reliability, and real-world data streams. The post Humanoids Hit the Factory Floor appeared first on EE Times.",
-      "event_type": "news",
-      "tickers": [
-        "2035"
-      ]
-    },
-    {
-      "title": "HBM Chip Market Growth Driven by 56.3% CAGR by 2035 - Global Growth Insights",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1XLVJCNmktN0VZN21Ia2ZWVW05NDBKbjNpWnNDQTg4UkhUNVdPVFFuYVVLM2dlX21CZndFQ2dfUENSZll4V1d2aWVUcm83aUtmczBQOFJBcHd1QlRsTEhVVlVYa05mNXlSbWdxRUI2WnFlTU5ub2haLTV5X3lGVVE?oc=5",
-      "source": "HBM/先進封裝",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-04-10T17:11:10+08:00",
-      "summary": "HBM Chip Market Growth Driven by 56.3% CAGR by 2035&nbsp;&nbsp;Global Growth Insights",
-      "event_type": "news",
-      "tickers": [
-        "2035"
-      ]
-    },
-    {
-      "title": "Disperse to Survive: The Logic of French Forward Deterrence",
-      "link": "https://warontherocks.com/2026/04/disperse-to-survive-the-logic-of-french-forward-deterrence",
-      "source": "War on the Rocks",
-      "category": "🧭 深度觀點與分析",
-      "published": "2026-04-10T15:30:43+08:00",
-      "summary": "In his long-awaited nuclear deterrence speech, French President Emmanuel Macron laid out his new doctrine of &#8220;forward deterrence&#8221; (dissuasion avanc&#233;e) and &#8212; for the first time in history &#8212; offered to deploy the French Strategic Air Forces to European countries. &#8220;In the same way that our strategic submarines dilute naturally in the oceans,&#8221; the French president said, &#8220;our strategic air forces will also be able to be spread deep into the European cont",
-      "event_type": "news",
-      "tickers": [
-        "2035"
-      ]
-    },
-    {
-      "title": "Stablecoin volumes to reach $719T by 2035 as generational wealth shift speeds up crypto adoption",
-      "link": "https://www.coindesk.com/business/2026/04/09/stablecoin-volumes-to-reach-usd719t-by-2035-as-generational-wealth-shift-speeds-up-crypto-adoption",
-      "source": "CoinDesk",
-      "category": "💰 財經與總經",
-      "published": "2026-04-09T22:57:10+08:00",
-      "summary": "",
-      "event_type": "news",
-      "tickers": [
-        "2035"
-      ]
-    },
-    {
-      "title": "Desalination technology, by the numbers",
-      "link": "https://www.technologyreview.com/2026/04/09/1135495/desalination-technology-numbers",
-      "source": "MIT Technology Review",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-04-09T18:00:00+08:00",
-      "summary": "When I started digging into desalination technology for a new story, I couldn’t help but obsess over the numbers. I’d known on some level that desalination—pulling salt out of seawater to produce fresh water—was an increasingly important technology, especially in water-stressed regions including the Middle East. But just how much some countries rely on desalination,&#8230;",
-      "event_type": "news",
-      "tickers": [
-        "2035"
-      ]
-    },
-    {
-      "title": "Stablecoin Trading Volume Could Skyrocket to $1.5 Quadrillion by 2035: Chainalysis",
-      "link": "https://decrypt.co/363685/stablecoin-trading-volume-skyrocket-1-5-quadrillion-2035-chainalysis",
-      "source": "Decrypt",
-      "category": "💰 財經與總經",
-      "published": "2026-04-09T03:06:15+08:00",
-      "summary": "Generational wealth transfer and point-of-sale adoption could drive stablecoin volumes to eclipse traditional payment rails, says Chainalysis.",
-      "event_type": "news",
-      "tickers": [
-        "2035"
-      ]
-    },
-    {
-      "title": "Stablecoin volumes could hit $1.5 quadrillion by 2035 as onchain payments begin to rival Mastercard, Visa: Chainalysis",
-      "link": "https://www.theblock.co/post/396745/stablecoin-volumes-onchain-payments-rival-mastercard-visa-chainalysis",
-      "source": "The Block",
-      "category": "💰 財經與總經",
-      "published": "2026-04-09T01:25:22+08:00",
-      "summary": "Stablecoins volumes could rival Visa and Mastercard, processing up to $1.5 quadrillion annually by 2035 per a new Chainalysis report.",
-      "event_type": "news",
-      "tickers": [
-        "2035"
-      ]
-    },
-    {
-      "title": "國原院啟動 SMR 研究，估最快 2035 年台灣發出第一度電",
-      "link": "https://technews.tw/2026/04/06/nari-smr",
-      "source": "科技新報",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-04-06T10:45:14+08:00",
-      "summary": "國家原子能科技研究院今年啟動小型模組化反應器（SMR）研究計畫，國原院已初步盤點 3 種 SMR 技術可讓高階 [&#8230;]",
-      "event_type": "news",
-      "tickers": [
-        "2035"
-      ]
-    },
-    {
-      "title": "German males under 45 may need military approval for long stays abroad",
-      "link": "https://www.bbc.com/news/articles/cvg3nr83xyvo",
-      "source": "BBC World",
-      "category": "🌏 地緣政治與科技政策",
-      "published": "2026-04-05T05:16:42+08:00",
-      "summary": "Under the law, travel approvals must generally be granted and it remains unclear how the rule would be enforced if breached.",
-      "event_type": "news",
-      "tickers": [
-        "1956",
-        "2035"
-      ]
+    "history": [
+      {
+        "fiscal_year": 2026,
+        "fiscal_period": "Q1",
+        "revenue": 2473778.0,
+        "gross_profit": null,
+        "operating_income": null,
+        "net_income": 114121.0,
+        "eps_diluted": 0.33,
+        "fcf": null,
+        "ocf": -506413.0,
+        "capex": null,
+        "company_name": "唐榮鐵工廠股份有限公司"
+      },
+      {
+        "fiscal_year": 115,
+        "fiscal_period": "Q1",
+        "revenue": 2473778.0,
+        "gross_profit": null,
+        "operating_income": 30886.0,
+        "net_income": 114121.0,
+        "eps_diluted": 0.33,
+        "fcf": null,
+        "ocf": -506413.0,
+        "capex": 53949.0,
+        "company_name": "唐榮公司"
+      }
+    ],
+    "health": {
+      "tier": "watch",
+      "label": "觀望",
+      "summary": "資料不足",
+      "icon": "🟡",
+      "score": 0
     }
-  ],
-  "history": [],
-  "fundamentals": null,
-  "co_mentions": [
-    {
-      "ticker": "2040",
-      "count": 1
-    },
-    {
-      "ticker": "2049",
-      "count": 1
-    },
-    {
-      "ticker": "1914",
-      "count": 1
-    }
-  ],
-  "generated_at": "2026-05-12T03:24:37Z"
+  },
+  "co_mentions": [],
+  "generated_at": "2026-06-25T04:13:05Z"
 }

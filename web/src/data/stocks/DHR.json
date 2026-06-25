@@ -1,0 +1,136 @@
+{
+  "ticker": "DHR",
+  "market": "us",
+  "bundle": {
+    "market": "us",
+    "ticker": "DHR",
+    "company_name": "DANAHER CORP /DE/",
+    "quarterly": {
+      "market": "us",
+      "ticker": "DHR",
+      "company_name": "DANAHER CORP /DE/",
+      "cik": "0000313616",
+      "source_type": "sec-companyfacts",
+      "source_confidence": "official",
+      "form_type": "10-Q",
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-03-27",
+      "filed_at": "2026-04-21",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000107/dhr-20260327.htm",
+      "report_kind": "quarterly",
+      "revenue": 5951000000.0,
+      "monthly_revenue": null,
+      "net_income": 1029000000.0,
+      "operating_income": 1344000000.0,
+      "gross_profit": 3591000000.0,
+      "gross_margin": 0.6034279952949084,
+      "operating_margin": 0.22584439589984875,
+      "eps_diluted": 1.45,
+      "operating_cash_flow": 1322000000.0,
+      "capex": 237000000.0,
+      "free_cash_flow": 1085000000.0,
+      "guidance_summary": "The net proceeds from the sale of the Notes are expected to be used for general corporate purposes of the Company and the Issuer (including working capital expenditures, acquisitions and share repurchases).",
+      "filing_excerpt": "The net proceeds from the sale of the Notes are expected to be used for general corporate purposes of the Company and the Issuer (including working capital expenditures, acquisitions and share repurchases).",
+      "payload_json": "{\"submissions\": {\"form_type\": \"10-Q\", \"filed_at\": \"2026-04-21\", \"period_end\": \"2026-03-27\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/313616/000031361626000107/dhr-20260327.htm\"}, \"anchor_fact\": {\"start\": \"2026-01-01\", \"end\": \"2026-03-27\", \"val\": 5951000000, \"accn\": \"0000313616-26-000107\", \"fy\": 2026, \"fp\": \"Q1\", \"form\": \"10-Q\", \"filed\": \"2026-04-21\", \"frame\": \"CY2026Q1\"}}"
+    },
+    "monthly_revenue": null,
+    "latest_transcript": null,
+    "recent_insider_summary": null,
+    "latest_13f": null,
+    "short_interest": null
+  },
+  "transcripts": [],
+  "insider": [],
+  "short_interest": [],
+  "holdings": [],
+  "recent_news": [],
+  "general_news": [
+    {
+      "title": "Why Wall Street Sees Danaher (DHR) Benefiting From Improving Industry Conditions",
+      "link": "https://www.insidermonkey.com/blog/why-wall-street-sees-danaher-dhr-benefiting-from-improving-industry-conditions-1776340",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-06-08T06:43:55+08:00",
+      "summary": "With 110 hedge fund holders as of Q1 2026, Danaher Corporation (NYSE:DHR) is among the Top 10 Stocks That Members of Congress Own. On May 26, Citi resumed coverage of Danaher Corporation (NYSE:DHR) with a Buy rating and a $230 price target following a prior suspension of coverage. The firm pointed to Danaher’s reaffirmation of its fiscal [&#8230;]",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "DHR"
+      ],
+      "companies": []
+    }
+  ],
+  "history": [
+    {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-03-27",
+      "filed_at": "2026-04-21",
+      "source_type": "sec-companyfacts",
+      "form_type": "10-Q",
+      "revenue": 5951000000.0,
+      "monthly_revenue": null,
+      "net_income": 1029000000.0,
+      "operating_income": 1344000000.0,
+      "gross_profit": 3591000000.0,
+      "eps_diluted": 1.45,
+      "operating_cash_flow": 1322000000.0,
+      "capex": 237000000.0,
+      "free_cash_flow": 1085000000.0,
+      "guidance_summary": "The net proceeds from the sale of the Notes are expected to be used for general corporate purposes of the Company and the Issuer (including working capital expenditures, acquisitions and share repurchases)."
+    }
+  ],
+  "fundamentals": {
+    "ticker": "DHR",
+    "market": "us",
+    "company_name": "DANAHER CORP /DE/",
+    "latest": {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "revenue": 5951000000.0,
+      "gross_profit": 3591000000.0,
+      "operating_income": 1344000000.0,
+      "net_income": 1029000000.0,
+      "eps": 1.45,
+      "fcf": 1085000000.0,
+      "ocf": 1322000000.0,
+      "capex": 237000000.0,
+      "gross_margin": 0.6034279952949084,
+      "op_margin": 0.22584439589984875,
+      "net_margin": 0.1729121156108217,
+      "fcf_margin": 0.1823222987733154,
+      "capex_intensity": 0.03982523945555369,
+      "rev_yoy": null,
+      "eps_yoy": null,
+      "op_income_yoy": null,
+      "rev_qoq": null,
+      "prior_rev_yoy": null,
+      "rev_yoy_accel": null
+    },
+    "history": [
+      {
+        "fiscal_year": 2026,
+        "fiscal_period": "Q1",
+        "revenue": 5951000000.0,
+        "gross_profit": 3591000000.0,
+        "operating_income": 1344000000.0,
+        "net_income": 1029000000.0,
+        "eps_diluted": 1.45,
+        "fcf": 1085000000.0,
+        "ocf": 1322000000.0,
+        "capex": 237000000.0,
+        "company_name": "DANAHER CORP /DE/"
+      }
+    ],
+    "health": {
+      "tier": "watch",
+      "label": "觀望",
+      "summary": "營益率 23% 健康",
+      "icon": "🟡",
+      "score": 1
+    }
+  },
+  "co_mentions": [],
+  "generated_at": "2026-06-25T04:13:09Z"
+}

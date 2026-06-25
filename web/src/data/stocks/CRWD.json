@@ -1,0 +1,169 @@
+{
+  "ticker": "CRWD",
+  "market": "us",
+  "bundle": {
+    "market": "us",
+    "ticker": "CRWD",
+    "company_name": "CrowdStrike Holdings, Inc.",
+    "quarterly": {
+      "market": "us",
+      "ticker": "CRWD",
+      "company_name": "CrowdStrike Holdings, Inc.",
+      "cik": "0001535527",
+      "source_type": "sec-companyfacts",
+      "source_confidence": "official",
+      "form_type": "10-Q",
+      "fiscal_year": 2027,
+      "fiscal_period": "Q1",
+      "period_end": "2026-04-30",
+      "filed_at": "2026-06-04",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000025/crwd-20260430.htm",
+      "report_kind": "quarterly",
+      "revenue": null,
+      "monthly_revenue": null,
+      "net_income": 27774000.0,
+      "operating_income": -30600000.0,
+      "gross_profit": 1043352000.0,
+      "gross_margin": null,
+      "operating_margin": null,
+      "eps_diluted": 0.11,
+      "operating_cash_flow": 590937000.0,
+      "capex": 97624000.0,
+      "free_cash_flow": 493313000.0,
+      "guidance_summary": "Each stockholder of record at the close of business on June 25, 2026 (the “record date”), will receive, after the close of business on July 1, 2026, three additional shares for every share held on the record date, and trading is expected to",
+      "filing_excerpt": "On June 3, 2026, the Company announced that its Board of Directors had approved a four-for-one stock split of the Company’s outstanding shares of Class A common stock, to be effected in the form of a stock dividend.",
+      "payload_json": "{\"submissions\": {\"form_type\": \"10-Q\", \"filed_at\": \"2026-06-04\", \"period_end\": \"2026-04-30\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1535527/000153552726000025/crwd-20260430.htm\"}, \"anchor_fact\": {\"start\": \"2026-02-01\", \"end\": \"2026-04-30\", \"val\": 27774000, \"accn\": \"0001535527-26-000025\", \"fy\": 2027, \"fp\": \"Q1\", \"form\": \"10-Q\", \"filed\": \"2026-06-04\", \"frame\": \"CY2026Q1\"}}"
+    },
+    "monthly_revenue": null,
+    "latest_transcript": null,
+    "recent_insider_summary": null,
+    "latest_13f": null,
+    "short_interest": null
+  },
+  "transcripts": [],
+  "insider": [],
+  "short_interest": [],
+  "holdings": [],
+  "recent_news": [],
+  "general_news": [
+    {
+      "title": "HERE ARE THE 30 HIGHEST PAID CEOs IN THE S&P 500 VIA WSJ 🥇 Elon Musk, Tesla $TSLA: $158,359M 🥈 Shankh Mitra, Welltower $WELL: $821M 🥉 George Kurtz, CrowdStrike $CRWD: $248M 4. Hock Tan, Broadcom $AVGO: $205M 5. David Zaslav, W - x.com",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zaXNTR2pNQ2Jxb1NpU2dsTGowNnZBTVVJLXloQko1OGliVmc0bTA2NXN3ODk3QmFWTlVkT0pSdzFsbnFGNldIX19hNkQ5cXlpOFBfLVpaUVUzbFFnN05RLWtkZlViLUFJU1BuNVZB?oc=5",
+      "source": "X @AMD",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-24T06:31:33+08:00",
+      "summary": "HERE ARE THE 30 HIGHEST PAID CEOs IN THE S&amp;P 500 VIA WSJ 🥇 Elon Musk, Tesla $TSLA: $158,359M 🥈 Shankh Mitra, Welltower $WELL: $821M 🥉 George Kurtz, CrowdStrike $CRWD: $248M 4. Hock Tan, Broadcom $AVGO: $205M 5. David Zaslav, W&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "TSLA",
+        "WELL",
+        "CRWD",
+        "AVGO"
+      ],
+      "companies": [
+        "Tesla"
+      ]
+    },
+    {
+      "title": "Jim Cramer on CrowdStrike (CRWD): “I Think the Second Half of the Year is Going to Be Really Good”",
+      "link": "https://www.insidermonkey.com/blog/jim-cramer-on-crowdstrike-i-think-the-second-half-of-the-year-is-going-to-be-really-good-1785568",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-06-22T01:50:47+08:00",
+      "summary": "CrowdStrike Holdings, Inc. (NASDAQ:CRWD) was among the stocks on Jim Cramer’s radar on Mad Money, as he advised investors to care about where a stock is going, not where it has been. When a caller mentioned that the “Mythos scare” is likely to “come into play” during Q2, Cramer said: Actually, no, it came into [&#8230;]",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "CRWD"
+      ],
+      "companies": []
+    },
+    {
+      "title": "CrowdStrike signals $1.279B-$1.303B FY 2027 net new ARR as it outlines 4-for-1 stock split (NASDAQ:CRWD) - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOY2xEODhQN0NtM1VLUzdUWUxFZ21DMktVMTlHeHZwaTRYTVoza2JxdEhiUjMtX2tka0t0NlRlaWNZN2dnWkpMOU5oZDBDOFpwaUlsMlFMWkFiSlZHTkVaX055VmlzQ2RCRmphOWIwQzhqa2c5Sy1xWTdaVXo3NV81U3BfYU1ZQ0VuT01OZnlEdS0zbVFZU083bjdPNVBwRGZOZjk2N2lfbFNOU01EWXNad2JXek93bkYtUzFWQlk1YkpWcXJyUy1UT0VRQQ?oc=5",
+      "source": "Seeking Alpha Earnings Transcripts (Google News)",
+      "category": "🏛️ 法說與 IR 材料",
+      "published": "2026-06-04T09:12:39+08:00",
+      "summary": "CrowdStrike signals $1.279B-$1.303B FY 2027 net new ARR as it outlines 4-for-1 stock split (NASDAQ:CRWD)&nbsp;&nbsp;Seeking Alpha",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "CRWD"
+      ],
+      "companies": []
+    }
+  ],
+  "history": [
+    {
+      "fiscal_year": 2027,
+      "fiscal_period": "Q1",
+      "period_end": "2026-04-30",
+      "filed_at": "2026-06-04",
+      "source_type": "sec-companyfacts",
+      "form_type": "10-Q",
+      "revenue": null,
+      "monthly_revenue": null,
+      "net_income": 27774000.0,
+      "operating_income": -30600000.0,
+      "gross_profit": 1043352000.0,
+      "eps_diluted": 0.11,
+      "operating_cash_flow": 590937000.0,
+      "capex": 97624000.0,
+      "free_cash_flow": 493313000.0,
+      "guidance_summary": "Each stockholder of record at the close of business on June 25, 2026 (the “record date”), will receive, after the close of business on July 1, 2026, three additional shares for every share held on the record date, and trading is expected to"
+    }
+  ],
+  "fundamentals": {
+    "ticker": "CRWD",
+    "market": "us",
+    "company_name": "CrowdStrike Holdings, Inc.",
+    "latest": {
+      "fiscal_year": 2027,
+      "fiscal_period": "Q1",
+      "revenue": null,
+      "gross_profit": 1043352000.0,
+      "operating_income": -30600000.0,
+      "net_income": 27774000.0,
+      "eps": 0.11,
+      "fcf": 493313000.0,
+      "ocf": 590937000.0,
+      "capex": 97624000.0,
+      "gross_margin": null,
+      "op_margin": null,
+      "net_margin": null,
+      "fcf_margin": null,
+      "capex_intensity": null,
+      "rev_yoy": null,
+      "eps_yoy": null,
+      "op_income_yoy": null,
+      "rev_qoq": null,
+      "prior_rev_yoy": null,
+      "rev_yoy_accel": null
+    },
+    "history": [
+      {
+        "fiscal_year": 2027,
+        "fiscal_period": "Q1",
+        "revenue": null,
+        "gross_profit": 1043352000.0,
+        "operating_income": -30600000.0,
+        "net_income": 27774000.0,
+        "eps_diluted": 0.11,
+        "fcf": 493313000.0,
+        "ocf": 590937000.0,
+        "capex": 97624000.0,
+        "company_name": "CrowdStrike Holdings, Inc."
+      }
+    ],
+    "health": {
+      "tier": "watch",
+      "label": "觀望",
+      "summary": "資料不足",
+      "icon": "🟡",
+      "score": 0
+    }
+  },
+  "co_mentions": [],
+  "generated_at": "2026-06-25T04:13:06Z"
+}

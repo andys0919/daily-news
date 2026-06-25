@@ -1,647 +1,639 @@
 {
-  "generated_at": "2026-05-12T03:24:35Z",
+  "generated_at": "2026-06-25T04:13:01Z",
   "momentum": [
     {
       "ticker": "2330",
-      "mentions_7d": 175,
-      "mentions_prior_7d": 139,
-      "delta": 36,
-      "pct_change": 25.9
-    },
-    {
-      "ticker": "1231",
-      "mentions_7d": 16,
-      "mentions_prior_7d": 0,
-      "delta": 16,
-      "pct_change": 100.0
-    },
-    {
-      "ticker": "NVDA",
-      "mentions_7d": 49,
-      "mentions_prior_7d": 39,
-      "delta": 10,
-      "pct_change": 25.6
-    },
-    {
-      "ticker": "2035",
-      "mentions_7d": 8,
-      "mentions_prior_7d": 2,
-      "delta": 6,
-      "pct_change": 300.0
-    },
-    {
-      "ticker": "2454",
-      "mentions_7d": 75,
-      "mentions_prior_7d": 70,
-      "delta": 5,
-      "pct_change": 7.1
-    },
-    {
-      "ticker": "6488",
-      "mentions_7d": 5,
-      "mentions_prior_7d": 0,
-      "delta": 5,
-      "pct_change": 100.0
-    },
-    {
-      "ticker": "7372",
-      "mentions_7d": 3,
-      "mentions_prior_7d": 0,
-      "delta": 3,
-      "pct_change": 100.0
-    },
-    {
-      "ticker": "2408",
-      "mentions_7d": 3,
-      "mentions_prior_7d": 0,
-      "delta": 3,
-      "pct_change": 100.0
-    },
-    {
-      "ticker": "2317",
-      "mentions_7d": 71,
-      "mentions_prior_7d": 70,
-      "delta": 1,
-      "pct_change": 1.4
-    },
-    {
-      "ticker": "AAPL",
-      "mentions_7d": 26,
-      "mentions_prior_7d": 27,
-      "delta": -1,
-      "pct_change": -3.7
-    },
-    {
-      "ticker": "2881",
-      "mentions_7d": 3,
-      "mentions_prior_7d": 4,
-      "delta": -1,
-      "pct_change": -25.0
-    },
-    {
-      "ticker": "AMZN",
-      "mentions_7d": 12,
-      "mentions_prior_7d": 18,
-      "delta": -6,
-      "pct_change": -33.3
+      "mentions_7d": 185,
+      "mentions_prior_7d": 122,
+      "delta": 63,
+      "pct_change": 51.6
     },
     {
       "ticker": "TSLA",
-      "mentions_7d": 20,
-      "mentions_prior_7d": 28,
-      "delta": -8,
-      "pct_change": -28.6
+      "mentions_7d": 19,
+      "mentions_prior_7d": 6,
+      "delta": 13,
+      "pct_change": 216.7
     },
     {
-      "ticker": "MSFT",
-      "mentions_7d": 13,
-      "mentions_prior_7d": 31,
-      "delta": -18,
-      "pct_change": -58.1
+      "ticker": "2317",
+      "mentions_7d": 65,
+      "mentions_prior_7d": 57,
+      "delta": 8,
+      "pct_change": 14.0
     },
     {
-      "ticker": "BRK-B",
+      "ticker": "NVDA",
+      "mentions_7d": 50,
+      "mentions_prior_7d": 45,
+      "delta": 5,
+      "pct_change": 11.1
+    },
+    {
+      "ticker": "AAPL",
+      "mentions_7d": 16,
+      "mentions_prior_7d": 12,
+      "delta": 4,
+      "pct_change": 33.3
+    },
+    {
+      "ticker": "2323",
       "mentions_7d": 4,
-      "mentions_prior_7d": 22,
-      "delta": -18,
-      "pct_change": -81.8
+      "mentions_prior_7d": 0,
+      "delta": 4,
+      "pct_change": 100.0
     },
     {
-      "ticker": "GOOGL",
-      "mentions_7d": 42,
-      "mentions_prior_7d": 70,
-      "delta": -28,
-      "pct_change": -40.0
+      "ticker": "2454",
+      "mentions_7d": 50,
+      "mentions_prior_7d": 47,
+      "delta": 3,
+      "pct_change": 6.4
+    },
+    {
+      "ticker": "AMZN",
+      "mentions_7d": 24,
+      "mentions_prior_7d": 21,
+      "delta": 3,
+      "pct_change": 14.3
+    },
+    {
+      "ticker": "SPCX",
+      "mentions_7d": 3,
+      "mentions_prior_7d": 0,
+      "delta": 3,
+      "pct_change": 100.0
+    },
+    {
+      "ticker": "2303",
+      "mentions_7d": 3,
+      "mentions_prior_7d": 0,
+      "delta": 3,
+      "pct_change": 100.0
+    },
+    {
+      "ticker": "2700",
+      "mentions_7d": 3,
+      "mentions_prior_7d": 0,
+      "delta": 3,
+      "pct_change": 100.0
     },
     {
       "ticker": "META",
-      "mentions_7d": 14,
-      "mentions_prior_7d": 44,
-      "delta": -30,
-      "pct_change": -68.2
+      "mentions_7d": 21,
+      "mentions_prior_7d": 19,
+      "delta": 2,
+      "pct_change": 10.5
+    },
+    {
+      "ticker": "MU",
+      "mentions_7d": 3,
+      "mentions_prior_7d": 1,
+      "delta": 2,
+      "pct_change": 200.0
+    },
+    {
+      "ticker": "1000",
+      "mentions_7d": 5,
+      "mentions_prior_7d": 4,
+      "delta": 1,
+      "pct_change": 25.0
+    },
+    {
+      "ticker": "AVGO",
+      "mentions_7d": 3,
+      "mentions_prior_7d": 2,
+      "delta": 1,
+      "pct_change": 50.0
+    },
+    {
+      "ticker": "GOOGL",
+      "mentions_7d": 53,
+      "mentions_prior_7d": 58,
+      "delta": -5,
+      "pct_change": -8.6
+    },
+    {
+      "ticker": "MSFT",
+      "mentions_7d": 21,
+      "mentions_prior_7d": 28,
+      "delta": -7,
+      "pct_change": -25.0
     }
   ],
   "themes": [
     {
-      "theme": "電動車",
-      "count": 192,
-      "examples": [
-        {
-          "title": "Vintage Tesla Pre Madness Edition / Anti Elon Tesla Club Decal / Vinyl Sticker / Anti Elon - portalcantagalo.com.br",
-          "source": "Tesla/SpaceX",
-          "published": "2026-05-12T08:25:30+08:00",
-          "link": null,
-          "tickers": [
-            "TSLA"
-          ]
-        },
-        {
-          "title": "Is Biogen Inc. (BIIB) one of the Best Biotech Stocks to Invest In According to Billionaire Steve Cohen?",
-          "source": "Insider Monkey",
-          "published": "2026-05-12T08:05:28+08:00",
-          "link": null,
-          "tickers": [
-            "BIIB"
-          ]
-        },
-        {
-          "title": "Is Regeneron Pharmaceuticals (REGN) Among the Best Biotech Stocks to Invest In According to Billionaire Steve Cohen?",
-          "source": "Insider Monkey",
-          "published": "2026-05-12T08:04:35+08:00",
-          "link": null,
-          "tickers": [
-            "REGN"
-          ]
-        },
-        {
-          "title": "Evercore ISI Keeps an “In Line” Rating on Guardant Health, Inc. (GH)",
-          "source": "Insider Monkey",
-          "published": "2026-05-12T08:02:06+08:00",
-          "link": null,
-          "tickers": [
-            "GH"
-          ]
-        },
-        {
-          "title": "OpenAI trial: Nadella says Musk never raised concerns to him about Microsoft investment",
-          "source": "CNBC Top News",
-          "published": "2026-05-12T07:30:35+08:00",
-          "link": null,
-          "tickers": [
-            "MSFT"
-          ]
-        }
-      ]
-    },
-    {
       "theme": "記憶體",
-      "count": 74,
+      "count": 118,
       "examples": [
         {
-          "title": "沒跟上美光點火！「這檔記憶體」三大法人撤資、國家隊反手投入4億元台積電、緯創也在入手名單 - FTNN 新聞網",
-          "source": "台股三大法人 (Google News)",
-          "published": "2026-05-12T08:40:00+08:00",
+          "title": "高通獲Meta資料中心訂單　聯電南亞科有望受惠",
+          "source": "中央社 財經",
+          "published": "2026-06-25T10:32:12+08:00",
+          "link": null,
+          "tickers": [
+            "META"
+          ]
+        },
+        {
+          "title": "US Stock Market Trends (June 25): Micron Surges Over 13% After Hours; Qualcomm Secures Order from Meta, Chip Stocks Reverse Three-Day Decline - 深潮TechFlow",
+          "source": "Qualcomm/Arm",
+          "published": "2026-06-25T10:18:36+08:00",
+          "link": null,
+          "tickers": [
+            "META"
+          ]
+        },
+        {
+          "title": "美光財報報喜帶動記憶體股，台積電領漲台股-財經焦點情報站 - CMoney投資網誌",
+          "source": "TSMC News",
+          "published": "2026-06-25T10:18:19+08:00",
           "link": null,
           "tickers": [
             "2330"
           ]
         },
         {
-          "title": "HBM Holdings (SEHK:2142) Valuation Check After FDA Green Light For HBM7004 Phase I Trial - simplywall.st",
-          "source": "HBM/先進封裝",
-          "published": "2026-05-12T06:40:12+08:00",
+          "title": "【台股盤中】聯發科翻黑台股開高走低！記憶體、被動元件、塑化撐盤| 金融 - 非凡新聞台",
+          "source": "聯發科/MediaTek",
+          "published": "2026-06-25T09:58:44+08:00",
           "link": null,
           "tickers": [
-            "2142"
+            "2454"
           ]
         },
         {
-          "title": "Nasdaq Today: Composite Closes at Record 26,274 as Micron Surges, Intel Secures Apple Deal - BBN Times",
-          "source": "記憶體產業",
-          "published": "2026-05-12T06:35:34+08:00",
-          "link": null,
-          "tickers": [
-            "AAPL"
-          ]
-        },
-        {
-          "title": "Nvidia, Lumentum, Intel, Micron, Qualcomm, Tesla, Moderna, Circle Internet, and More Movers - Barron's",
+          "title": "Micron Surpasses Expectations, Qualcomm Secures Meta Orders, Chip Stocks Rebound - KuCoin",
           "source": "Qualcomm/Arm",
-          "published": "2026-05-12T04:40:00+08:00",
+          "published": "2026-06-25T09:57:13+08:00",
           "link": null,
           "tickers": [
-            "NVDA",
-            "TSLA"
-          ]
-        },
-        {
-          "title": "Hudbay Minerals: Building A North American Copper Giant (NYSE:HBM) - Seeking Alpha",
-          "source": "HBM/先進封裝",
-          "published": "2026-05-11T20:43:27+08:00",
-          "link": null,
-          "tickers": [
-            "HBM"
+            "META"
           ]
         }
       ]
     },
     {
-      "theme": "雲端 / SaaS",
-      "count": 54,
+      "theme": "電動車",
+      "count": 114,
       "examples": [
         {
-          "title": "AWS Weekly Roundup: Amazon Bedrock AgentCore payments, Agent Toolkit for AWS, and more (May 11, 2026)",
-          "source": "AWS Blog",
-          "published": "2026-05-12T00:08:26+08:00",
+          "title": "As Elon Musk’s Neuralink turns 10, Tesla CEO hints at achieving Brain Telepathy in patients; says: May be - The Times of India",
+          "source": "Tesla/SpaceX",
+          "published": "2026-06-25T10:34:00+08:00",
           "link": null,
           "tickers": [
-            "AMZN"
+            "TSLA"
           ]
         },
         {
-          "title": "Microsoft was worried OpenAI would run off to Amazon and ‘shit-talk’ Azure",
-          "source": "The Verge AI",
-          "published": "2026-05-08T23:25:02+08:00",
+          "title": "US Stock Market Trends (June 25): Micron Surges Over 13% After Hours; Qualcomm Secures Order from Meta, Chip Stocks Reverse Three-Day Decline - 深潮TechFlow",
+          "source": "Qualcomm/Arm",
+          "published": "2026-06-25T10:18:36+08:00",
           "link": null,
           "tickers": [
-            "MSFT",
-            "AMZN"
+            "META"
           ]
         },
         {
-          "title": "Amazon’s new AI wallet: AWS, Coinbase, and Stripe build payment rails for bots",
-          "source": "CoinDesk",
-          "published": "2026-05-08T00:50:58+08:00",
+          "title": "Xiaomi Launches Robotic EV Charging Arm That Automatically Plugs In Parked Cars, Reviving A Tesla Idea Elon Musk Never Delivered - Yahoo Autos",
+          "source": "Tesla/SpaceX",
+          "published": "2026-06-25T08:31:00+08:00",
           "link": null,
           "tickers": [
-            "AMZN"
+            "TSLA"
           ]
         },
         {
-          "title": "Nvidia’s ISP piracy defense backfires as judge refuses to dismiss copyright lawsuit over more than 197,000 pirated books — scripts in NeMo Framework allegedly ‘have no other purpose’ than to speed up infringement",
-          "source": "Tom's Hardware",
-          "published": "2026-05-07T19:54:02+08:00",
+          "title": "Everyone talks about Nvidia but Micron just revealed the next phase of the AI trade. Phase 3. $MU reported $41.46B in revenue. One year ago, it did $9.3B. That's more than 4x growth in 12 months. Micron also projected about $50B in revenue next quarter. Th - x.com",
+          "source": "X @NVIDIA",
+          "published": "2026-06-25T06:57:01+08:00",
           "link": null,
           "tickers": [
+            "MU",
             "NVDA"
           ]
         },
         {
-          "title": "Intel targets entry-level advanced packaging, draws interest from Google and Amazon - digitimes",
-          "source": "HBM/先進封裝",
-          "published": "2026-05-07T06:59:52+08:00",
+          "title": "Elon Musk loses trillionaire status as SpaceX and Tesla stock drops - The Guardian",
+          "source": "Tesla/SpaceX",
+          "published": "2026-06-25T06:45:00+08:00",
           "link": null,
           "tickers": [
-            "GOOGL",
-            "AMZN"
+            "TSLA"
           ]
         }
       ]
     },
     {
       "theme": "AI 算力",
-      "count": 52,
+      "count": 54,
       "examples": [
         {
-          "title": "HBM Holdings (SEHK:2142) Valuation Check After FDA Green Light For HBM7004 Phase I Trial - simplywall.st",
+          "title": "U.S. Stocks Move | Qualcomm surges over 13% after hours, set to supply latest AI chips to Microsoft and Meta - 富途牛牛",
+          "source": "Qualcomm/Arm",
+          "published": "2026-06-25T08:04:49+08:00",
+          "link": null,
+          "tickers": [
+            "MSFT",
+            "META"
+          ]
+        },
+        {
+          "title": "Qualcomm says Microsoft, Meta will use its new AI chips - The Star",
+          "source": "Qualcomm/Arm",
+          "published": "2026-06-25T07:55:00+08:00",
+          "link": null,
+          "tickers": [
+            "MSFT",
+            "META"
+          ]
+        },
+        {
+          "title": "Qualcomm unveils data center chip to counter Nvidia GPU and HBM - Nikkei Asia",
           "source": "HBM/先進封裝",
-          "published": "2026-05-12T06:40:12+08:00",
-          "link": null,
-          "tickers": [
-            "2142"
-          ]
-        },
-        {
-          "title": "AMD is reportedly developing an entry-level RDNA 4 GPU with 8GB of VRAM — RX 9050 rumored to debut with 2048 cores, more than RX 9060",
-          "source": "Tom's Hardware",
-          "published": "2026-05-12T01:50:12+08:00",
-          "link": null,
-          "tickers": [
-            "9050",
-            "2048",
-            "9060",
-            "5050"
-          ]
-        },
-        {
-          "title": "Hudbay Minerals: Building A North American Copper Giant (NYSE:HBM) - Seeking Alpha",
-          "source": "HBM/先進封裝",
-          "published": "2026-05-11T20:43:27+08:00",
-          "link": null,
-          "tickers": [
-            "HBM"
-          ]
-        },
-        {
-          "title": "Broadcom shares jump after securing long-term AI chip and networking agreements with Google - MSN",
-          "source": "Broadcom News",
-          "published": "2026-05-09T21:13:35+08:00",
-          "link": null,
-          "tickers": [
-            "GOOGL"
-          ]
-        },
-        {
-          "title": "Supermicro-tied execs used Thailand government entity to ship Nvidia AI GPUs to China — report alleges Chinese web giant Alibaba received restricted servers",
-          "source": "Tom's Hardware",
-          "published": "2026-05-09T18:40:00+08:00",
+          "published": "2026-06-25T04:11:00+08:00",
           "link": null,
           "tickers": [
             "NVDA"
           ]
-        }
-      ]
-    },
-    {
-      "theme": "先進製程",
-      "count": 34,
-      "examples": [
+        },
         {
-          "title": "每日椽真：晶圓代工第二名之爭 | 台灣將在美國設立產業園區 | 張汝京：中國執著2奈米並非唯一答案",
-          "source": "DIGITIMES 半導體",
-          "published": "2026-05-12T05:40:34+08:00",
+          "title": "鴻海、SHARP 簽策略合作備忘錄 AI 伺服器版圖擴大日本市場 - Yahoo新聞",
+          "source": "鴻海/Foxconn",
+          "published": "2026-06-24T19:56:00+08:00",
           "link": null,
           "tickers": [
-            "2330",
             "2317"
           ]
         },
         {
-          "title": "晶圓代工第二名之爭　英特爾接單蘋果恐讓三星腹背受敵",
-          "source": "DIGITIMES 半導體",
-          "published": "2026-05-12T02:26:38+08:00",
+          "title": "Why TSMC’s CoWoS Role Keeps Taiwan Semiconductor (TSM) Central to the HBM-Driven AI Chip Boom - Yahoo Finance",
+          "source": "HBM/先進封裝",
+          "published": "2026-06-24T00:10:05+08:00",
           "link": null,
           "tickers": [
-            "AAPL",
-            "2330"
-          ]
-        },
-        {
-          "title": "【即時新聞】AI熱潮帶動！台積電(TSM)首季營收狂飆逾4成，穩居晶圓代工霸主地位 - CMoney投資網誌",
-          "source": "TSMC News",
-          "published": "2026-05-11T03:52:00+08:00",
-          "link": null,
-          "tickers": [
-            "2330"
-          ]
-        },
-        {
-          "title": "分析｜晶圓代工成熟製程股價跑贏台積電 一文看各業者擁有題材有哪些 - 知新聞",
-          "source": "TSMC News",
-          "published": "2026-05-11T02:49:55+08:00",
-          "link": null,
-          "tickers": [
-            "2330"
-          ]
-        },
-        {
-          "title": "ASML CEO回應張曉強　High-NA EUV可省下30%成本",
-          "source": "DIGITIMES 半導體",
-          "published": "2026-05-11T02:28:51+08:00",
-          "link": null,
-          "tickers": [
-            "2330"
+            "TSM"
           ]
         }
       ]
     },
     {
       "theme": "資料中心",
+      "count": 45,
+      "examples": [
+        {
+          "title": "Qualcomm targets AI data centers, wins Meta and Microsoft with low-power chips - CHOSUNBIZ - Chosunbiz",
+          "source": "Qualcomm/Arm",
+          "published": "2026-06-25T11:20:00+08:00",
+          "link": null,
+          "tickers": [
+            "META",
+            "MSFT"
+          ]
+        },
+        {
+          "title": "高通獲Meta資料中心訂單　聯電南亞科有望受惠",
+          "source": "中央社 財經",
+          "published": "2026-06-25T10:32:12+08:00",
+          "link": null,
+          "tickers": [
+            "META"
+          ]
+        },
+        {
+          "title": "Qualcomm unveils AI data center CPU, names Meta as first major customer - Anadolu Ajansı",
+          "source": "Qualcomm/Arm",
+          "published": "2026-06-25T09:24:56+08:00",
+          "link": null,
+          "tickers": [
+            "META"
+          ]
+        },
+        {
+          "title": "Qualcomm pushes into data center chips with Dragonfly lineup and Meta deal, taking aim at Nvidia - digitimes",
+          "source": "Qualcomm/Arm",
+          "published": "2026-06-25T08:09:21+08:00",
+          "link": null,
+          "tickers": [
+            "META",
+            "NVDA"
+          ]
+        },
+        {
+          "title": "高通新晶片「Dragonfly」簽訂 Meta！併購 AI 新創 Modular 揮軍資料中心",
+          "source": "科技新報",
+          "published": "2026-06-25T07:27:14+08:00",
+          "link": null,
+          "tickers": [
+            "META"
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "雲端 / SaaS",
       "count": 34,
       "examples": [
         {
-          "title": "因應AI端至雲成長需求 聯發科技啟用銅鑼研發資料中心 - 電子工程專輯",
-          "source": "聯發科/MediaTek",
-          "published": "2026-05-12T10:01:09+08:00",
+          "title": "NVIDIA and AWS Collaborate to Bring AI to Production at Scale",
+          "source": "NVIDIA Newsroom",
+          "published": "2026-06-24T08:05:37+08:00",
           "link": null,
           "tickers": [
-            "2454"
-          ]
-        },
-        {
-          "title": "The latest GHG protocol proposal raises the bar for “100% renewable” reporting in data centers",
-          "source": "Data Center Dynamics",
-          "published": "2026-05-10T21:00:28+08:00",
-          "link": null,
-          "tickers": [
-            "2035"
-          ]
-        },
-        {
-          "title": "聯發科技銅鑼研發資料中心啟用 AI世代關鍵算力與永續創新 - Zeek玩家誌",
-          "source": "聯發科/MediaTek",
-          "published": "2026-05-10T20:37:21+08:00",
-          "link": null,
-          "tickers": [
-            "2454"
-          ]
-        },
-        {
-          "title": "Qualcomm builds data center CPUs and accelerators to challenge NVIDIA - NewsBytes",
-          "source": "Qualcomm/Arm",
-          "published": "2026-05-09T07:48:42+08:00",
-          "link": null,
-          "tickers": [
+            "4500",
             "NVDA"
           ]
         },
         {
-          "title": "Developers file application for $1.6bn data center in Cleveland, Ohio",
-          "source": "Data Center Dynamics",
-          "published": "2026-05-09T01:00:33+08:00",
+          "title": "The CEO of AWS on why Amazon is hiring 11,000 interns and junior employees",
+          "source": "Platformer",
+          "published": "2026-06-24T08:00:32+08:00",
           "link": null,
           "tickers": [
-            "3560"
-          ]
-        }
-      ]
-    },
-    {
-      "theme": "中國科技",
-      "count": 32,
-      "examples": [
-        {
-          "title": "每日椽真：晶圓代工第二名之爭 | 台灣將在美國設立產業園區 | 張汝京：中國執著2奈米並非唯一答案",
-          "source": "DIGITIMES 半導體",
-          "published": "2026-05-12T05:40:34+08:00",
-          "link": null,
-          "tickers": [
-            "2330",
-            "2317"
+            "AMZN"
           ]
         },
         {
-          "title": "Apple's Tim Cook and Tesla's Elon Musk among top US CEOs to accompany Trump to China - Australian Broadcasting Corporation",
-          "source": "Tesla/SpaceX",
-          "published": "2026-05-12T05:08:05+08:00",
+          "title": "Micron (NASDAQ: MU) Stock Price Plunges 13% As South Korea Memory Selloff Clouds Earnings Outlook - foreignpolicyjournal.com",
+          "source": "記憶體產業",
+          "published": "2026-06-24T06:35:33+08:00",
           "link": null,
           "tickers": [
-            "AAPL",
-            "TSLA"
+            "MU"
           ]
         },
         {
-          "title": "Apple CEO Tim Cook, Elon Musk to join President Trump’s China trip - MacDailyNews",
-          "source": "Tesla/SpaceX",
-          "published": "2026-05-12T05:05:23+08:00",
-          "link": null,
-          "tickers": [
-            "AAPL"
-          ]
-        },
-        {
-          "title": "Tesla's Elon Musk, Apple's Tim Cook among CEOs set to join Trump on China trip - AOL.com",
-          "source": "Tesla/SpaceX",
-          "published": "2026-05-12T04:32:26+08:00",
-          "link": null,
-          "tickers": [
-            "TSLA",
-            "AAPL"
-          ]
-        },
-        {
-          "title": "AI 光纖市場「量價齊揚」！輝達攜康寧布局，中國光通訊供應鏈同步受惠",
-          "source": "科技新報",
-          "published": "2026-05-11T16:57:58+08:00",
-          "link": null,
-          "tickers": [
-            "NVDA"
-          ]
-        }
-      ]
-    },
-    {
-      "theme": "美國政策",
-      "count": 19,
-      "examples": [
-        {
-          "title": "Apple's Tim Cook and Tesla's Elon Musk among top US CEOs to accompany Trump to China - Australian Broadcasting Corporation",
-          "source": "Tesla/SpaceX",
-          "published": "2026-05-12T05:08:05+08:00",
-          "link": null,
-          "tickers": [
-            "AAPL",
-            "TSLA"
-          ]
-        },
-        {
-          "title": "Apple CEO Tim Cook, Elon Musk to join President Trump’s China trip - MacDailyNews",
-          "source": "Tesla/SpaceX",
-          "published": "2026-05-12T05:05:23+08:00",
-          "link": null,
-          "tickers": [
-            "AAPL"
-          ]
-        },
-        {
-          "title": "Tesla's Elon Musk, Apple's Tim Cook among CEOs set to join Trump on China trip - AOL.com",
-          "source": "Tesla/SpaceX",
-          "published": "2026-05-12T04:32:26+08:00",
-          "link": null,
-          "tickers": [
-            "TSLA",
-            "AAPL"
-          ]
-        },
-        {
-          "title": "The Stakes of Trump vs. Xi",
-          "source": "Foreign Affairs",
-          "published": "2026-05-11T12:00:00+08:00",
-          "link": null,
-          "tickers": [
-            "1612",
-            "1972"
-          ]
-        },
-        {
-          "title": "川普關稅戰又輸了！美國貿易法院裁定「10％全球關稅無效」",
-          "source": "自由時報 財經",
-          "published": "2026-05-08T08:25:20+08:00",
-          "link": null,
-          "tickers": [
-            "1974"
-          ]
-        }
-      ]
-    },
-    {
-      "theme": "半導體設備",
-      "count": 12,
-      "examples": [
-        {
-          "title": "ASML CEO回應張曉強　High-NA EUV可省下30%成本",
-          "source": "DIGITIMES 半導體",
-          "published": "2026-05-11T02:28:51+08:00",
-          "link": null,
-          "tickers": [
-            "2330"
-          ]
-        },
-        {
-          "title": "ASML (NASDAQ:ASML) Trading 3.2% Higher - What's Next? - MarketBeat",
-          "source": "ASML News",
-          "published": "2026-05-01T07:55:26+08:00",
-          "link": null,
-          "tickers": [
-            "ASML"
-          ]
-        },
-        {
-          "title": "How we’re protecting energy affordability in Oklahoma",
-          "source": "Google Blog",
-          "published": "2026-04-30T19:00:00+08:00",
-          "link": null,
-          "tickers": [
-            "GOOGL"
-          ]
-        },
-        {
-          "title": "Google told staff it is ‘proud’ of Pentagon AI contract after internal backlash - Financial Times",
-          "source": "FT (Google News)",
-          "published": "2026-04-30T04:21:09+08:00",
-          "link": null,
-          "tickers": [
-            "GOOGL"
-          ]
-        },
-        {
-          "title": "ASML Holding N.V. stock (NL0010273215): Why Google Discover changes matter more now for semiconducto - AD HOC NEWS",
-          "source": "ASML News",
-          "published": "2026-04-27T19:17:15+08:00",
-          "link": null,
-          "tickers": [
-            "GOOGL"
-          ]
-        }
-      ]
-    },
-    {
-      "theme": "重大事件",
-      "count": 6,
-      "examples": [
-        {
-          "title": "Riding an AI rally, Robinhood preps second retail venture IPO",
-          "source": "TechCrunch Venture",
-          "published": "2026-05-12T08:09:01+08:00",
-          "link": null,
-          "tickers": [
-            "3909"
-          ]
-        },
-        {
-          "title": "Shell tops profit estimates as Iran war boosts oil price, cuts share buybacks",
-          "source": "CNBC Earnings",
-          "published": "2026-05-07T19:07:43+08:00",
-          "link": null,
-          "tickers": [
-            "3906"
-          ]
-        },
-        {
-          "title": "Netflix’s $25 Billion Buyback Looks Big. Microsoft’s $190 Billion AI Capex Bill Looks Bigger - TechStock²",
-          "source": "AI 產業化與投資信號",
-          "published": "2026-05-05T23:11:00+08:00",
+          "title": "Rethinking cloud operations with agentic observability",
+          "source": "Microsoft Blog",
+          "published": "2026-06-23T23:45:05+08:00",
           "link": null,
           "tickers": [
             "MSFT"
           ]
         },
         {
-          "title": "Amazon-Backed Nuclear IPO X-Energy Quickly Jumps 27% in Trading Debut - Barron's",
-          "source": "Barron's (Google News)",
-          "published": "2026-04-25T05:06:00+08:00",
+          "title": "Amazon Stock Analysis 2026: AWS Acceleration and AI Capex - Top1 Markets",
+          "source": "AI 產業化與投資信號",
+          "published": "2026-06-20T17:58:17+08:00",
           "link": null,
           "tickers": [
             "AMZN"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "theme": "中國科技",
+      "count": 28,
+      "examples": [
         {
-          "title": "Amazon-Backed Nuclear Firm X-Energy Raises $1.02 Billion in IPO",
-          "source": "Bloomberg Markets",
-          "published": "2026-04-24T08:11:55+08:00",
+          "title": "Nvidia: China Optionality Adds To An Already Strong Story",
+          "source": "Seeking Alpha Top Ideas",
+          "published": "2026-06-25T08:44:12+08:00",
           "link": null,
           "tickers": [
-            "AMZN"
+            "NVDA"
+          ]
+        },
+        {
+          "title": "蘋果、Google評估導入中國記憶體　然三大現實障礙仍待突破",
+          "source": "DIGITIMES 半導體",
+          "published": "2026-06-25T02:36:20+08:00",
+          "link": null,
+          "tickers": [
+            "GOOGL"
+          ]
+        },
+        {
+          "title": "The Studio Behind 'Ex Machina' Is Now Researching AI With Google",
+          "source": "Decrypt",
+          "published": "2026-06-23T01:29:24+08:00",
+          "link": null,
+          "tickers": [
+            "GOOGL"
+          ]
+        },
+        {
+          "title": "Zhipu's latest model feels like another DeepSeek moment.... and looking back at this clip from Jan 2025, it was inevitable there would be another. @AravSrinivas explains why the US couldn't afford to cede open source. Yet Meta turned away from it & only a fe - x.com",
+          "source": "X @perplexity_ai",
+          "published": "2026-06-21T03:49:15+08:00",
+          "link": null,
+          "tickers": [
+            "META"
+          ]
+        },
+        {
+          "title": "2330 台積電 - 🚨 EUV機台流入中國？美國盯上ASML，股價單日重挫3.31%！🚨 - 股市爆料同學會 - CMoney",
+          "source": "TSMC News",
+          "published": "2026-06-20T06:29:56+08:00",
+          "link": null,
+          "tickers": [
+            "2330"
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "美國政策",
+      "count": 18,
+      "examples": [
+        {
+          "title": "Tesla faces federal probe after Model 3 slams into Texas home, killing 76-year-old",
+          "source": "CNBC Top News",
+          "published": "2026-06-23T08:44:14+08:00",
+          "link": null,
+          "tickers": [
+            "TSLA"
+          ]
+        },
+        {
+          "title": "Tesla crash that killed a woman under US federal investigation - BBC",
+          "source": "Tesla/SpaceX",
+          "published": "2026-06-23T06:20:07+08:00",
+          "link": null,
+          "tickers": [
+            "TSLA"
+          ]
+        },
+        {
+          "title": "FEDS Note: Retail Sweep Behavior Since the Elimination of Reserve Requirements",
+          "source": "Fed Working Papers",
+          "published": "2026-06-23T00:31:00+08:00",
+          "link": null,
+          "tickers": [
+            "2900"
+          ]
+        },
+        {
+          "title": "Microsoft proposes ratepayer-protection tariff in Nevada",
+          "source": "Data Center Dynamics",
+          "published": "2026-06-22T23:00:34+08:00",
+          "link": null,
+          "tickers": [
+            "MSFT"
+          ]
+        },
+        {
+          "title": "Fed放鷹也擋不住！晶片股起漲「美股4大指數收紅」 費半暴漲864點、台積電ADR上揚6.94% - Yahoo股市",
+          "source": "TSMC News",
+          "published": "2026-06-19T07:30:00+08:00",
+          "link": null,
+          "tickers": [
+            "2330"
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "先進製程",
+      "count": 17,
+      "examples": [
+        {
+          "title": "Rti精選專題導讀／晶圓代工戰白熱化 專家：台積電技術與信任構築護城河 - rti.org.tw",
+          "source": "TSMC News",
+          "published": "2026-06-25T10:30:00+08:00",
+          "link": null,
+          "tickers": [
+            "2330"
+          ]
+        },
+        {
+          "title": "台積電3奈米交期逾一年　三星搶晶圓代工轉單卻遇英特爾夾擊",
+          "source": "DIGITIMES 半導體",
+          "published": "2026-06-25T02:33:07+08:00",
+          "link": null,
+          "tickers": [
+            "2330"
+          ]
+        },
+        {
+          "title": "美風投家 2030 年五大 AI 預言：台積電與 ASML 不再能壟斷晶圓代工市場 - TechNews 科技新報",
+          "source": "TSMC News",
+          "published": "2026-06-24T07:27:59+08:00",
+          "link": null,
+          "tickers": [
+            "2330"
+          ]
+        },
+        {
+          "title": "不只3奈米！高燦鳴：台積電先進製程全面漲價 漲幅5％至10％",
+          "source": "自由時報 財經",
+          "published": "2026-06-24T06:48:26+08:00",
+          "link": null,
+          "tickers": [
+            "2330"
+          ]
+        },
+        {
+          "title": "不只3奈米！台積電先進製程傳全線喊漲 成熟製程跟進？ - 工商時報",
+          "source": "工商時報 財經",
+          "published": "2026-06-24T03:00:00+08:00",
+          "link": null,
+          "tickers": [
+            "2330"
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "重大事件",
+      "count": 14,
+      "examples": [
+        {
+          "title": "Alphabet Drops 10% on AI Capex Fears: Memory Chip Rally Reveals a Split Market - Tech Times",
+          "source": "AI 產業化與投資信號",
+          "published": "2026-06-23T17:28:43+08:00",
+          "link": null,
+          "tickers": [
+            "GOOGL"
+          ]
+        },
+        {
+          "title": "Generac Holdings (GNRC) Announces Acquisition of New Facility in Illinois",
+          "source": "Insider Monkey",
+          "published": "2026-06-23T05:33:28+08:00",
+          "link": null,
+          "tickers": [
+            "GNRC"
+          ]
+        },
+        {
+          "title": "Does a SpaceX and Tesla Merger Make Sense? Here's What Investors Should Know - The Globe and Mail",
+          "source": "Tesla/SpaceX",
+          "published": "2026-06-19T08:25:24+08:00",
+          "link": null,
+          "tickers": [
+            "TSLA"
+          ]
+        },
+        {
+          "title": "1圖懂》比SpaceX IPO更關鍵！台股大魔王是他專家「3劇本」剖析：老AI、記憶體買點完整看鴻海、創意...8檔扛先發- 上市櫃 - 旺得富理財網",
+          "source": "鴻海/Foxconn",
+          "published": "2026-06-15T05:04:40+08:00",
+          "link": null,
+          "tickers": [
+            "2317"
+          ]
+        },
+        {
+          "title": "SpaceX IPO, Tesla's Share Price, And AI CapEx | December MARKet Update Jessica Alba (4LNtT7UgmB) - Mshale",
+          "source": "AI 產業化與投資信號",
+          "published": "2026-06-12T10:58:13+08:00",
+          "link": null,
+          "tickers": [
+            "TSLA"
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "半導體設備",
+      "count": 6,
+      "examples": [
+        {
+          "title": "Hedge Fund and Insider Trading News: Seth Klarman, Ken Griffin, Ray Dalio, Bill Ackman, Saba Capital, Greenlight Capital, Berkshire Hathaway, Crowdstrike Holdings Inc (CRWD), NVIDIA Corp (NVDA), and More - Insider Monkey",
+          "source": "Bridgewater 13F (Google News)",
+          "published": "2026-06-25T02:06:56+08:00",
+          "link": null,
+          "tickers": [
+            "NVDA"
+          ]
+        },
+        {
+          "title": "美風投家 2030 年五大 AI 預言：台積電與 ASML 不再能壟斷晶圓代工市場 - TechNews 科技新報",
+          "source": "TSMC News",
+          "published": "2026-06-24T07:27:59+08:00",
+          "link": null,
+          "tickers": [
+            "2330"
+          ]
+        },
+        {
+          "title": "Can ASML Holding Reach $2500 in 2026? ASML Holding Price Prediction - WEEX",
+          "source": "ASML News",
+          "published": "2026-06-24T02:36:01+08:00",
+          "link": null,
+          "tickers": [
+            "2500"
+          ]
+        },
+        {
+          "title": "2330 台積電 - 🚨 EUV機台流入中國？美國盯上ASML，股價單日重挫3.31%！🚨 - 股市爆料同學會 - CMoney",
+          "source": "TSMC News",
+          "published": "2026-06-20T06:29:56+08:00",
+          "link": null,
+          "tickers": [
+            "2330"
+          ]
+        },
+        {
+          "title": "imec 攜手台積電和 ASML，推進 2D 材料電晶體開發",
+          "source": "科技新報",
+          "published": "2026-06-16T16:50:16+08:00",
+          "link": null,
+          "tickers": [
+            "2330"
           ]
         }
       ]
@@ -650,693 +642,529 @@
   "event_clusters": {
     "news": [
       {
-        "title": "《六圖華爾街》導讀 ｜台積電危險了？英特爾搶單蘋果晶片，將正式拍板？協議一年前就開始？ - Yahoo新聞",
-        "source": "TSMC News",
+        "title": "《科技聽IC》晶片荒2.0來了？聯發科也撐不住的漲價風暴 - DIGITIMES",
+        "source": "聯發科/MediaTek",
         "category": "🏢 科技廠動態",
-        "published": "2026-05-12T10:13:13+08:00",
+        "published": "2026-06-25T11:28:00+08:00",
         "event_type": "news",
         "tickers": [
-          "2330"
+          "2454"
         ]
       },
       {
-        "title": "夏普新社長：不能單方面讓鴻海替夏普承擔重擔 - DIGITIMES",
+        "title": "【即時新聞】聯發科(2454)目標價飆6500元！這「7檔概念股」買盤爆棚接棒上攻？ - CMoney投資網誌",
+        "source": "聯發科/MediaTek",
+        "category": "🏢 科技廠動態",
+        "published": "2026-06-25T11:24:08+08:00",
+        "event_type": "news",
+        "tickers": [
+          "2454"
+        ]
+      },
+      {
+        "title": "Agility拚美掛牌上市　鴻海先行布局續領投私募 - 經濟日報",
         "source": "鴻海/Foxconn",
         "category": "🏢 科技廠動態",
-        "published": "2026-05-12T10:11:00+08:00",
+        "published": "2026-06-25T11:21:29+08:00",
         "event_type": "news",
         "tickers": [
           "2317"
         ]
       },
       {
-        "title": "California county sues Meta over scam ads",
-        "source": "Investing.com",
+        "title": "Agility拚美掛牌上市　鴻海先行布局續領投私募",
+        "source": "經濟日報 產經",
         "category": "💰 財經與總經",
-        "published": "2026-05-12T10:06:27+08:00",
+        "published": "2026-06-25T11:21:29+08:00",
+        "event_type": "news",
+        "tickers": [
+          "2317"
+        ]
+      },
+      {
+        "title": "Qualcomm targets AI data centers, wins Meta and Microsoft with low-power chips - CHOSUNBIZ - Chosunbiz",
+        "source": "Qualcomm/Arm",
+        "category": "🏢 科技廠動態",
+        "published": "2026-06-25T11:20:00+08:00",
+        "event_type": "news",
+        "tickers": [
+          "META",
+          "MSFT"
+        ]
+      },
+      {
+        "title": "紐時直擊竹科 AI 榮景 工程師獎金多到不知如何花、非科技業遭排擠",
+        "source": "經濟日報 產經",
+        "category": "💰 財經與總經",
+        "published": "2026-06-25T11:14:19+08:00",
+        "event_type": "news",
+        "tickers": [
+          "2330"
+        ]
+      },
+      {
+        "title": "AI泡沫何時破？華爾街大咖點名台積電：注意此關鍵訊號！ - 三立新聞網SETN.com",
+        "source": "TSMC News",
+        "category": "🏢 科技廠動態",
+        "published": "2026-06-25T11:01:00+08:00",
+        "event_type": "news",
+        "tickers": [
+          "2330"
+        ]
+      },
+      {
+        "title": "台積電強攻2420元後一度拉回平盤 專家：回檔是送分題 - Yahoo股市",
+        "source": "TSMC News",
+        "category": "🏢 科技廠動態",
+        "published": "2026-06-25T10:44:02+08:00",
+        "event_type": "news",
+        "tickers": [
+          "2330"
+        ]
+      },
+      {
+        "title": "台積電副總申報轉讓持股500張　市值近12億元 - ETtoday財經雲",
+        "source": "TSMC News",
+        "category": "🏢 科技廠動態",
+        "published": "2026-06-25T10:43:00+08:00",
+        "event_type": "news",
+        "tickers": [
+          "2330"
+        ]
+      },
+      {
+        "title": "As Elon Musk’s Neuralink turns 10, Tesla CEO hints at achieving Brain Telepathy in patients; says: May be - The Times of India",
+        "source": "Tesla/SpaceX",
+        "category": "🏢 科技廠動態",
+        "published": "2026-06-25T10:34:00+08:00",
+        "event_type": "news",
+        "tickers": [
+          "TSLA"
+        ]
+      },
+      {
+        "title": "焦點股》佳能：Agility將登那斯達克 買盤點火",
+        "source": "自由時報 財經",
+        "category": "💰 財經與總經",
+        "published": "2026-06-25T10:32:22+08:00",
+        "event_type": "news",
+        "tickers": [
+          "2374"
+        ]
+      },
+      {
+        "title": "高通獲Meta資料中心訂單　聯電南亞科有望受惠",
+        "source": "中央社 財經",
+        "category": "💰 財經與總經",
+        "published": "2026-06-25T10:32:12+08:00",
         "event_type": "news",
         "tickers": [
           "META"
         ]
       },
       {
-        "title": "因應AI端至雲成長需求 聯發科技啟用銅鑼研發資料中心 - 電子工程專輯",
+        "title": "聯發科AI晶片大爆發！內外資齊按讚　目標價飆上6500元 - ETtoday財經雲",
         "source": "聯發科/MediaTek",
         "category": "🏢 科技廠動態",
-        "published": "2026-05-12T10:01:09+08:00",
+        "published": "2026-06-25T10:31:00+08:00",
         "event_type": "news",
         "tickers": [
           "2454"
         ]
       },
       {
-        "title": "2317 鴻海 - 蘋果硬體研發全面轉向智慧眼鏡與AI穿戴-股市爆料同學會 - CMoney",
-        "source": "鴻海/Foxconn",
-        "category": "🏢 科技廠動態",
-        "published": "2026-05-12T09:53:11+08:00",
-        "event_type": "news",
-        "tickers": [
-          "2317"
-        ]
-      },
-      {
-        "title": "台積電在AI競賽新階段穩操勝券 - 华尔街日报中文网",
-        "source": "TSMC News",
-        "category": "🏢 科技廠動態",
-        "published": "2026-05-12T09:38:38+08:00",
-        "event_type": "news",
-        "tickers": [
-          "2330"
-        ]
-      },
-      {
-        "title": "台積電估值太誘人？科技四巨頭23兆熱錢湧入AI 分析師指這家風險最低 - 三立新聞網SETN.com",
-        "source": "TSMC News",
-        "category": "🏢 科技廠動態",
-        "published": "2026-05-12T09:37:00+08:00",
-        "event_type": "news",
-        "tickers": [
-          "2330"
-        ]
-      },
-      {
-        "title": "聯發科親自找上她！綠電女將關婷怡靠「龜毛」打開科技業大門【Yahoo財經大人物】 - Yahoo股市",
-        "source": "聯發科/MediaTek",
-        "category": "🏢 科技廠動態",
-        "published": "2026-05-12T09:33:52+08:00",
-        "event_type": "news",
-        "tickers": [
-          "2454"
-        ]
-      },
-      {
-        "title": "英特爾傳獲蘋果輝達訂單，台積電續擴建-財經焦點情報站 - CMoney投資網誌",
-        "source": "TSMC News",
-        "category": "🏢 科技廠動態",
-        "published": "2026-05-12T09:31:50+08:00",
-        "event_type": "news",
-        "tickers": [
-          "2330"
-        ]
-      },
-      {
-        "title": "台積電上揚台股指數創歷史新高- 上市櫃 - 旺得富理財網",
-        "source": "TSMC News",
-        "category": "🏢 科技廠動態",
-        "published": "2026-05-12T09:30:00+08:00",
-        "event_type": "news",
-        "tickers": [
-          "2330"
-        ]
-      },
-      {
-        "title": "焦點股》華通：美國衛星概念股發威 帶量反攻",
+        "title": "焦點股》聯茂：CCL成為賣方市場  連拉兩根漲停飆天價",
         "source": "自由時報 財經",
         "category": "💰 財經與總經",
-        "published": "2026-05-12T09:28:03+08:00",
+        "published": "2026-06-25T10:30:30+08:00",
         "event_type": "news",
         "tickers": [
-          "2313"
+          "6213"
         ]
       },
       {
-        "title": "台股早盤漲逾300點衝盤中新高 台積電漲15元 - Yahoo新聞",
+        "title": "早盤快訊》台積電站2400元、鴻海大漲近5%！台股勁揚逾230點，聯茂、百容亮燈漲停| 下班經濟學| 財經 - Storm.mg",
         "source": "TSMC News",
         "category": "🏢 科技廠動態",
-        "published": "2026-05-12T09:19:49+08:00",
-        "event_type": "news",
-        "tickers": [
-          "2330"
-        ]
-      },
-      {
-        "title": "台積電回神、聯發科開低走高 台股早盤漲逾200點創高 42K失而復得 - 聯合新聞網",
-        "source": "TSMC News",
-        "category": "🏢 科技廠動態",
-        "published": "2026-05-12T09:19:20+08:00",
+        "published": "2026-06-25T10:30:16+08:00",
         "event_type": "news",
         "tickers": [
           "2330",
-          "2454"
-        ]
-      },
-      {
-        "title": "聯發科摔45元、台達電走跌！台積電開平走高 台股開高漲367點站上42000關卡 - Yahoo股市",
-        "source": "TSMC News",
-        "category": "🏢 科技廠動態",
-        "published": "2026-05-12T09:18:05+08:00",
-        "event_type": "news",
-        "tickers": [
-          "2454",
-          "2330"
-        ]
-      },
-      {
-        "title": "電力代操是什麼？獲利率不輸台積電星星電力總座關怡婷曝「像股票低買高賣」【Yahoo財經大人物】 - Yahoo股市",
-        "source": "TSMC News",
-        "category": "🏢 科技廠動態",
-        "published": "2026-05-12T08:58:26+08:00",
-        "event_type": "news",
-        "tickers": [
-          "2330"
+          "2317"
         ]
       }
     ],
     "earnings": [
       {
-        "title": "焦點股》詩肯︰Q1賺贏去年一整年 股價跳空漲停",
+        "title": "焦點股》台塑：布局半導體 轉型獲認同",
         "source": "自由時報 財經",
         "category": "💰 財經與總經",
-        "published": "2026-05-12T10:00:26+08:00",
+        "published": "2026-06-25T10:45:09+08:00",
         "event_type": "earnings",
         "tickers": [
-          "6195"
+          "1301"
         ]
       },
       {
-        "title": "焦點股》台玻︰首季EPS 0.2元 翻身題材又起",
-        "source": "自由時報 財經",
-        "category": "💰 財經與總經",
-        "published": "2026-05-12T09:58:53+08:00",
-        "event_type": "earnings",
-        "tickers": [
-          "1802"
-        ]
-      },
-      {
-        "title": "中租前4月營收下滑 獲利72.8億元、EPS4.26元",
-        "source": "自由時報 財經",
-        "category": "💰 財經與總經",
-        "published": "2026-05-12T09:30:24+08:00",
-        "event_type": "earnings",
-        "tickers": [
-          "5871"
-        ]
-      },
-      {
-        "title": "Riding an AI rally, Robinhood preps second retail venture IPO",
-        "source": "TechCrunch Venture",
-        "category": "💰 財經與總經",
-        "published": "2026-05-12T08:09:01+08:00",
-        "event_type": "earnings",
-        "tickers": [
-          "3909"
-        ]
-      },
-      {
-        "title": "H.C. Wainwright is Bullish on Relay Therapeutics, Inc. (RLAY)",
-        "source": "Insider Monkey",
-        "category": "👁️ 內部人與機構持股",
-        "published": "2026-05-12T08:07:31+08:00",
-        "event_type": "earnings",
-        "tickers": [
-          "RLAY",
-          "BRK-B"
-        ]
-      },
-      {
-        "title": "Bristol-Myers Squibb Company (BMY) Myers Beats Quarterly Profit Estimates",
-        "source": "Insider Monkey",
-        "category": "👁️ 內部人與機構持股",
-        "published": "2026-05-12T08:02:30+08:00",
-        "event_type": "earnings",
-        "tickers": [
-          "BMY"
-        ]
-      },
-      {
-        "title": "Evercore ISI Keeps an “In Line” Rating on Guardant Health, Inc. (GH)",
-        "source": "Insider Monkey",
-        "category": "👁️ 內部人與機構持股",
-        "published": "2026-05-12T08:02:06+08:00",
-        "event_type": "earnings",
-        "tickers": [
-          "GH"
-        ]
-      },
-      {
-        "title": "【即時新聞】鴻海4月營收達8320億元，年成長29.74%，AI需求帶動雙增表現 - CMoney投資網誌",
-        "source": "鴻海/Foxconn",
+        "title": "美光財報報喜帶動記憶體股，台積電領漲台股-財經焦點情報站 - CMoney投資網誌",
+        "source": "TSMC News",
         "category": "🏢 科技廠動態",
-        "published": "2026-05-12T07:12:35+08:00",
+        "published": "2026-06-25T10:18:19+08:00",
         "event_type": "earnings",
-        "tickers": [
-          "2317"
-        ]
-      },
-      {
-        "title": "【即時新聞】鴻海4月營收達8320億元年增29.74% 貢獻上市櫃最強表現 - CMoney投資網誌",
-        "source": "鴻海/Foxconn",
-        "category": "🏢 科技廠動態",
-        "published": "2026-05-12T05:20:06+08:00",
-        "event_type": "earnings",
-        "tickers": [
-          "2317"
-        ]
-      },
-      {
-        "title": "英特爾有望回歸蘋果晶片供應鏈　關鍵信任票遠勝短期營收",
-        "source": "DIGITIMES 半導體",
-        "category": "🔬 半導體與硬體",
-        "published": "2026-05-12T02:57:43+08:00",
-        "event_type": "earnings",
-        "tickers": [
-          "AAPL"
-        ]
-      },
-      {
-        "title": "Our new initiative to apply quantum science and AI to the life sciences",
-        "source": "Google Blog",
-        "category": "🏢 科技廠動態",
-        "published": "2026-05-12T01:30:00+08:00",
-        "event_type": "earnings",
-        "tickers": [
-          "GOOGL"
-        ]
-      },
-      {
-        "title": "上市櫃營收五大天王出列 鴻海穩居「營收王」台積電維持亞軍 | 市場焦點 | 證券 - 經濟日報",
-        "source": "鴻海/Foxconn",
-        "category": "🏢 科技廠動態",
-        "published": "2026-05-12T01:12:22+08:00",
-        "event_type": "earnings",
-        "tickers": [
-          "2317",
-          "2330"
-        ]
-      },
-      {
-        "title": "Wooptix Targets AI Packaging Bottleneck with Astronomy Tech",
-        "source": "EE Times",
-        "category": "🔬 半導體與硬體",
-        "published": "2026-05-11T16:57:35+08:00",
-        "event_type": "earnings",
-        "tickers": [
-          "1000"
-        ]
-      },
-      {
-        "title": "Conflict, CASEVAC, and the Golden Hour in the Age of Persistent Surveillance",
-        "source": "War on the Rocks",
-        "category": "🧭 深度觀點與分析",
-        "published": "2026-05-11T15:15:54+08:00",
-        "event_type": "earnings",
-        "tickers": [
-          "1975"
-        ]
-      },
-      {
-        "title": "Could Anthropic actually surpass Google in revenue by 2026? Secondary markets are valuing Anthropic at nearly $1.2 trillion, and Claude's ARR has reportedly hit a $30 billion run rate. The numbers are moving quickly, and enterprise AI demand is a major re - LinkedIn",
-        "source": "Anthropic News",
-        "category": "🧠 AI 研究與突破",
-        "published": "2026-05-11T13:30:13+08:00",
-        "event_type": "earnings",
-        "tickers": [
-          "GOOGL"
-        ]
-      }
-    ],
-    "policy": [
-      {
-        "title": "每日椽真：晶圓代工第二名之爭 | 台灣將在美國設立產業園區 | 張汝京：中國執著2奈米並非唯一答案",
-        "source": "DIGITIMES 半導體",
-        "category": "🔬 半導體與硬體",
-        "published": "2026-05-12T05:40:34+08:00",
-        "event_type": "policy",
-        "tickers": [
-          "2330",
-          "2317"
-        ]
-      },
-      {
-        "title": "川普關稅戰又輸了！美國貿易法院裁定「10％全球關稅無效」",
-        "source": "自由時報 財經",
-        "category": "💰 財經與總經",
-        "published": "2026-05-08T08:25:20+08:00",
-        "event_type": "policy",
-        "tickers": [
-          "1974"
-        ]
-      },
-      {
-        "title": "每日椽真：台廠赴美投資超預期 | 中系半導體供應鏈「螞蟻搬家」 | 三星30年績效制度釀罷工危機",
-        "source": "DIGITIMES 半導體",
-        "category": "🔬 半導體與硬體",
-        "published": "2026-05-08T05:34:23+08:00",
-        "event_type": "policy",
         "tickers": [
           "2330"
         ]
       },
       {
-        "title": "選擇美國投資高峰會　美商務部長舉台積電設廠為例",
+        "title": "聯發科9月喊漲有譜 外資目標價衝6500元、明年營收飆93％ - Yahoo新聞",
+        "source": "聯發科/MediaTek",
+        "category": "🏢 科技廠動態",
+        "published": "2026-06-25T10:00:05+08:00",
+        "event_type": "earnings",
+        "tickers": [
+          "2454"
+        ]
+      },
+      {
+        "title": "台股早盤漲逾700點　台積電走強、記憶體勁揚",
         "source": "中央社 財經",
         "category": "💰 財經與總經",
-        "published": "2026-05-05T07:11:43+08:00",
-        "event_type": "policy",
+        "published": "2026-06-25T09:25:31+08:00",
+        "event_type": "earnings",
+        "tickers": [
+          "2330",
+          "2317"
+        ]
+      },
+      {
+        "title": "美光財報亮眼、台積電ADR漲　投顧：台股基本面穩固 - 經濟日報",
+        "source": "TSMC News",
+        "category": "🏢 科技廠動態",
+        "published": "2026-06-25T08:54:57+08:00",
+        "event_type": "earnings",
         "tickers": [
           "2330"
         ]
       },
       {
-        "title": "黃仁勳示警放棄中國市場缺乏戰略意義　NVIDIA投資強化美國供應鏈",
-        "source": "DIGITIMES AI應用",
-        "category": "🔬 半導體與硬體",
-        "published": "2026-05-04T11:34:40+08:00",
-        "event_type": "policy",
-        "tickers": [
-          "NVDA"
-        ]
-      },
-      {
-        "title": "輝達中國市占率降至零！黃仁勳：出口管制適得其反",
-        "source": "自由時報 財經",
+        "title": "美光財報亮眼、台積電ADR漲　投顧：台股基本面穩固",
+        "source": "中央社 財經",
         "category": "💰 財經與總經",
-        "published": "2026-05-04T07:07:17+08:00",
-        "event_type": "policy",
+        "published": "2026-06-25T08:46:11+08:00",
+        "event_type": "earnings",
         "tickers": [
-          "NVDA"
+          "2330"
         ]
       },
       {
-        "title": "Jensen says Nvidia now has 'zero percent' market share in China — says US export policy 'has already largely backfired'",
-        "source": "Tom's Hardware",
+        "title": "台積電CoWoS外溢點火！「這檔」連5日飆漲34.12%問鼎強勢股王 第2季營收可望季增一成 - Yahoo股市",
+        "source": "TSMC News",
+        "category": "🏢 科技廠動態",
+        "published": "2026-06-25T08:44:07+08:00",
+        "event_type": "earnings",
+        "tickers": [
+          "2330"
+        ]
+      },
+      {
+        "title": "高通新晶片「Dragonfly」簽訂 Meta！併購 AI 新創 Modular 揮軍資料中心",
+        "source": "科技新報",
         "category": "🔬 半導體與硬體",
-        "published": "2026-05-03T20:08:47+08:00",
-        "event_type": "policy",
+        "published": "2026-06-25T07:27:14+08:00",
+        "event_type": "earnings",
         "tickers": [
-          "NVDA"
+          "META"
         ]
       },
       {
-        "title": "Inside the Fed: Powell vows he won't be a 'shadow chair,' but a Warsh clash will be tough to avoid",
-        "source": "CNBC Economy",
+        "title": "美光公布財報盤後暴漲16% 美股道瓊漲182點、台積電ADR漲1.02% - Newtalk新聞",
+        "source": "TSMC News",
+        "category": "🏢 科技廠動態",
+        "published": "2026-06-25T07:11:18+08:00",
+        "event_type": "earnings",
+        "tickers": [
+          "2330"
+        ]
+      },
+      {
+        "title": "《美股》緊盯美光財報、費半軟台積電ADR逆漲- 新聞 - MoneyDJ",
+        "source": "TSMC News",
+        "category": "🏢 科技廠動態",
+        "published": "2026-06-25T07:01:00+08:00",
+        "event_type": "earnings",
+        "tickers": [
+          "2330"
+        ]
+      },
+      {
+        "title": "《美股》緊盯美光財報、費半軟台積電ADR逆漲- 國際 - 工商時報",
+        "source": "工商時報 財經",
         "category": "💰 財經與總經",
-        "published": "2026-05-01T03:25:06+08:00",
-        "event_type": "policy",
+        "published": "2026-06-25T07:01:00+08:00",
+        "event_type": "earnings",
         "tickers": [
-          "1969",
-          "1948"
+          "2330"
         ]
       },
       {
-        "title": "每日椽真：蘋果換帥震撼供應鏈 | Srouji如何看待台積電、英特爾與三星 | 台廠踴躍發放股利並調高薪資",
-        "source": "DIGITIMES 半導體",
-        "category": "🔬 半導體與硬體",
-        "published": "2026-04-22T05:40:49+08:00",
-        "event_type": "policy",
+        "title": "Everyone talks about Nvidia but Micron just revealed the next phase of the AI trade. Phase 3. $MU reported $41.46B in revenue. One year ago, it did $9.3B. That's more than 4x growth in 12 months. Micron also projected about $50B in revenue next quarter. Th - x.com",
+        "source": "X @NVIDIA",
+        "category": "🔥 X 社群熱議",
+        "published": "2026-06-25T06:57:01+08:00",
+        "event_type": "earnings",
         "tickers": [
-          "2330",
-          "AAPL"
-        ]
-      }
-    ],
-    "filing": [
-      {
-        "title": "8-K - Volato Group, Inc. (0001853070) (Filer)",
-        "source": "SEC 8-K Filings (Atom)",
-        "category": "🏛️ 法說與 IR 材料",
-        "published": "2026-05-12T05:31:04+08:00",
-        "event_type": "filing",
-        "tickers": [
-          "1231",
-          "4522"
+          "MU",
+          "NVDA"
         ]
       },
       {
-        "title": "10-Q - MAMMOTH ENERGY SERVICES, INC. (0001679268) (Filer)",
-        "source": "SEC 10-Q Filings (Atom)",
-        "category": "🏛️ 法說與 IR 材料",
-        "published": "2026-05-12T05:30:38+08:00",
-        "event_type": "filing",
+        "title": "美光財報出爐盤後大漲！ 美股道瓊漲182點、台積電ADR收漲 - Yahoo新聞",
+        "source": "TSMC News",
+        "category": "🏢 科技廠動態",
+        "published": "2026-06-25T06:45:04+08:00",
+        "event_type": "earnings",
         "tickers": [
-          "1231",
-          "1389"
+          "2330"
         ]
       },
       {
-        "title": "8-K/A - Lunai Bioworks Inc. (0001527728) (Filer)",
-        "source": "SEC 8-K Filings (Atom)",
-        "category": "🏛️ 法說與 IR 材料",
-        "published": "2026-05-12T05:30:26+08:00",
-        "event_type": "filing",
+        "title": "Micron is tech's new margin king as memory crisis pushes company past Nvidia and Meta",
+        "source": "CNBC Business",
+        "category": "💰 財經與總經",
+        "published": "2026-06-25T06:33:45+08:00",
+        "event_type": "earnings",
         "tickers": [
-          "0630",
-          "2834"
+          "NVDA",
+          "META"
         ]
       },
       {
-        "title": "8-K - ARMSTRONG WORLD INDUSTRIES INC (0000007431) (Filer)",
-        "source": "SEC 8-K Filings (Atom)",
-        "category": "🏛️ 法說與 IR 材料",
-        "published": "2026-05-12T05:30:21+08:00",
-        "event_type": "filing",
+        "title": "美股收盤》道瓊漲182點、台積電ADR走高！美光公布財報盤後大漲 - 自由財經",
+        "source": "TSMC News",
+        "category": "🏢 科技廠動態",
+        "published": "2026-06-25T06:16:34+08:00",
+        "event_type": "earnings",
         "tickers": [
-          "1231",
-          "3089"
-        ]
-      },
-      {
-        "title": "10-Q - Better Home & Finance Holding Co (0001835856) (Filer)",
-        "source": "SEC 10-Q Filings (Atom)",
-        "category": "🏛️ 法說與 IR 材料",
-        "published": "2026-05-12T05:29:58+08:00",
-        "event_type": "filing",
-        "tickers": [
-          "1231",
-          "6163"
-        ]
-      },
-      {
-        "title": "8-K - Mobia Medical, Inc. (0001489993) (Filer)",
-        "source": "SEC 8-K Filings (Atom)",
-        "category": "🏛️ 法說與 IR 材料",
-        "published": "2026-05-12T05:29:55+08:00",
-        "event_type": "filing",
-        "tickers": [
-          "1231",
-          "3841"
-        ]
-      },
-      {
-        "title": "10-Q - SOUNDHOUND AI, INC. (0001840856) (Filer)",
-        "source": "SEC 10-Q Filings (Atom)",
-        "category": "🏛️ 法說與 IR 材料",
-        "published": "2026-05-12T05:28:02+08:00",
-        "event_type": "filing",
-        "tickers": [
-          "1231",
-          "7372"
-        ]
-      },
-      {
-        "title": "10-Q - Traeger, Inc. (0001857853) (Filer)",
-        "source": "SEC 10-Q Filings (Atom)",
-        "category": "🏛️ 法說與 IR 材料",
-        "published": "2026-05-12T05:27:36+08:00",
-        "event_type": "filing",
-        "tickers": [
-          "1231",
-          "3630"
-        ]
-      },
-      {
-        "title": "10-K - ELECTRONIC ARTS INC. (0000712515) (Filer)",
-        "source": "SEC 10-K Filings (Atom)",
-        "category": "🏛️ 法說與 IR 材料",
-        "published": "2026-05-12T04:46:45+08:00",
-        "event_type": "filing",
-        "tickers": [
-          "0331",
-          "7372"
-        ]
-      },
-      {
-        "title": "10-K - IIOT-OXYS, Inc. (0001290658) (Filer)",
-        "source": "SEC 10-K Filings (Atom)",
-        "category": "🏛️ 法說與 IR 材料",
-        "published": "2026-05-12T04:21:43+08:00",
-        "event_type": "filing",
-        "tickers": [
-          "1231",
-          "7372"
-        ]
-      },
-      {
-        "title": "10-K/A - NEXTNRG, INC. (0001817004) (Filer)",
-        "source": "SEC 10-K Filings (Atom)",
-        "category": "🏛️ 法說與 IR 材料",
-        "published": "2026-05-12T04:14:34+08:00",
-        "event_type": "filing",
-        "tickers": [
-          "1231",
-          "5500"
-        ]
-      },
-      {
-        "title": "10-K/A - Green Brick Partners, Inc. (0001373670) (Filer)",
-        "source": "SEC 10-K Filings (Atom)",
-        "category": "🏛️ 法說與 IR 材料",
-        "published": "2026-05-12T04:12:33+08:00",
-        "event_type": "filing",
-        "tickers": [
-          "1231",
-          "1531"
+          "2330"
         ]
       }
     ],
     "capex": [
       {
-        "title": "Alphabet Seeks Yen Bonds to Fund AI Capex - Let's Data Science",
+        "title": "Amazon, Google face scrutiny over AI capex amid tech selloff - Crypto Briefing",
         "source": "AI 產業化與投資信號",
         "category": "🧠 AI 研究與突破",
-        "published": "2026-05-11T22:27:23+08:00",
+        "published": "2026-06-24T06:23:15+08:00",
+        "event_type": "capex",
+        "tickers": [
+          "AMZN",
+          "GOOGL"
+        ]
+      },
+      {
+        "title": "Alphabet Drops 10% on AI Capex Fears: Memory Chip Rally Reveals a Split Market - Tech Times",
+        "source": "AI 產業化與投資信號",
+        "category": "🧠 AI 研究與突破",
+        "published": "2026-06-23T17:28:43+08:00",
         "event_type": "capex",
         "tickers": [
           "GOOGL"
         ]
       },
       {
-        "title": "【即時新聞】台積電規劃2026年資本支出上調至520-560億美元，強化AI供應鏈樞紐地位 - CMoney投資網誌",
-        "source": "TSMC News",
-        "category": "🏢 科技廠動態",
-        "published": "2026-05-10T05:59:09+08:00",
+        "title": "Alphabet Sinks 6%, Amazon Slides 4% Amid AI Capex Anxiety Across the Hyperscalers - Yahoo Finance",
+        "source": "AI 產業化與投資信號",
+        "category": "🧠 AI 研究與突破",
+        "published": "2026-06-23T00:00:05+08:00",
         "event_type": "capex",
         "tickers": [
-          "2330"
+          "GOOGL",
+          "AMZN"
         ]
       },
       {
-        "title": "Amazon Stock's Real 2026 Test: Can Logistics Pay for the AI Capex Boom? - techi.com",
+        "title": "Alphabet Sinks 6%, Amazon Slides 4% Amid AI Capex Anxiety Across the Hyperscalers - 24/7 Wall St.",
         "source": "AI 產業化與投資信號",
         "category": "🧠 AI 研究與突破",
-        "published": "2026-05-09T00:39:30+08:00",
+        "published": "2026-06-23T00:00:05+08:00",
+        "event_type": "capex",
+        "tickers": [
+          "GOOGL",
+          "AMZN"
+        ]
+      },
+      {
+        "title": "Amazon Stock Analysis 2026: AWS Acceleration and AI Capex - Top1 Markets",
+        "source": "AI 產業化與投資信號",
+        "category": "🧠 AI 研究與突破",
+        "published": "2026-06-20T17:58:17+08:00",
         "event_type": "capex",
         "tickers": [
           "AMZN"
         ]
       },
       {
-        "title": "Tesla's Real 2026 Problem: AI Capex Eats the EV Cash Machine - techi.com",
+        "title": "Key facts: Oracle AI Capex Risks Cash Flow; Microsoft Drops $3B Lease - TradingView",
         "source": "AI 產業化與投資信號",
         "category": "🧠 AI 研究與突破",
-        "published": "2026-05-09T00:07:01+08:00",
-        "event_type": "capex",
-        "tickers": [
-          "TSLA"
-        ]
-      },
-      {
-        "title": "Why Meta (META) Is Down 8.4% After Massive AI Capex Hike And $25 Billion Bond Sale - simplywall.st",
-        "source": "AI 產業化與投資信號",
-        "category": "🧠 AI 研究與突破",
-        "published": "2026-05-08T04:01:31+08:00",
-        "event_type": "capex",
-        "tickers": [
-          "META"
-        ]
-      },
-      {
-        "title": "Celestica: A Bet On AI CapEx Growth (NYSE:CLS) - Seeking Alpha",
-        "source": "AI 產業化與投資信號",
-        "category": "🧠 AI 研究與突破",
-        "published": "2026-05-06T16:51:18+08:00",
-        "event_type": "capex",
-        "tickers": [
-          "CLS"
-        ]
-      },
-      {
-        "title": "【即時新聞】鴻海(2317)今日AI伺服器供應鏈受CSP資本支出上修，外資4月回補股價自低檔彈升 - CMoney投資網誌",
-        "source": "鴻海/Foxconn",
-        "category": "🏢 科技廠動態",
-        "published": "2026-05-06T06:21:15+08:00",
-        "event_type": "capex",
-        "tickers": [
-          "2317"
-        ]
-      },
-      {
-        "title": "Netflix’s $25 Billion Buyback Looks Big. Microsoft’s $190 Billion AI Capex Bill Looks Bigger - TechStock²",
-        "source": "AI 產業化與投資信號",
-        "category": "🧠 AI 研究與突破",
-        "published": "2026-05-05T23:11:00+08:00",
+        "published": "2026-06-18T15:13:34+08:00",
         "event_type": "capex",
         "tickers": [
           "MSFT"
         ]
       },
       {
-        "title": "Big Tech AI Capex Frenzy: Meta, Alphabet Lead 2026 Spend - Gotrade",
-        "source": "AI 產業化與投資信號",
-        "category": "🧠 AI 研究與突破",
-        "published": "2026-05-05T17:35:31+08:00",
+        "title": "美聯準會放鷹　投顧：台股提防端午連假前賣壓",
+        "source": "中央社 財經",
+        "category": "💰 財經與總經",
+        "published": "2026-06-18T08:27:52+08:00",
         "event_type": "capex",
         "tickers": [
-          "META",
-          "GOOGL"
+          "2330"
         ]
       },
       {
-        "title": "Meta AI capex (up 7%) is a bad surprise -- could this be the next metaverse? - MSN",
+        "title": "SMH: The AI Capex Sustainability Gauge Crashes (NASDAQ:SMH) - Seeking Alpha",
         "source": "AI 產業化與投資信號",
         "category": "🧠 AI 研究與突破",
-        "published": "2026-05-04T21:23:00+08:00",
+        "published": "2026-06-17T05:59:14+08:00",
+        "event_type": "capex",
+        "tickers": [
+          "SMH"
+        ]
+      },
+      {
+        "title": "Microsoft (MSFT) Fell on Heavy AI Capex and Softer Azure Growth - Insider Monkey",
+        "source": "AI 產業化與投資信號",
+        "category": "🧠 AI 研究與突破",
+        "published": "2026-06-16T23:29:42+08:00",
+        "event_type": "capex",
+        "tickers": [
+          "MSFT"
+        ]
+      },
+      {
+        "title": "Microsoft Corporation (MSFT) Fell on Heavy AI Capex and Softer Azure Growth - Yahoo Finance",
+        "source": "AI 產業化與投資信號",
+        "category": "🧠 AI 研究與突破",
+        "published": "2026-06-16T23:22:52+08:00",
+        "event_type": "capex",
+        "tickers": [
+          "MSFT"
+        ]
+      },
+      {
+        "title": "輝達發債250億美元　睽違5年重返投資級債市",
+        "source": "經濟日報 產經",
+        "category": "💰 財經與總經",
+        "published": "2026-06-16T08:45:28+08:00",
+        "event_type": "capex",
+        "tickers": [
+          "NVDA"
+        ]
+      },
+      {
+        "title": "Steel Dynamics: AI Capex Falling Apart (Rating Downgrade) (NASDAQ:STLD) - Seeking Alpha",
+        "source": "AI 產業化與投資信號",
+        "category": "🧠 AI 研究與突破",
+        "published": "2026-06-15T22:45:00+08:00",
+        "event_type": "capex",
+        "tickers": [
+          "STLD"
+        ]
+      },
+      {
+        "title": "Can Microsoft’s Copilot Lawsuit Reframe the AI Capex Narrative for MSFT Investors? - simplywall.st",
+        "source": "AI 產業化與投資信號",
+        "category": "🧠 AI 研究與突破",
+        "published": "2026-06-14T01:36:21+08:00",
+        "event_type": "capex",
+        "tickers": [
+          "MSFT"
+        ]
+      },
+      {
+        "title": "Harvard University Likes Meta (META) Stock Despite AI CapEx Fears - Yahoo Finance",
+        "source": "AI 產業化與投資信號",
+        "category": "🧠 AI 研究與突破",
+        "published": "2026-06-13T21:41:04+08:00",
         "event_type": "capex",
         "tickers": [
           "META"
         ]
       },
       {
-        "title": "Meta AI Capex (Up 7%) Is a Bad Surprise -- Could This Be the Next Metaverse? - Yahoo Finance",
+        "title": "Big Tech Q1 2026: $630B AI Capex, Azure Constrained, Meta +31% - abhs.in",
         "source": "AI 產業化與投資信號",
         "category": "🧠 AI 研究與突破",
-        "published": "2026-05-04T20:43:00+08:00",
+        "published": "2026-06-13T15:20:36+08:00",
         "event_type": "capex",
         "tickers": [
           "META"
         ]
-      },
+      }
+    ],
+    "policy": [
       {
-        "title": "Meta裁員以縮減資本支出　Mark Zuckerberg稱不排除再裁員",
-        "source": "DIGITIMES AI應用",
+        "title": "Microsoft proposes ratepayer-protection tariff in Nevada",
+        "source": "Data Center Dynamics",
         "category": "🔬 半導體與硬體",
-        "published": "2026-05-04T11:58:35+08:00",
-        "event_type": "capex",
+        "published": "2026-06-22T23:00:34+08:00",
+        "event_type": "policy",
         "tickers": [
-          "META"
-        ]
-      },
-      {
-        "title": "Amazon vs. Microsoft and the Great AI Capex Divergence - 24/7 Wall St.",
-        "source": "AI 產業化與投資信號",
-        "category": "🧠 AI 研究與突破",
-        "published": "2026-05-02T02:48:58+08:00",
-        "event_type": "capex",
-        "tickers": [
-          "AMZN",
           "MSFT"
         ]
       },
       {
-        "title": "Meta sinks, Alphabet jumps as AI capex gap widens - MSN",
-        "source": "AI 產業化與投資信號",
-        "category": "🧠 AI 研究與突破",
-        "published": "2026-05-01T18:49:34+08:00",
-        "event_type": "capex",
+        "title": "Chinese fab SMIC's 7nm metal pitch beats Intel 18A but lags 38% on density, teardown finds — Huawei's sanctions-beating HiSilicon Kirin 9030 is the first subject of SemiAnalysis's new teardown lab",
+        "source": "Tom's Hardware",
+        "category": "🔬 半導體與硬體",
+        "published": "2026-06-16T23:06:00+08:00",
+        "event_type": "policy",
         "tickers": [
-          "META",
-          "GOOGL"
+          "9030"
         ]
       },
       {
-        "title": "Meta CEO Zuckerberg blames layoffs on capital spending, won't rule out more job cuts - Reuters",
-        "source": "Reuters (Google News)",
-        "category": "🌏 地緣政治與科技政策",
-        "published": "2026-05-01T05:33:55+08:00",
-        "event_type": "capex",
+        "title": "川普宣布完成與伊朗協議　法人：台股挑戰45000點",
+        "source": "中央社 財經",
+        "category": "💰 財經與總經",
+        "published": "2026-06-15T08:29:03+08:00",
+        "event_type": "policy",
         "tickers": [
-          "META"
+          "2881"
+        ]
+      },
+      {
+        "title": "富邦人壽獲配SpaceX 5萬股　投入675萬美元",
+        "source": "中央社 財經",
+        "category": "💰 財經與總經",
+        "published": "2026-06-13T16:02:58+08:00",
+        "event_type": "policy",
+        "tickers": [
+          "2881"
+        ]
+      },
+      {
+        "title": "Warren invites Nvidia CEO Jensen Huang to Senate hearing on China AI chip sales",
+        "source": "CNBC Top News",
+        "category": "💰 財經與總經",
+        "published": "2026-06-05T08:58:02+08:00",
+        "event_type": "policy",
+        "tickers": [
+          "NVDA"
+        ]
+      }
+    ],
+    "filing": [
+      {
+        "title": "Amazon data centers used 2.5bn gallons of water in 2025",
+        "source": "Data Center Dynamics",
+        "category": "🔬 半導體與硬體",
+        "published": "2026-06-13T01:40:30+08:00",
+        "event_type": "filing",
+        "tickers": [
+          "AMZN"
         ]
       }
     ]
@@ -1344,405 +1172,405 @@
   "top_tickers_7d": [
     {
       "ticker": "2330",
-      "mentions": 175,
-      "last_seen": "2026-05-12"
-    },
-    {
-      "ticker": "2454",
-      "mentions": 75,
-      "last_seen": "2026-05-12"
+      "mentions": 185,
+      "last_seen": "2026-06-25"
     },
     {
       "ticker": "2317",
-      "mentions": 71,
-      "last_seen": "2026-05-12"
-    },
-    {
-      "ticker": "NVDA",
-      "mentions": 49,
-      "last_seen": "2026-05-12"
+      "mentions": 65,
+      "last_seen": "2026-06-25"
     },
     {
       "ticker": "GOOGL",
-      "mentions": 42,
-      "last_seen": "2026-05-12"
+      "mentions": 53,
+      "last_seen": "2026-06-25"
     },
     {
-      "ticker": "AAPL",
-      "mentions": 26,
-      "last_seen": "2026-05-12"
+      "ticker": "2454",
+      "mentions": 50,
+      "last_seen": "2026-06-25"
     },
     {
-      "ticker": "TSLA",
-      "mentions": 20,
-      "last_seen": "2026-05-12"
-    },
-    {
-      "ticker": "1231",
-      "mentions": 16,
-      "last_seen": "2026-05-12"
-    },
-    {
-      "ticker": "META",
-      "mentions": 14,
-      "last_seen": "2026-05-12"
-    },
-    {
-      "ticker": "MSFT",
-      "mentions": 13,
-      "last_seen": "2026-05-12"
+      "ticker": "NVDA",
+      "mentions": 50,
+      "last_seen": "2026-06-25"
     },
     {
       "ticker": "AMZN",
-      "mentions": 12,
-      "last_seen": "2026-05-12"
+      "mentions": 24,
+      "last_seen": "2026-06-24"
     },
     {
-      "ticker": "2035",
-      "mentions": 8,
-      "last_seen": "2026-05-10"
+      "ticker": "META",
+      "mentions": 21,
+      "last_seen": "2026-06-25"
     },
     {
-      "ticker": "6488",
-      "mentions": 5,
-      "last_seen": "2026-05-11"
+      "ticker": "MSFT",
+      "mentions": 21,
+      "last_seen": "2026-06-25"
     },
     {
-      "ticker": "BRK-B",
-      "mentions": 4,
-      "last_seen": "2026-05-12"
+      "ticker": "TSLA",
+      "mentions": 19,
+      "last_seen": "2026-06-25"
     },
     {
-      "ticker": "7372",
-      "mentions": 3,
-      "last_seen": "2026-05-12"
-    },
-    {
-      "ticker": "2881",
-      "mentions": 3,
-      "last_seen": "2026-05-11"
-    },
-    {
-      "ticker": "2408",
-      "mentions": 3,
-      "last_seen": "2026-05-10"
+      "ticker": "AAPL",
+      "mentions": 16,
+      "last_seen": "2026-06-24"
     },
     {
       "ticker": "1000",
-      "mentions": 2,
-      "last_seen": "2026-05-11"
+      "mentions": 5,
+      "last_seen": "2026-06-25"
     },
     {
-      "ticker": "1975",
-      "mentions": 2,
-      "last_seen": "2026-05-11"
+      "ticker": "2323",
+      "mentions": 4,
+      "last_seen": "2026-06-25"
     },
     {
-      "ticker": "0050",
-      "mentions": 2,
-      "last_seen": "2026-05-11"
+      "ticker": "MU",
+      "mentions": 3,
+      "last_seen": "2026-06-25"
+    },
+    {
+      "ticker": "AVGO",
+      "mentions": 3,
+      "last_seen": "2026-06-24"
+    },
+    {
+      "ticker": "SPCX",
+      "mentions": 3,
+      "last_seen": "2026-06-24"
+    },
+    {
+      "ticker": "2303",
+      "mentions": 3,
+      "last_seen": "2026-06-24"
     },
     {
       "ticker": "2700",
-      "mentions": 2,
-      "last_seen": "2026-05-11"
+      "mentions": 3,
+      "last_seen": "2026-06-24"
     },
     {
-      "ticker": "1962",
+      "ticker": "2243",
       "mentions": 2,
-      "last_seen": "2026-05-10"
+      "last_seen": "2026-06-25"
     },
     {
-      "ticker": "1974",
+      "ticker": "5328",
       "mentions": 2,
-      "last_seen": "2026-05-08"
+      "last_seen": "2026-06-25"
     },
     {
-      "ticker": "1933",
+      "ticker": "0500",
       "mentions": 2,
-      "last_seen": "2026-05-08"
+      "last_seen": "2026-06-25"
     },
     {
-      "ticker": "1934",
+      "ticker": "4500",
       "mentions": 2,
-      "last_seen": "2026-05-08"
-    },
-    {
-      "ticker": "1930",
-      "mentions": 2,
-      "last_seen": "2026-05-07"
-    },
-    {
-      "ticker": "2040",
-      "mentions": 2,
-      "last_seen": "2026-05-07"
+      "last_seen": "2026-06-24"
     },
     {
       "ticker": "AMD",
       "mentions": 2,
-      "last_seen": "2026-05-06"
+      "last_seen": "2026-06-24"
     },
     {
-      "ticker": "6195",
-      "mentions": 1,
-      "last_seen": "2026-05-12"
+      "ticker": "5425",
+      "mentions": 2,
+      "last_seen": "2026-06-24"
     },
     {
-      "ticker": "1802",
-      "mentions": 1,
-      "last_seen": "2026-05-12"
+      "ticker": "CBRS",
+      "mentions": 2,
+      "last_seen": "2026-06-24"
     },
     {
-      "ticker": "5871",
-      "mentions": 1,
-      "last_seen": "2026-05-12"
+      "ticker": "3443",
+      "mentions": 2,
+      "last_seen": "2026-06-21"
     },
     {
-      "ticker": "2313",
+      "ticker": "1301",
       "mentions": 1,
-      "last_seen": "2026-05-12"
+      "last_seen": "2026-06-25"
     },
     {
-      "ticker": "6472",
+      "ticker": "2374",
       "mentions": 1,
-      "last_seen": "2026-05-12"
+      "last_seen": "2026-06-25"
     },
     {
-      "ticker": "3909",
+      "ticker": "6213",
       "mentions": 1,
-      "last_seen": "2026-05-12"
+      "last_seen": "2026-06-25"
     },
     {
-      "ticker": "RLAY",
+      "ticker": "8932",
       "mentions": 1,
-      "last_seen": "2026-05-12"
+      "last_seen": "2026-06-25"
     },
     {
-      "ticker": "BIIB",
+      "ticker": "5386",
       "mentions": 1,
-      "last_seen": "2026-05-12"
+      "last_seen": "2026-06-25"
     },
     {
-      "ticker": "REGN",
+      "ticker": "IGR",
       "mentions": 1,
-      "last_seen": "2026-05-12"
+      "last_seen": "2026-06-25"
     },
     {
-      "ticker": "AZN",
+      "ticker": "5522",
       "mentions": 1,
-      "last_seen": "2026-05-12"
+      "last_seen": "2026-06-25"
     },
     {
-      "ticker": "RGEN",
+      "ticker": "1821",
       "mentions": 1,
-      "last_seen": "2026-05-12"
+      "last_seen": "2026-06-25"
     },
     {
-      "ticker": "BMY",
+      "ticker": "4120",
       "mentions": 1,
-      "last_seen": "2026-05-12"
+      "last_seen": "2026-06-25"
+    },
+    {
+      "ticker": "1471",
+      "mentions": 1,
+      "last_seen": "2026-06-25"
+    },
+    {
+      "ticker": "1443",
+      "mentions": 1,
+      "last_seen": "2026-06-25"
+    },
+    {
+      "ticker": "1237",
+      "mentions": 1,
+      "last_seen": "2026-06-25"
+    },
+    {
+      "ticker": "IREN",
+      "mentions": 1,
+      "last_seen": "2026-06-25"
+    },
+    {
+      "ticker": "BTDR",
+      "mentions": 1,
+      "last_seen": "2026-06-25"
+    },
+    {
+      "ticker": "PSIX",
+      "mentions": 1,
+      "last_seen": "2026-06-25"
     }
   ],
   "top_tickers_30d": [
     {
       "ticker": "2330",
-      "mentions": 572,
-      "last_seen": "2026-05-12"
-    },
-    {
-      "ticker": "2454",
-      "mentions": 230,
-      "last_seen": "2026-05-12"
+      "mentions": 470,
+      "last_seen": "2026-06-25"
     },
     {
       "ticker": "2317",
-      "mentions": 224,
-      "last_seen": "2026-05-12"
-    },
-    {
-      "ticker": "GOOGL",
-      "mentions": 210,
-      "last_seen": "2026-05-12"
+      "mentions": 204,
+      "last_seen": "2026-06-25"
     },
     {
       "ticker": "NVDA",
-      "mentions": 143,
-      "last_seen": "2026-05-12"
+      "mentions": 193,
+      "last_seen": "2026-06-25"
     },
     {
-      "ticker": "TSLA",
-      "mentions": 109,
-      "last_seen": "2026-05-12"
+      "ticker": "GOOGL",
+      "mentions": 179,
+      "last_seen": "2026-06-25"
     },
     {
-      "ticker": "META",
-      "mentions": 103,
-      "last_seen": "2026-05-12"
-    },
-    {
-      "ticker": "AAPL",
-      "mentions": 97,
-      "last_seen": "2026-05-12"
+      "ticker": "2454",
+      "mentions": 150,
+      "last_seen": "2026-06-25"
     },
     {
       "ticker": "MSFT",
-      "mentions": 75,
-      "last_seen": "2026-05-12"
+      "mentions": 63,
+      "last_seen": "2026-06-25"
+    },
+    {
+      "ticker": "META",
+      "mentions": 61,
+      "last_seen": "2026-06-25"
     },
     {
       "ticker": "AMZN",
-      "mentions": 55,
-      "last_seen": "2026-05-12"
+      "mentions": 61,
+      "last_seen": "2026-06-24"
     },
     {
-      "ticker": "BRK-B",
-      "mentions": 31,
-      "last_seen": "2026-05-12"
+      "ticker": "AAPL",
+      "mentions": 57,
+      "last_seen": "2026-06-24"
     },
     {
-      "ticker": "1231",
-      "mentions": 16,
-      "last_seen": "2026-05-12"
-    },
-    {
-      "ticker": "2035",
-      "mentions": 14,
-      "last_seen": "2026-05-10"
-    },
-    {
-      "ticker": "2881",
-      "mentions": 9,
-      "last_seen": "2026-05-11"
+      "ticker": "TSLA",
+      "mentions": 36,
+      "last_seen": "2026-06-25"
     },
     {
       "ticker": "1000",
-      "mentions": 6,
-      "last_seen": "2026-05-11"
+      "mentions": 13,
+      "last_seen": "2026-06-25"
     },
     {
-      "ticker": "6488",
-      "mentions": 5,
-      "last_seen": "2026-05-11"
+      "ticker": "2881",
+      "mentions": 11,
+      "last_seen": "2026-06-15"
     },
     {
-      "ticker": "1979",
-      "mentions": 5,
-      "last_seen": "2026-05-11"
+      "ticker": "2323",
+      "mentions": 7,
+      "last_seen": "2026-06-25"
     },
     {
-      "ticker": "1989",
-      "mentions": 5,
-      "last_seen": "2026-05-10"
+      "ticker": "MU",
+      "mentions": 7,
+      "last_seen": "2026-06-25"
     },
     {
-      "ticker": "6000",
-      "mentions": 5,
-      "last_seen": "2026-05-06"
-    },
-    {
-      "ticker": "0050",
-      "mentions": 4,
-      "last_seen": "2026-05-11"
-    },
-    {
-      "ticker": "1973",
-      "mentions": 4,
-      "last_seen": "2026-05-11"
-    },
-    {
-      "ticker": "1930",
-      "mentions": 4,
-      "last_seen": "2026-05-07"
-    },
-    {
-      "ticker": "1983",
-      "mentions": 4,
-      "last_seen": "2026-05-06"
+      "ticker": "AVGO",
+      "mentions": 7,
+      "last_seen": "2026-06-24"
     },
     {
       "ticker": "AMD",
-      "mentions": 4,
-      "last_seen": "2026-05-06"
+      "mentions": 5,
+      "last_seen": "2026-06-24"
     },
     {
-      "ticker": "1988",
-      "mentions": 4,
-      "last_seen": "2026-05-05"
+      "ticker": "2303",
+      "mentions": 5,
+      "last_seen": "2026-06-24"
     },
     {
-      "ticker": "1986",
+      "ticker": "6000",
       "mentions": 4,
-      "last_seen": "2026-05-01"
+      "last_seen": "2026-06-19"
     },
     {
-      "ticker": "1984",
+      "ticker": "2382",
       "mentions": 4,
-      "last_seen": "2026-05-01"
+      "last_seen": "2026-06-17"
     },
     {
-      "ticker": "1987",
-      "mentions": 4,
-      "last_seen": "2026-04-25"
-    },
-    {
-      "ticker": "7372",
+      "ticker": "2243",
       "mentions": 3,
-      "last_seen": "2026-05-12"
+      "last_seen": "2026-06-25"
     },
     {
-      "ticker": "1964",
+      "ticker": "0500",
       "mentions": 3,
-      "last_seen": "2026-05-11"
+      "last_seen": "2026-06-25"
     },
     {
-      "ticker": "HBM",
+      "ticker": "SPCX",
       "mentions": 3,
-      "last_seen": "2026-05-11"
-    },
-    {
-      "ticker": "1975",
-      "mentions": 3,
-      "last_seen": "2026-05-11"
+      "last_seen": "2026-06-24"
     },
     {
       "ticker": "2700",
       "mentions": 3,
-      "last_seen": "2026-05-11"
+      "last_seen": "2026-06-24"
     },
     {
-      "ticker": "1961",
+      "ticker": "2600",
       "mentions": 3,
-      "last_seen": "2026-05-11"
+      "last_seen": "2026-06-19"
+    },
+    {
+      "ticker": "1565",
+      "mentions": 3,
+      "last_seen": "2026-06-19"
+    },
+    {
+      "ticker": "1569",
+      "mentions": 3,
+      "last_seen": "2026-06-19"
+    },
+    {
+      "ticker": "2545",
+      "mentions": 3,
+      "last_seen": "2026-06-18"
+    },
+    {
+      "ticker": "5090",
+      "mentions": 3,
+      "last_seen": "2026-06-11"
+    },
+    {
+      "ticker": "5386",
+      "mentions": 2,
+      "last_seen": "2026-06-25"
+    },
+    {
+      "ticker": "5328",
+      "mentions": 2,
+      "last_seen": "2026-06-25"
+    },
+    {
+      "ticker": "4500",
+      "mentions": 2,
+      "last_seen": "2026-06-24"
+    },
+    {
+      "ticker": "QCOM",
+      "mentions": 2,
+      "last_seen": "2026-06-24"
+    },
+    {
+      "ticker": "5425",
+      "mentions": 2,
+      "last_seen": "2026-06-24"
+    },
+    {
+      "ticker": "CBRS",
+      "mentions": 2,
+      "last_seen": "2026-06-24"
+    },
+    {
+      "ticker": "TSM",
+      "mentions": 2,
+      "last_seen": "2026-06-24"
+    },
+    {
+      "ticker": "NEE",
+      "mentions": 2,
+      "last_seen": "2026-06-23"
     },
     {
       "ticker": "2408",
-      "mentions": 3,
-      "last_seen": "2026-05-10"
+      "mentions": 2,
+      "last_seen": "2026-06-23"
     },
     {
-      "ticker": "1962",
-      "mentions": 3,
-      "last_seen": "2026-05-10"
+      "ticker": "3000",
+      "mentions": 2,
+      "last_seen": "2026-06-22"
     },
     {
-      "ticker": "1974",
-      "mentions": 3,
-      "last_seen": "2026-05-08"
+      "ticker": "CRWD",
+      "mentions": 2,
+      "last_seen": "2026-06-22"
     },
     {
-      "ticker": "1934",
-      "mentions": 3,
-      "last_seen": "2026-05-08"
-    },
-    {
-      "ticker": "1978",
-      "mentions": 3,
-      "last_seen": "2026-05-07"
-    },
-    {
-      "ticker": "2040",
-      "mentions": 3,
-      "last_seen": "2026-05-07"
+      "ticker": "2327",
+      "mentions": 2,
+      "last_seen": "2026-06-21"
     }
   ]
 }

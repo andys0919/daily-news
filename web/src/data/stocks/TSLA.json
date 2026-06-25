@@ -46,6 +46,80 @@
   "holdings": [],
   "recent_news": [
     {
+      "title": "SpaceX IPO, Tesla's Share Price, And AI CapEx | December MARKet Update Jessica Alba (4LNtT7UgmB) - Mshale",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ybnJ5Xy04MUZUSlg0dkJDcUo4ZDFFaXFKT1A4c1dPa3ZVX1dVMkhEeExROXIwRmwzYlJkWnJ3aExzd21GSUtCRmk4ZGQtWmF2NUJ4NnNIcXEyT2c?oc=5",
+      "source": "AI 產業化與投資信號",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-06-12T10:58:13+08:00",
+      "summary": "SpaceX IPO, Tesla's Share Price, And AI CapEx | December MARKet Update Jessica Alba (4LNtT7UgmB)&nbsp;&nbsp;Mshale",
+      "body_text": "",
+      "event_type": "capex",
+      "publisher": "",
+      "tickers": [
+        "TSLA"
+      ],
+      "companies": [
+        "Tesla"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "\"($Tesla AI OR 99XrRw59iH25t9uwCcGGrVuQW3A2qgTgTeq1egbjqwuS)\" - Results on X | Live Posts & Updates - x.com",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMS1wSjlLU0F4anA3ZTJnd251VEZGZE1MNk5fVmV1UkI3Q2FwY0dlU19EYldXbEZuNE9YLTJreFF2MEpjbGwxOTVnb0Z2cVU3MjBKa2dVNVM1cExYSi1TRHMteXNsLUkybWl3amZyY1BLeU85NjZPQVVyQjZiN1RqTEVTZXRqU0ptUHVlX3J5YWtldw?oc=5",
+      "source": "X @DrJimFan",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-12T03:03:38+08:00",
+      "summary": "\"($Tesla AI OR 99XrRw59iH25t9uwCcGGrVuQW3A2qgTgTeq1egbjqwuS)\" - Results on X | Live Posts & Updates&nbsp;&nbsp;x.com",
+      "body_text": "",
+      "event_type": "earnings",
+      "publisher": "",
+      "tickers": [
+        "TSLA"
+      ],
+      "companies": [
+        "Tesla"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Elon Musk Says Tesla, SpaceX's Terafab Will Be Grimes County's Largest Revenue Driver As SpaceX Defends Tax Deal - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLWxCUjJUSGxLZzl5WE9PckcxMUd3bEVERTFOTG9OcER2eGdiMzc1VHZtZTRUS0JIX3hKbmtjMno2QS1sZ2lvb0RwTFNMVmhVMlF5SXE2THg1OHF0N2ZPZ3RaM2JZR29FakpCY3VGZUNIUk9uZnpOUk1TODF0dGRqU0NwMmdDR0R5bXpZUms1Yi1uWVo3ZkRhbw?oc=5",
+      "source": "Tesla/SpaceX",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-07T01:31:11+08:00",
+      "summary": "Elon Musk Says Tesla, SpaceX's Terafab Will Be Grimes County's Largest Revenue Driver As SpaceX Defends Tax Deal&nbsp;&nbsp;Yahoo Finance",
+      "body_text": "",
+      "event_type": "earnings",
+      "publisher": "",
+      "tickers": [
+        "TSLA"
+      ],
+      "companies": [
+        "Tesla"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Meta steals a tactic from Tesla and builds data centers in tents",
+      "link": "https://techcrunch.com/2026/06/04/meta-steals-a-tactic-from-tesla-and-builds-data-centers-in-tents",
+      "source": "TechCrunch AI",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-06-05T03:33:09+08:00",
+      "summary": "Meta may have found one way to slash its massive data center bill: tents.",
+      "body_text": "Just when you thought the AI data center boom couldn’t get any crazier, Meta has gone and built data centers in tents. The strategy appears to borrow in equal parts from Tesla and xAI.\nIn a bid to cut construction time in half, Meta has built six tents — or “rapid deployment structures” as the company describes them — outside of New Albany, Ohio, according to Michael Thomas, founder of Cleanview ,",
+      "event_type": "capex",
+      "publisher": "TechCrunch",
+      "tickers": [
+        "META",
+        "TSLA"
+      ],
+      "companies": [
+        "Meta",
+        "Tesla"
+      ],
+      "guidance_direction": null
+    },
+    {
       "title": "Trump heads to China with Musk, Cook and top CEOs for Xi talks",
       "link": "https://www.scmp.com/news/china/article/3353199/trump-heads-china-musk-cook-and-top-ceos-xi-talks",
       "source": "南華早報 科技",
@@ -54,6 +128,7 @@
       "summary": "US President Donald Trump is expected to be accompanied by more than a dozen business leaders, including Tesla Chief Executive Elon Musk and Tim Cook of Apple, during his trip to China this week. The White House on Monday released the list of leaders set to travel to China alongside Musk and Cook, including Larry Fink of BlackRock, Kelly Ortberg of Boeing, Dina Powell McCormick of Meta and Ryan McInerney of Visa. The delegation spans key industries, including aviation, technology, banking and...",
       "body_text": "Business delegation spanning tech, aviation and finance joins Beijing trip as trade, investment and supply chains top agenda\nUS President Donald Trump is expected to be accompanied by more than a dozen business leaders, including Tesla Chief Executive Elon Musk and Tim Cook of Apple, during his trip to China this week.\nThe White House on Monday released the list of leaders set to travel to China a",
       "event_type": "earnings",
+      "publisher": "South China Morning Post",
       "tickers": [
         "TSLA",
         "AAPL",
@@ -65,7 +140,12 @@
         "Meta",
         "NVIDIA"
       ],
-      "guidance_direction": null
+      "guidance_direction": null,
+      "source_risk": {
+        "risk": "medium",
+        "state_affiliated": "China",
+        "note": "阿里巴巴持有，涉中議題偏北京"
+      }
     },
     {
       "title": "Tesla's Real 2026 Problem: AI Capex Eats the EV Cash Machine - techi.com",
@@ -76,6 +156,7 @@
       "summary": "Tesla's Real 2026 Problem: AI Capex Eats the EV Cash Machine&nbsp;&nbsp;techi.com",
       "body_text": "",
       "event_type": "capex",
+      "publisher": "",
       "tickers": [
         "TSLA"
       ],
@@ -93,6 +174,7 @@
       "summary": "Tesla (TSLA) Reports $500M Revenue from Elon Musk-Linked Ventures&nbsp;&nbsp;GuruFocus",
       "body_text": "",
       "event_type": "earnings",
+      "publisher": "",
       "tickers": [
         "TSLA"
       ],
@@ -110,6 +192,7 @@
       "summary": "Elon Musk warns investors as Tesla plans $25B capex to scale AI and robotics&nbsp;&nbsp;mezha.net",
       "body_text": "",
       "event_type": "capex",
+      "publisher": "Google News",
       "tickers": [
         "TSLA"
       ],
@@ -127,6 +210,7 @@
       "summary": "Tesla Earnings Beat, But TSLA Stock Falls On Elon Musk Comments; HW3.0 'Does Not Have The Capability'&nbsp;&nbsp;Investor's Business Daily",
       "body_text": "",
       "event_type": "earnings",
+      "publisher": "Google News",
       "tickers": [
         "TSLA"
       ],
@@ -144,6 +228,7 @@
       "summary": "Tesla's planned capex for 2026 is three times higher than what the company has historically spent. Its CFO said, as a result, Tesla will have a negative free cash flow the rest of the year.",
       "body_text": "The first StrictlyVC of 2026 hits SF on April 30. Tickets are going fast. Register now.\nSave up to $680 on your Disrupt 2026 pass. Ends 11:59 p.m. PT tonight. REGISTER NOW .\nTesla CEO Elon Musk kicked off the company’s first-quarter earnings call with a monetary heads-up — or depending on the mindset of the investor, a warning. Tesla’s capital expenditures will skyrocket to $25 billion in 2026, fa",
       "event_type": "earnings",
+      "publisher": "TechCrunch",
       "tickers": [
         "TSLA"
       ],
@@ -163,6 +248,7 @@
       "summary": "Tesla lifts 2026 spending plans by a quarter as Musk funds AI and robotic dreams&nbsp;&nbsp;Reuters",
       "body_text": "",
       "event_type": "earnings",
+      "publisher": "Google News",
       "tickers": [
         "TSLA"
       ],
@@ -180,6 +266,7 @@
       "summary": "Tesla's stock has underperformed all of its megacap peers so far this year as global competition ramps up in the electric vehicle market.",
       "body_text": "",
       "event_type": "earnings",
+      "publisher": "",
       "tickers": [
         "TSLA"
       ],
@@ -197,6 +284,7 @@
       "summary": "",
       "body_text": "Elon Musk's Tesla's (TSLA) bitcoin BTC $ 78,409.11 holdings were unchanged in the first quarter of 2026, with the company continuing to hold its 11,509 BTC stockpile.\nThe company booked an after-tax impairment loss of $173 million on its digital asset holdings, according to its first quarter earnings report.\nThe value of that stash declined as bitcoin fell from around $90,000 at the start of the y",
       "event_type": "earnings",
+      "publisher": "CoinDesk",
       "tickers": [
         "TSLA"
       ],
@@ -214,6 +302,7 @@
       "summary": "美國股市17日大漲，道瓊工業指數大漲868點，標普500指數、那斯達克綜合指數、費城半導體指數再創新高。本周投資人持續緊盯中東局勢變化，及美股財報季，尤其是由特斯拉（Tesla）打頭陣的科技七雄的業績。",
       "body_text": "",
       "event_type": "earnings",
+      "publisher": "",
       "tickers": [
         "TSLA"
       ],
@@ -231,6 +320,7 @@
       "summary": "Elon Musk's Terafab AI chip project in Austin, Texas, is gaining a crucial new partner: Intel. On Tuesday, the American chipmaker announced it was signing on to help design and build the sprawling facility, which would supply AI chips to Musk's two companies, SpaceX (newly merged with xAI) and Tesla. Musk needs AI chips to [&#8230;]",
       "body_text": "Posts from this topic will be added to your daily email digest and your homepage feed.\nSee All Transportation\nPosts from this topic will be added to your daily email digest and your homepage feed.\nSee All AI\nPosts from this topic will be added to your daily email digest and your homepage feed.\nSee All News\nThe chipmaker will help design and build a semiconductor factory for SpaceX and Tesla.\nThe c",
       "event_type": "earnings",
+      "publisher": "The Verge",
       "tickers": [
         "TSLA"
       ],
@@ -239,365 +329,500 @@
         "TSMC"
       ],
       "guidance_direction": null
-    },
+    }
+  ],
+  "general_news": [
     {
-      "title": "Elon Musk announces disappointing Tesla Optimus update - Teslarati",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVVlibVZCXzFsLVpQQTZ2dlhEdEIyOHNfaG5NNlNlWkxkSjZrLXBIUDJtakt3aXRFMTY3cV9nMVVxb0R3emU5OUFpdWQtMHM5QW9WRjFWS0JsMXRBc09OaTVPYnl2cVQ1LWg0SDVkaEphZnBPbnV4MnlXQ2ZIc2xNbWE2dHVYVTYw?oc=5",
+      "title": "As Elon Musk’s Neuralink turns 10, Tesla CEO hints at achieving Brain Telepathy in patients; says: May be - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNSnNNeVpUUlFxUzlBdWtaa25QVXRKck1NQVcwOW13RUQzQzRnV2trejB5azNlLTNjTk81WmVuQ045Zm1RODVQbnhCdjZ5eXhjWENybmFnTEFtaUN6VWZKdlhrLWhzWUFCOUVtNnQ0Ml80NlJfNVhpSVJRVGd2OF9JOTNfMlJFT3U2bHNrcU9DdS1JVXRmWF9rdUFhVEloNE85dTJTcEZpbFY0eGYwZW1jQUZhMDA4NW94a2Qtd05UdW5jWHYzdkV1czAtRGNlUFhLWG5DaWNwODNMZGRYM0ZTVGtmSEFVOHQ3a2ZCcHhkVlhzbHd3aEJCUTFWU1ViYWxnaDBBdlNmSW1INmUxZnVDZEdpeGVoNllGMHdz0gGgAkFVX3lxTE9tWHNjUm5LLXhaT05UbjdkaHEyRnJ6aDhkbm90dEpyNnVVdUgwMkZ4djBtNGFYaHc2QXpSMFFraHRuS2phaTVmVk43cDMzdTJwc2FfdEVUdFNBUFI1NTNqTUxIcFRrSGFrcmkzcmdyZnZnLVVUUVc4Qk5sbzdTUm5raXprN3ozQW54ZmZUWWFvNXJfdGZ6Znk3UlBIdno4UEN2TFRqa2ZiOWhKS3ItQUY2ZnRuUkItN21qWHZ6ODJ4OHhjSEhnam4yelJHYmc4NTRtUTBFY2syXzhXX3g1NGhLVHhjX1pMZXM5dlA0ODlfcHRZQzFUeXlRczJ0WG9EQXNXSUN4V2FGTlEydERLM215RlJuMG45cjJLMUM4Z2l5Qg?oc=5",
       "source": "Tesla/SpaceX",
       "category": "🏢 科技廠動態",
-      "published": "2026-04-01T05:44:16+08:00",
-      "summary": "Elon Musk announces disappointing Tesla Optimus update&nbsp;&nbsp;Teslarati",
-      "body_text": "",
+      "published": "2026-06-25T10:34:00+08:00",
+      "summary": "As Elon Musk’s Neuralink turns 10, Tesla CEO hints at achieving Brain Telepathy in patients; says: May be&nbsp;&nbsp;The Times of India",
       "event_type": "news",
+      "publisher": "",
       "tickers": [
         "TSLA"
       ],
       "companies": [
         "Tesla"
+      ]
+    },
+    {
+      "title": "Xiaomi Launches Robotic EV Charging Arm That Automatically Plugs In Parked Cars, Reviving A Tesla Idea Elon Musk Never Delivered - Yahoo Autos",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOd3NIR1o5MjFWZ2duaTRDY2FRUVd5cmYxRTA4aFV2cndBMEt4LVFiQlhRdENxdFc1N1ZMeUJOeUhYcVBleEpkQ0lWcVN4OEc0b01ocmdERUM5aWU3M0otRDFUcENOZ1FTZER3VVEya3ltWk9va1Y3T2VvVXBMOGc2QS05OXNGU3ZWUXFYaXVEQlM0WmxSTGxyOGhQblB6UHY3bnF1YQ?oc=5",
+      "source": "Tesla/SpaceX",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-25T08:31:00+08:00",
+      "summary": "Xiaomi Launches Robotic EV Charging Arm That Automatically Plugs In Parked Cars, Reviving A Tesla Idea Elon Musk Never Delivered&nbsp;&nbsp;Yahoo Autos",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "TSLA"
       ],
-      "guidance_direction": "down"
-    }
-  ],
-  "general_news": [
-    {
-      "title": "不畏英特爾搶單特斯拉 台積電台南2奈米廠將動土了",
-      "link": "https://ec.ltn.com.tw/article/breakingnews/5433690",
-      "source": "自由時報 財經",
-      "category": "💰 財經與總經",
-      "published": "2026-05-12T08:43:31+08:00",
-      "summary": "外媒陸續釋出美國半導體大廠英特爾（Intel）在川普政府力挺下，將迎來與蘋果（Apple）、特斯拉（Tesla）代工訂單，但台灣半導體供應鏈仍不看好英特爾的晶圓代工能力，...…",
-      "event_type": "news",
-      "tickers": [
-        "2330",
-        "AAPL",
-        "TSLA"
+      "companies": [
+        "Tesla"
       ]
     },
     {
-      "title": "Vintage Tesla Pre Madness Edition / Anti Elon Tesla Club Decal / Vinyl Sticker / Anti Elon - portalcantagalo.com.br",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYkZURjU4ZGJKbjdXajdFYnFtdlVZRzdUSlZkd2FNd3h3cjljek1lV1QyZWg4dHFqUERvU2x2MVF0dm1JakF1aVE1Wm9NanZwYjdaNkpzd2doZHdLcXlUbHNLRUVtZnlvOU1BdXQ5YzVucjA4WXI4ekFJYVBNU2ZTWUVFNGFtTm96V2tDdDFrUHZfZmQ2WDNHOVhfX2MzY0pMV01pNndYYlI?oc=5",
+      "title": "📅 The #MCPDevSummit Seoul schedule is live! bit.ly/4uRoc95 Join us August 13-14 in Korea for two days of technical talks, implementation stories, & conversations shaping the future of agentic AI & the Model Context Protocol. 🎤 Hear from leaders at Tesla, A - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjMi1rS0EtY1FXbUUxdHhrOG9fSlZuc2pkNjVza2NibVJac0Q0YWI4d0EzY19fXzludVpwQnJRTy1IX0thbmExNVhSZGYybGdkRGdvaXp0NEdwRUNuN2MzcHZxTmQ2YlE",
+      "source": "X @swyx",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-25T08:00:32+08:00",
+      "summary": "📅 The #MCPDevSummit Seoul schedule is live! bit.ly/4uRoc95 Join us August 13-14 in Korea for two days of technical talks, implementation stories, & conversations shaping the future of agentic AI & the Model Context Protocol. 🎤 Hear from leaders at Tesla, A&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "TSLA"
+      ],
+      "companies": [
+        "Tesla"
+      ]
+    },
+    {
+      "title": "Elon Musk loses trillionaire status as SpaceX and Tesla stock drops - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQa1MzYTc3djA3UUNJOHhEejFzcEZoQVpLYkFLaTVFandYQkdXcENFeTB6WWNwdFlVWENUaGF4NGIyMXhrMnVZZktvRDBZSzhnc0t4c1pCcFJxWVdNTFgwdkFqTUxJNjhtblpaeGFTd2MybHhQS3I5dTEyRGQ5THAwb3ItNWNBQjA?oc=5",
       "source": "Tesla/SpaceX",
       "category": "🏢 科技廠動態",
-      "published": "2026-05-12T08:25:30+08:00",
-      "summary": "Vintage Tesla Pre Madness Edition / Anti Elon Tesla Club Decal / Vinyl Sticker / Anti Elon&nbsp;&nbsp;portalcantagalo.com.br",
+      "published": "2026-06-25T06:45:00+08:00",
+      "summary": "Elon Musk loses trillionaire status as SpaceX and Tesla stock drops&nbsp;&nbsp;The Guardian",
       "event_type": "news",
+      "publisher": "",
       "tickers": [
         "TSLA"
+      ],
+      "companies": [
+        "Tesla"
       ]
     },
     {
-      "title": "Apple's Tim Cook and Tesla's Elon Musk among top US CEOs to accompany Trump to China - Australian Broadcasting Corporation",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOHFKRHVENmRoVldhY3M2ck5Lb1hFSnI1REtnanRsSkItYUtNYkVLaS14Q0lZelpiODNSSlUtTS00WC0xUl9nRGxvTVpzeVBfTmtlRkdsQjg3aDJWZC1PTnlHb0FMQmpfei0xbDFWVHVDRWFpMVVpbmhydkJ5RElXUm9LLUpkNkN3YzgtT2J1bDRpLTREZ0lDdUVqTFo4d1MtLUVqWmpZM05HSEFPc2RsNg?oc=5",
+      "title": "Tesla sued over deadly crash into a Texas home - Austin American-Statesman",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbkppR1ZuSm9GMUJ0TEpGWDNtQ0d6dm9nOVlRTERud0c5dzNGelBnVE50TUtVRXNEVmxLbmx6MVNTNzNPOW1jMHVPbUlPNmprVFBPYnZVRmJJaGY0NUVxMjRWVGVHc2RjR0lRSUJmTThDdHIyclhGRG1nUi1MeUFURG9XOWhJQU1wQTlmWjhJOWtTNzl0RTRBMm9YV2Y?oc=5",
       "source": "Tesla/SpaceX",
       "category": "🏢 科技廠動態",
-      "published": "2026-05-12T05:08:05+08:00",
-      "summary": "Apple's Tim Cook and Tesla's Elon Musk among top US CEOs to accompany Trump to China&nbsp;&nbsp;Australian Broadcasting Corporation",
+      "published": "2026-06-25T05:22:30+08:00",
+      "summary": "Tesla sued over deadly crash into a Texas home&nbsp;&nbsp;Austin American-Statesman",
       "event_type": "news",
+      "publisher": "",
       "tickers": [
-        "AAPL",
         "TSLA"
+      ],
+      "companies": [
+        "Tesla"
       ]
     },
     {
-      "title": "Nvidia, Lumentum, Intel, Micron, Qualcomm, Tesla, Moderna, Circle Internet, and More Movers - Barron's",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93YUxyN2J0MWdTNnJid2RyVDZQcGt1OVFvODZFTGwtMHd1dVY1Y1Q1aDhuT0w5YzRfbXRKZzlibVN0LW9MdF9XX203VTl2THpQTmp1cjhUUml3YTdqRXNsQk9SUTY?oc=5",
-      "source": "Qualcomm/Arm",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-12T04:40:00+08:00",
-      "summary": "Nvidia, Lumentum, Intel, Micron, Qualcomm, Tesla, Moderna, Circle Internet, and More Movers&nbsp;&nbsp;Barron's",
-      "event_type": "news",
-      "tickers": [
-        "NVDA",
-        "TSLA"
-      ]
-    },
-    {
-      "title": "Tesla's Elon Musk, Apple's Tim Cook among CEOs set to join Trump on China trip - AOL.com",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9IZ0tkSF9idG1VUEN3QnZXVDFLTWg4RGdkUTVqUmVTWUM4QlI4S3VvOWNZQUZ0SkxWZU5sRW0zMU1BT2VjRER2RDBoMkU0N1JDZDZyWXUwanAxVERkZWV6Q2djemd2Wk13VWtiNWNMQTROLWR2YWUwU0t1SQ?oc=5",
+      "title": "Family sues Tesla for wrongful death in Autopilot crash in Texas, US - Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeG5ZVmN3bi0yZDVpZ2RWLVU4VjRCOWJFV2l1a2pTWjVHaW80Xy1TTXJuLWJWdXVEeWVsWHZpUXBaQldGZVIyR3VianpYZUg2UEgxNFplZVBXRlBZQlJpazlYRDR1VjZHbDB2dXVoTEZFUkQ4bVR4ZzVQTGhJRHA1cDViX0NQWmRET0RGWVFqNTU2U2pFVmVQR3NtNmY3ak5nbmxzbHBGVno1Y1g0WUJQctIBtgFBVV95cUxOdHd4UGhJY0xjVW5sYkM3cmQ5QzFTTHVJaEt3d19VTXRjelNpNHdJVjRIa3laTkFnTFNvYV9ERUk2Yld0Y2RSQlF3RWZMU2ctUGhHUGFnX3hRMFhtbkNGdVpsWnpMY2d1SVg2cS1HZGd0WXpMQ1ByUHZzMk1YcVdPSzJDNWhzTmRPT0JRbjgxUE1BVlBjTU5XQ2ZEZUVoMW9aWHBjdWg3alZqM0stMzJ4TTFDampldw?oc=5",
       "source": "Tesla/SpaceX",
       "category": "🏢 科技廠動態",
-      "published": "2026-05-12T04:32:26+08:00",
-      "summary": "Tesla's Elon Musk, Apple's Tim Cook among CEOs set to join Trump on China trip&nbsp;&nbsp;AOL.com",
+      "published": "2026-06-25T04:53:40+08:00",
+      "summary": "Family sues Tesla for wrongful death in Autopilot crash in Texas, US&nbsp;&nbsp;Al Jazeera",
       "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "TSLA"
+      ],
+      "companies": [
+        "Tesla"
+      ]
+    },
+    {
+      "title": "TESLA: NatPower & Mega Munich! Tesla and NatPower announced a $5 billion multi-year supply and execution agreement for more than 25 GWh of Megapack sites in Italy and the UK. The deal launches delivery of the first five major projects developed in rec - x.com",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1YcUNueGpKX2gyUC1UZ1RGTXpiRmtrQlViN016c3dQa1huZ2FkYnNjcnNlaEgwUEdQRkx1Rkk0SUdfbk1KV1I2R0h5X1VuQjd5WHozWGo0M1dzZFRyTVJEd1paVmpseVJwcHZEeG9B",
+      "source": "X @ollama",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-24T08:26:40+08:00",
+      "summary": "TESLA: NatPower & Mega Munich! Tesla and NatPower announced a $5 billion multi-year supply and execution agreement for more than 25 GWh of Megapack sites in Italy and the UK. The deal launches delivery of the first five major projects developed in rec&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "TSLA"
+      ],
+      "companies": [
+        "Tesla"
+      ]
+    },
+    {
+      "title": "One of the biggest things Tesla FSD has changed for my family is how we use road trip time. A lot of parents ask me how my kids spend so much time learning, reading, and asking questions, and why we don’t load up our summers with endless camps. The trut - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGMTM3WWNPcmRZSGxKSlhORmdkTGpWS2lPV1c3VTdta28wTkk5NFo0Z1ZRcGw4UVBxV3R0T3FXUF9TWVJhRDZqZ0x1SlhsNU9vTC1VWGJtbk1iY0x4VE50aGZ5MTc",
+      "source": "X @togethercompute",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-24T06:55:52+08:00",
+      "summary": "One of the biggest things Tesla FSD has changed for my family is how we use road trip time. A lot of parents ask me how my kids spend so much time learning, reading, and asking questions, and why we don’t load up our summers with endless camps. The trut&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "TSLA"
+      ],
+      "companies": [
+        "Tesla"
+      ]
+    },
+    {
+      "title": "HERE ARE THE 30 HIGHEST PAID CEOs IN THE S&P 500 VIA WSJ 🥇 Elon Musk, Tesla $TSLA: $158,359M 🥈 Shankh Mitra, Welltower $WELL: $821M 🥉 George Kurtz, CrowdStrike $CRWD: $248M 4. Hock Tan, Broadcom $AVGO: $205M 5. David Zaslav, W - x.com",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zaXNTR2pNQ2Jxb1NpU2dsTGowNnZBTVVJLXloQko1OGliVmc0bTA2NXN3ODk3QmFWTlVkT0pSdzFsbnFGNldIX19hNkQ5cXlpOFBfLVpaUVUzbFFnN05RLWtkZlViLUFJU1BuNVZB?oc=5",
+      "source": "X @AMD",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-24T06:31:33+08:00",
+      "summary": "HERE ARE THE 30 HIGHEST PAID CEOs IN THE S&amp;P 500 VIA WSJ 🥇 Elon Musk, Tesla $TSLA: $158,359M 🥈 Shankh Mitra, Welltower $WELL: $821M 🥉 George Kurtz, CrowdStrike $CRWD: $248M 4. Hock Tan, Broadcom $AVGO: $205M 5. David Zaslav, W&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "",
       "tickers": [
         "TSLA",
-        "AAPL"
+        "WELL",
+        "CRWD",
+        "AVGO"
+      ],
+      "companies": [
+        "Tesla"
       ]
     },
     {
-      "title": "Elon Musk tours Intel’s semiconductor fab plant in Hillsboro ahead of Tesla, SpaceX partnership - KPTV",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdlc5X2RmZm5VU2pjVG1Fd195SXB6TC0ycXpqb2pLN0dqN3ZpeTZhX2lVYW1XSFJKQ3RhcHZ2TEM5TjJPYzh6blNIVXNmSjRZWE9mVWlZaG0yVGNZSFRQWk5Td3pDZFlScFY1R2pBTUtCVVIySjVIWVdNejZHbnNTX01KNkhGMlh4QldvNVNYcEhTVVBaZHZZQjh3b3dicWt4RlZDczVZelRfUUE3ODNDVHhNZXJIY1pHbU5vUA?oc=5",
-      "source": "Tesla/SpaceX",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-11T06:50:00+08:00",
-      "summary": "Elon Musk tours Intel’s semiconductor fab plant in Hillsboro ahead of Tesla, SpaceX partnership&nbsp;&nbsp;KPTV",
-      "event_type": "news",
-      "tickers": [
-        "TSLA"
-      ]
-    },
-    {
-      "title": "AI4為跳板、AI5為目標　樂金Innotek叩關Tesla ABF載板鏈",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000754529_XPN6D9EW117Z5JLC0W5BY",
-      "source": "DIGITIMES 半導體",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-05-11T02:46:39+08:00",
-      "summary": "樂金Innotek（LG Innotek）傳正積極爭取為Tesla目前主力量產的AI4晶片供應ABF載板。據韓媒ZDNet Korea引述業界消息，樂金Innotek預計於2026年第2~3季與Tesla展開AI4用ABF載板量產認證程序。儘管目...",
-      "event_type": "news",
-      "tickers": [
-        "TSLA"
-      ]
-    },
-    {
-      "title": "This Week In Tesla: Robotaxi Ramp, French Sales Grow 111%, NHTSA Recalls And More - Tesla (NASDAQ:TSLA) - Benzinga",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTVBubDdRRkZjRUc4VGJIbmpZTXZHekozVHJqQUlNYkRZWlhJbHFEVGhBRzZROXhvRWM1VFdnd3VqbmxxQW14eTV4UmpnNkx2UDItcnhGZzBVMGV5NVpUNE1hVnVpZmc1ZmFzNmVzUm95bnlMUi1RaFpfMjZLZEIzSDdZejR3UkNkd1hrQ3dZa1liWlNSZzdoV253WllOb3pXWWdfWlpQUlpSNXVwODhWcmFXbzdaTkdLN0RGTHF1dmxPVzR6TUg5bTdn?oc=5",
-      "source": "Tesla/SpaceX",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-10T21:25:36+08:00",
-      "summary": "This Week In Tesla: Robotaxi Ramp, French Sales Grow 111%, NHTSA Recalls And More - Tesla (NASDAQ:TSLA)&nbsp;&nbsp;Benzinga",
-      "event_type": "news",
-      "tickers": [
-        "TSLA"
-      ]
-    },
-    {
-      "title": "Last Tesla Model S and X Roll Off Production Line - Gizmodo",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYzR4VEYzSWdRTTVyb1lFdk84UGhXTFZ4Mms2T1BxVXJWNllWNWZCRnZzRVc4MG9hb29sWEVKQldmak5xVWd6SGItQ0Fnb2p0OTh0OENTTlJYRGM5NDBYajZWeFdyOE9fN2tpOExvNUVaTWZBbVVJLUxpd2xOYTVMeFJjUktuQnJyeVZaZS1NQ04zWnVrT0Fn?oc=5",
-      "source": "Tesla/SpaceX",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-10T18:00:43+08:00",
-      "summary": "Last Tesla Model S and X Roll Off Production Line&nbsp;&nbsp;Gizmodo",
-      "event_type": "news",
-      "tickers": [
-        "TSLA"
-      ]
-    },
-    {
-      "title": "Wedbush sends blunt message on Elon Musk’s Tesla and Intel deal - thestreet.com",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPd2dGMW9nT0lxSmlqLXpNNW1vVnVKcHdzNm1rdnhFOWVBalU0YXkyVk4zNUpoMzFNVlBsMW5OUW1FZWJmQ3cxbXNfZWJqR2R5QWhmbXZGRUpZUXpjcmNpaHBKMjZvQjBzcFh1UXBfeHFwbkp2anJRMHRMTENsMzRoek1IaS1jdTVtemJTY2hzd3diMGdjdkhqc3licWYxWWww?oc=5",
-      "source": "Tesla/SpaceX",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-10T06:37:00+08:00",
-      "summary": "Wedbush sends blunt message on Elon Musk’s Tesla and Intel deal&nbsp;&nbsp;thestreet.com",
-      "event_type": "news",
-      "tickers": [
-        "TSLA"
-      ]
-    },
-    {
-      "title": "US Judge will not rubber-stamp SEC settlement with Elon Musk - driveteslacanada.ca",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1hRjRYWkNQX0NCa293VW9hblVXZHdxQlItOHVHcTZXSllxUjZGSXlqWGNYelp3ZHVkMlowMFZwMU02Nkw2UXpaMDVBX3BwUQ?oc=5",
-      "source": "Tesla/SpaceX",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-10T02:10:48+08:00",
-      "summary": "US Judge will not rubber-stamp SEC settlement with Elon Musk&nbsp;&nbsp;driveteslacanada.ca",
-      "event_type": "news",
-      "tickers": [
-        "TSLA"
-      ]
-    },
-    {
-      "title": "Elon Musk tried to hire OpenAI founders to start AI unit inside Tesla",
-      "link": "https://www.ft.com/content/c93ba0c9-caec-4707-8f27-a1abb8de115e",
-      "source": "Ars Technica AI",
-      "category": "🛠️ AI 工具與實戰",
-      "published": "2026-05-07T21:14:01+08:00",
-      "summary": "Musk was “prepared to do the for-profit, provided he would get control.”",
-      "event_type": "news",
-      "tickers": [
-        "TSLA"
-      ]
-    },
-    {
-      "title": "Tesla Cybertruck too safe for even Musk’s biggest critics to ignore - Teslarati",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOc1pYaXlJeHktMlo2ZDNDOGNPdjd6c0kxS3Bpak1MSWZvenFiRHF5R3hFS1ZYbUpRaFlPSmthbWVCbTRqTVhGZUVLT1o5djlXN1JmWjFLTUdkSDZVRExYUThDR3h2SldJNzVoalBwbFc5c3FDQUxIcWtCVjNNYkdrdm5GOWJ1Q0pUWTFHR2l3?oc=5",
-      "source": "Tesla/SpaceX",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-07T08:15:00+08:00",
-      "summary": "Tesla Cybertruck too safe for even Musk’s biggest critics to ignore&nbsp;&nbsp;Teslarati",
-      "event_type": "news",
-      "tickers": [
-        "TSLA"
-      ]
-    },
-    {
-      "title": "Elon Musk’s Last-Ditch Effort to Control OpenAI: Recruit Sam Altman to Tesla",
-      "link": "https://www.wired.com/story/elon-musk-recruit-sam-altman-tesla-ai-lab-trial",
-      "source": "Wired AI",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-05-07T07:23:45+08:00",
-      "summary": "Messages between Shivon Zilis and Tesla executives reveal plans in 2017 to start a rival AI lab, potentially led by Altman or Demis Hassabis.",
-      "event_type": "news",
-      "tickers": [
-        "TSLA"
-      ]
-    },
-    {
-      "title": "Tesla Semi Lands 370 Unit Order: Is Jay Leno Right About Game Changer For Elon Musk's Company? - Benzinga",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNY3lHMEFTN0pwT3AwRm51QUtmWG1fWDAtek9YTVcxc1R0UVRRdk5HeG0tQjVyejUwdVNyRldRZUlOc1c3OGpmLTNEMXZHdkhESFJPRDg2OW8zVzR6UFUtQ3E0SU1CUEVybWg1VVB1ZWd0SkVHdDRoYURycnhXWUdWS3g5bVQzQVk3Sk5kUXVYNXVKSjFxSjdqODNVaWVMcEZMWDJGWE51U3ZaZTVFOXhrNkE0S3hCOWViYjhwbDFsRGxqR2hwZTVjZmJ5bjRRSzAzSUFiTW1scmFJTVROSWNVRnBEbw?oc=5",
-      "source": "Tesla/SpaceX",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-07T06:46:40+08:00",
-      "summary": "Tesla Semi Lands 370 Unit Order: Is Jay Leno Right About Game Changer For Elon Musk's Company?&nbsp;&nbsp;Benzinga",
-      "event_type": "news",
-      "tickers": [
-        "TSLA"
-      ]
-    },
-    {
-      "title": "Elon Musk tried to recruit Sam Altman for role at Tesla before falling out at OpenAI - Financial Times",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5hNl9YSzRFM1pwLUZDQmhPWTl2U2FLb1BIeVRad2U1V2JfMEtqTGNXbjEtZkxNSS1QNTIydVVGQWUzZkhOdlZwSnVUVVJJMFp2SW05amlLV21ya3BXS3FZZFptejRJZFNGOWRkTEZSeG4?oc=5",
-      "source": "Tesla/SpaceX",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-07T06:14:31+08:00",
-      "summary": "Elon Musk tried to recruit Sam Altman for role at Tesla before falling out at OpenAI&nbsp;&nbsp;Financial Times",
-      "event_type": "news",
-      "tickers": [
-        "TSLA"
-      ]
-    },
-    {
-      "title": "OpenAI trial: Brockman rebuts Musk's take on startup's history, recounts secret work for Tesla",
-      "link": "https://www.cnbc.com/2026/05/05/open-ai-altman-musk-trial-brockman-testimony.html",
+      "title": "Tesla faces federal probe after Model 3 slams into Texas home, killing 76-year-old",
+      "link": "https://www.cnbc.com/2026/06/22/tesla-nhtsa-model-3-crash-autopilot-katy-texas.html",
       "source": "CNBC Top News",
       "category": "💰 財經與總經",
-      "published": "2026-05-06T06:27:03+08:00",
-      "summary": "OpenAI President Greg Brockman concluded his testimony on Tuesday as the blockbuster trial between the AI startup and Elon Musk rolled into its second week.",
+      "published": "2026-06-23T08:44:14+08:00",
+      "summary": "Harris County authorities said that the driver, Michael Butler, said that he had been using Tesla's partially automated driving systems.",
       "event_type": "news",
+      "publisher": "CNBC",
       "tickers": [
         "TSLA"
+      ],
+      "companies": [
+        "Tesla"
       ]
     },
     {
-      "title": "As Tesla Passes Another One Of Its FSD Goalposts Without Autonomous Driving, It Has Become Clear It's Likely Never Happening (And That Was Always the Plan) - Autonocion.com",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96cXJwbzFiWGJjSmpqZjNvREdQZVlsdmNabnRPd0JWdEtZQzJFQWxjQjljbVpZRWx0c25UU3JSWUpMbHJHX2FIT2RLZVpLdmhveDFKVkpyLWFRRGhlZ0thNi1ZS0RZQ29QSk1GMFpSQlM?oc=5",
+      "title": "It's been one year since Tesla launched Robotaxi! @thejefflutz pointed out that while the rollout hasn't been as fast as many hoped, the progress behind the scenes is pretty remarkable. Cybercabs are showing up in growing numbers at Giga Texas, some now - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHSERHelZCc09CdVlKUGg2SXRYNHptbGpFa2h0ejhMSzBnemNKbVR2QWNxWGM4Um0wN3pQMGFVdUJMTHJ3MTFCaXgxZ3BtVXVoSzBfdkdnNUlya2x4QzJETQ",
+      "source": "X @togethercompute",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-23T08:15:13+08:00",
+      "summary": "It's been one year since Tesla launched Robotaxi! @thejefflutz pointed out that while the rollout hasn't been as fast as many hoped, the progress behind the scenes is pretty remarkable. Cybercabs are showing up in growing numbers at Giga Texas, some now&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "TSLA"
+      ],
+      "companies": [
+        "Tesla"
+      ]
+    },
+    {
+      "title": "Tesla finally clarifies fatal Texas crash, confirms driver manually overrode acceleration - Teslarati",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQS2lmYVBfRnR5c3Y5QWlZTHplc01vbWVMN1hLVHROcWhHRUl0bnlSMWVSUWFjNDRjRG9ValBZdzdiZzJDLWxDVlFrMUI0M1YzQ2Y0b295eWhJMUJLcDVxQVhOODFrT3h5VlZfNk1EWEhaNVBUa2ZXX3JGc3pjS0Q3NWpmNHBqUHlLTzJrSWhoVVh5eThaNVl2bGhhdDZYTmFlRzlvRG5fTE9YX2Q0dkQ1ZDlvZklFZw?oc=5",
       "source": "Tesla/SpaceX",
       "category": "🏢 科技廠動態",
-      "published": "2026-05-06T05:31:18+08:00",
-      "summary": "As Tesla Passes Another One Of Its FSD Goalposts Without Autonomous Driving, It Has Become Clear It's Likely Never Happening (And That Was Always the Plan)&nbsp;&nbsp;Autonocion.com",
+      "published": "2026-06-23T06:41:34+08:00",
+      "summary": "Tesla finally clarifies fatal Texas crash, confirms driver manually overrode acceleration&nbsp;&nbsp;Teslarati",
       "event_type": "news",
+      "publisher": "",
       "tickers": [
         "TSLA"
+      ],
+      "companies": [
+        "Tesla"
       ]
     },
     {
-      "title": "2 Notable Numbers for Tesla Stock Today. Which One Matters More. - Barron's",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5rcjRVR2ZoVnF6TFQxMGJ3dDhYcjlDWTZLODZxT1plV1VfYWtVbF9JVGwxQXl1dDJJTHg4bXVrS1gwRmdDRWhnVDZSWG12dTV1QkhXejluM0tDM1V5SGZVZHR2WVBLSUk2X0J6Z0I0M1NsNFFsTTV3V0pOTHhqUQ?oc=5",
+      "title": "TESLA: Tesla China made its first appearance at the 4th China International Supply Chain Promotion Expo. They had the first deconstructed Model Y L, showcased a Model 3 and Y, Optimus, the AI 4 chip, V4 Superchargers, Powerwall, and Solar Roof system - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1nZDJ6T3RpWkdHNDAxZm1PMURVNWNScWM0YTBnWG00Z3VkbjVGYjI4SVF6dlVsN29CME0wdnRMazdjWUpjUGloVjFiQkdZV1E1T0tKd0xOSDcyY1MzNlZ2YTFXaw?oc=5",
+      "source": "X @ylecun",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-23T06:26:45+08:00",
+      "summary": "TESLA: Tesla China made its first appearance at the 4th China International Supply Chain Promotion Expo. They had the first deconstructed Model Y L, showcased a Model 3 and Y, Optimus, the AI 4 chip, V4 Superchargers, Powerwall, and Solar Roof system&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "TSLA"
+      ],
+      "companies": [
+        "Tesla"
+      ]
+    },
+    {
+      "title": "Tesla crash that killed a woman under US federal investigation - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sMjBDUGxEME0xTjVySDZ6UUlGamV0NVlWZ0loYWR6SlZncTZYSjBmODNLZ1ZIcHhQUzIzZVAwQlJLSFkzRU9ka19ZbUUzOVd5ZHNNaC1XeGxqUQ?oc=5",
       "source": "Tesla/SpaceX",
       "category": "🏢 科技廠動態",
-      "published": "2026-05-06T04:22:00+08:00",
-      "summary": "2 Notable Numbers for Tesla Stock Today. Which One Matters More.&nbsp;&nbsp;Barron's",
+      "published": "2026-06-23T06:20:07+08:00",
+      "summary": "Tesla crash that killed a woman under US federal investigation&nbsp;&nbsp;BBC",
       "event_type": "news",
+      "publisher": "",
       "tickers": [
         "TSLA"
+      ],
+      "companies": [
+        "Tesla"
       ]
     },
     {
-      "title": "These Stocks Are Today’s Movers: Coinbase, AMD, Palantir, Tesla, eBay, GameStop, FedEx, UPS, Micron, and More - Barron's",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tVjNsTk0wMTVkN1U5VC1OVXRtOHdTNkJ6SVJpajJtM0tRQmVzSHdOQTMxcnEzQmQwaDNoNUh4NGg0VUQtTDYyRHkxUWF6Q2kybVNwMlB0aVJXQzd1MXpNRmloRzg?oc=5",
-      "source": "Barron's (Google News)",
-      "category": "💰 財經與總經",
-      "published": "2026-05-05T04:57:00+08:00",
-      "summary": "These Stocks Are Today’s Movers: Coinbase, AMD, Palantir, Tesla, eBay, GameStop, FedEx, UPS, Micron, and More&nbsp;&nbsp;Barron's",
-      "event_type": "news",
-      "tickers": [
-        "TSLA"
-      ]
-    },
-    {
-      "title": "Tesla Drivers Face a New Problem With Full Self-Driving - Barron's",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE02WDdYMXZYUzBOYnIxNnJmS0hwX0VEOEhuazZvRFJZVnZzR09LaEJ6Z2xLTDdWOHVheFdZMmtrMDE2emJUcElqajRDZlJNN3BaaUNNcDEzdnFDUG56cDdHNXE1eFh6M2EzaldUMkRNS3p0ZkxtMjhtelJoWDM",
-      "source": "Barron's (Google News)",
-      "category": "💰 財經與總經",
-      "published": "2026-05-04T01:27:00+08:00",
-      "summary": "Tesla Drivers Face a New Problem With Full Self-Driving&nbsp;&nbsp;Barron's",
-      "event_type": "news",
-      "tickers": [
-        "TSLA"
-      ]
-    },
-    {
-      "title": "Bill Gates Once Called Tesla's Semi Truck Impractical, But Gavin Newsom May Need Elon Musk's All-Electric Hauler To Bolster Clean Energy Bid - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeEVpc09OSjlnUEhzVkRDekI3Y3R0T2JtX0ktT01TZGpTVTlpR3FveHdUN1VtVEdOb1oweHR0dHFSQXdOQzV0eVNsa0hPenFVcDlqSjQ5M1NoUFZiRzlZYUU4MHduZFV3SEkwSS1kSkF2NEY5SkVoOWFwRWdVdzFJZUlXMElzbGRFWmcxMi1zeVJfZ3MtaDRxNXJ0cHJUMEk?oc=5",
+      "title": "Elon Musk Says Bill Gates Was Embarrassingly Wrong About the Tesla Semi - MotorBiscuit",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaDV2NXNxTTQ0NVhGUTY2TlZFRlVoVllUOHNzTXg2WGNQcnFiZVBhTTQ2SjI3TlRmTHBCbzdENTNqMmZFOEpKUk1NLUFvaHVXZ2xyQmR3WS1rQm9aR3RIUDA5d1ZoaU50R2o3VERuNWtmYmdqVjc1Z255djZQbEFMQmZ2RnJqbTFfeDBBQWlNbWE3M095OXZrVVZ1WEF6T0x6RGVv?oc=5",
       "source": "Tesla/SpaceX",
       "category": "🏢 科技廠動態",
-      "published": "2026-05-04T00:30:44+08:00",
-      "summary": "Bill Gates Once Called Tesla's Semi Truck Impractical, But Gavin Newsom May Need Elon Musk's All-Electric Hauler To Bolster Clean Energy Bid&nbsp;&nbsp;Yahoo Finance",
+      "published": "2026-06-22T06:37:36+08:00",
+      "summary": "Elon Musk Says Bill Gates Was Embarrassingly Wrong About the Tesla Semi&nbsp;&nbsp;MotorBiscuit",
       "event_type": "news",
+      "publisher": "",
       "tickers": [
         "TSLA"
+      ],
+      "companies": [
+        "Tesla"
       ]
     },
     {
-      "title": "Tesla's Week Explained: Elon Musk's $158 Billion Payout, Semi Truck Hits Production And More - Tesla (NAS - Benzinga",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOU1nNkFiZTFIbGQ0cUpQNUtOQV9nMGxfbUhUaE9UcC1xNVJJMktacmptZjJBQ3hVRnBGcXQ2anJfckczWGNqbUxTZ3MyeXlsTG83Q3VUSmFicHJGUVFMRDA4UmtDTnhtLTFLRHAzODM5WEIycmlISjBoVi1CVnM3dXpSWjFBSENfREZqN2xFY2hiVDNRT3JEd016QWx2clZZblNkY0V5X0dQT0xTVnpFMkxXVUZVS3VqZkpHUDM3ZW12ZDhPMVo0aGlBeU5IODg5SXNlUXFPRQ?oc=5",
-      "source": "Tesla/SpaceX",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-04T00:02:02+08:00",
-      "summary": "Tesla's Week Explained: Elon Musk's $158 Billion Payout, Semi Truck Hits Production And More - Tesla (NAS&nbsp;&nbsp;Benzinga",
+      "title": "🤖 💰 Largest AI companies by market capitalization (As of June 17, 2026) 1. 🇺🇸 NVIDIA — $5.014 T 2. 🇺🇸 Alphabet — $4.422 T 3. 🇺🇸 Apple — $4.385 T 4. 🇺🇸 Microsoft — $2.859 T 5. 🇺🇸 SpaceX — $2.546 T 6. 🇺🇸 Tesla — $1.500 T 7. 🇺🇸 Meta — $1.477 T 8. - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ENTVtRnJ1Z1pITXBCcHd6NWo0NW5aZ2NhRHVBYkhGUVNndUxSd3czUldlS29obi01cHpraFlJb2ZtLVZXbHVlejh3OW41alNBTUtrd2w2WVhPbWIyUjdz",
+      "source": "X @satyanadella",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-22T04:01:44+08:00",
+      "summary": "🤖 💰 Largest AI companies by market capitalization (As of June 17, 2026) 1. 🇺🇸 NVIDIA — $5.014 T 2. 🇺🇸 Alphabet — $4.422 T 3. 🇺🇸 Apple — $4.385 T 4. 🇺🇸 Microsoft — $2.859 T 5. 🇺🇸 SpaceX — $2.546 T 6. 🇺🇸 Tesla — $1.500 T 7. 🇺🇸 Meta — $1.477 T 8.&nbsp;&nbsp;x.com",
       "event_type": "news",
+      "publisher": "Google News",
       "tickers": [
-        "TSLA"
+        "NVDA",
+        "GOOGL",
+        "AAPL",
+        "MSFT",
+        "TSLA",
+        "META"
+      ],
+      "companies": [
+        "NVIDIA",
+        "Alphabet",
+        "Apple",
+        "Microsoft",
+        "Tesla",
+        "Meta"
       ]
     },
     {
-      "title": "Tesla confirms production of new electric vehicle - seven years after Elon Musk announced model - GB News",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOX2NJSjlORTRXMzV5UWJ1czZEYXdYU2RuTGg5R2Q5NHBBdE01Zk1MaHk1cXFWUTF1U3VGb0xuMFlhQU5odFluNklKZUN5QUNuS2oxSHNlUXZyd2JSUEdYVVVvT2QyRlZ1MDNEc00tMFdkVUw3X0VaMUhTUkpuaUd2NGFqek51a1VoR0Jfc3I2WQ?oc=5",
+      "title": "Elon Musk Nears 20% Voting Power In Tesla After Exercising Stock Options - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbEdTaklFeDg3aG1JSnZ1eWVfSWZ1dzJMbXJCcUZnYWxQTHRmYjk3ZUl0MTQxNGRnT2MyTDctVExuM2RGdExWQXJrWnNtdVUxRVAwYXBfMk8xbmRrTlg1Z2ZOdGZXMTMxd1VHdXg4SS0wdG5FYUJscE5ZWUJGWXB1QkJESFFxU1RoNF9TS19vM2paaWtF?oc=5",
       "source": "Tesla/SpaceX",
       "category": "🏢 科技廠動態",
-      "published": "2026-05-03T23:07:48+08:00",
-      "summary": "Tesla confirms production of new electric vehicle - seven years after Elon Musk announced model&nbsp;&nbsp;GB News",
+      "published": "2026-06-21T07:31:11+08:00",
+      "summary": "Elon Musk Nears 20% Voting Power In Tesla After Exercising Stock Options&nbsp;&nbsp;Yahoo Finance",
       "event_type": "news",
+      "publisher": "",
       "tickers": [
         "TSLA"
+      ],
+      "companies": [
+        "Tesla"
       ]
     },
     {
-      "title": "Tesla Model Y Continues To Defy Elon Animus In California - Forbes",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNDR4a3pWb19wbHhrRFk2ME4wOHVXX3NidzVTSXlVaDNRcFpTOWJzOTZUT0hNOGZFNkR3RmxsLVpZc0xlQzUzWEVZXzI5dUZobFBGTG9sbEdpT2FBMDZMS1dlNmQwUHNoXzdFc1RGWC14dzRHTml6U0tsU3BGMkZIUno4Zm1uZVh2V05XN21iVXVzTmY1QXpicnpiclZ5RThXNmN6Skp1VjNOd0RKOVR6MTBmaw?oc=5",
+      "title": "Elon Musk Says Tesla FSD Will Remember ‘Parking Preferences’ At Home, Office And School Drop-Off In Upcoming Releases - Yahoo Autos",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNclRidHR6VW9tUHl1MnhabkRqT3hOYUdFVWlfTUZBUWdiMUFFQ2FyU3FieEVVWW9wWkhudnBIelR3ZjdFeGxnMFE1ZHNaZWZxcG96aEx3VWw3VXdtNzJlQ3dGR1RaV1diX0ROWWJ6UjlOVVhWaXVZZ05OcVYyZjNXNXZId29pY0l4NWRlYWVETWFSZ1ByMFE?oc=5",
       "source": "Tesla/SpaceX",
       "category": "🏢 科技廠動態",
-      "published": "2026-05-03T23:06:06+08:00",
-      "summary": "Tesla Model Y Continues To Defy Elon Animus In California&nbsp;&nbsp;Forbes",
+      "published": "2026-06-20T23:30:51+08:00",
+      "summary": "Elon Musk Says Tesla FSD Will Remember ‘Parking Preferences’ At Home, Office And School Drop-Off In Upcoming Releases&nbsp;&nbsp;Yahoo Autos",
       "event_type": "news",
+      "publisher": "",
       "tickers": [
         "TSLA"
+      ],
+      "companies": [
+        "Tesla"
       ]
     },
     {
-      "title": "Elon’s Terafab Is Moving at “Light Speed” — and That Could Mean Big Things for Tesla - 24/7 Wall St.",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUzF3VTlLRmVvaHRMYTRQeXpib0dnMWMtSHBlYXp3aUxkZnd4VzBXLUY3akJZSEYxMWRTTlF5WThNZzBNek9Dc1doUGpQeF94cmZ5dFlrUEJPVFlDczdGUExxNUEtSF9vTS0tZlVVUjduZ09EYjRXZTRpN1JaV05PbENxLUhfbG1YbkF0dnMzZnhhQzE5WWNaRW03RzhrWHhEck5yOXl0ZmFaTmZSUVptSEJUeXNPNEt0R0V0TVFVdnM?oc=5",
+      "title": "New Space King vs. EV Giant: Musk’s SpaceX and Tesla, Which Is the Better Investment? - TradingKey",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNkpHNjJ4dVUzQXV2VkZkY2lwMjF2Sl92dDZJbnVSLUhwZWR2MTd4OVNMSnE4dGdMVkF1d2FZVnlHQ1U4ZDJjT3VuQWNxRzRlXzcwa0RCemctVXQwMExjNm1iRVViM1pnSXpLWWM5TU1zS1E5bl90SnZFQzBNNzctLUhsMWFrSVprbElnbDFiQUlhbEt4T2hTVzZ5cjFBZi03MmdKUkdGdGpkMVpYTEVHVU5xRFBLQmkxUklkTVhDdmtyOFhSX2VSVW8temRwRkFYWlFld2ppNWZXLUdndURvdlFxZ2ktUUdidEtz?oc=5",
       "source": "Tesla/SpaceX",
       "category": "🏢 科技廠動態",
-      "published": "2026-05-03T22:11:10+08:00",
-      "summary": "Elon’s Terafab Is Moving at “Light Speed” — and That Could Mean Big Things for Tesla&nbsp;&nbsp;24/7 Wall St.",
+      "published": "2026-06-20T23:07:03+08:00",
+      "summary": "New Space King vs. EV Giant: Musk’s SpaceX and Tesla, Which Is the Better Investment?&nbsp;&nbsp;TradingKey",
       "event_type": "news",
+      "publisher": "",
       "tickers": [
         "TSLA"
+      ],
+      "companies": [
+        "Tesla"
       ]
     },
     {
-      "title": "Elon Musk bets on the future: Tesla announces a new development in the automotive market - The Jerusalem Post",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqWmxkZEZXQ0tsU21ydFIyZzRzYm9uXzVXMndwQkExQ2lNZG1XeU9ueDFEbzRLWVc5ejRORkphQlRiWFFuT2NQT045SXZtZzB6aXVaOW1CZUpuYWxD?oc=5",
-      "source": "Tesla/SpaceX",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-03T21:00:00+08:00",
-      "summary": "Elon Musk bets on the future: Tesla announces a new development in the automotive market&nbsp;&nbsp;The Jerusalem Post",
+      "title": "陳立武大讚馬斯克創新思維，合作 Terafab 計畫並回憶蘇姿丰也曾來請益職涯",
+      "link": "https://finance.technews.tw/2026/06/20/intel-ceo-praises-musks-innovative-thinking",
+      "source": "科技新報",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-20T10:00:22+08:00",
+      "summary": "半導體大廠英特爾(Intel)執行長陳立武近期在參與Podcast節目時，分享了與特斯拉(Tesla)執行長馬 [&#8230;]",
       "event_type": "news",
+      "publisher": "",
       "tickers": [
         "TSLA"
+      ],
+      "companies": [
+        "Tesla"
       ]
     },
     {
-      "title": "Tesla spent $4.8m on Elon Musk security as costs rise - Latest news from Azerbaijan",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5HTGtGbE5tVGpGX3p6Q3pMRHRzeU50ZXpfRFJuNWNnUUh2M3lsTVU1TWJSdm1laUtFek5ldTN3a1I2SVZkMjd1NXJ6SkwxeWFLYW05TkotcGxMTGxoT2E2dFBZRlV3eE5wM0lrODk1emdxU1hjdHU1ZTV4eVk?oc=5",
-      "source": "Tesla/SpaceX",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-03T03:54:41+08:00",
-      "summary": "Tesla spent $4.8m on Elon Musk security as costs rise&nbsp;&nbsp;Latest news from Azerbaijan",
+      "title": "TESLA: Trademark 99893717 was filed by Tesla for the wordmark MEGAPOD. It is for modular data center hardware systems for AI computing. It includes self-contained units with computer servers, AI processing hardware, networking equipment, power distrib - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1iV29sRXRsVHVFbGsyUlpfa01yM2stRVlsWDZtMUFweTNoZFVtd2hNOWdvUlROcHBFbFFYdnVSWW0zeHo3NF9yRVBYZFkzTnBFV3NyVTdxM2QxX282U19iaUJ3Zw?oc=5",
+      "source": "X @ollama",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-20T07:11:17+08:00",
+      "summary": "TESLA: Trademark 99893717 was filed by Tesla for the wordmark MEGAPOD. It is for modular data center hardware systems for AI computing. It includes self-contained units with computer servers, AI processing hardware, networking equipment, power distrib&nbsp;&nbsp;x.com",
       "event_type": "news",
+      "publisher": "",
       "tickers": [
         "TSLA"
+      ],
+      "companies": [
+        "Tesla"
+      ]
+    },
+    {
+      "title": "Elon Musk says this part of Tesla ‘makes no sense’ - Teslarati",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNVdlTkFOQ0g4U0VCMExWRENGTVRKWi1WbmhOUjBLSzBMd0NiNzU0cmdfRzJxU095YWo1QlNsTVdLcm9WMC1abm5LRWg0U0FDekdtQVdPeXU5SW5IRGJROEVrMHlXX3lnaXNMM19vQkZibFNCV0tsT1E0ZXJEejk4Qy1MaFN0LTVIbUZhM0lJSnliSTNYeVNrRzk3SUU1WGgydENZOGRB?oc=5",
+      "source": "Tesla/SpaceX",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-20T00:31:54+08:00",
+      "summary": "Elon Musk says this part of Tesla ‘makes no sense’&nbsp;&nbsp;Teslarati",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "TSLA"
+      ],
+      "companies": [
+        "Tesla"
+      ]
+    },
+    {
+      "title": "Does a SpaceX and Tesla Merger Make Sense? Here's What Investors Should Know - The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOUmFZU3JuaGZQVWFEVk9RODVZV1dnYS02SENaSzZvYml5Y2tHdHEzaDN1SGtCS2Q2MEJ2NHZqRnN6NkNHU2hHSzVYNUJnSGk5dkh3LUU0Tm1ZZ2pfWThwYU13WTlWRWhadkYxY1Q0RzR0eDB2NXJ0SHlOZkVCQmxNREdFQVJEMURUUVZubnBoYkVQQVFDRV9jLXl2ZkVKay1ZSF82RmttRm4ycFBRQVEwVmxtYW9aSEpqcTNhbGoycE9WMkZsZU5rOUNuVUk2dERLS1VnSlVObzNZWHotb2pqVnE3ak04RUhCSU1xWUhXRF9vWFU?oc=5",
+      "source": "Tesla/SpaceX",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-19T08:25:24+08:00",
+      "summary": "Does a SpaceX and Tesla Merger Make Sense? Here's What Investors Should Know&nbsp;&nbsp;The Globe and Mail",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "TSLA"
+      ],
+      "companies": [
+        "Tesla"
+      ]
+    },
+    {
+      "title": "In a 1-1/2 weeks I will be giving one lucky subscriber the official TESLA CHINA YEAR OF THE HORSE MUG! This is a Tesla China exclusive and is not available in any other region. If you want to be eligible, subscribe now! - x.com",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ib0VVU2sxaS1SZ1pvTTVxUXFKaUxudV9iMncxc0xtVmRLck4yWVRweWdBUU1rVFAtSFVPb3ZGb2ZmS1ViUHNtb2I2UUVtY3JQT3JXUnBfWmREa2NxM1NZYldrVURZejlkc05GSXB3",
+      "source": "X @Cohere",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-19T08:12:36+08:00",
+      "summary": "In a 1-1/2 weeks I will be giving one lucky subscriber the official TESLA CHINA YEAR OF THE HORSE MUG! This is a Tesla China exclusive and is not available in any other region. If you want to be eligible, subscribe now!&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "TSLA"
+      ],
+      "companies": [
+        "Tesla"
+      ]
+    },
+    {
+      "title": "Tesla teases greater Grok FSD integration and ‘Banish’ feature ‘in about 3 months’ - Teslarati",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSkRhbG9oLUw3Qkg3T3dZWmdkYkNGYmVRYzRkSEdKMENmd3VfbjJEZTJtdDUzUXRjY2laWkJMdEhmalJXTU95YlROb1VhQV95X3NTQXgtdVBCZDVGYWlzYlZZVzQ3MFRlYm5rbWFXWWhleC1wdXdlZEJuQ25KWWx1dHBDMmUtcnVxTi1hU2U4WQ?oc=5",
+      "source": "Tesla/SpaceX",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-19T06:22:49+08:00",
+      "summary": "Tesla teases greater Grok FSD integration and ‘Banish’ feature ‘in about 3 months’&nbsp;&nbsp;Teslarati",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "TSLA"
+      ],
+      "companies": [
+        "Tesla"
+      ]
+    },
+    {
+      "title": "Elon Musk's Robotaxi Goals Get A Boost As Texas DOT Official Hails Tesla Cybercab - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZnV3cUZEWV8tSERHX1czWWxKd1k2endOdW1JMjNvSEZuZld6MGNsMF81b2EwWlUzX3FxT253cDZpbGNMUHVlZWU4YWNZRGlnR3hTWk5sb2dSSW04bDZNQXZGX1haX1ZHNlF6enRIX2tKUXpZbnNYTV9vSEFJLWIxbGkzVmJXQVFJSVBBU2Foc054ZVk2TWIw?oc=5",
+      "source": "Tesla/SpaceX",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-19T05:32:05+08:00",
+      "summary": "Elon Musk's Robotaxi Goals Get A Boost As Texas DOT Official Hails Tesla Cybercab&nbsp;&nbsp;Yahoo Finance",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "TSLA"
+      ],
+      "companies": [
+        "Tesla"
+      ]
+    },
+    {
+      "title": "Elon Musk Increases Voting Power in Tesla (TSLA) with Stock Opti - GuruFocus",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMWlpdzRzcTVQaW42Ymx2YXVJWGNYMU1sSVZKTVFjQjBzcThkSDBnUFY0TFhQakh4R2l0TUszX0Y5NDVIUWZxWHR1UFBwamhnZ0Jlc1MwZ0Q5NTV4Tl9NZWpoUGhnUmk3YmpEM0RPWDk1VG0xejI5ZHp2Y1VwVzFJX3UwOG5QOW1OTDZ5d3FGSmJKUXVVaU1jOW9yeVdVMUZkV2VBMjVUWTg1aG1sc3phQmpHbkE?oc=5",
+      "source": "Tesla/SpaceX",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-18T08:09:35+08:00",
+      "summary": "Elon Musk Increases Voting Power in Tesla (TSLA) with Stock Opti&nbsp;&nbsp;GuruFocus",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "TSLA"
+      ],
+      "companies": [
+        "Tesla"
+      ]
+    },
+    {
+      "title": "Tesla Full Self-Driving is getting a major parking upgrade, Elon Musk says - Teslarati",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUXd1dzR5UnM3YWVrZU1uYktNOEFBQ1prX3RZRHEtcHlJVldHS1FXY2lJOHJCc3RPM0NuYWE4ckZacVlvMXFYWFJBZ1gtMkNxMHJJUVl1aDhYeXV0VHd3aEpvc2wxd2UyXzBHb3lLZ3FlNmFEVGJ2bzY4NXdrbWVUWkRrUlo2alVPS1pWOXNpSi0?oc=5",
+      "source": "Tesla/SpaceX",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-18T07:49:24+08:00",
+      "summary": "Tesla Full Self-Driving is getting a major parking upgrade, Elon Musk says&nbsp;&nbsp;Teslarati",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "TSLA"
+      ],
+      "companies": [
+        "Tesla"
+      ]
+    },
+    {
+      "title": "SpaceX Will Probably Swallow Tesla – and Your Portfolio - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVzdLc3djQ2U2ZzlkbE1RMHJzWVBDZHNZc2RHX1FPZVkxVDU5cGhIb1BFUE4tb3JTSEZkQWY5MkhVRnRzUS1qOTRTbl9WallHSzFIN3ZJT3lyaHo2X2JyMlNXRExOdWRVeC1jMlhWbXdiWXlKMHhFQU83WVNUSU4tR0JNWWh2dlJFaVpLMUlicU9teEdCQzgycTRQbmRENG1wUXcwYU1zZXlpZjJfaTJvcTZ0alRuakpneDlVLTIwUXZiNF9hUlNfWGFfaGU?oc=5",
+      "source": "Odd Lots / Bloomberg 深度",
+      "category": "🧭 深度觀點與分析",
+      "published": "2026-06-18T05:36:10+08:00",
+      "summary": "SpaceX Will Probably Swallow Tesla – and Your Portfolio&nbsp;&nbsp;Bloomberg",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "TSLA"
+      ],
+      "companies": [
+        "Tesla"
+      ]
+    },
+    {
+      "title": "A lot of people forget this. @Tesla and @SpaceX are interconnected in many ways. • Tesla engineers use Grok to accelerate FSD development. • SpaceX uses Tesla Megapacks to power terrestrial data centers • SpaceX will utilize millions of Tesla Optimus rob - x.com",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBEN3RLVUZFMVRBY2xQRE15Nl9tNnZ5N2dKTE5HZzZRLUhUVG5tbE5QYWIzc25rcDRnbE9vTTZ4bXdXeThNZTlaamNXUnI5YkxJalMzcGM5ZWxUNjNBM09sbWhHemlIZ2lOUl9jNWhEQQ",
+      "source": "X @togethercompute",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-16T08:05:27+08:00",
+      "summary": "A lot of people forget this. @Tesla and @SpaceX are interconnected in many ways. • Tesla engineers use Grok to accelerate FSD development. • SpaceX uses Tesla Megapacks to power terrestrial data centers • SpaceX will utilize millions of Tesla Optimus rob&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "TSLA"
+      ],
+      "companies": [
+        "Tesla"
       ]
     }
   ],
@@ -704,13 +929,13 @@
   },
   "co_mentions": [
     {
-      "ticker": "AAPL",
-      "count": 1
+      "ticker": "META",
+      "count": 2
     },
     {
-      "ticker": "META",
+      "ticker": "AAPL",
       "count": 1
     }
   ],
-  "generated_at": "2026-05-12T03:24:36Z"
+  "generated_at": "2026-06-25T04:13:05Z"
 }

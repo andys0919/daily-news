@@ -1,0 +1,141 @@
+{
+  "ticker": "RAL",
+  "market": "us",
+  "bundle": {
+    "market": "us",
+    "ticker": "RAL",
+    "company_name": "Ralliant Corp",
+    "quarterly": {
+      "market": "us",
+      "ticker": "RAL",
+      "company_name": "Ralliant Corp",
+      "cik": "0002041385",
+      "source_type": "sec-companyfacts",
+      "source_confidence": "official",
+      "form_type": "10-Q",
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-04-03",
+      "filed_at": "2026-05-12",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2041385/000204138526000046/ral-20260403.htm",
+      "report_kind": "quarterly",
+      "revenue": 534600000.0,
+      "monthly_revenue": null,
+      "net_income": 44200000.0,
+      "operating_income": 68100000.0,
+      "gross_profit": 272300000.0,
+      "gross_margin": 0.5093527871305649,
+      "operating_margin": 0.12738496071829405,
+      "eps_diluted": 0.39,
+      "operating_cash_flow": 19100000.0,
+      "capex": 8700000.0,
+      "free_cash_flow": 10400000.0,
+      "guidance_summary": "",
+      "filing_excerpt": "",
+      "payload_json": "{\"submissions\": {\"form_type\": \"10-Q\", \"filed_at\": \"2026-05-12\", \"period_end\": \"2026-04-03\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/2041385/000204138526000046/ral-20260403.htm\"}, \"anchor_fact\": {\"start\": \"2026-01-01\", \"end\": \"2026-04-03\", \"val\": 534600000, \"accn\": \"0002041385-26-000046\", \"fy\": 2026, \"fp\": \"Q1\", \"form\": \"10-Q\", \"filed\": \"2026-05-12\", \"frame\": \"CY2026Q1\"}}"
+    },
+    "monthly_revenue": null,
+    "latest_transcript": null,
+    "recent_insider_summary": null,
+    "latest_13f": null,
+    "short_interest": null
+  },
+  "transcripts": [],
+  "insider": [],
+  "short_interest": [],
+  "holdings": [],
+  "recent_news": [
+    {
+      "title": "Ralliant Corp. (RAL) Hits All-Time High on Revenue Beat",
+      "link": "https://www.insidermonkey.com/blog/ralliant-corp-ral-hits-all-time-high-on-revenue-beat-1760465",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-05-13T07:31:53+08:00",
+      "summary": "Ralliant Corp. (NYSE:RAL) is one of the 10 Stocks With Stunning Gains. Ralliant Corp. extended its winning streak to a third consecutive day on Tuesday, to hit a new all-time high, after beating its own revenue expectations for the first quarter of the year. In intra-day trading, the stock surged to its highest price of [&#8230;]",
+      "body_text": "Ralliant Corp. (NYSE:RAL) is one of the 10 Stocks With Stunning Gains.\nRalliant Corp. extended its winning streak to a third consecutive day on Tuesday, to hit a new all-time high, after beating its own revenue expectations for the first quarter of the year.\nIn intra-day trading, the stock surged to its highest price of $60.14 before trimming gains to end the session just up by 19.37 percent at $5",
+      "event_type": "earnings",
+      "publisher": "Insider Monkey",
+      "tickers": [
+        "RAL"
+      ],
+      "companies": [
+        "Google",
+        "Berkshire"
+      ],
+      "guidance_direction": null
+    }
+  ],
+  "general_news": [],
+  "history": [
+    {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-04-03",
+      "filed_at": "2026-05-12",
+      "source_type": "sec-companyfacts",
+      "form_type": "10-Q",
+      "revenue": 534600000.0,
+      "monthly_revenue": null,
+      "net_income": 44200000.0,
+      "operating_income": 68100000.0,
+      "gross_profit": 272300000.0,
+      "eps_diluted": 0.39,
+      "operating_cash_flow": 19100000.0,
+      "capex": 8700000.0,
+      "free_cash_flow": 10400000.0,
+      "guidance_summary": ""
+    }
+  ],
+  "fundamentals": {
+    "ticker": "RAL",
+    "market": "us",
+    "company_name": "Ralliant Corp",
+    "latest": {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "revenue": 534600000.0,
+      "gross_profit": 272300000.0,
+      "operating_income": 68100000.0,
+      "net_income": 44200000.0,
+      "eps": 0.39,
+      "fcf": 10400000.0,
+      "ocf": 19100000.0,
+      "capex": 8700000.0,
+      "gross_margin": 0.5093527871305649,
+      "op_margin": 0.12738496071829405,
+      "net_margin": 0.08267863823419379,
+      "fcf_margin": 0.01945379723157501,
+      "capex_intensity": 0.01627384960718294,
+      "rev_yoy": null,
+      "eps_yoy": null,
+      "op_income_yoy": null,
+      "rev_qoq": null,
+      "prior_rev_yoy": null,
+      "rev_yoy_accel": null
+    },
+    "history": [
+      {
+        "fiscal_year": 2026,
+        "fiscal_period": "Q1",
+        "revenue": 534600000.0,
+        "gross_profit": 272300000.0,
+        "operating_income": 68100000.0,
+        "net_income": 44200000.0,
+        "eps_diluted": 0.39,
+        "fcf": 10400000.0,
+        "ocf": 19100000.0,
+        "capex": 8700000.0,
+        "company_name": "Ralliant Corp"
+      }
+    ],
+    "health": {
+      "tier": "watch",
+      "label": "觀望",
+      "summary": "營益率 13% 偏低",
+      "icon": "🟡",
+      "score": 0
+    }
+  },
+  "co_mentions": [],
+  "generated_at": "2026-06-25T04:13:08Z"
+}

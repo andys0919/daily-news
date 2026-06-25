@@ -14,25 +14,25 @@
       "source_confidence": "official",
       "form_type": "10-Q",
       "fiscal_year": 2026,
-      "fiscal_period": "Q1",
-      "period_end": "2026-02-01",
-      "filed_at": "2026-03-11",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000016/avgo-20260201.htm",
+      "fiscal_period": "Q2",
+      "period_end": "2026-05-03",
+      "filed_at": "2026-06-09",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000054/avgo-20260503.htm",
       "report_kind": "quarterly",
-      "revenue": 19311000000.0,
+      "revenue": 41498000000.0,
       "monthly_revenue": null,
       "net_income": 1877000000.0,
-      "operating_income": 8563000000.0,
-      "gross_profit": 13157000000.0,
-      "gross_margin": 0.681321526591062,
-      "operating_margin": 0.44342602661695407,
-      "eps_diluted": 1.5,
-      "operating_cash_flow": 8260000000.0,
-      "capex": 250000000.0,
-      "free_cash_flow": 8010000000.0,
-      "guidance_summary": "These forward-looking statements are based on current expectations and beliefs of Broadcom’s management, current information available to Broadcom’s management, and current market trends and market conditions, and involve risks and uncertai",
-      "filing_excerpt": "These forward-looking statements are based on current expectations and beliefs of Broadcom’s management, current information available to Broadcom’s management, and current market trends and market conditions, and involve risks and uncertai",
-      "payload_json": "{\"submissions\": {\"form_type\": \"10-Q\", \"filed_at\": \"2026-03-11\", \"period_end\": \"2026-02-01\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1730168/000173016826000016/avgo-20260201.htm\"}, \"anchor_fact\": {\"start\": \"2025-11-03\", \"end\": \"2026-02-01\", \"val\": 19311000000, \"accn\": \"0001730168-26-000016\", \"fy\": 2026, \"fp\": \"Q1\", \"form\": \"10-Q\", \"filed\": \"2026-03-11\", \"frame\": \"CY2025Q4\"}}"
+      "operating_income": 19351000000.0,
+      "gross_profit": 28572000000.0,
+      "gross_margin": 0.6885151091618873,
+      "operating_margin": 0.4663116294761193,
+      "eps_diluted": 3.41,
+      "operating_cash_flow": 18753000000.0,
+      "capex": 481000000.0,
+      "free_cash_flow": 18272000000.0,
+      "guidance_summary": "",
+      "filing_excerpt": "",
+      "payload_json": "{\"submissions\": {\"form_type\": \"10-Q\", \"filed_at\": \"2026-06-09\", \"period_end\": \"2026-05-03\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1730168/000173016826000054/avgo-20260503.htm\"}, \"anchor_fact\": {\"start\": \"2025-11-03\", \"end\": \"2026-05-03\", \"val\": 41498000000, \"accn\": \"0001730168-26-000054\", \"fy\": 2026, \"fp\": \"Q2\", \"form\": \"10-Q\", \"filed\": \"2026-06-09\"}}"
     },
     "monthly_revenue": null,
     "latest_transcript": null,
@@ -44,8 +44,152 @@
   "insider": [],
   "short_interest": [],
   "holdings": [],
-  "recent_news": [],
+  "recent_news": [
+    {
+      "title": "OpenAI and Broadcom unveil LLM-optimized inference chip",
+      "link": "https://openai.com/index/openai-broadcom-jalapeno-inference-chip",
+      "source": "OpenAI Blog",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-06-24T14:00:00+08:00",
+      "summary": "OpenAI and Broadcom introduce Jalapeño, a custom AI chip built for LLM inference to improve performance, efficiency, and scale across AI systems.",
+      "body_text": "June 24, 2026\nTable of contents\nOpenAI and Broadcom (NASDAQ: AVGO) today unveiled Jalapeño, OpenAI’s first Intelligence Processor: an accelerator architected around OpenAI’s vision for the future of LLM inference, and the first AI accelerator in a multi-generation compute platform the companies are building together to make advanced AI faster, more reliable, and more accessible to more people.\nJal",
+      "event_type": "earnings",
+      "publisher": "OpenAI",
+      "tickers": [
+        "AVGO"
+      ],
+      "companies": [
+        "Microsoft"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "A Look Back at Processors and Graphics Chips Stocks’ Q1 Earnings: Broadcom (NASDAQ:AVGO) Vs The Rest Of The Pack - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNazJNS053VEFPWHloNE1pbkxsc1g0YmhTUnRHTG9VNThpSUJHZ29XTzNqWGdRaE11UXpFZ0VCa0NfRkJXa2JVMlA1bjF6Tm5TSHM3NzRyVzkza2xhY2ZPenB3bzUzRE95aERiOXZNTGtJMmVxaXdIdTJLdFZDN3d4dXFIajhfV2RzODJ1eS1rSjBwVGp4WnBDZGloUGRmNFBoNGpaQThrSGxBT3VpR3Z6WFE3ODhSQjRKU3FRQUx2YVgyRG83NUg2QzBpekY3REExLXUxSEdfdFhKRENXTGtwUTBrVUNnaHYyQjczU3JGOFVjYnMxZV9XSS1GUkc3QQ",
+      "source": "Broadcom News",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-23T11:37:00+08:00",
+      "summary": "A Look Back at Processors and Graphics Chips Stocks’ Q1 Earnings: Broadcom (NASDAQ:AVGO) Vs The Rest Of The Pack&nbsp;&nbsp;TradingView",
+      "body_text": "",
+      "event_type": "earnings",
+      "publisher": "Google News",
+      "tickers": [
+        "AVGO"
+      ],
+      "companies": [],
+      "guidance_direction": null
+    },
+    {
+      "title": "The ‘Problem’ With Broadcom’s Guidance (NASDAQ:AVGO) - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaGdWSGthRWQ5WnVPMmFaRWNfLUJMYkdXUlZkVGJ0WlRPSndpV3pCM0d2NS1rZUxKWXVFMkFUZUQyWnJ5NGZmaTk3dExyc1p4TUtPdmZJRDkyQU93dnNVYzFmY0ltOFJieW5EX0hxVXpSamdzVUlIWXdtOFRJX3E0OThB",
+      "source": "Broadcom News",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-13T20:02:53+08:00",
+      "summary": "The ‘Problem’ With Broadcom’s Guidance (NASDAQ:AVGO)&nbsp;&nbsp;Seeking Alpha",
+      "body_text": "",
+      "event_type": "earnings",
+      "publisher": "Google News",
+      "tickers": [
+        "AVGO"
+      ],
+      "companies": [],
+      "guidance_direction": null
+    },
+    {
+      "title": "Broadcom outlines $29.4B Q3 revenue outlook driven by $16B AI semiconductor revenue (NASDAQ:AVGO) - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQY2FqRmVDcDhZLUJSb3Vaajc3eU5zbHcyZmh5U1pnX1dVMWxjT2hUVlFJYlNCU2FGSFEzRTZPX085VV8wX25nSGx1a1FLOXUzU3BaM1FhS2RIQk9RZ1c1NEFXaVdib05XZHFjbnlfeS1SejRpOGxoNlBqUGg2aUdyV3o1ZVg3SjIyaEotWXFld3U4SDdpYTdIWGREekJhSHIyamxtVjZpT0EtSEgzYnVEZGIzTmFtalMtVWd3?oc=5",
+      "source": "Seeking Alpha Earnings Transcripts (Google News)",
+      "category": "🏛️ 法說與 IR 材料",
+      "published": "2026-06-04T09:04:00+08:00",
+      "summary": "Broadcom outlines $29.4B Q3 revenue outlook driven by $16B AI semiconductor revenue (NASDAQ:AVGO)&nbsp;&nbsp;Seeking Alpha",
+      "body_text": "",
+      "event_type": "earnings",
+      "publisher": "",
+      "tickers": [
+        "AVGO"
+      ],
+      "companies": [],
+      "guidance_direction": null
+    },
+    {
+      "title": "Susquehanna and UBS Raise Broadcom (AVGO) Price Target Ahead of Results",
+      "link": "https://www.insidermonkey.com/blog/susquehanna-and-ubs-raise-broadcom-avgo-price-target-ahead-of-results-1772702",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-06-02T07:04:33+08:00",
+      "summary": "Broadcom Inc. (NASDAQ:AVGO) is one of the 12 Stocks Most Bought by Hedge Funds in Q1 2026. On May 28, Susquehanna analyst Christopher Rolland increased the firm’s price target on Broadcom Inc. (NASDAQ:AVGO) from $450 to $490 and maintained a Positive rating on the stock. The research firm updated its model ahead of the company’s [&#8230;]",
+      "body_text": "",
+      "event_type": "earnings",
+      "publisher": "",
+      "tickers": [
+        "AVGO"
+      ],
+      "companies": [],
+      "guidance_direction": null
+    }
+  ],
   "general_news": [
+    {
+      "title": "HERE ARE THE 30 HIGHEST PAID CEOs IN THE S&P 500 VIA WSJ 🥇 Elon Musk, Tesla $TSLA: $158,359M 🥈 Shankh Mitra, Welltower $WELL: $821M 🥉 George Kurtz, CrowdStrike $CRWD: $248M 4. Hock Tan, Broadcom $AVGO: $205M 5. David Zaslav, W - x.com",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zaXNTR2pNQ2Jxb1NpU2dsTGowNnZBTVVJLXloQko1OGliVmc0bTA2NXN3ODk3QmFWTlVkT0pSdzFsbnFGNldIX19hNkQ5cXlpOFBfLVpaUVUzbFFnN05RLWtkZlViLUFJU1BuNVZB?oc=5",
+      "source": "X @AMD",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-24T06:31:33+08:00",
+      "summary": "HERE ARE THE 30 HIGHEST PAID CEOs IN THE S&amp;P 500 VIA WSJ 🥇 Elon Musk, Tesla $TSLA: $158,359M 🥈 Shankh Mitra, Welltower $WELL: $821M 🥉 George Kurtz, CrowdStrike $CRWD: $248M 4. Hock Tan, Broadcom $AVGO: $205M 5. David Zaslav, W&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "TSLA",
+        "WELL",
+        "CRWD",
+        "AVGO"
+      ],
+      "companies": [
+        "Tesla"
+      ]
+    },
+    {
+      "title": "Why Is Broadcom (NASDAQ:AVGO) Emerging as a Major AI Infrastructure Story? - Kalkine Media",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQklIQXktTFkybWpuR2xXY0FIQXY4Wm14Q2dGRG9BWlVfVTM1SjBuNERPWVNEY1VsSXFONHgwSWg1LWlmRnExTWNVdm9ueF9JRFQ2OWVnbExMZDJYUFdSdVVDdlYyOGE2NERtMWtOVWJJWXMtLWU3alplajFXMlVjbXhEbVNFdmVBcVNnY3hKOHktLVpfd0U1MzJkbHkzcms5SU54LUk1Ynk3VEp5N2MyWEdQTS1vRjlKdzRXZ2YydW1wc3VIdmF4dg?oc=5",
+      "source": "Broadcom News",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-22T12:01:00+08:00",
+      "summary": "Why Is Broadcom (NASDAQ:AVGO) Emerging as a Major AI Infrastructure Story?&nbsp;&nbsp;Kalkine Media",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "AVGO"
+      ],
+      "companies": []
+    },
+    {
+      "title": "Broadcom Is Becoming A Core Infrastructure Winner In AI (NASDAQ:AVGO) - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMjB0cFZES3F4emwxSzQtVWFPN2FaRmdnSHltQ0lTOFN0bGo3Z3NhSnctSDg4ZWd5Y1dZLU94Tktac2FWY1pDTHM0bXBZTnV6SUFuZ1ExYktRMnBSOTJFTG9yOEI4UlZ1MUZ1WVpKVEluVUZIa29EZ3ZhZTljSEFabTNMbGc0STU2OXdhMGxjaTRCMmZicHJLMHpiUVU",
+      "source": "Broadcom News",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-12T16:57:45+08:00",
+      "summary": "Broadcom Is Becoming A Core Infrastructure Winner In AI (NASDAQ:AVGO)&nbsp;&nbsp;Seeking Alpha",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "AVGO"
+      ],
+      "companies": []
+    },
+    {
+      "title": "Broadcom Has A Marvell Problem (NASDAQ:AVGO) - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAtTVRjWERTS1hadTVzNnlZTEMzSnRqUzRVMm1YN2gxSVJtZVVYWFRQbDdoNXJqelVRN1RwRGlrck5VYmFneXdoQ3pJMTR6RnMxenZpcXQzczB4YTdFd19XQmQ2b1FBZnlJYy1TX2hoQWJVb0hCUnBOZUM4QQ?oc=5",
+      "source": "Seeking Alpha Earnings Transcripts (Google News)",
+      "category": "🏛️ 法說與 IR 材料",
+      "published": "2026-06-05T23:37:41+08:00",
+      "summary": "Broadcom Has A Marvell Problem (NASDAQ:AVGO)&nbsp;&nbsp;Seeking Alpha",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "AVGO"
+      ],
+      "companies": []
+    },
     {
       "title": "Broadcom-Meta Deal Helps ETF Investors Spot AI Wins - Broadcom (NASDAQ:AVGO) - Benzinga",
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQamZwWm9BSkFXMnFPZVJqdC0tMnNZa2lKWnRpeUwwa0NfMmZqZER2V3k2SUhUQWx0dDBmSXVsQUx5ZjhtZzB4VFNjdjRMVGVxQzNnOGdGak5zbVhpaXRXdmhqaXlhUzJISHg4MXZ4TElxQzFBeVR2UlNuWWQ4U1hoZDB6OXMwS1JRUXRaazJWaUNzVW5ybE5vaF9jM3JzZXlUZVlqNVE2c3JoT1VmUV9qRVdyWWJFVHdMaUE0Vk1WRC02SGY2ZHdubTZHNF9RdE1BSl9IRFJjR0Q?oc=5",
@@ -54,9 +198,13 @@
       "published": "2026-04-21T00:10:36+08:00",
       "summary": "Broadcom-Meta Deal Helps ETF Investors Spot AI Wins - Broadcom (NASDAQ:AVGO)&nbsp;&nbsp;Benzinga",
       "event_type": "news",
+      "publisher": "",
       "tickers": [
         "AVGO",
         "META"
+      ],
+      "companies": [
+        "Meta"
       ]
     },
     {
@@ -67,9 +215,11 @@
       "published": "2026-04-16T17:30:31+08:00",
       "summary": "What's Going On With Broadcom Stock Thursday? - Broadcom (NASDAQ:AVGO)&nbsp;&nbsp;Benzinga",
       "event_type": "news",
+      "publisher": "",
       "tickers": [
         "AVGO"
-      ]
+      ],
+      "companies": []
     },
     {
       "title": "Broadcom (NASDAQ: AVGO) expands Google, Anthropic AI TPU and networking deals - Stock Titan",
@@ -79,9 +229,13 @@
       "published": "2026-04-07T05:22:08+08:00",
       "summary": "Broadcom (NASDAQ: AVGO) expands Google, Anthropic AI TPU and networking deals&nbsp;&nbsp;Stock Titan",
       "event_type": "news",
+      "publisher": "",
       "tickers": [
         "AVGO",
         "GOOGL"
+      ],
+      "companies": [
+        "Google"
       ]
     },
     {
@@ -92,9 +246,11 @@
       "published": "2026-04-04T16:35:24+08:00",
       "summary": "Broadcom Inc. $AVGO Stake Boosted by Brookstone Capital Management&nbsp;&nbsp;National Today",
       "event_type": "news",
+      "publisher": "Google News",
       "tickers": [
         "AVGO"
-      ]
+      ],
+      "companies": []
     },
     {
       "title": "TSMC is reportedly preparing to begin 3nm mass production as early as the 2H 2027 at its Arizona fab, with all overseas capacity expected to account for 20% of its total capacity by 2028. $TSM $NVDA $AMD $AVGO - x.com",
@@ -104,15 +260,37 @@
       "published": "2026-03-29T06:22:27+08:00",
       "summary": "TSMC is reportedly preparing to begin 3nm mass production as early as the 2H 2027 at its Arizona fab, with all overseas capacity expected to account for 20% of its total capacity by 2028. $TSM $NVDA $AMD $AVGO&nbsp;&nbsp;x.com",
       "event_type": "news",
+      "publisher": "Google News",
       "tickers": [
         "TSM",
         "NVDA",
         "AMD",
         "AVGO"
+      ],
+      "companies": [
+        "TSMC"
       ]
     }
   ],
   "history": [
+    {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q2",
+      "period_end": "2026-05-03",
+      "filed_at": "2026-06-09",
+      "source_type": "sec-companyfacts",
+      "form_type": "10-Q",
+      "revenue": 41498000000.0,
+      "monthly_revenue": null,
+      "net_income": 1877000000.0,
+      "operating_income": 19351000000.0,
+      "gross_profit": 28572000000.0,
+      "eps_diluted": 3.41,
+      "operating_cash_flow": 18753000000.0,
+      "capex": 481000000.0,
+      "free_cash_flow": 18272000000.0,
+      "guidance_summary": ""
+    },
     {
       "fiscal_year": 2026,
       "fiscal_period": "Q1",
@@ -129,7 +307,7 @@
       "operating_cash_flow": 8260000000.0,
       "capex": 250000000.0,
       "free_cash_flow": 8010000000.0,
-      "guidance_summary": "These forward-looking statements are based on current expectations and beliefs of Broadcom’s management, current information available to Broadcom’s management, and current market trends and market conditions, and involve risks and uncertai"
+      "guidance_summary": ""
     }
   ],
   "fundamentals": {
@@ -138,28 +316,41 @@
     "company_name": "Broadcom Inc.",
     "latest": {
       "fiscal_year": 2026,
-      "fiscal_period": "Q1",
-      "revenue": 19311000000.0,
-      "gross_profit": 13157000000.0,
-      "operating_income": 8563000000.0,
+      "fiscal_period": "Q2",
+      "revenue": 41498000000.0,
+      "gross_profit": 28572000000.0,
+      "operating_income": 19351000000.0,
       "net_income": 1877000000.0,
-      "eps": 1.5,
-      "fcf": 8010000000.0,
-      "ocf": 8260000000.0,
-      "capex": 250000000.0,
-      "gross_margin": 0.681321526591062,
-      "op_margin": 0.44342602661695407,
-      "net_margin": 0.09719848790844596,
-      "fcf_margin": 0.41478949821345346,
-      "capex_intensity": 0.01294598933250479,
+      "eps": 3.41,
+      "fcf": 18272000000.0,
+      "ocf": 18753000000.0,
+      "capex": 481000000.0,
+      "gross_margin": 0.6885151091618873,
+      "op_margin": 0.4663116294761193,
+      "net_margin": 0.0452310954744807,
+      "fcf_margin": 0.4403103764036821,
+      "capex_intensity": 0.011590920044339486,
       "rev_yoy": null,
       "eps_yoy": null,
       "op_income_yoy": null,
-      "rev_qoq": null,
+      "rev_qoq": 114.89306612811352,
       "prior_rev_yoy": null,
       "rev_yoy_accel": null
     },
     "history": [
+      {
+        "fiscal_year": 2026,
+        "fiscal_period": "Q2",
+        "revenue": 41498000000.0,
+        "gross_profit": 28572000000.0,
+        "operating_income": 19351000000.0,
+        "net_income": 1877000000.0,
+        "eps_diluted": 3.41,
+        "fcf": 18272000000.0,
+        "ocf": 18753000000.0,
+        "capex": 481000000.0,
+        "company_name": "Broadcom Inc."
+      },
       {
         "fiscal_year": 2026,
         "fiscal_period": "Q1",
@@ -177,11 +368,11 @@
     "health": {
       "tier": "steady",
       "label": "穩健",
-      "summary": "營益率 44% 業界頂尖・FCF margin 41% 現金力強",
+      "summary": "營益率 47% 業界頂尖・FCF margin 44% 現金力強",
       "icon": "🔵",
       "score": 3
     }
   },
   "co_mentions": [],
-  "generated_at": "2026-05-12T03:24:37Z"
+  "generated_at": "2026-06-25T04:13:05Z"
 }

@@ -82,9 +82,13 @@
       "published": "2026-04-12T08:27:26+08:00",
       "summary": "4949 有成精密- 剛剛已經看到台積電南科A區晶圓廠新建工程送審案,南科十八廠十... - 股市爆料同學會&nbsp;&nbsp;CMoney",
       "event_type": "news",
+      "publisher": "Google News",
       "tickers": [
         "4949",
         "2330"
+      ],
+      "companies": [
+        "台積電"
       ]
     }
   ],
@@ -208,5 +212,5 @@
     }
   },
   "co_mentions": [],
-  "generated_at": "2026-05-12T03:24:36Z"
+  "generated_at": "2026-06-25T04:13:04Z"
 }

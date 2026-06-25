@@ -31,7 +31,7 @@
       "capex": null,
       "free_cash_flow": null,
       "guidance_summary": "",
-      "filing_excerpt": "Under the terms of the Series PP Preferred Stock, the ability of the Company to pay dividends on, make distributions with respect to, or to redeem, purchase or acquire, or make a liquidation payment on its common stock or any preferred stoc",
+      "filing_excerpt": "",
       "payload_json": "{\"submissions\": {\"form_type\": \"10-Q\", \"filed_at\": \"2026-05-01\", \"period_end\": \"2026-03-31\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/19617/000162828026029344/jpm-20260331.htm\"}, \"anchor_fact\": {\"start\": \"2014-01-01\", \"end\": \"2014-09-30\", \"val\": 71693000000, \"accn\": \"0000019617-14-000451\", \"fy\": 2014, \"fp\": \"Q3\", \"form\": \"10-Q\", \"filed\": \"2014-11-03\"}}"
     },
     "monthly_revenue": null,
@@ -54,9 +54,13 @@
       "published": "2026-04-06T08:40:28+08:00",
       "summary": "$NVDA $JPM 增持；目標價：265.00 美元 我們相信NVIDIA 在所有細分市場中持續執行。雖然上半年（1H）通常在季節性上比下半年（2H）疲軟，但我們預計PC 遊戲的穩健需求將成為公司強勁的收入驅動因素，抵消處於長期衰退中的PC OEM。 隨著超大型標竿客戶持續&nbsp;&nbsp;x.com",
       "event_type": "news",
+      "publisher": "Google News",
       "tickers": [
         "NVDA",
         "JPM"
+      ],
+      "companies": [
+        "NVIDIA"
       ]
     },
     {
@@ -67,11 +71,17 @@
       "published": "2026-04-06T07:54:26+08:00",
       "summary": "$JPM OFC 洞察 光纖通訊大會（OFC）的第一天以高管論壇揭開序幕，與會者包括眾多行業領袖，如來自大型超大規模業者與模型構建者（例如 Google、Meta、Microsoft、OpenAI）以及基礎設施與元件供應商（例如 Arista、Broadcom、Ciena、Coherent、Lumentum、Marv&nbsp;&nbsp;x.com",
       "event_type": "news",
+      "publisher": "Google News",
       "tickers": [
         "JPM",
         "GOOGL",
         "META",
         "MSFT"
+      ],
+      "companies": [
+        "Google",
+        "Meta",
+        "Microsoft"
       ]
     },
     {
@@ -82,10 +92,12 @@
       "published": "2026-04-06T07:51:30+08:00",
       "summary": "$CIEN $JPM * 當前供應可見度支持現有展望；供應解鎖與利潤槓桿被強調為上行驅動因素。 Ciena 對供應鏈保持建設性但謹慎的態度，承認某些投入仍受外部限制，且部分在採購份額中佔導地位的供應商仍保有議價能力。儘管如此，Ciena 強調這類情況極少，並指出其&nbsp;&nbsp;x.com",
       "event_type": "news",
+      "publisher": "Google News",
       "tickers": [
         "CIEN",
         "JPM"
-      ]
+      ],
+      "companies": []
     },
     {
       "title": "$FN $JPM * Fabrinet 認為憑藉數十年的精密封裝能力，其在應對CPO 和光學電路交換（OCS）規模化機會中處於獨特地位。 管理層強調，Fabrinet 的製造空間中有70% 是無塵室，而典型的合約製造商（CM）約為10%，這反映了其在晶圓級和晶粒級封裝方面的悠久歷史， - x.com",
@@ -95,10 +107,12 @@
       "published": "2026-04-06T07:33:38+08:00",
       "summary": "$FN $JPM * Fabrinet 認為憑藉數十年的精密封裝能力，其在應對CPO 和光學電路交換（OCS）規模化機會中處於獨特地位。 管理層強調，Fabrinet 的製造空間中有70% 是無塵室，而典型的合約製造商（CM）約為10%，這反映了其在晶圓級和晶粒級封裝方面的悠久歷史，&nbsp;&nbsp;x.com",
       "event_type": "news",
+      "publisher": "",
       "tickers": [
         "FN",
         "JPM"
-      ]
+      ],
+      "companies": []
     }
   ],
   "history": [
@@ -172,5 +186,5 @@
     }
   },
   "co_mentions": [],
-  "generated_at": "2026-05-12T03:24:37Z"
+  "generated_at": "2026-06-25T04:13:10Z"
 }

@@ -1,0 +1,139 @@
+{
+  "ticker": "COHR",
+  "market": "us",
+  "bundle": {
+    "market": "us",
+    "ticker": "COHR",
+    "company_name": "COHERENT CORP.",
+    "quarterly": {
+      "market": "us",
+      "ticker": "COHR",
+      "company_name": "COHERENT CORP.",
+      "cik": "0000820318",
+      "source_type": "sec-companyfacts",
+      "source_confidence": "official",
+      "form_type": "10-Q",
+      "fiscal_year": 2026,
+      "fiscal_period": "Q3",
+      "period_end": "2026-03-31",
+      "filed_at": "2026-05-06",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000013/iivi-20260331.htm",
+      "report_kind": "quarterly",
+      "revenue": 5072648000.0,
+      "monthly_revenue": null,
+      "net_income": 564468000.0,
+      "operating_income": 32882000.0,
+      "gross_profit": null,
+      "gross_margin": null,
+      "operating_margin": 0.006482215994486509,
+      "eps_diluted": 2.92,
+      "operating_cash_flow": 10058000.0,
+      "capex": 547228000.0,
+      "free_cash_flow": -537170000.0,
+      "guidance_summary": "",
+      "filing_excerpt": "",
+      "payload_json": "{\"submissions\": {\"form_type\": \"10-Q\", \"filed_at\": \"2026-05-06\", \"period_end\": \"2026-03-31\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/820318/000082031826000013/iivi-20260331.htm\"}, \"anchor_fact\": {\"start\": \"2025-07-01\", \"end\": \"2026-03-31\", \"val\": 5072648000, \"accn\": \"0000820318-26-000013\", \"fy\": 2026, \"fp\": \"Q3\", \"form\": \"10-Q\", \"filed\": \"2026-05-06\"}}"
+    },
+    "monthly_revenue": null,
+    "latest_transcript": null,
+    "recent_insider_summary": null,
+    "latest_13f": null,
+    "short_interest": null
+  },
+  "transcripts": [],
+  "insider": [],
+  "short_interest": [],
+  "holdings": [],
+  "recent_news": [],
+  "general_news": [
+    {
+      "title": "Coherent (COHR) Hits Record High on Marvell Skyrocket Ride",
+      "link": "https://www.insidermonkey.com/blog/coherent-cohr-hits-record-high-on-marvell-skyrocket-ride-1774095",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-06-03T08:03:22+08:00",
+      "summary": "Coherent Corp. (NYSE:COHR) is one of the 10 Stocks Delivering Massive Returns. Shares in Coherent Corp. climbed to a fresh all-time high on Tuesday, as investors poured funds into AI players following Nvidia Corp. CEO Jensen Huang’s highly optimistic outlook for its counterpart. In intra-day trading, the stock surged to its highest price of $433.69 [&#8230;]",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "COHR",
+        "NVDA"
+      ],
+      "companies": [
+        "NVIDIA"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q3",
+      "period_end": "2026-03-31",
+      "filed_at": "2026-05-06",
+      "source_type": "sec-companyfacts",
+      "form_type": "10-Q",
+      "revenue": 5072648000.0,
+      "monthly_revenue": null,
+      "net_income": 564468000.0,
+      "operating_income": 32882000.0,
+      "gross_profit": null,
+      "eps_diluted": 2.92,
+      "operating_cash_flow": 10058000.0,
+      "capex": 547228000.0,
+      "free_cash_flow": -537170000.0,
+      "guidance_summary": ""
+    }
+  ],
+  "fundamentals": {
+    "ticker": "COHR",
+    "market": "us",
+    "company_name": "COHERENT CORP.",
+    "latest": {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q3",
+      "revenue": 5072648000.0,
+      "gross_profit": null,
+      "operating_income": 32882000.0,
+      "net_income": 564468000.0,
+      "eps": 2.92,
+      "fcf": -537170000.0,
+      "ocf": 10058000.0,
+      "capex": 547228000.0,
+      "gross_margin": null,
+      "op_margin": 0.006482215994486509,
+      "net_margin": 0.11127679271260296,
+      "fcf_margin": -0.10589538245113794,
+      "capex_intensity": 0.10787817329331742,
+      "rev_yoy": null,
+      "eps_yoy": null,
+      "op_income_yoy": null,
+      "rev_qoq": null,
+      "prior_rev_yoy": null,
+      "rev_yoy_accel": null
+    },
+    "history": [
+      {
+        "fiscal_year": 2026,
+        "fiscal_period": "Q3",
+        "revenue": 5072648000.0,
+        "gross_profit": null,
+        "operating_income": 32882000.0,
+        "net_income": 564468000.0,
+        "eps_diluted": 2.92,
+        "fcf": -537170000.0,
+        "ocf": 10058000.0,
+        "capex": 547228000.0,
+        "company_name": "COHERENT CORP."
+      }
+    ],
+    "health": {
+      "tier": "warn",
+      "label": "警示",
+      "summary": "營益率 1% 偏弱・FCF margin -11% 燒錢中",
+      "icon": "🔴",
+      "score": -2
+    }
+  },
+  "co_mentions": [],
+  "generated_at": "2026-06-25T04:13:07Z"
+}

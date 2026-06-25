@@ -1,0 +1,157 @@
+{
+  "ticker": "WDC",
+  "market": "us",
+  "bundle": {
+    "market": "us",
+    "ticker": "WDC",
+    "company_name": "WESTERN DIGITAL CORP",
+    "quarterly": {
+      "market": "us",
+      "ticker": "WDC",
+      "company_name": "WESTERN DIGITAL CORP",
+      "cik": "0000106040",
+      "source_type": "sec-companyfacts",
+      "source_confidence": "official",
+      "form_type": "10-Q",
+      "fiscal_year": 2026,
+      "fiscal_period": "Q3",
+      "period_end": "2026-04-03",
+      "filed_at": "2026-05-01",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/106040/000162828026029054/wdc-20260403.htm",
+      "report_kind": "quarterly",
+      "revenue": 9172000000.0,
+      "monthly_revenue": null,
+      "net_income": 6229000000.0,
+      "operating_income": 2890000000.0,
+      "gross_profit": 4283000000.0,
+      "gross_margin": 0.4669646750981247,
+      "operating_margin": 0.3150894025294374,
+      "eps_diluted": 16.05,
+      "operating_cash_flow": 2540000000.0,
+      "capex": 310000000.0,
+      "free_cash_flow": 2230000000.0,
+      "guidance_summary": "",
+      "filing_excerpt": "",
+      "payload_json": "{\"submissions\": {\"form_type\": \"10-Q\", \"filed_at\": \"2026-05-01\", \"period_end\": \"2026-04-03\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/106040/000162828026029054/wdc-20260403.htm\"}, \"anchor_fact\": {\"start\": \"2025-06-28\", \"end\": \"2026-04-03\", \"val\": 9172000000, \"accn\": \"0001628280-26-029054\", \"fy\": 2026, \"fp\": \"Q3\", \"form\": \"10-Q\", \"filed\": \"2026-05-01\"}}"
+    },
+    "monthly_revenue": null,
+    "latest_transcript": null,
+    "recent_insider_summary": null,
+    "latest_13f": null,
+    "short_interest": null
+  },
+  "transcripts": [],
+  "insider": [],
+  "short_interest": [],
+  "holdings": [],
+  "recent_news": [],
+  "general_news": [
+    {
+      "title": "Here is every stock in the S&P 500 that has more than doubled so far in 2026 Sandisk $SNDK +734%🟢 Micron $MU +244%🟢 Seagate $STX +238%🟢 Intel $INTC +238%🟢 Western Digital $WDC +227%🟢 $DELL +214%🟢 Lumentum $LITE +150%🟢 $AMD +1 - x.com",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5BZDF3T0pRUklBNnRvOTRxeDI1UUxLaGYwZXpWTVh6elZwSUwzUk03dGZyZVpSeV92bjMySTlmR2gxRlhsQ3VWNWlBa3BxNmJKckx2dDRtSl9SUGlhM2lpTXdCRjR4ZjgzdkJsQkJzTks?oc=5",
+      "source": "X @AMD",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-14T05:51:52+08:00",
+      "summary": "Here is every stock in the S&amp;P 500 that has more than doubled so far in 2026 Sandisk $SNDK +734%🟢 Micron $MU +244%🟢 Seagate $STX +238%🟢 Intel $INTC +238%🟢 Western Digital $WDC +227%🟢 $DELL +214%🟢 Lumentum $LITE +150%🟢 $AMD +1&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "SNDK",
+        "MU",
+        "STX",
+        "INTC",
+        "WDC",
+        "DELL",
+        "LITE",
+        "AMD"
+      ],
+      "companies": []
+    },
+    {
+      "title": "Western Digital Corporation (WDC): Leopold Aschenbrenner Is Selling This Stock",
+      "link": "https://www.insidermonkey.com/blog/western-digital-corporation-wdc-leopold-aschenbrenner-is-selling-this-stock-1771590",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-06-01T06:01:42+08:00",
+      "summary": "We just covered the From Fired Researcher to $13.7 Billion King: How Leopold Aschenbrenner Broke the Hedge Fund World and Western Digital Corporation (NASDAQ:WDC) ranks 39th on this list. Latest filings show that Situational Awareness LP has sold off the stake it held in Western Digital Corporation (NASDAQ:WDC). The stock had first appeared in the [&#8230;]",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "WDC"
+      ],
+      "companies": []
+    }
+  ],
+  "history": [
+    {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q3",
+      "period_end": "2026-04-03",
+      "filed_at": "2026-05-01",
+      "source_type": "sec-companyfacts",
+      "form_type": "10-Q",
+      "revenue": 9172000000.0,
+      "monthly_revenue": null,
+      "net_income": 6229000000.0,
+      "operating_income": 2890000000.0,
+      "gross_profit": 4283000000.0,
+      "eps_diluted": 16.05,
+      "operating_cash_flow": 2540000000.0,
+      "capex": 310000000.0,
+      "free_cash_flow": 2230000000.0,
+      "guidance_summary": ""
+    }
+  ],
+  "fundamentals": {
+    "ticker": "WDC",
+    "market": "us",
+    "company_name": "WESTERN DIGITAL CORP",
+    "latest": {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q3",
+      "revenue": 9172000000.0,
+      "gross_profit": 4283000000.0,
+      "operating_income": 2890000000.0,
+      "net_income": 6229000000.0,
+      "eps": 16.05,
+      "fcf": 2230000000.0,
+      "ocf": 2540000000.0,
+      "capex": 310000000.0,
+      "gross_margin": 0.4669646750981247,
+      "op_margin": 0.3150894025294374,
+      "net_margin": 0.6791321412996075,
+      "fcf_margin": 0.24313126907980812,
+      "capex_intensity": 0.033798517226341036,
+      "rev_yoy": null,
+      "eps_yoy": null,
+      "op_income_yoy": null,
+      "rev_qoq": null,
+      "prior_rev_yoy": null,
+      "rev_yoy_accel": null
+    },
+    "history": [
+      {
+        "fiscal_year": 2026,
+        "fiscal_period": "Q3",
+        "revenue": 9172000000.0,
+        "gross_profit": 4283000000.0,
+        "operating_income": 2890000000.0,
+        "net_income": 6229000000.0,
+        "eps_diluted": 16.05,
+        "fcf": 2230000000.0,
+        "ocf": 2540000000.0,
+        "capex": 310000000.0,
+        "company_name": "WESTERN DIGITAL CORP"
+      }
+    ],
+    "health": {
+      "tier": "steady",
+      "label": "穩健",
+      "summary": "營益率 32% 業界頂尖・FCF margin 24% 現金力強",
+      "icon": "🔵",
+      "score": 3
+    }
+  },
+  "co_mentions": [],
+  "generated_at": "2026-06-25T04:13:08Z"
+}

@@ -1,0 +1,136 @@
+{
+  "ticker": "RBLX",
+  "market": "us",
+  "bundle": {
+    "market": "us",
+    "ticker": "RBLX",
+    "company_name": "Roblox Corp",
+    "quarterly": {
+      "market": "us",
+      "ticker": "RBLX",
+      "company_name": "Roblox Corp",
+      "cik": "0001315098",
+      "source_type": "sec-companyfacts",
+      "source_confidence": "official",
+      "form_type": "10-Q",
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-03-31",
+      "filed_at": "2026-04-30",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1315098/000162828026028904/rblx-20260331.htm",
+      "report_kind": "quarterly",
+      "revenue": 1442000000.0,
+      "monthly_revenue": null,
+      "net_income": -246000000.0,
+      "operating_income": -294000000.0,
+      "gross_profit": null,
+      "gross_margin": null,
+      "operating_margin": -0.20388349514563106,
+      "eps_diluted": -0.35,
+      "operating_cash_flow": 629000000.0,
+      "capex": 33000000.0,
+      "free_cash_flow": 596000000.0,
+      "guidance_summary": "",
+      "filing_excerpt": "",
+      "payload_json": "{\"submissions\": {\"form_type\": \"10-Q\", \"filed_at\": \"2026-04-30\", \"period_end\": \"2026-03-31\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1315098/000162828026028904/rblx-20260331.htm\"}, \"anchor_fact\": {\"start\": \"2026-01-01\", \"end\": \"2026-03-31\", \"val\": 1442000000, \"accn\": \"0001628280-26-028904\", \"fy\": 2026, \"fp\": \"Q1\", \"form\": \"10-Q\", \"filed\": \"2026-04-30\", \"frame\": \"CY2026Q1\"}}"
+    },
+    "monthly_revenue": null,
+    "latest_transcript": null,
+    "recent_insider_summary": null,
+    "latest_13f": null,
+    "short_interest": null
+  },
+  "transcripts": [],
+  "insider": [],
+  "short_interest": [],
+  "holdings": [],
+  "recent_news": [],
+  "general_news": [
+    {
+      "title": "5 Stocks With Standout Gains",
+      "link": "https://www.insidermonkey.com/blog/5-stocks-with-standout-gains-1783062",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-06-17T07:24:04+08:00",
+      "summary": "In this article, we deep dive into the 5 stocks with strong gains on Tuesday. For a deeper discussion and an extended list, please see 10 Stocks With Standout Gains. 5. Roblox Corp. (NYSE:RBLX) Roblox rallied for a second day on Tuesday, surging 8.06 percent to close at $49.34 apiece, as investors took heart from [&#8230;]",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "RBLX"
+      ],
+      "companies": []
+    }
+  ],
+  "history": [
+    {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-03-31",
+      "filed_at": "2026-04-30",
+      "source_type": "sec-companyfacts",
+      "form_type": "10-Q",
+      "revenue": 1442000000.0,
+      "monthly_revenue": null,
+      "net_income": -246000000.0,
+      "operating_income": -294000000.0,
+      "gross_profit": null,
+      "eps_diluted": -0.35,
+      "operating_cash_flow": 629000000.0,
+      "capex": 33000000.0,
+      "free_cash_flow": 596000000.0,
+      "guidance_summary": ""
+    }
+  ],
+  "fundamentals": {
+    "ticker": "RBLX",
+    "market": "us",
+    "company_name": "Roblox Corp",
+    "latest": {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "revenue": 1442000000.0,
+      "gross_profit": null,
+      "operating_income": -294000000.0,
+      "net_income": -246000000.0,
+      "eps": -0.35,
+      "fcf": 596000000.0,
+      "ocf": 629000000.0,
+      "capex": 33000000.0,
+      "gross_margin": null,
+      "op_margin": -0.20388349514563106,
+      "net_margin": -0.17059639389736478,
+      "fcf_margin": 0.4133148404993065,
+      "capex_intensity": 0.02288488210818308,
+      "rev_yoy": null,
+      "eps_yoy": null,
+      "op_income_yoy": null,
+      "rev_qoq": null,
+      "prior_rev_yoy": null,
+      "rev_yoy_accel": null
+    },
+    "history": [
+      {
+        "fiscal_year": 2026,
+        "fiscal_period": "Q1",
+        "revenue": 1442000000.0,
+        "gross_profit": null,
+        "operating_income": -294000000.0,
+        "net_income": -246000000.0,
+        "eps_diluted": -0.35,
+        "fcf": 596000000.0,
+        "ocf": 629000000.0,
+        "capex": 33000000.0,
+        "company_name": "Roblox Corp"
+      }
+    ],
+    "health": {
+      "tier": "watch",
+      "label": "觀望",
+      "summary": "營益率 -20% 偏弱・FCF margin 41% 現金力強",
+      "icon": "🟡",
+      "score": 0
+    }
+  },
+  "co_mentions": [],
+  "generated_at": "2026-06-25T04:13:11Z"
+}

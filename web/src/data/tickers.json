@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-05-12T03:24:40Z",
+  "generated_at": "2026-06-25T04:13:12Z",
   "tickers": [
     {
       "ticker": "2330",
-      "name": "台灣積體電路製造股份有限公司",
+      "name": "台積電",
       "market": "tw",
-      "articles": 943,
-      "reports": 22,
+      "articles": 1683,
+      "reports": 40,
       "label": "2330 (TW)"
     },
     {
       "ticker": "2317",
       "name": "鴻海",
       "market": "tw",
-      "articles": 373,
-      "reports": 11,
+      "articles": 719,
+      "reports": 16,
       "label": "2317 (TW)"
     },
     {
       "ticker": "GOOGL",
-      "name": "Alphabet Inc.",
+      "name": "Alphabet（Google）",
       "market": "us",
-      "articles": 347,
+      "articles": 669,
       "reports": 3,
       "label": "GOOGL (US)"
     },
@@ -29,361 +29,105 @@
       "ticker": "2454",
       "name": "聯發科",
       "market": "tw",
-      "articles": 334,
-      "reports": 11,
+      "articles": 593,
+      "reports": 16,
       "label": "2454 (TW)"
     },
     {
       "ticker": "NVDA",
-      "name": "NVIDIA CORP",
+      "name": "輝達",
       "market": "us",
-      "articles": 233,
-      "reports": 1,
+      "articles": 593,
+      "reports": 2,
       "label": "NVDA (US)"
     },
     {
-      "ticker": "TSLA",
-      "name": "Tesla, Inc.",
+      "ticker": "MSFT",
+      "name": "微軟",
       "market": "us",
-      "articles": 178,
+      "articles": 263,
+      "reports": 2,
+      "label": "MSFT (US)"
+    },
+    {
+      "ticker": "TSLA",
+      "name": "特斯拉",
+      "market": "us",
+      "articles": 253,
       "reports": 2,
       "label": "TSLA (US)"
     },
     {
       "ticker": "META",
-      "name": "Meta Platforms, Inc.",
+      "name": "Meta",
       "market": "us",
-      "articles": 154,
+      "articles": 249,
       "reports": 2,
       "label": "META (US)"
     },
     {
-      "ticker": "MSFT",
-      "name": "MICROSOFT CORP",
-      "market": "us",
-      "articles": 137,
-      "reports": 2,
-      "label": "MSFT (US)"
-    },
-    {
       "ticker": "AAPL",
-      "name": "Apple Inc.",
+      "name": "蘋果",
       "market": "us",
-      "articles": 124,
+      "articles": 226,
       "reports": 3,
       "label": "AAPL (US)"
     },
     {
       "ticker": "AMZN",
-      "name": "AMAZON COM INC",
+      "name": "亞馬遜",
       "market": "us",
-      "articles": 95,
+      "articles": 173,
       "reports": 2,
       "label": "AMZN (US)"
     },
     {
-      "ticker": "BRK-B",
-      "name": "",
+      "ticker": "MU",
+      "name": "美光",
       "market": "us",
-      "articles": 36,
-      "reports": 0,
-      "label": "BRK-B (US)"
+      "articles": 18,
+      "reports": 1,
+      "label": "MU (US)"
     },
     {
-      "ticker": "2035",
-      "name": "",
-      "market": "tw",
-      "articles": 22,
-      "reports": 0,
-      "label": "2035 (TW)"
-    },
-    {
-      "ticker": "1231",
-      "name": "聯華食",
-      "market": "tw",
-      "articles": 16,
+      "ticker": "AVGO",
+      "name": "博通",
+      "market": "us",
+      "articles": 12,
       "reports": 2,
-      "label": "1231 (TW)"
+      "label": "AVGO (US)"
     },
     {
-      "ticker": "1979",
-      "name": "",
-      "market": "tw",
-      "articles": 13,
-      "reports": 0,
-      "label": "1979 (TW)"
-    },
-    {
-      "ticker": "1000",
-      "name": "",
-      "market": "tw",
-      "articles": 13,
-      "reports": 0,
-      "label": "1000 (TW)"
-    },
-    {
-      "ticker": "6000",
-      "name": "",
-      "market": "tw",
-      "articles": 11,
-      "reports": 0,
-      "label": "6000 (TW)"
-    },
-    {
-      "ticker": "2881",
-      "name": "",
-      "market": "tw",
-      "articles": 11,
-      "reports": 0,
-      "label": "2881 (TW)"
-    },
-    {
-      "ticker": "1989",
-      "name": "",
-      "market": "tw",
-      "articles": 8,
-      "reports": 0,
-      "label": "1989 (TW)"
-    },
-    {
-      "ticker": "1974",
-      "name": "",
-      "market": "tw",
-      "articles": 7,
-      "reports": 0,
-      "label": "1974 (TW)"
+      "ticker": "AMD",
+      "name": "超微",
+      "market": "us",
+      "articles": 9,
+      "reports": 2,
+      "label": "AMD (US)"
     },
     {
       "ticker": "HBM",
-      "name": "",
+      "name": "HBM",
       "market": "us",
-      "articles": 7,
+      "articles": 8,
       "reports": 0,
       "label": "HBM (US)"
     },
     {
-      "ticker": "1973",
-      "name": "",
-      "market": "tw",
-      "articles": 6,
-      "reports": 0,
-      "label": "1973 (TW)"
-    },
-    {
-      "ticker": "MU",
-      "name": "",
+      "ticker": "PLTR",
+      "name": "Palantir Technologies Inc.",
       "market": "us",
-      "articles": 6,
-      "reports": 0,
-      "label": "MU (US)"
-    },
-    {
-      "ticker": "0050",
-      "name": "",
-      "market": "tw",
-      "articles": 6,
-      "reports": 0,
-      "label": "0050 (TW)"
-    },
-    {
-      "ticker": "1984",
-      "name": "",
-      "market": "tw",
-      "articles": 6,
-      "reports": 0,
-      "label": "1984 (TW)"
-    },
-    {
-      "ticker": "1981",
-      "name": "",
-      "market": "tw",
-      "articles": 6,
-      "reports": 0,
-      "label": "1981 (TW)"
-    },
-    {
-      "ticker": "1988",
-      "name": "",
-      "market": "tw",
-      "articles": 6,
-      "reports": 0,
-      "label": "1988 (TW)"
-    },
-    {
-      "ticker": "1982",
-      "name": "",
-      "market": "tw",
-      "articles": 6,
-      "reports": 0,
-      "label": "1982 (TW)"
-    },
-    {
-      "ticker": "1956",
-      "name": "",
-      "market": "tw",
-      "articles": 5,
-      "reports": 0,
-      "label": "1956 (TW)"
-    },
-    {
-      "ticker": "2600",
-      "name": "",
-      "market": "tw",
-      "articles": 5,
-      "reports": 0,
-      "label": "2600 (TW)"
-    },
-    {
-      "ticker": "1964",
-      "name": "",
-      "market": "tw",
-      "articles": 5,
-      "reports": 0,
-      "label": "1964 (TW)"
-    },
-    {
-      "ticker": "1980",
-      "name": "",
-      "market": "tw",
-      "articles": 5,
-      "reports": 0,
-      "label": "1980 (TW)"
-    },
-    {
-      "ticker": "9600",
-      "name": "",
-      "market": "tw",
-      "articles": 5,
-      "reports": 0,
-      "label": "9600 (TW)"
-    },
-    {
-      "ticker": "1976",
-      "name": "",
-      "market": "tw",
-      "articles": 5,
-      "reports": 0,
-      "label": "1976 (TW)"
-    },
-    {
-      "ticker": "1971",
-      "name": "",
-      "market": "tw",
-      "articles": 5,
-      "reports": 0,
-      "label": "1971 (TW)"
-    },
-    {
-      "ticker": "1983",
-      "name": "",
-      "market": "tw",
-      "articles": 5,
-      "reports": 0,
-      "label": "1983 (TW)"
-    },
-    {
-      "ticker": "1986",
-      "name": "",
-      "market": "tw",
-      "articles": 5,
-      "reports": 0,
-      "label": "1986 (TW)"
-    },
-    {
-      "ticker": "6488",
-      "name": "",
-      "market": "tw",
-      "articles": 5,
-      "reports": 0,
-      "label": "6488 (TW)"
-    },
-    {
-      "ticker": "AMD",
-      "name": "ADVANCED MICRO DEVICES INC",
-      "market": "us",
-      "articles": 4,
+      "articles": 3,
       "reports": 1,
-      "label": "AMD (US)"
+      "label": "PLTR (US)"
     },
     {
-      "ticker": "AVGO",
-      "name": "Broadcom Inc.",
+      "ticker": "UBER",
+      "name": "Uber Technologies, Inc",
       "market": "us",
-      "articles": 4,
+      "articles": 3,
       "reports": 1,
-      "label": "AVGO (US)"
-    },
-    {
-      "ticker": "2142",
-      "name": "",
-      "market": "tw",
-      "articles": 4,
-      "reports": 0,
-      "label": "2142 (TW)"
-    },
-    {
-      "ticker": "1950",
-      "name": "",
-      "market": "tw",
-      "articles": 4,
-      "reports": 0,
-      "label": "1950 (TW)"
-    },
-    {
-      "ticker": "2040",
-      "name": "",
-      "market": "tw",
-      "articles": 4,
-      "reports": 0,
-      "label": "2040 (TW)"
-    },
-    {
-      "ticker": "0500",
-      "name": "",
-      "market": "tw",
-      "articles": 4,
-      "reports": 0,
-      "label": "0500 (TW)"
-    },
-    {
-      "ticker": "1972",
-      "name": "",
-      "market": "tw",
-      "articles": 4,
-      "reports": 0,
-      "label": "1972 (TW)"
-    },
-    {
-      "ticker": "1940",
-      "name": "",
-      "market": "tw",
-      "articles": 4,
-      "reports": 0,
-      "label": "1940 (TW)"
-    },
-    {
-      "ticker": "2303",
-      "name": "",
-      "market": "tw",
-      "articles": 4,
-      "reports": 0,
-      "label": "2303 (TW)"
-    },
-    {
-      "ticker": "1987",
-      "name": "",
-      "market": "tw",
-      "articles": 4,
-      "reports": 0,
-      "label": "1987 (TW)"
-    },
-    {
-      "ticker": "1930",
-      "name": "",
-      "market": "tw",
-      "articles": 4,
-      "reports": 0,
-      "label": "1930 (TW)"
+      "label": "UBER (US)"
     },
     {
       "ticker": "2308",
@@ -394,6 +138,14 @@
       "label": "2308 (TW)"
     },
     {
+      "ticker": "6770",
+      "name": "力積電",
+      "market": "tw",
+      "articles": 2,
+      "reports": 3,
+      "label": "6770 (TW)"
+    },
+    {
       "ticker": "6789",
       "name": "采鈺",
       "market": "tw",
@@ -402,188 +154,172 @@
       "label": "6789 (TW)"
     },
     {
-      "ticker": "1952",
-      "name": "",
-      "market": "tw",
+      "ticker": "TSM",
+      "name": "台積電 ADR",
+      "market": "us",
       "articles": 3,
       "reports": 0,
-      "label": "1952 (TW)"
+      "label": "TSM (US)"
     },
     {
-      "ticker": "1942",
-      "name": "",
-      "market": "tw",
+      "ticker": "WMT",
+      "name": "WMT",
+      "market": "us",
       "articles": 3,
       "reports": 0,
-      "label": "1942 (TW)"
+      "label": "WMT (US)"
     },
     {
-      "ticker": "2048",
-      "name": "",
-      "market": "tw",
+      "ticker": "SPCX",
+      "name": "SPCX",
+      "market": "us",
       "articles": 3,
       "reports": 0,
-      "label": "2048 (TW)"
+      "label": "SPCX (US)"
     },
     {
-      "ticker": "1933",
-      "name": "",
-      "market": "tw",
-      "articles": 3,
-      "reports": 0,
-      "label": "1933 (TW)"
+      "ticker": "ADBE",
+      "name": "ADOBE INC.",
+      "market": "us",
+      "articles": 2,
+      "reports": 1,
+      "label": "ADBE (US)"
     },
     {
-      "ticker": "3081",
-      "name": "",
-      "market": "tw",
-      "articles": 3,
-      "reports": 0,
-      "label": "3081 (TW)"
+      "ticker": "ADI",
+      "name": "ANALOG DEVICES INC",
+      "market": "us",
+      "articles": 2,
+      "reports": 1,
+      "label": "ADI (US)"
     },
     {
-      "ticker": "2409",
-      "name": "",
-      "market": "tw",
-      "articles": 3,
-      "reports": 0,
-      "label": "2409 (TW)"
+      "ticker": "CLS",
+      "name": "CELESTICA INC",
+      "market": "us",
+      "articles": 2,
+      "reports": 1,
+      "label": "CLS (US)"
     },
     {
-      "ticker": "2050",
-      "name": "",
-      "market": "tw",
-      "articles": 3,
-      "reports": 0,
-      "label": "2050 (TW)"
+      "ticker": "COIN",
+      "name": "Coinbase Global, Inc.",
+      "market": "us",
+      "articles": 2,
+      "reports": 1,
+      "label": "COIN (US)"
     },
     {
-      "ticker": "1500",
-      "name": "",
-      "market": "tw",
-      "articles": 3,
-      "reports": 0,
-      "label": "1500 (TW)"
+      "ticker": "CRWD",
+      "name": "CrowdStrike Holdings, Inc.",
+      "market": "us",
+      "articles": 2,
+      "reports": 1,
+      "label": "CRWD (US)"
     },
     {
-      "ticker": "1960",
-      "name": "",
-      "market": "tw",
-      "articles": 3,
-      "reports": 0,
-      "label": "1960 (TW)"
+      "ticker": "DASH",
+      "name": "DoorDash, Inc.",
+      "market": "us",
+      "articles": 2,
+      "reports": 1,
+      "label": "DASH (US)"
     },
     {
-      "ticker": "8004",
-      "name": "",
-      "market": "tw",
-      "articles": 3,
-      "reports": 0,
-      "label": "8004 (TW)"
+      "ticker": "DIS",
+      "name": "Walt Disney Co",
+      "market": "us",
+      "articles": 2,
+      "reports": 1,
+      "label": "DIS (US)"
     },
     {
-      "ticker": "1945",
-      "name": "",
-      "market": "tw",
-      "articles": 3,
-      "reports": 0,
-      "label": "1945 (TW)"
+      "ticker": "INTC",
+      "name": "英特爾",
+      "market": "us",
+      "articles": 2,
+      "reports": 1,
+      "label": "INTC (US)"
     },
     {
-      "ticker": "1958",
-      "name": "",
-      "market": "tw",
-      "articles": 3,
-      "reports": 0,
-      "label": "1958 (TW)"
+      "ticker": "IREN",
+      "name": "IREN Ltd.",
+      "market": "us",
+      "articles": 2,
+      "reports": 1,
+      "label": "IREN (US)"
     },
     {
-      "ticker": "1953",
-      "name": "",
-      "market": "tw",
-      "articles": 3,
-      "reports": 0,
-      "label": "1953 (TW)"
+      "ticker": "LLY",
+      "name": "ELI LILLY & Co",
+      "market": "us",
+      "articles": 2,
+      "reports": 1,
+      "label": "LLY (US)"
     },
     {
-      "ticker": "3000",
-      "name": "",
-      "market": "tw",
-      "articles": 3,
-      "reports": 0,
-      "label": "3000 (TW)"
+      "ticker": "NEE",
+      "name": "NEXTERA ENERGY INC",
+      "market": "us",
+      "articles": 2,
+      "reports": 1,
+      "label": "NEE (US)"
     },
     {
-      "ticker": "1963",
-      "name": "",
-      "market": "tw",
-      "articles": 3,
-      "reports": 0,
-      "label": "1963 (TW)"
+      "ticker": "SE",
+      "name": "Sea Ltd",
+      "market": "us",
+      "articles": 2,
+      "reports": 1,
+      "label": "SE (US)"
     },
     {
-      "ticker": "1961",
-      "name": "",
-      "market": "tw",
-      "articles": 3,
-      "reports": 0,
-      "label": "1961 (TW)"
+      "ticker": "TE",
+      "name": "T1 Energy Inc.",
+      "market": "us",
+      "articles": 2,
+      "reports": 1,
+      "label": "TE (US)"
     },
     {
-      "ticker": "1962",
-      "name": "",
-      "market": "tw",
-      "articles": 3,
-      "reports": 0,
-      "label": "1962 (TW)"
+      "ticker": "TGT",
+      "name": "TARGET CORP",
+      "market": "us",
+      "articles": 2,
+      "reports": 1,
+      "label": "TGT (US)"
     },
     {
-      "ticker": "1975",
-      "name": "",
-      "market": "tw",
-      "articles": 3,
-      "reports": 0,
-      "label": "1975 (TW)"
+      "ticker": "UWMC",
+      "name": "UWM Holdings Corp",
+      "market": "us",
+      "articles": 2,
+      "reports": 1,
+      "label": "UWMC (US)"
     },
     {
-      "ticker": "1934",
-      "name": "",
+      "ticker": "1795",
+      "name": "美時",
       "market": "tw",
-      "articles": 3,
-      "reports": 0,
-      "label": "1934 (TW)"
+      "articles": 1,
+      "reports": 3,
+      "label": "1795 (TW)"
     },
     {
-      "ticker": "1978",
-      "name": "",
+      "ticker": "2481",
+      "name": "強茂",
       "market": "tw",
-      "articles": 3,
-      "reports": 0,
-      "label": "1978 (TW)"
+      "articles": 1,
+      "reports": 3,
+      "label": "2481 (TW)"
     },
     {
-      "ticker": "2700",
-      "name": "",
+      "ticker": "4919",
+      "name": "新唐",
       "market": "tw",
-      "articles": 3,
-      "reports": 0,
-      "label": "2700 (TW)"
-    },
-    {
-      "ticker": "2408",
-      "name": "",
-      "market": "tw",
-      "articles": 3,
-      "reports": 0,
-      "label": "2408 (TW)"
-    },
-    {
-      "ticker": "7372",
-      "name": "",
-      "market": "tw",
-      "articles": 3,
-      "reports": 0,
-      "label": "7372 (TW)"
+      "articles": 1,
+      "reports": 3,
+      "label": "4919 (TW)"
     },
     {
       "ticker": "4949",
@@ -594,8 +330,24 @@
       "label": "4949 (TW)"
     },
     {
+      "ticker": "5340",
+      "name": "建榮工業材料股份有限公司",
+      "market": "tw",
+      "articles": 1,
+      "reports": 1,
+      "label": "5340 (TW)"
+    },
+    {
+      "ticker": "5703",
+      "name": "亞都麗緻大飯店股份有限公司",
+      "market": "tw",
+      "articles": 1,
+      "reports": 1,
+      "label": "5703 (TW)"
+    },
+    {
       "ticker": "ACHC",
-      "name": "Acadia Healthcare Company, Inc.",
+      "name": "Acadia Healthcare",
       "market": "us",
       "articles": 1,
       "reports": 1,
@@ -611,58 +363,130 @@
     },
     {
       "ticker": "CGON",
-      "name": "CG Oncology, Inc.",
+      "name": "CG Oncology",
       "market": "us",
       "articles": 1,
       "reports": 1,
       "label": "CGON (US)"
     },
     {
-      "ticker": "INTC",
-      "name": "INTEL CORP",
+      "ticker": "COHR",
+      "name": "COHERENT CORP.",
       "market": "us",
       "articles": 1,
       "reports": 1,
-      "label": "INTC (US)"
+      "label": "COHR (US)"
     },
     {
-      "ticker": "IREN",
-      "name": "IREN Ltd",
+      "ticker": "GD",
+      "name": "GENERAL DYNAMICS CORP",
       "market": "us",
       "articles": 1,
       "reports": 1,
-      "label": "IREN (US)"
+      "label": "GD (US)"
+    },
+    {
+      "ticker": "HPE",
+      "name": "Hewlett Packard Enterprise Co",
+      "market": "us",
+      "articles": 1,
+      "reports": 1,
+      "label": "HPE (US)"
+    },
+    {
+      "ticker": "KEEL",
+      "name": "Keel Infrastructure Corp.",
+      "market": "us",
+      "articles": 1,
+      "reports": 1,
+      "label": "KEEL (US)"
+    },
+    {
+      "ticker": "QUBT",
+      "name": "Quantum Computing Inc.",
+      "market": "us",
+      "articles": 1,
+      "reports": 1,
+      "label": "QUBT (US)"
+    },
+    {
+      "ticker": "RAL",
+      "name": "Ralliant Corp",
+      "market": "us",
+      "articles": 1,
+      "reports": 1,
+      "label": "RAL (US)"
     },
     {
       "ticker": "RLAY",
-      "name": "Relay Therapeutics, Inc.",
+      "name": "Relay Therapeutics",
       "market": "us",
       "articles": 1,
       "reports": 1,
       "label": "RLAY (US)"
     },
     {
+      "ticker": "SACH",
+      "name": "Sachem Capital Corp.",
+      "market": "us",
+      "articles": 1,
+      "reports": 1,
+      "label": "SACH (US)"
+    },
+    {
+      "ticker": "STX",
+      "name": "Seagate Technology Holdings plc",
+      "market": "us",
+      "articles": 1,
+      "reports": 1,
+      "label": "STX (US)"
+    },
+    {
+      "ticker": "TSEM",
+      "name": "TOWER SEMICONDUCTOR LTD",
+      "market": "us",
+      "articles": 1,
+      "reports": 1,
+      "label": "TSEM (US)"
+    },
+    {
       "ticker": "TWST",
-      "name": "Twist Bioscience Corp",
+      "name": "Twist Bioscience",
       "market": "us",
       "articles": 1,
       "reports": 1,
       "label": "TWST (US)"
     },
     {
-      "ticker": "TSM",
-      "name": "",
+      "ticker": "TXT",
+      "name": "TEXTRON INC",
       "market": "us",
       "articles": 1,
-      "reports": 0,
-      "label": "TSM (US)"
+      "reports": 1,
+      "label": "TXT (US)"
+    },
+    {
+      "ticker": "VVX",
+      "name": "V2X, Inc.",
+      "market": "us",
+      "articles": 1,
+      "reports": 1,
+      "label": "VVX (US)"
+    },
+    {
+      "ticker": "WDC",
+      "name": "WESTERN DIGITAL CORP",
+      "market": "us",
+      "articles": 1,
+      "reports": 1,
+      "label": "WDC (US)"
     },
     {
       "ticker": "2024",
       "name": "志聯",
       "market": "tw",
       "articles": 0,
-      "reports": 36,
+      "reports": 63,
       "label": "2024 (TW)"
     },
     {
@@ -670,15 +494,23 @@
       "name": "千興",
       "market": "tw",
       "articles": 0,
-      "reports": 28,
+      "reports": 58,
       "label": "2025 (TW)"
+    },
+    {
+      "ticker": "2022",
+      "name": "聚亨",
+      "market": "tw",
+      "articles": 0,
+      "reports": 39,
+      "label": "2022 (TW)"
     },
     {
       "ticker": "2023",
       "name": "燁輝",
       "market": "tw",
       "articles": 0,
-      "reports": 25,
+      "reports": 39,
       "label": "2023 (TW)"
     },
     {
@@ -686,7 +518,7 @@
       "name": "美亞",
       "market": "tw",
       "articles": 0,
-      "reports": 18,
+      "reports": 34,
       "label": "2020 (TW)"
     },
     {
@@ -694,31 +526,15 @@
       "name": "豐興",
       "market": "tw",
       "articles": 0,
-      "reports": 14,
+      "reports": 23,
       "label": "2015 (TW)"
-    },
-    {
-      "ticker": "2022",
-      "name": "聚亨",
-      "market": "tw",
-      "articles": 0,
-      "reports": 14,
-      "label": "2022 (TW)"
-    },
-    {
-      "ticker": "2014",
-      "name": "中鴻",
-      "market": "tw",
-      "articles": 0,
-      "reports": 12,
-      "label": "2014 (TW)"
     },
     {
       "ticker": "2017",
       "name": "官田鋼",
       "market": "tw",
       "articles": 0,
-      "reports": 12,
+      "reports": 21,
       "label": "2017 (TW)"
     },
     {
@@ -726,55 +542,79 @@
       "name": "威致",
       "market": "tw",
       "articles": 0,
-      "reports": 12,
+      "reports": 21,
       "label": "2028 (TW)"
-    },
-    {
-      "ticker": "2027",
-      "name": "大成鋼",
-      "market": "tw",
-      "articles": 0,
-      "reports": 10,
-      "label": "2027 (TW)"
-    },
-    {
-      "ticker": "2030",
-      "name": "彰源",
-      "market": "tw",
-      "articles": 0,
-      "reports": 9,
-      "label": "2030 (TW)"
     },
     {
       "ticker": "2010",
       "name": "春源",
       "market": "tw",
       "articles": 0,
-      "reports": 8,
+      "reports": 18,
       "label": "2010 (TW)"
     },
     {
-      "ticker": "2012",
-      "name": "春雨",
+      "ticker": "2014",
+      "name": "中鴻",
       "market": "tw",
       "articles": 0,
-      "reports": 8,
-      "label": "2012 (TW)"
+      "reports": 18,
+      "label": "2014 (TW)"
+    },
+    {
+      "ticker": "2027",
+      "name": "大成鋼",
+      "market": "tw",
+      "articles": 0,
+      "reports": 18,
+      "label": "2027 (TW)"
+    },
+    {
+      "ticker": "1231",
+      "name": "聯華食",
+      "market": "tw",
+      "articles": 0,
+      "reports": 15,
+      "label": "1231 (TW)"
     },
     {
       "ticker": "2006",
       "name": "東和鋼鐵",
       "market": "tw",
       "articles": 0,
-      "reports": 6,
+      "reports": 14,
       "label": "2006 (TW)"
+    },
+    {
+      "ticker": "2030",
+      "name": "彰源",
+      "market": "tw",
+      "articles": 0,
+      "reports": 14,
+      "label": "2030 (TW)"
+    },
+    {
+      "ticker": "2002",
+      "name": "中鋼",
+      "market": "tw",
+      "articles": 0,
+      "reports": 13,
+      "label": "2002 (TW)"
+    },
+    {
+      "ticker": "2012",
+      "name": "春雨",
+      "market": "tw",
+      "articles": 0,
+      "reports": 13,
+      "label": "2012 (TW)"
     },
     {
       "ticker": "2009",
       "name": "第一銅",
       "market": "tw",
       "articles": 0,
-      "reports": 6,
+      "reports": 12,
       "label": "2009 (TW)"
     },
     {
@@ -782,7 +622,7 @@
       "name": "中鋼構",
       "market": "tw",
       "articles": 0,
-      "reports": 6,
+      "reports": 9,
       "label": "2013 (TW)"
     },
     {
@@ -790,24 +630,48 @@
       "name": "盛餘",
       "market": "tw",
       "articles": 0,
-      "reports": 6,
+      "reports": 9,
       "label": "2029 (TW)"
-    },
-    {
-      "ticker": "2002",
-      "name": "中鋼",
-      "market": "tw",
-      "articles": 0,
-      "reports": 5,
-      "label": "2002 (TW)"
     },
     {
       "ticker": "2007",
       "name": "燁興",
       "market": "tw",
       "articles": 0,
-      "reports": 5,
+      "reports": 8,
       "label": "2007 (TW)"
+    },
+    {
+      "ticker": "2008",
+      "name": "高興昌",
+      "market": "tw",
+      "articles": 0,
+      "reports": 8,
+      "label": "2008 (TW)"
+    },
+    {
+      "ticker": "2031",
+      "name": "新光鋼",
+      "market": "tw",
+      "articles": 0,
+      "reports": 5,
+      "label": "2031 (TW)"
+    },
+    {
+      "ticker": "2032",
+      "name": "新鋼",
+      "market": "tw",
+      "articles": 0,
+      "reports": 4,
+      "label": "2032 (TW)"
+    },
+    {
+      "ticker": "1904",
+      "name": "正隆",
+      "market": "tw",
+      "articles": 0,
+      "reports": 3,
+      "label": "1904 (TW)"
     },
     {
       "ticker": "2033",
@@ -818,36 +682,300 @@
       "label": "2033 (TW)"
     },
     {
-      "ticker": "2031",
-      "name": "新光鋼",
+      "ticker": "3501",
+      "name": "維熹",
+      "market": "tw",
+      "articles": 0,
+      "reports": 3,
+      "label": "3501 (TW)"
+    },
+    {
+      "ticker": "2035",
+      "name": "唐榮鐵工廠股份有限公司",
       "market": "tw",
       "articles": 0,
       "reports": 2,
-      "label": "2031 (TW)"
+      "label": "2035 (TW)"
+    },
+    {
+      "ticker": "6411",
+      "name": "晶焱科技股份有限公司",
+      "market": "tw",
+      "articles": 0,
+      "reports": 1,
+      "label": "6411 (TW)"
+    },
+    {
+      "ticker": "7703",
+      "name": "銳澤實業股份有限公司",
+      "market": "tw",
+      "articles": 0,
+      "reports": 1,
+      "label": "7703 (TW)"
     },
     {
       "ticker": "APO",
-      "name": "Apollo Global Management, Inc.",
+      "name": "阿波羅全球管理",
       "market": "us",
       "articles": 0,
       "reports": 1,
       "label": "APO (US)"
     },
     {
+      "ticker": "AXTI",
+      "name": "AXT INC",
+      "market": "us",
+      "articles": 0,
+      "reports": 1,
+      "label": "AXTI (US)"
+    },
+    {
+      "ticker": "BDX",
+      "name": "BECTON DICKINSON & CO",
+      "market": "us",
+      "articles": 0,
+      "reports": 1,
+      "label": "BDX (US)"
+    },
+    {
+      "ticker": "CAT",
+      "name": "CATERPILLAR INC",
+      "market": "us",
+      "articles": 0,
+      "reports": 1,
+      "label": "CAT (US)"
+    },
+    {
+      "ticker": "CEG",
+      "name": "Constellation Energy Corp",
+      "market": "us",
+      "articles": 0,
+      "reports": 1,
+      "label": "CEG (US)"
+    },
+    {
+      "ticker": "COF",
+      "name": "CAPITAL ONE FINANCIAL CORP",
+      "market": "us",
+      "articles": 0,
+      "reports": 1,
+      "label": "COF (US)"
+    },
+    {
+      "ticker": "CORZ",
+      "name": "Core Scientific, Inc./tx",
+      "market": "us",
+      "articles": 0,
+      "reports": 1,
+      "label": "CORZ (US)"
+    },
+    {
+      "ticker": "CSGP",
+      "name": "COSTAR GROUP, INC.",
+      "market": "us",
+      "articles": 0,
+      "reports": 1,
+      "label": "CSGP (US)"
+    },
+    {
+      "ticker": "DHR",
+      "name": "DANAHER CORP /DE/",
+      "market": "us",
+      "articles": 0,
+      "reports": 1,
+      "label": "DHR (US)"
+    },
+    {
+      "ticker": "GEV",
+      "name": "GE Vernova Inc.",
+      "market": "us",
+      "articles": 0,
+      "reports": 1,
+      "label": "GEV (US)"
+    },
+    {
       "ticker": "GLW",
-      "name": "CORNING INC /NY",
+      "name": "康寧",
       "market": "us",
       "articles": 0,
       "reports": 1,
       "label": "GLW (US)"
     },
     {
+      "ticker": "GTLB",
+      "name": "Gitlab Inc.",
+      "market": "us",
+      "articles": 0,
+      "reports": 1,
+      "label": "GTLB (US)"
+    },
+    {
+      "ticker": "HESM",
+      "name": "Hess Midstream LP",
+      "market": "us",
+      "articles": 0,
+      "reports": 1,
+      "label": "HESM (US)"
+    },
+    {
+      "ticker": "HON",
+      "name": "HONEYWELL INTERNATIONAL INC",
+      "market": "us",
+      "articles": 0,
+      "reports": 1,
+      "label": "HON (US)"
+    },
+    {
+      "ticker": "IBKR",
+      "name": "Interactive Brokers Group, Inc.",
+      "market": "us",
+      "articles": 0,
+      "reports": 1,
+      "label": "IBKR (US)"
+    },
+    {
+      "ticker": "INGR",
+      "name": "Ingredion Inc",
+      "market": "us",
+      "articles": 0,
+      "reports": 1,
+      "label": "INGR (US)"
+    },
+    {
+      "ticker": "ISRG",
+      "name": "INTUITIVE SURGICAL INC",
+      "market": "us",
+      "articles": 0,
+      "reports": 1,
+      "label": "ISRG (US)"
+    },
+    {
       "ticker": "JPM",
-      "name": "JPMORGAN CHASE & CO",
+      "name": "摩根大通",
       "market": "us",
       "articles": 0,
       "reports": 1,
       "label": "JPM (US)"
+    },
+    {
+      "ticker": "KR",
+      "name": "KROGER CO",
+      "market": "us",
+      "articles": 0,
+      "reports": 1,
+      "label": "KR (US)"
+    },
+    {
+      "ticker": "LRCX",
+      "name": "LAM RESEARCH CORP",
+      "market": "us",
+      "articles": 0,
+      "reports": 1,
+      "label": "LRCX (US)"
+    },
+    {
+      "ticker": "MGY",
+      "name": "Magnolia Oil & Gas Corp",
+      "market": "us",
+      "articles": 0,
+      "reports": 1,
+      "label": "MGY (US)"
+    },
+    {
+      "ticker": "ONDS",
+      "name": "Ondas Inc.",
+      "market": "us",
+      "articles": 0,
+      "reports": 1,
+      "label": "ONDS (US)"
+    },
+    {
+      "ticker": "PEP",
+      "name": "PEPSICO INC",
+      "market": "us",
+      "articles": 0,
+      "reports": 1,
+      "label": "PEP (US)"
+    },
+    {
+      "ticker": "PFE",
+      "name": "PFIZER INC",
+      "market": "us",
+      "articles": 0,
+      "reports": 1,
+      "label": "PFE (US)"
+    },
+    {
+      "ticker": "PR",
+      "name": "Permian Resources Corp",
+      "market": "us",
+      "articles": 0,
+      "reports": 1,
+      "label": "PR (US)"
+    },
+    {
+      "ticker": "PRKS",
+      "name": "United Parks & Resorts Inc.",
+      "market": "us",
+      "articles": 0,
+      "reports": 1,
+      "label": "PRKS (US)"
+    },
+    {
+      "ticker": "QURE",
+      "name": "uniQure N.V.",
+      "market": "us",
+      "articles": 0,
+      "reports": 1,
+      "label": "QURE (US)"
+    },
+    {
+      "ticker": "RBLX",
+      "name": "Roblox Corp",
+      "market": "us",
+      "articles": 0,
+      "reports": 1,
+      "label": "RBLX (US)"
+    },
+    {
+      "ticker": "SHLS",
+      "name": "Shoals Technologies Group, Inc.",
+      "market": "us",
+      "articles": 0,
+      "reports": 1,
+      "label": "SHLS (US)"
+    },
+    {
+      "ticker": "TMO",
+      "name": "THERMO FISHER SCIENTIFIC INC.",
+      "market": "us",
+      "articles": 0,
+      "reports": 1,
+      "label": "TMO (US)"
+    },
+    {
+      "ticker": "VEEV",
+      "name": "VEEVA SYSTEMS INC",
+      "market": "us",
+      "articles": 0,
+      "reports": 1,
+      "label": "VEEV (US)"
+    },
+    {
+      "ticker": "WYNN",
+      "name": "WYNN RESORTS LTD",
+      "market": "us",
+      "articles": 0,
+      "reports": 1,
+      "label": "WYNN (US)"
+    },
+    {
+      "ticker": "XYZ",
+      "name": "Block, Inc.",
+      "market": "us",
+      "articles": 0,
+      "reports": 1,
+      "label": "XYZ (US)"
     }
   ]
 }

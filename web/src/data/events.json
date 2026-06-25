@@ -1,32 +1,1892 @@
 {
-  "generated_at": "2026-05-12T03:24:35Z",
+  "generated_at": "2026-06-25T04:13:01Z",
   "events": [
     {
       "kind": "earnings",
-      "title": "焦點股》詩肯︰Q1賺贏去年一整年 股價跳空漲停",
-      "date": "2026-05-12",
+      "title": "焦點股》台塑：布局半導體 轉型獲認同",
+      "date": "2026-06-25",
       "source": "自由時報 財經",
       "link": null,
       "tickers": [
-        "6195"
+        "1301"
       ],
       "category": "💰 財經與總經"
     },
     {
       "kind": "earnings",
-      "title": "焦點股》台玻︰首季EPS 0.2元 翻身題材又起",
-      "date": "2026-05-12",
-      "source": "自由時報 財經",
+      "title": "美光財報報喜帶動記憶體股，台積電領漲台股-財經焦點情報站 - CMoney投資網誌",
+      "date": "2026-06-25",
+      "source": "TSMC News",
       "link": null,
       "tickers": [
-        "1802"
+        "2330"
+      ],
+      "category": "🏢 科技廠動態"
+    },
+    {
+      "kind": "earnings",
+      "title": "聯發科9月喊漲有譜 外資目標價衝6500元、明年營收飆93％ - Yahoo新聞",
+      "date": "2026-06-25",
+      "source": "聯發科/MediaTek",
+      "link": null,
+      "tickers": [
+        "2454"
+      ],
+      "category": "🏢 科技廠動態"
+    },
+    {
+      "kind": "earnings",
+      "title": "台股早盤漲逾700點　台積電走強、記憶體勁揚",
+      "date": "2026-06-25",
+      "source": "中央社 財經",
+      "link": null,
+      "tickers": [
+        "2330",
+        "2317"
       ],
       "category": "💰 財經與總經"
     },
     {
       "kind": "earnings",
-      "title": "中租前4月營收下滑 獲利72.8億元、EPS4.26元",
-      "date": "2026-05-12",
+      "title": "美光財報亮眼、台積電ADR漲　投顧：台股基本面穩固 - 經濟日報",
+      "date": "2026-06-25",
+      "source": "TSMC News",
+      "link": null,
+      "tickers": [
+        "2330"
+      ],
+      "category": "🏢 科技廠動態"
+    },
+    {
+      "kind": "earnings",
+      "title": "美光財報亮眼、台積電ADR漲　投顧：台股基本面穩固",
+      "date": "2026-06-25",
+      "source": "中央社 財經",
+      "link": null,
+      "tickers": [
+        "2330"
+      ],
+      "category": "💰 財經與總經"
+    },
+    {
+      "kind": "earnings",
+      "title": "台積電CoWoS外溢點火！「這檔」連5日飆漲34.12%問鼎強勢股王 第2季營收可望季增一成 - Yahoo股市",
+      "date": "2026-06-25",
+      "source": "TSMC News",
+      "link": null,
+      "tickers": [
+        "2330"
+      ],
+      "category": "🏢 科技廠動態"
+    },
+    {
+      "kind": "earnings",
+      "title": "高通新晶片「Dragonfly」簽訂 Meta！併購 AI 新創 Modular 揮軍資料中心",
+      "date": "2026-06-25",
+      "source": "科技新報",
+      "link": null,
+      "tickers": [
+        "META"
+      ],
+      "category": "🔬 半導體與硬體"
+    },
+    {
+      "kind": "earnings",
+      "title": "美光公布財報盤後暴漲16% 美股道瓊漲182點、台積電ADR漲1.02% - Newtalk新聞",
+      "date": "2026-06-25",
+      "source": "TSMC News",
+      "link": null,
+      "tickers": [
+        "2330"
+      ],
+      "category": "🏢 科技廠動態"
+    },
+    {
+      "kind": "earnings",
+      "title": "《美股》緊盯美光財報、費半軟台積電ADR逆漲- 新聞 - MoneyDJ",
+      "date": "2026-06-25",
+      "source": "TSMC News",
+      "link": null,
+      "tickers": [
+        "2330"
+      ],
+      "category": "🏢 科技廠動態"
+    },
+    {
+      "kind": "earnings",
+      "title": "《美股》緊盯美光財報、費半軟台積電ADR逆漲- 國際 - 工商時報",
+      "date": "2026-06-25",
+      "source": "工商時報 財經",
+      "link": null,
+      "tickers": [
+        "2330"
+      ],
+      "category": "💰 財經與總經"
+    },
+    {
+      "kind": "earnings",
+      "title": "Everyone talks about Nvidia but Micron just revealed the next phase of the AI trade. Phase 3. $MU reported $41.46B in revenue. One year ago, it did $9.3B. That's more than 4x growth in 12 months. Micron also projected about $50B in revenue next quarter. Th - x.com",
+      "date": "2026-06-25",
+      "source": "X @NVIDIA",
+      "link": null,
+      "tickers": [
+        "MU",
+        "NVDA"
+      ],
+      "category": "🔥 X 社群熱議"
+    },
+    {
+      "kind": "earnings",
+      "title": "美光財報出爐盤後大漲！ 美股道瓊漲182點、台積電ADR收漲 - Yahoo新聞",
+      "date": "2026-06-25",
+      "source": "TSMC News",
+      "link": null,
+      "tickers": [
+        "2330"
+      ],
+      "category": "🏢 科技廠動態"
+    },
+    {
+      "kind": "earnings",
+      "title": "Micron is tech's new margin king as memory crisis pushes company past Nvidia and Meta",
+      "date": "2026-06-25",
+      "source": "CNBC Business",
+      "link": null,
+      "tickers": [
+        "NVDA",
+        "META"
+      ],
+      "category": "💰 財經與總經"
+    },
+    {
+      "kind": "earnings",
+      "title": "美股收盤》道瓊漲182點、台積電ADR走高！美光公布財報盤後大漲 - 自由財經",
+      "date": "2026-06-25",
+      "source": "TSMC News",
+      "link": null,
+      "tickers": [
+        "2330"
+      ],
+      "category": "🏢 科技廠動態"
+    },
+    {
+      "kind": "earnings",
+      "title": "美股收盤》道瓊漲182點、台積電ADR走高！美光公布財報盤後大漲",
+      "date": "2026-06-25",
+      "source": "自由時報 財經",
+      "link": null,
+      "tickers": [
+        "2330"
+      ],
+      "category": "💰 財經與總經"
+    },
+    {
+      "kind": "earnings",
+      "title": "The Psychology of FOMO in Markets",
+      "date": "2026-06-25",
+      "source": "ETF Trends",
+      "link": null,
+      "tickers": [
+        "1000"
+      ],
+      "category": "📉 融券與資金流"
+    },
+    {
+      "kind": "earnings",
+      "title": "Tech interviews with NeetCode",
+      "date": "2026-06-25",
+      "source": "The Pragmatic Engineer",
+      "link": null,
+      "tickers": [
+        "1706"
+      ],
+      "category": "🧭 深度觀點與分析"
+    },
+    {
+      "kind": "earnings",
+      "title": "Thinking to recall: How reasoning unlocks parametric knowledge in LLMs",
+      "date": "2026-06-25",
+      "source": "Google Research",
+      "link": null,
+      "tickers": [
+        "GOOGL"
+      ],
+      "category": "🧠 AI 研究與突破"
+    },
+    {
+      "kind": "earnings",
+      "title": "OpenAI and Broadcom unveil LLM-optimized inference chip",
+      "date": "2026-06-24",
+      "source": "OpenAI Blog",
+      "link": null,
+      "tickers": [
+        "AVGO"
+      ],
+      "category": "🧠 AI 研究與突破"
+    },
+    {
+      "kind": "earnings",
+      "title": "台積電法說倒數引爆商機！這「無塵室大廠」手握逾500億訂單 聖暉也受惠營收狂增27.8% - Yahoo股市",
+      "date": "2026-06-24",
+      "source": "TSMC News",
+      "link": null,
+      "tickers": [
+        "2330"
+      ],
+      "category": "🏢 科技廠動態"
+    },
+    {
+      "kind": "earnings",
+      "title": "台積電法說倒數引爆商機！這「無塵室大廠」手握逾500億訂單 聖暉也受惠營收狂增27.8% - FTNN 新聞網",
+      "date": "2026-06-24",
+      "source": "台股法說會 (Google News)",
+      "link": null,
+      "tickers": [
+        "2330"
+      ],
+      "category": "🏛️ 法說與 IR 材料"
+    },
+    {
+      "kind": "earnings",
+      "title": "NVIDIA and AWS Collaborate to Bring AI to Production at Scale",
+      "date": "2026-06-24",
+      "source": "NVIDIA Newsroom",
+      "link": null,
+      "tickers": [
+        "4500",
+        "NVDA"
+      ],
+      "category": "🏢 科技廠動態"
+    },
+    {
+      "kind": "earnings",
+      "title": "The CEO of AWS on why Amazon is hiring 11,000 interns and junior employees",
+      "date": "2026-06-24",
+      "source": "Platformer",
+      "link": null,
+      "tickers": [
+        "AMZN"
+      ],
+      "category": "🧭 深度觀點與分析"
+    },
+    {
+      "kind": "earnings",
+      "title": "Stanford was their golden ticket - could AI help or hinder that?",
+      "date": "2026-06-24",
+      "source": "BBC World",
+      "link": null,
+      "tickers": [
+        "1891",
+        "1636",
+        "1754"
+      ],
+      "category": "🌏 地緣政治與科技政策"
+    },
+    {
+      "kind": "earnings",
+      "title": "Micron (NASDAQ: MU) Stock Price Plunges 13% As South Korea Memory Selloff Clouds Earnings Outlook - foreignpolicyjournal.com",
+      "date": "2026-06-24",
+      "source": "記憶體產業",
+      "link": null,
+      "tickers": [
+        "MU"
+      ],
+      "category": "🔬 半導體與硬體"
+    },
+    {
+      "kind": "earnings",
+      "title": "Google Home will soon get better at recognizing you",
+      "date": "2026-06-24",
+      "source": "The Verge AI",
+      "link": null,
+      "tickers": [
+        "GOOGL"
+      ],
+      "category": "🧠 AI 研究與突破"
+    },
+    {
+      "kind": "capex",
+      "title": "Amazon, Google face scrutiny over AI capex amid tech selloff - Crypto Briefing",
+      "date": "2026-06-24",
+      "source": "AI 產業化與投資信號",
+      "link": null,
+      "tickers": [
+        "AMZN",
+        "GOOGL"
+      ],
+      "category": "🧠 AI 研究與突破"
+    },
+    {
+      "kind": "earnings",
+      "title": "$CBRS had a good print but calling it an “Nvidia challenger” still feels aggressive with FY26 growth guided at 69%. $NVDA is ~425x larger on revenue, growing faster and doing it with 64% operating margins. Remind me why Nvidia should trade below the ma - x.com",
+      "date": "2026-06-24",
+      "source": "X @NVIDIA",
+      "link": null,
+      "tickers": [
+        "CBRS",
+        "NVDA"
+      ],
+      "category": "🔥 X 社群熱議"
+    },
+    {
+      "kind": "earnings",
+      "title": "$CBRS Q1 EARNINGS • Revenue $193M vs Est. $181M (+92% YoY) • EBITDA $13M vs. Est. ($5M) FY26 Outlook • Revenue $860M vs Est. $830M (+69% YoY) • Gross Margin 40% vs. Est. 44% The company also announced a $20B+ OpenAI deal for 750MW - x.com",
+      "date": "2026-06-24",
+      "source": "X @vllm_project",
+      "link": null,
+      "tickers": [
+        "CBRS"
+      ],
+      "category": "🔥 X 社群熱議"
+    },
+    {
+      "kind": "earnings",
+      "title": "Noam Shazeer, co-author of \"Attention Is All You Need,\" departed Google to join OpenAI, while his startup, Character.AI, achieved a $1 billion valuation in March 2023. Despite the company’s difficulties in establishing sustainable subscription revenues, Shaze - x.com",
+      "date": "2026-06-24",
+      "source": "X @satyanadella",
+      "link": null,
+      "tickers": [
+        "GOOGL"
+      ],
+      "category": "🔥 X 社群熱議"
+    },
+    {
+      "kind": "earnings",
+      "title": "Chrome is bringing advanced autofill capabilities to your phone with Google Wallet",
+      "date": "2026-06-24",
+      "source": "Google Blog",
+      "link": null,
+      "tickers": [
+        "GOOGL"
+      ],
+      "category": "🏢 科技廠動態"
+    },
+    {
+      "kind": "earnings",
+      "title": "Why TSMC’s CoWoS Role Keeps Taiwan Semiconductor (TSM) Central to the HBM-Driven AI Chip Boom - Yahoo Finance",
+      "date": "2026-06-24",
+      "source": "HBM/先進封裝",
+      "link": null,
+      "tickers": [
+        "TSM"
+      ],
+      "category": "🔬 半導體與硬體"
+    },
+    {
+      "kind": "earnings",
+      "title": "Rethinking cloud operations with agentic observability",
+      "date": "2026-06-23",
+      "source": "Microsoft Blog",
+      "link": null,
+      "tickers": [
+        "MSFT"
+      ],
+      "category": "🏢 科技廠動態"
+    },
+    {
+      "kind": "earnings",
+      "title": "NVIDIA Announces BioNeMo Agent Toolkit — Tools for Agents to Accelerate Scientific Discovery",
+      "date": "2026-06-23",
+      "source": "NVIDIA Newsroom",
+      "link": null,
+      "tickers": [
+        "NVDA"
+      ],
+      "category": "🏢 科技廠動態"
+    },
+    {
+      "kind": "capex",
+      "title": "Alphabet Drops 10% on AI Capex Fears: Memory Chip Rally Reveals a Split Market - Tech Times",
+      "date": "2026-06-23",
+      "source": "AI 產業化與投資信號",
+      "link": null,
+      "tickers": [
+        "GOOGL"
+      ],
+      "category": "🧠 AI 研究與突破"
+    },
+    {
+      "kind": "earnings",
+      "title": "NVIDIA Powers Over 400 of the World’s 500 Fastest Supercomputers",
+      "date": "2026-06-23",
+      "source": "NVIDIA Newsroom",
+      "link": null,
+      "tickers": [
+        "NVDA"
+      ],
+      "category": "🏢 科技廠動態"
+    },
+    {
+      "kind": "earnings",
+      "title": "NVIDIA Brings Trusted, 24/7 AI Agents to Telecom Operations",
+      "date": "2026-06-23",
+      "source": "NVIDIA Newsroom",
+      "link": null,
+      "tickers": [
+        "NVDA"
+      ],
+      "category": "🏢 科技廠動態"
+    },
+    {
+      "kind": "earnings",
+      "title": "Losing the War of the Future",
+      "date": "2026-06-23",
+      "source": "Foreign Affairs",
+      "link": null,
+      "tickers": [
+        "1588"
+      ],
+      "category": "🧭 深度觀點與分析"
+    },
+    {
+      "kind": "earnings",
+      "title": "A Look Back at Processors and Graphics Chips Stocks’ Q1 Earnings: Broadcom (NASDAQ:AVGO) Vs The Rest Of The Pack - TradingView",
+      "date": "2026-06-23",
+      "source": "Broadcom News",
+      "link": null,
+      "tickers": [
+        "AVGO"
+      ],
+      "category": "🏢 科技廠動態"
+    },
+    {
+      "kind": "earnings",
+      "title": "Hi @grok based on everything we know what is your guess for SpaceX Q2 2026 revenue ?? Mine is $6.2B $SPCX - x.com",
+      "date": "2026-06-23",
+      "source": "X @xai",
+      "link": null,
+      "tickers": [
+        "SPCX"
+      ],
+      "category": "🔥 X 社群熱議"
+    },
+    {
+      "kind": "earnings",
+      "title": "\"谷歌优化seo☛❰𝖌𝖌𝖕𝖒𝖘𝖊𝖔.𝖈𝖔𝖒❱☚google seo外推.lnk\" - Results on X | Live Posts & Updates - x.com",
+      "date": "2026-06-23",
+      "source": "X @perplexity_ai",
+      "link": null,
+      "tickers": [
+        "GOOGL"
+      ],
+      "category": "🔥 X 社群熱議"
+    },
+    {
+      "kind": "earnings",
+      "title": "VIDEO: ETF of the Week: VFLO",
+      "date": "2026-06-23",
+      "source": "ETF Trends",
+      "link": null,
+      "tickers": [
+        "1000"
+      ],
+      "category": "📉 融券與資金流"
+    },
+    {
+      "kind": "earnings",
+      "title": "AI chipmaker Groq confirms $650M raise, re-staffs after Nvidia’s $20B not-acqui-hire deal",
+      "date": "2026-06-23",
+      "source": "TechCrunch AI",
+      "link": null,
+      "tickers": [
+        "NVDA"
+      ],
+      "category": "🧠 AI 研究與突破"
+    },
+    {
+      "kind": "earnings",
+      "title": "Nvidia wants to cut data center water use, but that’s not the same as fixing AI’s water problem",
+      "date": "2026-06-23",
+      "source": "TechCrunch AI",
+      "link": null,
+      "tickers": [
+        "NVDA"
+      ],
+      "category": "🧠 AI 研究與突破"
+    },
+    {
+      "kind": "earnings",
+      "title": "GlobalFoundries, Qualinx Put Europe’s Chip Sovereignty to the Fab Test",
+      "date": "2026-06-23",
+      "source": "EE Times",
+      "link": null,
+      "tickers": [
+        "1000"
+      ],
+      "category": "🔬 半導體與硬體"
+    },
+    {
+      "kind": "earnings",
+      "title": "Microsoft plans 2GW data center campus in Pecos, Texas",
+      "date": "2026-06-23",
+      "source": "Data Center Dynamics",
+      "link": null,
+      "tickers": [
+        "MSFT"
+      ],
+      "category": "🔬 半導體與硬體"
+    },
+    {
+      "kind": "earnings",
+      "title": "FEDS Note: Retail Sweep Behavior Since the Elimination of Reserve Requirements",
+      "date": "2026-06-23",
+      "source": "Fed Working Papers",
+      "link": null,
+      "tickers": [
+        "2900"
+      ],
+      "category": "🌐 宏觀與產業數據"
+    },
+    {
+      "kind": "capex",
+      "title": "Alphabet Sinks 6%, Amazon Slides 4% Amid AI Capex Anxiety Across the Hyperscalers - Yahoo Finance",
+      "date": "2026-06-23",
+      "source": "AI 產業化與投資信號",
+      "link": null,
+      "tickers": [
+        "GOOGL",
+        "AMZN"
+      ],
+      "category": "🧠 AI 研究與突破"
+    },
+    {
+      "kind": "capex",
+      "title": "Alphabet Sinks 6%, Amazon Slides 4% Amid AI Capex Anxiety Across the Hyperscalers - 24/7 Wall St.",
+      "date": "2026-06-23",
+      "source": "AI 產業化與投資信號",
+      "link": null,
+      "tickers": [
+        "GOOGL",
+        "AMZN"
+      ],
+      "category": "🧠 AI 研究與突破"
+    },
+    {
+      "kind": "earnings",
+      "title": "NotebookLM is transforming student success at FSU",
+      "date": "2026-06-23",
+      "source": "Google Blog",
+      "link": null,
+      "tickers": [
+        "GOOGL"
+      ],
+      "category": "🏢 科技廠動態"
+    },
+    {
+      "kind": "earnings",
+      "title": "Alphabet shares retreat as AI capex surge and talent exits offset strong Q1 earnings - eciks.org",
+      "date": "2026-06-22",
+      "source": "AI 產業化與投資信號",
+      "link": null,
+      "tickers": [
+        "GOOGL"
+      ],
+      "category": "🧠 AI 研究與突破"
+    },
+    {
+      "kind": "policy",
+      "title": "Microsoft proposes ratepayer-protection tariff in Nevada",
+      "date": "2026-06-22",
+      "source": "Data Center Dynamics",
+      "link": null,
+      "tickers": [
+        "MSFT"
+      ],
+      "category": "🔬 半導體與硬體"
+    },
+    {
+      "kind": "earnings",
+      "title": "Alphabet shares trade around $367 following record first-quarter results and expanded AI infrastructure spending plans - eciks.org",
+      "date": "2026-06-22",
+      "source": "AI 產業化與投資信號",
+      "link": null,
+      "tickers": [
+        "GOOGL"
+      ],
+      "category": "🧠 AI 研究與突破"
+    },
+    {
+      "kind": "earnings",
+      "title": "Google DeepMind and A24 announce first-of-its-kind research partnership",
+      "date": "2026-06-22",
+      "source": "Google Blog",
+      "link": null,
+      "tickers": [
+        "GOOGL"
+      ],
+      "category": "🏢 科技廠動態"
+    },
+    {
+      "kind": "earnings",
+      "title": "NVIDIA Vera CPU Opens the Way for Agentic Scientific AI at Los Alamos National Laboratory",
+      "date": "2026-06-22",
+      "source": "NVIDIA Newsroom",
+      "link": null,
+      "tickers": [
+        "NVDA"
+      ],
+      "category": "🏢 科技廠動態"
+    },
+    {
+      "kind": "earnings",
+      "title": "From Materials Simulation to Experimental Astronomy, New NVIDIA AI Software Unlocks Scientific Discoveries",
+      "date": "2026-06-22",
+      "source": "NVIDIA Newsroom",
+      "link": null,
+      "tickers": [
+        "NVDA"
+      ],
+      "category": "🏢 科技廠動態"
+    },
+    {
+      "kind": "earnings",
+      "title": "這「重電大廠」搶下台積電美廠訂單！法人揭「最新目標價」EPS有望衝9.17元 - 民視新聞網",
+      "date": "2026-06-22",
+      "source": "TSMC News",
+      "link": null,
+      "tickers": [
+        "2330"
+      ],
+      "category": "🏢 科技廠動態"
+    },
+    {
+      "kind": "earnings",
+      "title": "The Muni Brief: Big Flows, Low Drama",
+      "date": "2026-06-21",
+      "source": "ETF Trends",
+      "link": null,
+      "tickers": [
+        "2333"
+      ],
+      "category": "📉 融券與資金流"
+    },
+    {
+      "kind": "earnings",
+      "title": "the most overlooked SEO move of 2026: reading Google's own documentation they sell their AI search algorithm as enterprise software and the docs are public. we've used them to help drive $30M+ in client revenue. full breakdown inside: - x.com",
+      "date": "2026-06-21",
+      "source": "X @perplexity_ai",
+      "link": null,
+      "tickers": [
+        "GOOGL"
+      ],
+      "category": "🔥 X 社群熱議"
+    },
+    {
+      "kind": "earnings",
+      "title": "Zhipu's latest model feels like another DeepSeek moment.... and looking back at this clip from Jan 2025, it was inevitable there would be another. @AravSrinivas explains why the US couldn't afford to cede open source. Yet Meta turned away from it & only a fe - x.com",
+      "date": "2026-06-21",
+      "source": "X @perplexity_ai",
+      "link": null,
+      "tickers": [
+        "META"
+      ],
+      "category": "🔥 X 社群熱議"
+    },
+    {
+      "kind": "capex",
+      "title": "Amazon Stock Analysis 2026: AWS Acceleration and AI Capex - Top1 Markets",
+      "date": "2026-06-20",
+      "source": "AI 產業化與投資信號",
+      "link": null,
+      "tickers": [
+        "AMZN"
+      ],
+      "category": "🧠 AI 研究與突破"
+    },
+    {
+      "kind": "earnings",
+      "title": "Is Axon Enterprise (AXON) on of the Best NASDAQ Stocks with High Upside Potential?",
+      "date": "2026-06-20",
+      "source": "Insider Monkey",
+      "link": null,
+      "tickers": [
+        "AXON"
+      ],
+      "category": "👁️ 內部人與機構持股"
+    },
+    {
+      "kind": "earnings",
+      "title": "電商生死鬥4》突圍蝦皮、酷澎流血廝殺  momo力拼重返千金股",
+      "date": "2026-06-20",
+      "source": "自由時報 財經",
+      "link": null,
+      "tickers": [
+        "8454"
+      ],
+      "category": "💰 財經與總經"
+    },
+    {
+      "kind": "earnings",
+      "title": "$AMD CFO expects meaningful AI accelerator revenue acceleration beginning in 2H26 “We'll see a pretty significant jump in the fourth quarter of revenue and a fairly significant jump in Q1. And then we'll kind of go from there. So it is wood, so -- touch wood, ev - x.com",
+      "date": "2026-06-20",
+      "source": "X @AMD",
+      "link": null,
+      "tickers": [
+        "AMD"
+      ],
+      "category": "🔥 X 社群熱議"
+    },
+    {
+      "kind": "earnings",
+      "title": "Microsoft spent $20B on Xbox over 5 years. Revenue still fell. Now: spinoff talks, and layoffs after June 30. Microsoft's 2026 AI budget: ~$190B. Xbox's whole decade is a rounding error next to one year of AI. The money didn't disappear. It moved. - x.com",
+      "date": "2026-06-20",
+      "source": "X @satyanadella",
+      "link": null,
+      "tickers": [
+        "MSFT"
+      ],
+      "category": "🔥 X 社群熱議"
+    },
+    {
+      "kind": "earnings",
+      "title": "Encryption, spyware, and now Mythos: History shows why cyber export control doesn’t work",
+      "date": "2026-06-20",
+      "source": "TechCrunch AI",
+      "link": null,
+      "tickers": [
+        "1382"
+      ],
+      "category": "🧠 AI 研究與突破"
+    },
+    {
+      "kind": "earnings",
+      "title": "Catalyst Watch: Micron earnings, Amazon Prime Day, and stress tests for major banks",
+      "date": "2026-06-20",
+      "source": "Seeking Alpha",
+      "link": null,
+      "tickers": [
+        "AMZN"
+      ],
+      "category": "💰 財經與總經"
+    },
+    {
+      "kind": "earnings",
+      "title": "Amazon’s Newest Gambit: Selling AI Chips",
+      "date": "2026-06-19",
+      "source": "EE Times",
+      "link": null,
+      "tickers": [
+        "AMZN"
+      ],
+      "category": "🔬 半導體與硬體"
+    },
+    {
+      "kind": "earnings",
+      "title": "Source: Elastic agrees to buy CRV-backed DeductiveAI for up to $85M",
+      "date": "2026-06-19",
+      "source": "TechCrunch AI",
+      "link": null,
+      "tickers": [
+        "3909"
+      ],
+      "category": "🧠 AI 研究與突破"
+    },
+    {
+      "kind": "earnings",
+      "title": "When Jensen Huang founded @NVIDIA in 1993, it was an incredibly risky bet on a novel approach to computing. How did he do it? Could he have built this innovative company anywhere else? He hosted @CondoleezzaRice at the NVIDIA headquarters in Sili - x.com",
+      "date": "2026-06-19",
+      "source": "X @NVIDIA",
+      "link": null,
+      "tickers": [
+        "NVDA"
+      ],
+      "category": "🔥 X 社群熱議"
+    },
+    {
+      "kind": "earnings",
+      "title": "SpaceX, OpenAI and Anthropic: The S&P 500 Inclusion Question and Investment Consequences!",
+      "date": "2026-06-19",
+      "source": "Damodaran Blog",
+      "link": null,
+      "tickers": [
+        "7554",
+        "1190",
+        "1000",
+        "1171",
+        "6000"
+      ],
+      "category": "📊 券商與分析師研究"
+    },
+    {
+      "kind": "earnings",
+      "title": "This is a perfect example of how AI has made Google borderline useless. Very simple question, and the first four results are all different. Are we sure AI is taking over the world? - x.com",
+      "date": "2026-06-19",
+      "source": "X @sundarpichai",
+      "link": null,
+      "tickers": [
+        "GOOGL"
+      ],
+      "category": "🔥 X 社群熱議"
+    },
+    {
+      "kind": "earnings",
+      "title": "Amazon employees say they’re facing termination for backing data center limits",
+      "date": "2026-06-19",
+      "source": "The Verge AI",
+      "link": null,
+      "tickers": [
+        "AMZN"
+      ],
+      "category": "🧠 AI 研究與突破"
+    },
+    {
+      "kind": "earnings",
+      "title": "At Cannes Lions, NVIDIA Partners Reshape Advertising and Marketing With AI",
+      "date": "2026-06-18",
+      "source": "NVIDIA Newsroom",
+      "link": null,
+      "tickers": [
+        "NVDA"
+      ],
+      "category": "🏢 科技廠動態"
+    },
+    {
+      "kind": "earnings",
+      "title": "Introducing Ask Ad Manager, the AI agent that will help you get more done",
+      "date": "2026-06-18",
+      "source": "Google Blog",
+      "link": null,
+      "tickers": [
+        "GOOGL"
+      ],
+      "category": "🏢 科技廠動態"
+    },
+    {
+      "kind": "capex",
+      "title": "Key facts: Oracle AI Capex Risks Cash Flow; Microsoft Drops $3B Lease - TradingView",
+      "date": "2026-06-18",
+      "source": "AI 產業化與投資信號",
+      "link": null,
+      "tickers": [
+        "MSFT"
+      ],
+      "category": "🧠 AI 研究與突破"
+    },
+    {
+      "kind": "capex",
+      "title": "美聯準會放鷹　投顧：台股提防端午連假前賣壓",
+      "date": "2026-06-18",
+      "source": "中央社 財經",
+      "link": null,
+      "tickers": [
+        "2330"
+      ],
+      "category": "💰 財經與總經"
+    },
+    {
+      "kind": "earnings",
+      "title": "Warsh’s Uphill Battle",
+      "date": "2026-06-18",
+      "source": "ETF Trends",
+      "link": null,
+      "tickers": [
+        "3200"
+      ],
+      "category": "📉 融券與資金流"
+    },
+    {
+      "kind": "earnings",
+      "title": "How Electricity Trends Could Favor Uranium Miners",
+      "date": "2026-06-18",
+      "source": "ETF Trends",
+      "link": null,
+      "tickers": [
+        "1813"
+      ],
+      "category": "📉 融券與資金流"
+    },
+    {
+      "kind": "earnings",
+      "title": "Oracle denies $3bn Microsoft data center deal collapsed over security and compliance concerns",
+      "date": "2026-06-18",
+      "source": "Data Center Dynamics",
+      "link": null,
+      "tickers": [
+        "MSFT"
+      ],
+      "category": "🔬 半導體與硬體"
+    },
+    {
+      "kind": "earnings",
+      "title": "【漫圖秒懂】主權AI遍地開花、競爭者未成氣候　NVIDIA 2030年前利潤穩定",
+      "date": "2026-06-18",
+      "source": "DIGITIMES 半導體",
+      "link": null,
+      "tickers": [
+        "NVDA"
+      ],
+      "category": "🔬 半導體與硬體"
+    },
+    {
+      "kind": "earnings",
+      "title": "State of the blog, mid-2026",
+      "date": "2026-06-17",
+      "source": "Interconnects AI",
+      "link": null,
+      "tickers": [
+        "1000"
+      ],
+      "category": "🧭 深度觀點與分析"
+    },
+    {
+      "kind": "earnings",
+      "title": "CSP In-House ASIC Boom Drives MLCC Specification Concentration; Structural Shortages of High-End Specialty MLCCs May Emerge in 2H26, Says TrendForce",
+      "date": "2026-06-17",
+      "source": "TrendForce 半導體",
+      "link": null,
+      "tickers": [
+        "0402",
+        "0805",
+        "0603"
+      ],
+      "category": "🔬 半導體與硬體"
+    },
+    {
+      "kind": "earnings",
+      "title": "(8432) 東生華法說會 2026/06、東生華財報、東生華展望、東生華財報投資亮點｜理柴知道:法說最速報! - 方格子 - Vocus",
+      "date": "2026-06-17",
+      "source": "台股法說會 (Google News)",
+      "link": null,
+      "tickers": [
+        "8432"
+      ],
+      "category": "🏛️ 法說與 IR 材料"
+    },
+    {
+      "kind": "earnings",
+      "title": "(6830)汎銓科技法說會 2026/06、汎銓科技財報、汎銓科技展望、汎銓科技財報投資亮點｜理柴知道:法說最速報! - 方格子 - Vocus",
+      "date": "2026-06-17",
+      "source": "台股法說會 (Google News)",
+      "link": null,
+      "tickers": [
+        "6830"
+      ],
+      "category": "🏛️ 法說與 IR 材料"
+    },
+    {
+      "kind": "earnings",
+      "title": "(6272)驊陞法說會 2026/06、驊陞財報、驊陞展望、驊陞財報投資亮點｜理柴知道:法說最速報! - 方格子 - Vocus",
+      "date": "2026-06-17",
+      "source": "台股法說會 (Google News)",
+      "link": null,
+      "tickers": [
+        "6272"
+      ],
+      "category": "🏛️ 法說與 IR 材料"
+    },
+    {
+      "kind": "earnings",
+      "title": "(3010)華立企業法說會 2026/06、華立企業財報、華立企業展望、華立企業財報投資亮點｜理柴知道:法說最速報! - 方格子 - Vocus",
+      "date": "2026-06-17",
+      "source": "台股法說會 (Google News)",
+      "link": null,
+      "tickers": [
+        "3010"
+      ],
+      "category": "🏛️ 法說與 IR 材料"
+    },
+    {
+      "kind": "earnings",
+      "title": "毛利率衝69％震撼市場！外資喊出台積電3500元天價目標 EPS上看108元再刷新天花板 - Yahoo股市",
+      "date": "2026-06-17",
+      "source": "TSMC News",
+      "link": null,
+      "tickers": [
+        "2330"
+      ],
+      "category": "🏢 科技廠動態"
+    },
+    {
+      "kind": "earnings",
+      "title": "Hands Free, AIs Forward: NVIDIA XR AI Brings Agents to AR Glasses",
+      "date": "2026-06-17",
+      "source": "NVIDIA Newsroom",
+      "link": null,
+      "tickers": [
+        "NVDA"
+      ],
+      "category": "🏢 科技廠動態"
+    },
+    {
+      "kind": "earnings",
+      "title": "Microsoft Mulls China's DeepSeek for Copilot, Probably to Trump's Chagrin - x.com",
+      "date": "2026-06-17",
+      "source": "X @satyanadella",
+      "link": null,
+      "tickers": [
+        "MSFT"
+      ],
+      "category": "🔥 X 社群熱議"
+    },
+    {
+      "kind": "earnings",
+      "title": "SpaceX rises 4% to leapfrog Amazon in market cap, closes short of Microsoft",
+      "date": "2026-06-17",
+      "source": "CNBC Top News",
+      "link": null,
+      "tickers": [
+        "AMZN",
+        "MSFT"
+      ],
+      "category": "💰 財經與總經"
+    },
+    {
+      "kind": "earnings",
+      "title": "To be clear, Microsoft is adding DeepSeek, not completely shedding OpenAI. It's like coach vs 1st class. - x.com",
+      "date": "2026-06-17",
+      "source": "X @ylecun",
+      "link": null,
+      "tickers": [
+        "MSFT"
+      ],
+      "category": "🔥 X 社群熱議"
+    },
+    {
+      "kind": "capex",
+      "title": "SMH: The AI Capex Sustainability Gauge Crashes (NASDAQ:SMH) - Seeking Alpha",
+      "date": "2026-06-17",
+      "source": "AI 產業化與投資信號",
+      "link": null,
+      "tickers": [
+        "SMH"
+      ],
+      "category": "🧠 AI 研究與突破"
+    },
+    {
+      "kind": "earnings",
+      "title": "Microsoft eyes DeepSeek for enterprise AI Nothing to prevent Microsoft from allowing DeepSeek to train models on export controlled hardware. No a bug, a feature...wait who is winning? - x.com",
+      "date": "2026-06-17",
+      "source": "X @satyanadella",
+      "link": null,
+      "tickers": [
+        "MSFT"
+      ],
+      "category": "🔥 X 社群熱議"
+    },
+    {
+      "kind": "earnings",
+      "title": "Microsoft Woes Hide Opportunity With This ETF",
+      "date": "2026-06-17",
+      "source": "ETF Trends",
+      "link": null,
+      "tickers": [
+        "MSFT"
+      ],
+      "category": "📉 融券與資金流"
+    },
+    {
+      "kind": "earnings",
+      "title": "SpaceX valuation balloons to $2.6T, briefly passes Amazon",
+      "date": "2026-06-17",
+      "source": "TechCrunch AI",
+      "link": null,
+      "tickers": [
+        "AMZN"
+      ],
+      "category": "🧠 AI 研究與突破"
+    },
+    {
+      "kind": "earnings",
+      "title": "法說會前先調價 外資喊台積電目標價3,500元 估Q2毛利率衝69％、今年EPS達108.2元 - 工商時報",
+      "date": "2026-06-17",
+      "source": "工商時報 財經",
+      "link": null,
+      "tickers": [
+        "2330"
+      ],
+      "category": "💰 財經與總經"
+    },
+    {
+      "kind": "earnings",
+      "title": "Check out what's new in Android 17",
+      "date": "2026-06-17",
+      "source": "Google Blog",
+      "link": null,
+      "tickers": [
+        "GOOGL"
+      ],
+      "category": "🏢 科技廠動態"
+    },
+    {
+      "kind": "earnings",
+      "title": "From pixels to planning: Earth AI for nature restoration",
+      "date": "2026-06-17",
+      "source": "Google Research",
+      "link": null,
+      "tickers": [
+        "GOOGL"
+      ],
+      "category": "🧠 AI 研究與突破"
+    },
+    {
+      "kind": "earnings",
+      "title": "Has AI already killed self-help nonfiction books?",
+      "date": "2026-06-17",
+      "source": "Hacker News AI",
+      "link": null,
+      "tickers": [
+        "1000"
+      ],
+      "category": "🛠️ AI 工具與實戰"
+    },
+    {
+      "kind": "earnings",
+      "title": "HPE AI Factory With NVIDIA Expands for the Era of Agents",
+      "date": "2026-06-17",
+      "source": "NVIDIA Newsroom",
+      "link": null,
+      "tickers": [
+        "6000",
+        "NVDA"
+      ],
+      "category": "🏢 科技廠動態"
+    },
+    {
+      "kind": "earnings",
+      "title": "Why is Meta destroying its engineering organization?",
+      "date": "2026-06-17",
+      "source": "The Pragmatic Engineer",
+      "link": null,
+      "tickers": [
+        "META"
+      ],
+      "category": "🧭 深度觀點與分析"
+    },
+    {
+      "kind": "capex",
+      "title": "Microsoft (MSFT) Fell on Heavy AI Capex and Softer Azure Growth - Insider Monkey",
+      "date": "2026-06-16",
+      "source": "AI 產業化與投資信號",
+      "link": null,
+      "tickers": [
+        "MSFT"
+      ],
+      "category": "🧠 AI 研究與突破"
+    },
+    {
+      "kind": "capex",
+      "title": "Microsoft Corporation (MSFT) Fell on Heavy AI Capex and Softer Azure Growth - Yahoo Finance",
+      "date": "2026-06-16",
+      "source": "AI 產業化與投資信號",
+      "link": null,
+      "tickers": [
+        "MSFT"
+      ],
+      "category": "🧠 AI 研究與突破"
+    },
+    {
+      "kind": "policy",
+      "title": "Chinese fab SMIC's 7nm metal pitch beats Intel 18A but lags 38% on density, teardown finds — Huawei's sanctions-beating HiSilicon Kirin 9030 is the first subject of SemiAnalysis's new teardown lab",
+      "date": "2026-06-16",
+      "source": "Tom's Hardware",
+      "link": null,
+      "tickers": [
+        "9030"
+      ],
+      "category": "🔬 半導體與硬體"
+    },
+    {
+      "kind": "earnings",
+      "title": "Fastest, Largest, Strongest: NVIDIA Blackwell Sweeps MLPerf Training 6.0",
+      "date": "2026-06-16",
+      "source": "NVIDIA Newsroom",
+      "link": null,
+      "tickers": [
+        "NVDA"
+      ],
+      "category": "🏢 科技廠動態"
+    },
+    {
+      "kind": "earnings",
+      "title": "Achieving success with AI",
+      "date": "2026-06-16",
+      "source": "Microsoft Blog",
+      "link": null,
+      "tickers": [
+        "MSFT"
+      ],
+      "category": "🏢 科技廠動態"
+    },
+    {
+      "kind": "earnings",
+      "title": "Microsoft turns to AWS as GitHub faces AI capacity crunch",
+      "date": "2026-06-16",
+      "source": "Hacker News AI",
+      "link": null,
+      "tickers": [
+        "MSFT"
+      ],
+      "category": "🛠️ AI 工具與實戰"
+    },
+    {
+      "kind": "earnings",
+      "title": "【10:20 即時新聞】宏旭-KY(2243)亮燈漲停44.95元，融資融券恢復與營收成長加溫，多頭走勢續吸主力與法人買盤 - CMoney投資網誌",
+      "date": "2026-06-16",
+      "source": "台股融資融券 (Google News)",
+      "link": null,
+      "tickers": [
+        "2243"
+      ],
+      "category": "📉 融券與資金流"
+    },
+    {
+      "kind": "capex",
+      "title": "輝達發債250億美元　睽違5年重返投資級債市",
+      "date": "2026-06-16",
+      "source": "經濟日報 產經",
+      "link": null,
+      "tickers": [
+        "NVDA"
+      ],
+      "category": "💰 財經與總經"
+    },
+    {
+      "kind": "earnings",
+      "title": "CNBC's The China Connection newsletter: Waiting for AI to lift the whole market",
+      "date": "2026-06-16",
+      "source": "CNBC Top News",
+      "link": null,
+      "tickers": [
+        "0400"
+      ],
+      "category": "💰 財經與總經"
+    },
+    {
+      "kind": "earnings",
+      "title": "熱門股》美伊和解油價跌 華航慶賀",
+      "date": "2026-06-16",
+      "source": "自由時報 財經",
+      "link": null,
+      "tickers": [
+        "2610"
+      ],
+      "category": "💰 財經與總經"
+    },
+    {
+      "kind": "earnings",
+      "title": "設廠偏愛單一窗口科學園區 台積電年繳管理費高達70億",
+      "date": "2026-06-16",
+      "source": "自由時報 財經",
+      "link": null,
+      "tickers": [
+        "2330"
+      ],
+      "category": "💰 財經與總經"
+    },
+    {
+      "kind": "earnings",
+      "title": "Facebook’s new AI Mode search gets its info from public posts",
+      "date": "2026-06-16",
+      "source": "The Verge AI",
+      "link": null,
+      "tickers": [
+        "META"
+      ],
+      "category": "🧠 AI 研究與突破"
+    },
+    {
+      "kind": "earnings",
+      "title": "Rio de Janeiro Built an AI Model That Beat DeepSeek—But Was Based on Someone Else's Work",
+      "date": "2026-06-16",
+      "source": "Decrypt",
+      "link": null,
+      "tickers": [
+        "0637",
+        "1279"
+      ],
+      "category": "💰 財經與總經"
+    },
+    {
+      "kind": "earnings",
+      "title": "$META $METU Under my guidance i dn't let my traders sell earlier or at least i keep saying that live! That is why traders growing account consistently. As tweeted in morning super bullish on $META (open source AI) Two concepts 600 MAGNET RIPSTER MTF - x.com",
+      "date": "2026-06-16",
+      "source": "X @ylecun",
+      "link": null,
+      "tickers": [
+        "META",
+        "METU"
+      ],
+      "category": "🔥 X 社群熱議"
+    },
+    {
+      "kind": "earnings",
+      "title": "Meta’s new ‘AI Mode’ on Facebook pulls from public info across its platforms",
+      "date": "2026-06-16",
+      "source": "TechCrunch AI",
+      "link": null,
+      "tickers": [
+        "META"
+      ],
+      "category": "🧠 AI 研究與突破"
+    },
+    {
+      "kind": "earnings",
+      "title": "New AI Tools to Help You Make Things Happen on Facebook",
+      "date": "2026-06-16",
+      "source": "Meta Newsroom",
+      "link": null,
+      "tickers": [
+        "META"
+      ],
+      "category": "🏢 科技廠動態"
+    },
+    {
+      "kind": "capex",
+      "title": "Steel Dynamics: AI Capex Falling Apart (Rating Downgrade) (NASDAQ:STLD) - Seeking Alpha",
+      "date": "2026-06-15",
+      "source": "AI 產業化與投資信號",
+      "link": null,
+      "tickers": [
+        "STLD"
+      ],
+      "category": "🧠 AI 研究與突破"
+    },
+    {
+      "kind": "earnings",
+      "title": "Will China, Inc. be zombified?",
+      "date": "2026-06-15",
+      "source": "Noahpinion",
+      "link": null,
+      "tickers": [
+        "1257"
+      ],
+      "category": "🧭 深度觀點與分析"
+    },
+    {
+      "kind": "earnings",
+      "title": "How to Beat an Autocrat",
+      "date": "2026-06-15",
+      "source": "Foreign Affairs",
+      "link": null,
+      "tickers": [
+        "1877"
+      ],
+      "category": "🧭 深度觀點與分析"
+    },
+    {
+      "kind": "earnings",
+      "title": "《台北股市》不斷更新！10家金控營收開獎 富邦金3冠王 百億銀彈砸它 - 富聯網",
+      "date": "2026-06-15",
+      "source": "台股三大法人 (Google News)",
+      "link": null,
+      "tickers": [
+        "2881"
+      ],
+      "category": "📉 融券與資金流"
+    },
+    {
+      "kind": "earnings",
+      "title": "東陽前5月每股賺3.11元 同期歷史第3高",
+      "date": "2026-06-15",
+      "source": "自由時報 財經",
+      "link": null,
+      "tickers": [
+        "1319"
+      ],
+      "category": "💰 財經與總經"
+    },
+    {
+      "kind": "policy",
+      "title": "川普宣布完成與伊朗協議　法人：台股挑戰45000點",
+      "date": "2026-06-15",
+      "source": "中央社 財經",
+      "link": null,
+      "tickers": [
+        "2881"
+      ],
+      "category": "💰 財經與總經"
+    },
+    {
+      "kind": "earnings",
+      "title": "台積電5月營收年增30%　外媒：AI需求強勁、股價仍遭低估 - NOWnews今日新聞",
+      "date": "2026-06-15",
+      "source": "TSMC News",
+      "link": null,
+      "tickers": [
+        "2330"
+      ],
+      "category": "🏢 科技廠動態"
+    },
+    {
+      "kind": "earnings",
+      "title": "$AMD CFO: Demand remains constrained primarily by available supply rather than customer interest “We have been planning for this ramp since last year. So if you look at the Q1 performance and the Q2 guidance, when we guide year-over-year 70% increas - x.com",
+      "date": "2026-06-15",
+      "source": "X @AMD",
+      "link": null,
+      "tickers": [
+        "AMD"
+      ],
+      "category": "🔥 X 社群熱議"
+    },
+    {
+      "kind": "earnings",
+      "title": "Discoverability is broken because Google keeps 70%+ of its traffic from going on to open web (unlike - x.com",
+      "date": "2026-06-15",
+      "source": "X @sundarpichai",
+      "link": null,
+      "tickers": [
+        "GOOGL"
+      ],
+      "category": "🔥 X 社群熱議"
+    },
+    {
+      "kind": "earnings",
+      "title": "Sea Limited (SE) Shows How Shopee’s Order Growth Is Keeping Its E-Commerce Engine Strong",
+      "date": "2026-06-15",
+      "source": "Insider Monkey",
+      "link": null,
+      "tickers": [
+        "SE"
+      ],
+      "category": "👁️ 內部人與機構持股"
+    },
+    {
+      "kind": "earnings",
+      "title": "Read Sundar Pichai’s 2026 Commencement Address at Stanford University",
+      "date": "2026-06-15",
+      "source": "Google Blog",
+      "link": null,
+      "tickers": [
+        "GOOGL"
+      ],
+      "category": "🏢 科技廠動態"
+    },
+    {
+      "kind": "earnings",
+      "title": "A year after Meta tapped Alexandr Wang to build a new AI model, Zuckerberg has to sell it",
+      "date": "2026-06-14",
+      "source": "CNBC Top News",
+      "link": null,
+      "tickers": [
+        "META"
+      ],
+      "category": "💰 財經與總經"
+    },
+    {
+      "kind": "earnings",
+      "title": "(5443)均豪法說會 2026/06、均豪財報、均豪展望、均豪財報投資亮點｜理柴知道:法說最速報! - 方格子 - Vocus",
+      "date": "2026-06-14",
+      "source": "台股法說會 (Google News)",
+      "link": null,
+      "tickers": [
+        "5443"
+      ],
+      "category": "🏛️ 法說與 IR 材料"
+    },
+    {
+      "kind": "earnings",
+      "title": "(5312) 寶島科法說會 2026/06、寶島科財報、寶島科展望、寶島科財報投資亮點｜理柴知道:法說最速報! - 方格子 - Vocus",
+      "date": "2026-06-14",
+      "source": "台股法說會 (Google News)",
+      "link": null,
+      "tickers": [
+        "5312"
+      ],
+      "category": "🏛️ 法說與 IR 材料"
+    },
+    {
+      "kind": "earnings",
+      "title": "(3229)晟鈦股份有限公司法說會 2026/06、晟鈦財報、晟鈦展望、晟鈦財報投資亮點｜理柴知道:法說最速報! - 方格子 - Vocus",
+      "date": "2026-06-14",
+      "source": "台股法說會 (Google News)",
+      "link": null,
+      "tickers": [
+        "3229"
+      ],
+      "category": "🏛️ 法說與 IR 材料"
+    },
+    {
+      "kind": "earnings",
+      "title": "(2404)漢唐集成股份有限公司法說會 2026/06、漢唐集成財報、漢唐集成展望、漢唐集成財報投資亮點｜理柴知道:法說最速報! - 方格子 - Vocus",
+      "date": "2026-06-14",
+      "source": "台股法說會 (Google News)",
+      "link": null,
+      "tickers": [
+        "2404"
+      ],
+      "category": "🏛️ 法說與 IR 材料"
+    },
+    {
+      "kind": "earnings",
+      "title": "(1568)倉佑實業法說會 2026/06、倉佑財報、倉佑展望、倉佑財報投資亮點｜理柴知道:法說最速報! - 方格子 - Vocus",
+      "date": "2026-06-14",
+      "source": "台股法說會 (Google News)",
+      "link": null,
+      "tickers": [
+        "1568"
+      ],
+      "category": "🏛️ 法說與 IR 材料"
+    },
+    {
+      "kind": "capex",
+      "title": "Can Microsoft’s Copilot Lawsuit Reframe the AI Capex Narrative for MSFT Investors? - simplywall.st",
+      "date": "2026-06-14",
+      "source": "AI 產業化與投資信號",
+      "link": null,
+      "tickers": [
+        "MSFT"
+      ],
+      "category": "🧠 AI 研究與突破"
+    },
+    {
+      "kind": "capex",
+      "title": "Harvard University Likes Meta (META) Stock Despite AI CapEx Fears - Yahoo Finance",
+      "date": "2026-06-13",
+      "source": "AI 產業化與投資信號",
+      "link": null,
+      "tickers": [
+        "META"
+      ],
+      "category": "🧠 AI 研究與突破"
+    },
+    {
+      "kind": "earnings",
+      "title": "The ‘Problem’ With Broadcom’s Guidance (NASDAQ:AVGO) - Seeking Alpha",
+      "date": "2026-06-13",
+      "source": "Broadcom News",
+      "link": null,
+      "tickers": [
+        "AVGO"
+      ],
+      "category": "🏢 科技廠動態"
+    },
+    {
+      "kind": "earnings",
+      "title": "Apple’s new AI photo editing tools mostly work, for better and worse",
+      "date": "2026-06-13",
+      "source": "The Verge AI",
+      "link": null,
+      "tickers": [
+        "AAPL"
+      ],
+      "category": "🧠 AI 研究與突破"
+    },
+    {
+      "kind": "policy",
+      "title": "富邦人壽獲配SpaceX 5萬股　投入675萬美元",
+      "date": "2026-06-13",
+      "source": "中央社 財經",
+      "link": null,
+      "tickers": [
+        "2881"
+      ],
+      "category": "💰 財經與總經"
+    },
+    {
+      "kind": "capex",
+      "title": "Big Tech Q1 2026: $630B AI Capex, Azure Constrained, Meta +31% - abhs.in",
+      "date": "2026-06-13",
+      "source": "AI 產業化與投資信號",
+      "link": null,
+      "tickers": [
+        "META"
+      ],
+      "category": "🧠 AI 研究與突破"
+    },
+    {
+      "kind": "earnings",
+      "title": "NVIDIA just posted the first agentic AI benchmark results where GB300 NVL72 runs up to 20x more coding agents per megawatt than H200. Older inference benchmarks mostly ask how fast a system can produce tokens after one prompt. AgentPerf from Artifici - x.com",
+      "date": "2026-06-13",
+      "source": "X @swyx",
+      "link": null,
+      "tickers": [
+        "NVDA"
+      ],
+      "category": "🔥 X 社群熱議"
+    },
+    {
+      "kind": "earnings",
+      "title": "Today we're releasing the first results for AA-AgentPerf, our new agentic inference benchmark: initially covering DeepSeek V4 Pro across NVIDIA Blackwell, Hopper, and AMD. AA-AgentPerf is the first benchmark built for agentic inference. We use real, long-co - x.com",
+      "date": "2026-06-13",
+      "source": "X @vllm_project",
+      "link": null,
+      "tickers": [
+        "NVDA"
+      ],
+      "category": "🔥 X 社群熱議"
+    },
+    {
+      "kind": "earnings",
+      "title": "華城AIDC接單 逾200億",
+      "date": "2026-06-13",
+      "source": "自由時報 財經",
+      "link": null,
+      "tickers": [
+        "1519"
+      ],
+      "category": "💰 財經與總經"
+    },
+    {
+      "kind": "earnings",
+      "title": "飆股幕後》併購效益發威 台汽電1個多月飆漲逾7成",
+      "date": "2026-06-13",
+      "source": "自由時報 財經",
+      "link": null,
+      "tickers": [
+        "8926"
+      ],
+      "category": "💰 財經與總經"
+    },
+    {
+      "kind": "earnings",
+      "title": "NVIDIA Blackwell Leads on First Agentic AI Infrastructure Benchmark",
+      "date": "2026-06-13",
+      "source": "NVIDIA Newsroom",
+      "link": null,
+      "tickers": [
+        "NVDA"
+      ],
+      "category": "🏢 科技廠動態"
+    },
+    {
+      "kind": "earnings",
+      "title": "Research into how AI can help users understand skin conditions",
+      "date": "2026-06-13",
+      "source": "Google Research",
+      "link": null,
+      "tickers": [
+        "GOOGL"
+      ],
+      "category": "🧠 AI 研究與突破"
+    },
+    {
+      "kind": "filing",
+      "title": "Amazon data centers used 2.5bn gallons of water in 2025",
+      "date": "2026-06-13",
+      "source": "Data Center Dynamics",
+      "link": null,
+      "tickers": [
+        "AMZN"
+      ],
+      "category": "🔬 半導體與硬體"
+    },
+    {
+      "kind": "earnings",
+      "title": "Nvidia preps to sell its Vera CPUs into China as its GPU sales stay frozen — customers encouraged to place orders for CPU shipments as early as August",
+      "date": "2026-06-13",
+      "source": "Tom's Hardware",
+      "link": null,
+      "tickers": [
+        "NVDA"
+      ],
+      "category": "🔬 半導體與硬體"
+    },
+    {
+      "kind": "earnings",
+      "title": "鴻海股價震盪，營收卻寫新高：AI訂單撐場，真正要看的是籌碼-蘇宛真 - CMoney投資網誌",
+      "date": "2026-06-12",
+      "source": "鴻海/Foxconn",
+      "link": null,
+      "tickers": [
+        "2317"
+      ],
+      "category": "🏢 科技廠動態"
+    },
+    {
+      "kind": "capex",
+      "title": "SpaceX IPO, Tesla's Share Price, And AI CapEx | December MARKet Update Jessica Alba (4LNtT7UgmB) - Mshale",
+      "date": "2026-06-12",
+      "source": "AI 產業化與投資信號",
+      "link": null,
+      "tickers": [
+        "TSLA"
+      ],
+      "category": "🧠 AI 研究與突破"
+    },
+    {
+      "kind": "earnings",
+      "title": "The AI tool landscape is overwhelming. Instead of testing everything, know which category you need and pick the best tool for it. Here is the complete map: 1. AI CHATBOTS -ChatGPT -Claude -DeepSeek -Gemini -Grok -Meta AI -MS Copilot -Perplexity -Plus -P - x.com",
+      "date": "2026-06-12",
+      "source": "X @perplexity_ai",
+      "link": null,
+      "tickers": [
+        "META"
+      ],
+      "category": "🔥 X 社群熱議"
+    },
+    {
+      "kind": "earnings",
+      "title": "OpenAI Wants a Price War With Anthropic—Is It Proving DeepSeek Right?",
+      "date": "2026-06-12",
+      "source": "Decrypt",
+      "link": null,
+      "tickers": [
+        "0724"
+      ],
+      "category": "💰 財經與總經"
+    },
+    {
+      "kind": "earnings",
+      "title": "HGX需求明顯提升 勤誠第3季營運正向",
+      "date": "2026-06-12",
+      "source": "自由時報 財經",
+      "link": null,
+      "tickers": [
+        "8210"
+      ],
+      "category": "💰 財經與總經"
+    },
+    {
+      "kind": "earnings",
+      "title": "大盤深V反轉！台積電營收創高，外資狂掃聯電-財經焦點情報站 - CMoney投資網誌",
+      "date": "2026-06-12",
+      "source": "TSMC News",
+      "link": null,
+      "tickers": [
+        "2330"
+      ],
+      "category": "🏢 科技廠動態"
+    },
+    {
+      "kind": "earnings",
+      "title": "\"($Tesla AI OR 99XrRw59iH25t9uwCcGGrVuQW3A2qgTgTeq1egbjqwuS)\" - Results on X | Live Posts & Updates - x.com",
+      "date": "2026-06-12",
+      "source": "X @DrJimFan",
+      "link": null,
+      "tickers": [
+        "TSLA"
+      ],
+      "category": "🔥 X 社群熱議"
+    },
+    {
+      "kind": "earnings",
+      "title": "Google TPU訂單大搬風　聯發科、Marvell、博通三分天下",
+      "date": "2026-06-12",
+      "source": "DIGITIMES 半導體",
+      "link": null,
+      "tickers": [
+        "GOOGL",
+        "2454"
+      ],
+      "category": "🔬 半導體與硬體"
+    },
+    {
+      "kind": "earnings",
+      "title": "Marvell、NVIDIA訂單在握　封測大廠日月光、京元電迎結構性成長",
+      "date": "2026-06-12",
+      "source": "DIGITIMES 半導體",
+      "link": null,
+      "tickers": [
+        "NVDA"
+      ],
+      "category": "🔬 半導體與硬體"
+    },
+    {
+      "kind": "earnings",
+      "title": "Deezer’s new tool can identify AI music from Spotify, Apple Music, and others",
+      "date": "2026-06-12",
+      "source": "TechCrunch AI",
+      "link": null,
+      "tickers": [
+        "AAPL"
+      ],
+      "category": "🧠 AI 研究與突破"
+    },
+    {
+      "kind": "earnings",
+      "title": "Save Big and Play Bigger: GeForce NOW Summer Sale Brings Major Membership Savings",
+      "date": "2026-06-11",
+      "source": "NVIDIA Newsroom",
+      "link": null,
+      "tickers": [
+        "4080",
+        "5080",
+        "NVDA"
+      ],
+      "category": "🏢 科技廠動態"
+    },
+    {
+      "kind": "earnings",
+      "title": "Going All in for Global Football Fans Across Meta Apps",
+      "date": "2026-06-11",
+      "source": "Meta Newsroom",
+      "link": null,
+      "tickers": [
+        "META"
+      ],
+      "category": "🏢 科技廠動態"
+    },
+    {
+      "kind": "earnings",
+      "title": "We’re bringing Walmart Connect to Display & Video 360.",
+      "date": "2026-06-11",
+      "source": "Google Blog",
+      "link": null,
+      "tickers": [
+        "GOOGL"
+      ],
+      "category": "🏢 科技廠動態"
+    },
+    {
+      "kind": "earnings",
+      "title": "聯發科5月營收年增近5% ASIC放量前各應用合作支撐成長 - DIGITIMES",
+      "date": "2026-06-11",
+      "source": "聯發科/MediaTek",
+      "link": null,
+      "tickers": [
+        "2454"
+      ],
+      "category": "🏢 科技廠動態"
+    },
+    {
+      "kind": "earnings",
+      "title": "鴻海Q2 營收雙位數成長股價落底買點浮現 - 理財周刊",
+      "date": "2026-06-11",
+      "source": "鴻海/Foxconn",
+      "link": null,
+      "tickers": [
+        "2317"
+      ],
+      "category": "🏢 科技廠動態"
+    },
+    {
+      "kind": "capex",
+      "title": "Smart Money Bets On Amazon At $240 Amid AI CapEx Concerns | Smart Money Option - Moomoo",
+      "date": "2026-06-11",
+      "source": "AI 產業化與投資信號",
+      "link": null,
+      "tickers": [
+        "AMZN"
+      ],
+      "category": "🧠 AI 研究與突破"
+    },
+    {
+      "kind": "earnings",
+      "title": "台積電被告侵權！美議員致函「要求嚴格執法」相關晶片最重恐被禁進口",
+      "date": "2026-06-11",
+      "source": "經濟日報 產經",
+      "link": null,
+      "tickers": [
+        "2330"
+      ],
+      "category": "💰 財經與總經"
+    },
+    {
+      "kind": "earnings",
+      "title": "台廠5月營收亮眼！台積電與華航等創歷史新高-財經焦點情報站 - CMoney投資網誌",
+      "date": "2026-06-11",
+      "source": "TSMC News",
+      "link": null,
+      "tickers": [
+        "2330"
+      ],
+      "category": "🏢 科技廠動態"
+    },
+    {
+      "kind": "earnings",
+      "title": "6月11日盤前／台積電5月營收創新高 惟美伊再掀波瀾 估台股震盪整理 - 經濟日報",
+      "date": "2026-06-11",
+      "source": "TSMC News",
+      "link": null,
+      "tickers": [
+        "2330"
+      ],
+      "category": "🏢 科技廠動態"
+    },
+    {
+      "kind": "earnings",
+      "title": "中租-KY5月獲利年增21％ 台灣市場月增表現亮眼",
+      "date": "2026-06-11",
       "source": "自由時報 財經",
       "link": null,
       "tickers": [
@@ -36,406 +1896,152 @@
     },
     {
       "kind": "earnings",
-      "title": "Riding an AI rally, Robinhood preps second retail venture IPO",
-      "date": "2026-05-12",
-      "source": "TechCrunch Venture",
+      "title": "營收速報》聯發科營收年月雙增 Q2估持平至小減 - 自由財經",
+      "date": "2026-06-11",
+      "source": "聯發科/MediaTek",
       "link": null,
       "tickers": [
-        "3909"
-      ],
-      "category": "💰 財經與總經"
-    },
-    {
-      "kind": "earnings",
-      "title": "H.C. Wainwright is Bullish on Relay Therapeutics, Inc. (RLAY)",
-      "date": "2026-05-12",
-      "source": "Insider Monkey",
-      "link": null,
-      "tickers": [
-        "RLAY",
-        "BRK-B"
-      ],
-      "category": "👁️ 內部人與機構持股"
-    },
-    {
-      "kind": "earnings",
-      "title": "Bristol-Myers Squibb Company (BMY) Myers Beats Quarterly Profit Estimates",
-      "date": "2026-05-12",
-      "source": "Insider Monkey",
-      "link": null,
-      "tickers": [
-        "BMY"
-      ],
-      "category": "👁️ 內部人與機構持股"
-    },
-    {
-      "kind": "earnings",
-      "title": "Evercore ISI Keeps an “In Line” Rating on Guardant Health, Inc. (GH)",
-      "date": "2026-05-12",
-      "source": "Insider Monkey",
-      "link": null,
-      "tickers": [
-        "GH"
-      ],
-      "category": "👁️ 內部人與機構持股"
-    },
-    {
-      "kind": "earnings",
-      "title": "【即時新聞】鴻海4月營收達8320億元，年成長29.74%，AI需求帶動雙增表現 - CMoney投資網誌",
-      "date": "2026-05-12",
-      "source": "鴻海/Foxconn",
-      "link": null,
-      "tickers": [
-        "2317"
-      ],
-      "category": "🏢 科技廠動態"
-    },
-    {
-      "kind": "policy",
-      "title": "每日椽真：晶圓代工第二名之爭 | 台灣將在美國設立產業園區 | 張汝京：中國執著2奈米並非唯一答案",
-      "date": "2026-05-12",
-      "source": "DIGITIMES 半導體",
-      "link": null,
-      "tickers": [
-        "2330",
-        "2317"
-      ],
-      "category": "🔬 半導體與硬體"
-    },
-    {
-      "kind": "filing",
-      "title": "8-K - Volato Group, Inc. (0001853070) (Filer)",
-      "date": "2026-05-12",
-      "source": "SEC 8-K Filings (Atom)",
-      "link": null,
-      "tickers": [
-        "1231",
-        "4522"
-      ],
-      "category": "🏛️ 法說與 IR 材料"
-    },
-    {
-      "kind": "filing",
-      "title": "10-Q - MAMMOTH ENERGY SERVICES, INC. (0001679268) (Filer)",
-      "date": "2026-05-12",
-      "source": "SEC 10-Q Filings (Atom)",
-      "link": null,
-      "tickers": [
-        "1231",
-        "1389"
-      ],
-      "category": "🏛️ 法說與 IR 材料"
-    },
-    {
-      "kind": "filing",
-      "title": "8-K/A - Lunai Bioworks Inc. (0001527728) (Filer)",
-      "date": "2026-05-12",
-      "source": "SEC 8-K Filings (Atom)",
-      "link": null,
-      "tickers": [
-        "0630",
-        "2834"
-      ],
-      "category": "🏛️ 法說與 IR 材料"
-    },
-    {
-      "kind": "filing",
-      "title": "8-K - ARMSTRONG WORLD INDUSTRIES INC (0000007431) (Filer)",
-      "date": "2026-05-12",
-      "source": "SEC 8-K Filings (Atom)",
-      "link": null,
-      "tickers": [
-        "1231",
-        "3089"
-      ],
-      "category": "🏛️ 法說與 IR 材料"
-    },
-    {
-      "kind": "filing",
-      "title": "10-Q - Better Home & Finance Holding Co (0001835856) (Filer)",
-      "date": "2026-05-12",
-      "source": "SEC 10-Q Filings (Atom)",
-      "link": null,
-      "tickers": [
-        "1231",
-        "6163"
-      ],
-      "category": "🏛️ 法說與 IR 材料"
-    },
-    {
-      "kind": "filing",
-      "title": "8-K - Mobia Medical, Inc. (0001489993) (Filer)",
-      "date": "2026-05-12",
-      "source": "SEC 8-K Filings (Atom)",
-      "link": null,
-      "tickers": [
-        "1231",
-        "3841"
-      ],
-      "category": "🏛️ 法說與 IR 材料"
-    },
-    {
-      "kind": "filing",
-      "title": "10-Q - SOUNDHOUND AI, INC. (0001840856) (Filer)",
-      "date": "2026-05-12",
-      "source": "SEC 10-Q Filings (Atom)",
-      "link": null,
-      "tickers": [
-        "1231",
-        "7372"
-      ],
-      "category": "🏛️ 法說與 IR 材料"
-    },
-    {
-      "kind": "filing",
-      "title": "10-Q - Traeger, Inc. (0001857853) (Filer)",
-      "date": "2026-05-12",
-      "source": "SEC 10-Q Filings (Atom)",
-      "link": null,
-      "tickers": [
-        "1231",
-        "3630"
-      ],
-      "category": "🏛️ 法說與 IR 材料"
-    },
-    {
-      "kind": "earnings",
-      "title": "【即時新聞】鴻海4月營收達8320億元年增29.74% 貢獻上市櫃最強表現 - CMoney投資網誌",
-      "date": "2026-05-12",
-      "source": "鴻海/Foxconn",
-      "link": null,
-      "tickers": [
-        "2317"
-      ],
-      "category": "🏢 科技廠動態"
-    },
-    {
-      "kind": "filing",
-      "title": "10-K - ELECTRONIC ARTS INC. (0000712515) (Filer)",
-      "date": "2026-05-12",
-      "source": "SEC 10-K Filings (Atom)",
-      "link": null,
-      "tickers": [
-        "0331",
-        "7372"
-      ],
-      "category": "🏛️ 法說與 IR 材料"
-    },
-    {
-      "kind": "filing",
-      "title": "10-K - IIOT-OXYS, Inc. (0001290658) (Filer)",
-      "date": "2026-05-12",
-      "source": "SEC 10-K Filings (Atom)",
-      "link": null,
-      "tickers": [
-        "1231",
-        "7372"
-      ],
-      "category": "🏛️ 法說與 IR 材料"
-    },
-    {
-      "kind": "filing",
-      "title": "10-K/A - NEXTNRG, INC. (0001817004) (Filer)",
-      "date": "2026-05-12",
-      "source": "SEC 10-K Filings (Atom)",
-      "link": null,
-      "tickers": [
-        "1231",
-        "5500"
-      ],
-      "category": "🏛️ 法說與 IR 材料"
-    },
-    {
-      "kind": "filing",
-      "title": "10-K/A - Green Brick Partners, Inc. (0001373670) (Filer)",
-      "date": "2026-05-12",
-      "source": "SEC 10-K Filings (Atom)",
-      "link": null,
-      "tickers": [
-        "1231",
-        "1531"
-      ],
-      "category": "🏛️ 法說與 IR 材料"
-    },
-    {
-      "kind": "earnings",
-      "title": "英特爾有望回歸蘋果晶片供應鏈　關鍵信任票遠勝短期營收",
-      "date": "2026-05-12",
-      "source": "DIGITIMES 半導體",
-      "link": null,
-      "tickers": [
-        "AAPL"
-      ],
-      "category": "🔬 半導體與硬體"
-    },
-    {
-      "kind": "earnings",
-      "title": "Our new initiative to apply quantum science and AI to the life sciences",
-      "date": "2026-05-12",
-      "source": "Google Blog",
-      "link": null,
-      "tickers": [
-        "GOOGL"
+        "2454"
       ],
       "category": "🏢 科技廠動態"
     },
     {
       "kind": "earnings",
-      "title": "上市櫃營收五大天王出列 鴻海穩居「營收王」台積電維持亞軍 | 市場焦點 | 證券 - 經濟日報",
-      "date": "2026-05-12",
-      "source": "鴻海/Foxconn",
+      "title": "The Dividend Mirage, Part II: When Markets Stop Paying for Cash Flow",
+      "date": "2026-06-11",
+      "source": "ETF Trends",
       "link": null,
       "tickers": [
-        "2317",
-        "2330"
+        "3200"
       ],
-      "category": "🏢 科技廠動態"
+      "category": "📉 融券與資金流"
     },
     {
       "kind": "capex",
-      "title": "Alphabet Seeks Yen Bonds to Fund AI Capex - Let's Data Science",
-      "date": "2026-05-11",
+      "title": "Microsoft Faces AI CapEx Pressure, Palantir Competition Contained - Let's Data Science",
+      "date": "2026-06-11",
       "source": "AI 產業化與投資信號",
       "link": null,
       "tickers": [
-        "GOOGL"
+        "MSFT"
+      ],
+      "category": "🧠 AI 研究與突破"
+    },
+    {
+      "kind": "capex",
+      "title": "Fresh off bond sale, Amazon borrows $17.5B from banks as AI spending continues",
+      "date": "2026-06-11",
+      "source": "TechCrunch AI",
+      "link": null,
+      "tickers": [
+        "AMZN"
+      ],
+      "category": "🧠 AI 研究與突破"
+    },
+    {
+      "kind": "capex",
+      "title": "Meta: The Market's Perception On AI CapEx Seems Misplaced (NASDAQ:META) - Seeking Alpha",
+      "date": "2026-06-11",
+      "source": "AI 產業化與投資信號",
+      "link": null,
+      "tickers": [
+        "META"
       ],
       "category": "🧠 AI 研究與突破"
     },
     {
       "kind": "earnings",
-      "title": "Wooptix Targets AI Packaging Bottleneck with Astronomy Tech",
-      "date": "2026-05-11",
-      "source": "EE Times",
+      "title": "Google DeepMind releases DiffusionGemma, a model that runs local AI 4x faster",
+      "date": "2026-06-11",
+      "source": "Ars Technica AI",
       "link": null,
       "tickers": [
-        "1000"
-      ],
-      "category": "🔬 半導體與硬體"
-    },
-    {
-      "kind": "earnings",
-      "title": "Conflict, CASEVAC, and the Golden Hour in the Age of Persistent Surveillance",
-      "date": "2026-05-11",
-      "source": "War on the Rocks",
-      "link": null,
-      "tickers": [
-        "1975"
-      ],
-      "category": "🧭 深度觀點與分析"
-    },
-    {
-      "kind": "earnings",
-      "title": "Could Anthropic actually surpass Google in revenue by 2026? Secondary markets are valuing Anthropic at nearly $1.2 trillion, and Claude's ARR has reportedly hit a $30 billion run rate. The numbers are moving quickly, and enterprise AI demand is a major re - LinkedIn",
-      "date": "2026-05-11",
-      "source": "Anthropic News",
-      "link": null,
-      "tickers": [
+        "5090",
         "GOOGL"
       ],
-      "category": "🧠 AI 研究與突破"
+      "category": "🛠️ AI 工具與實戰"
     },
     {
       "kind": "earnings",
-      "title": "The Stakes of Trump vs. Xi",
-      "date": "2026-05-11",
-      "source": "Foreign Affairs",
+      "title": "NVDA Drives TTEQ and TGRW to Top ETF Returns",
+      "date": "2026-06-11",
+      "source": "ETF Trends",
       "link": null,
       "tickers": [
-        "1612",
-        "1972"
-      ],
-      "category": "🧭 深度觀點與分析"
-    },
-    {
-      "kind": "earnings",
-      "title": "美股續強台指期夜盤漲　投顧：台股有望衝42000點",
-      "date": "2026-05-11",
-      "source": "中央社 財經",
-      "link": null,
-      "tickers": [
-        "0050",
-        "2330"
-      ],
-      "category": "💰 財經與總經"
-    },
-    {
-      "kind": "earnings",
-      "title": "【0511台股盤前】費半劇震引發600 點洗盤，驅動IC逆勢突圍！「月營收創12 個月新高」:川湖(2059)、萬泰科(6190)、技嘉 (2376)｜豐雲學堂2026 年 05 月 - sinotrade.com.tw",
-      "date": "2026-05-11",
-      "source": "台股三大法人 (Google News)",
-      "link": null,
-      "tickers": [
-        "2059",
-        "6190",
-        "2376"
+        "NVDA"
       ],
       "category": "📉 融券與資金流"
     },
     {
       "kind": "earnings",
-      "title": "Why Eurovision's fallout over Israel may change the competition forever",
-      "date": "2026-05-11",
-      "source": "BBC World",
+      "title": "For Robotaxis, Safety Must Be Built In, Not Bolted On",
+      "date": "2026-06-11",
+      "source": "NVIDIA Newsroom",
       "link": null,
       "tickers": [
-        "1973",
-        "1961",
-        "1975",
-        "1980"
+        "NVDA"
       ],
-      "category": "🌏 地緣政治與科技政策"
+      "category": "🏢 科技廠動態"
     },
     {
       "kind": "earnings",
-      "title": "Twist Bioscience Corporation (TWST) Announces Q2 2026 Financial Results",
-      "date": "2026-05-11",
-      "source": "Insider Monkey",
+      "title": "聯發科5月營收474億創今年次高 AI ASIC業務表現成市場焦點 - 壹蘋新聞網",
+      "date": "2026-06-11",
+      "source": "聯發科/MediaTek",
       "link": null,
       "tickers": [
-        "TWST",
-        "BRK-B"
+        "2454"
       ],
-      "category": "👁️ 內部人與機構持股"
+      "category": "🏢 科技廠動態"
     },
     {
       "kind": "earnings",
-      "title": "RBC Capital Lifts PT on Acadia Healthcare Company (ACHC) Following Q1 Earnings Beat",
-      "date": "2026-05-11",
-      "source": "Insider Monkey",
+      "title": "【動物農莊】SK海力士美國營收暴增　靠NVIDIA賺飽飽、神秘大客戶也敲門",
+      "date": "2026-06-11",
+      "source": "DIGITIMES 半導體",
       "link": null,
       "tickers": [
-        "ACHC",
-        "BRK-B"
-      ],
-      "category": "👁️ 內部人與機構持股"
-    },
-    {
-      "kind": "earnings",
-      "title": "Why is Enliven Therapeutics (ELVN) One of the Best Performing Healthcare Stocks so Far in 2026?",
-      "date": "2026-05-11",
-      "source": "Insider Monkey",
-      "link": null,
-      "tickers": [
-        "ELVN"
-      ],
-      "category": "👁️ 內部人與機構持股"
-    },
-    {
-      "kind": "earnings",
-      "title": "股價用喊的？SanDisk、美光股價飆漲為台股本周走勢埋下火種",
-      "date": "2026-05-11",
-      "source": "科技新報",
-      "link": null,
-      "tickers": [
-        "2330"
+        "NVDA"
       ],
       "category": "🔬 半導體與硬體"
     },
     {
       "kind": "earnings",
-      "title": "鴻海被嚴重低估？專家曝Rubin機櫃出貨EPS衝16元 「補漲」可期- 財經 - 中時新聞網",
-      "date": "2026-05-11",
+      "title": "聯發科5月營收小增 AI 業務亮眼 - 經濟日報",
+      "date": "2026-06-11",
+      "source": "聯發科/MediaTek",
+      "link": null,
+      "tickers": [
+        "2454"
+      ],
+      "category": "🏢 科技廠動態"
+    },
+    {
+      "kind": "earnings",
+      "title": "Microsoft, like, totally gets why students are booing AI-pilled graduation speakers",
+      "date": "2026-06-11",
+      "source": "The Verge AI",
+      "link": null,
+      "tickers": [
+        "MSFT"
+      ],
+      "category": "🧠 AI 研究與突破"
+    },
+    {
+      "kind": "earnings",
+      "title": "New framework for auditing machine unlearning",
+      "date": "2026-06-11",
+      "source": "Google Research",
+      "link": null,
+      "tickers": [
+        "GOOGL"
+      ],
+      "category": "🧠 AI 研究與突破"
+    },
+    {
+      "kind": "earnings",
+      "title": "上市櫃業績 五天王出列 鴻海穩居「營收王」 | 市場焦點 | 證券 - 經濟日報",
+      "date": "2026-06-11",
       "source": "鴻海/Foxconn",
       "link": null,
       "tickers": [
@@ -445,154 +2051,8 @@
     },
     {
       "kind": "earnings",
-      "title": "【即時新聞】AI熱潮帶動！台積電(TSM)首季營收狂飆逾4成，穩居晶圓代工霸主地位 - CMoney投資網誌",
-      "date": "2026-05-11",
-      "source": "TSMC News",
-      "link": null,
-      "tickers": [
-        "2330"
-      ],
-      "category": "🏢 科技廠動態"
-    },
-    {
-      "kind": "earnings",
-      "title": "Agentic commerce will run on crypto rails, PayPal and Google reps tell Consensus Miami",
-      "date": "2026-05-10",
-      "source": "CoinDesk",
-      "link": null,
-      "tickers": [
-        "GOOGL"
-      ],
-      "category": "💰 財經與總經"
-    },
-    {
-      "kind": "capex",
-      "title": "【即時新聞】台積電規劃2026年資本支出上調至520-560億美元，強化AI供應鏈樞紐地位 - CMoney投資網誌",
-      "date": "2026-05-10",
-      "source": "TSMC News",
-      "link": null,
-      "tickers": [
-        "2330"
-      ],
-      "category": "🏢 科技廠動態"
-    },
-    {
-      "kind": "earnings",
-      "title": "台積電4月營收爆強卻藏貓膩？蔡明翰示警這波過熱「這時間」恐回檔 - Yahoo新聞",
-      "date": "2026-05-10",
-      "source": "TSMC News",
-      "link": null,
-      "tickers": [
-        "2330"
-      ],
-      "category": "🏢 科技廠動態"
-    },
-    {
-      "kind": "earnings",
-      "title": "台積電營收藏貓膩？　這4檔ETF最紅出列 - 鏡週刊Mirror Media",
-      "date": "2026-05-10",
-      "source": "TSMC News",
-      "link": null,
-      "tickers": [
-        "2330"
-      ],
-      "category": "🏢 科技廠動態"
-    },
-    {
-      "kind": "earnings",
-      "title": "Bank of America says stocks like Apple have plenty of upside following earnings",
-      "date": "2026-05-09",
-      "source": "CNBC Top News",
-      "link": null,
-      "tickers": [
-        "AAPL"
-      ],
-      "category": "💰 財經與總經"
-    },
-    {
-      "kind": "earnings",
-      "title": "AI ASIC好熱，聯發科小金雞EPS從11.77元到上看20元，本益比26倍挾成長實力，中長線看好嗎？ - 經濟日報",
-      "date": "2026-05-09",
-      "source": "聯發科/MediaTek",
-      "link": null,
-      "tickers": [
-        "2454"
-      ],
-      "category": "🏢 科技廠動態"
-    },
-    {
-      "kind": "earnings",
-      "title": "被處置照樣衝！聯發科飆天價「晉升台股2哥」、週線狂漲39% 4月營收出爐 - Yahoo股市",
-      "date": "2026-05-09",
-      "source": "聯發科/MediaTek",
-      "link": null,
-      "tickers": [
-        "2454"
-      ],
-      "category": "🏢 科技廠動態"
-    },
-    {
-      "kind": "earnings",
-      "title": "閎康Q1獲利年增三倍   矽光子是驅動引擎",
-      "date": "2026-05-09",
-      "source": "自由時報 財經",
-      "link": null,
-      "tickers": [
-        "3587"
-      ],
-      "category": "💰 財經與總經"
-    },
-    {
-      "kind": "earnings",
-      "title": "【即時新聞】台積電4月營收4107億元創同期新高，年增17.5%前四月業績成長29% - CMoney投資網誌",
-      "date": "2026-05-09",
-      "source": "TSMC News",
-      "link": null,
-      "tickers": [
-        "2330"
-      ],
-      "category": "🏢 科技廠動態"
-    },
-    {
-      "kind": "earnings",
-      "title": "Coinbase rebounds as altcoins surge with bitcoin holding above $80,000",
-      "date": "2026-05-09",
-      "source": "CoinDesk",
-      "link": null,
-      "tickers": [
-        "0766",
-        "3764"
-      ],
-      "category": "💰 財經與總經"
-    },
-    {
-      "kind": "earnings",
-      "title": "TeraWulf's AI Compute Revenue Outpaces Bitcoin Mining Amid $427 Million Loss",
-      "date": "2026-05-09",
-      "source": "Decrypt",
-      "link": null,
-      "tickers": [
-        "9996",
-        "3268",
-        "3494"
-      ],
-      "category": "💰 財經與總經"
-    },
-    {
-      "kind": "earnings",
-      "title": "聯發科4月營收降溫 要靠AI回春 - 中時新聞網",
-      "date": "2026-05-09",
-      "source": "聯發科/MediaTek",
-      "link": null,
-      "tickers": [
-        "2454"
-      ],
-      "category": "🏢 科技廠動態"
-    },
-    {
-      "kind": "earnings",
-      "title": "Course correction: Google to link more sources in AI Overviews",
-      "date": "2026-05-09",
+      "title": "Nobody needs AI to search the Internet, court says in ruling against Google",
+      "date": "2026-06-11",
       "source": "Ars Technica AI",
       "link": null,
       "tickers": [
@@ -602,119 +2062,31 @@
     },
     {
       "kind": "earnings",
-      "title": "聯發科4月營收降溫 要靠AI回春 - 工商時報",
-      "date": "2026-05-09",
-      "source": "工商時報 財經",
+      "title": "AMD fires back at Nvidia, claiming 256-core Zen 6 'Venice' CPU beats Vera by 3.3x in rack-level performance — company shares first estimated EPYC Venice benchmarks",
+      "date": "2026-06-11",
+      "source": "Tom's Hardware",
       "link": null,
       "tickers": [
-        "2454"
-      ],
-      "category": "💰 財經與總經"
-    },
-    {
-      "kind": "capex",
-      "title": "Amazon Stock's Real 2026 Test: Can Logistics Pay for the AI Capex Boom? - techi.com",
-      "date": "2026-05-09",
-      "source": "AI 產業化與投資信號",
-      "link": null,
-      "tickers": [
-        "AMZN"
-      ],
-      "category": "🧠 AI 研究與突破"
-    },
-    {
-      "kind": "capex",
-      "title": "Tesla's Real 2026 Problem: AI Capex Eats the EV Cash Machine - techi.com",
-      "date": "2026-05-09",
-      "source": "AI 產業化與投資信號",
-      "link": null,
-      "tickers": [
-        "TSLA"
-      ],
-      "category": "🧠 AI 研究與突破"
-    },
-    {
-      "kind": "earnings",
-      "title": "Microsoft was worried OpenAI would run off to Amazon and ‘shit-talk’ Azure",
-      "date": "2026-05-08",
-      "source": "The Verge AI",
-      "link": null,
-      "tickers": [
-        "MSFT",
-        "AMZN"
-      ],
-      "category": "🧠 AI 研究與突破"
-    },
-    {
-      "kind": "earnings",
-      "title": "首季營收年減15%！鴻海小金雞揭密「訂單狀況」喊：美國製造有望今年達標 - Yahoo股市",
-      "date": "2026-05-08",
-      "source": "鴻海/Foxconn",
-      "link": null,
-      "tickers": [
-        "2317"
-      ],
-      "category": "🏢 科技廠動態"
-    },
-    {
-      "kind": "earnings",
-      "title": "Could Russia Follow the “Hormuz Playbook” in the Baltic and Black Seas?",
-      "date": "2026-05-08",
-      "source": "War on the Rocks",
-      "link": null,
-      "tickers": [
-        "1936"
-      ],
-      "category": "🧭 深度觀點與分析"
-    },
-    {
-      "kind": "earnings",
-      "title": "Why China Waits",
-      "date": "2026-05-08",
-      "source": "Foreign Affairs",
-      "link": null,
-      "tickers": [
-        "2049"
-      ],
-      "category": "🧭 深度觀點與分析"
-    },
-    {
-      "kind": "earnings",
-      "title": "AI電源架構升級、高階功率電感需求升溫 新聿科4月營收1.16億元",
-      "date": "2026-05-08",
-      "source": "自由時報 財經",
-      "link": null,
-      "tickers": [
-        "7912"
-      ],
-      "category": "💰 財經與總經"
-    },
-    {
-      "kind": "policy",
-      "title": "川普關稅戰又輸了！美國貿易法院裁定「10％全球關稅無效」",
-      "date": "2026-05-08",
-      "source": "自由時報 財經",
-      "link": null,
-      "tickers": [
-        "1974"
-      ],
-      "category": "💰 財經與總經"
-    },
-    {
-      "kind": "earnings",
-      "title": "「聯電第二」來了！力積電躋身英特爾 EMIB 先進封裝夥伴",
-      "date": "2026-05-08",
-      "source": "科技新報",
-      "link": null,
-      "tickers": [
-        "2330"
+        "9965",
+        "NVDA"
       ],
       "category": "🔬 半導體與硬體"
     },
     {
       "kind": "earnings",
-      "title": "Meta’s Position on Canada’s Bill C-22",
-      "date": "2026-05-08",
+      "title": "Save time and grow your business with new Gemini tools",
+      "date": "2026-06-10",
+      "source": "Google Blog",
+      "link": null,
+      "tickers": [
+        "GOOGL"
+      ],
+      "category": "🏢 科技廠動態"
+    },
+    {
+      "kind": "earnings",
+      "title": "Infrastructure Explained: Compute Power",
+      "date": "2026-06-10",
       "source": "Meta Newsroom",
       "link": null,
       "tickers": [
@@ -723,1104 +2095,21 @@
       "category": "🏢 科技廠動態"
     },
     {
-      "kind": "policy",
-      "title": "每日椽真：台廠赴美投資超預期 | 中系半導體供應鏈「螞蟻搬家」 | 三星30年績效制度釀罷工危機",
-      "date": "2026-05-08",
-      "source": "DIGITIMES 半導體",
-      "link": null,
-      "tickers": [
-        "2330"
-      ],
-      "category": "🔬 半導體與硬體"
-    },
-    {
-      "kind": "earnings",
-      "title": "熱門股》4月營收回神 東元爆量漲停",
-      "date": "2026-05-08",
-      "source": "自由時報 財經",
-      "link": null,
-      "tickers": [
-        "1504"
-      ],
-      "category": "💰 財經與總經"
-    },
-    {
-      "kind": "earnings",
-      "title": "NVIDIA and IREN Announce Strategic Partnership to Accelerate Deployment of up to 5 Gigawatts of AI Infrastructure",
-      "date": "2026-05-08",
-      "source": "NVIDIA Newsroom",
-      "link": null,
-      "tickers": [
-        "NVDA",
-        "IREN",
-        "1933",
-        "1934"
-      ],
-      "category": "🏢 科技廠動態"
-    },
-    {
       "kind": "capex",
-      "title": "Why Meta (META) Is Down 8.4% After Massive AI Capex Hike And $25 Billion Bond Sale - simplywall.st",
-      "date": "2026-05-08",
+      "title": "Amazon secures $17.5 billion credit line to fund AI capex - mezha.net",
+      "date": "2026-06-10",
       "source": "AI 產業化與投資信號",
-      "link": null,
-      "tickers": [
-        "META"
-      ],
-      "category": "🧠 AI 研究與突破"
-    },
-    {
-      "kind": "earnings",
-      "title": "蘋果研發支出突破10%大關　全面衝刺AI與硬體革新",
-      "date": "2026-05-08",
-      "source": "DIGITIMES AI應用",
-      "link": null,
-      "tickers": [
-        "AAPL"
-      ],
-      "category": "🔬 半導體與硬體"
-    },
-    {
-      "kind": "earnings",
-      "title": "Find out how AlphaEvolve has gone from research to solving real-life problems.",
-      "date": "2026-05-07",
-      "source": "Google Blog",
-      "link": null,
-      "tickers": [
-        "GOOGL"
-      ],
-      "category": "🏢 科技廠動態"
-    },
-    {
-      "kind": "earnings",
-      "title": "Linked and Loaded: Gaijin Single Sign-On Now Available on GeForce NOW",
-      "date": "2026-05-07",
-      "source": "NVIDIA Newsroom",
-      "link": null,
-      "tickers": [
-        "5080",
-        "NVDA"
-      ],
-      "category": "🏢 科技廠動態"
-    },
-    {
-      "kind": "earnings",
-      "title": "Shell tops profit estimates as Iran war boosts oil price, cuts share buybacks",
-      "date": "2026-05-07",
-      "source": "CNBC Earnings",
-      "link": null,
-      "tickers": [
-        "3906"
-      ],
-      "category": "💰 財經與總經"
-    },
-    {
-      "kind": "earnings",
-      "title": "The Pentagon Needs a Playbook for Munitions Surge Production",
-      "date": "2026-05-07",
-      "source": "War on the Rocks",
-      "link": null,
-      "tickers": [
-        "1978"
-      ],
-      "category": "🧭 深度觀點與分析"
-    },
-    {
-      "kind": "earnings",
-      "title": "汽車輪圈廠巧新第一季每股賺0.6元 年減逾6成",
-      "date": "2026-05-07",
-      "source": "自由時報 財經",
-      "link": null,
-      "tickers": [
-        "1563"
-      ],
-      "category": "💰 財經與總經"
-    },
-    {
-      "kind": "earnings",
-      "title": "TSMC taps wind power as AI chip demand soars, Taiwan feels energy crunch",
-      "date": "2026-05-07",
-      "source": "Ars Technica AI",
-      "link": null,
-      "tickers": [
-        "2035",
-        "2040"
-      ],
-      "category": "🛠️ AI 工具與實戰"
-    },
-    {
-      "kind": "earnings",
-      "title": "Is xAI a neocloud now?",
-      "date": "2026-05-07",
-      "source": "TechCrunch AI",
-      "link": null,
-      "tickers": [
-        "2035"
-      ],
-      "category": "🧠 AI 研究與突破"
-    },
-    {
-      "kind": "earnings",
-      "title": "每日椽真：童子賢力挺「預購」燃料棒 | 三星大罷工前夕內鬥升溫 | 蕭美琴：大單長單可帶動國產供應鏈",
-      "date": "2026-05-07",
-      "source": "DIGITIMES 半導體",
-      "link": null,
-      "tickers": [
-        "2330"
-      ],
-      "category": "🔬 半導體與硬體"
-    },
-    {
-      "kind": "earnings",
-      "title": "聯發科7日起5分鐘撮合一次　台股最大市值處置股",
-      "date": "2026-05-07",
-      "source": "中央社 財經",
-      "link": null,
-      "tickers": [
-        "2454"
-      ],
-      "category": "💰 財經與總經"
-    },
-    {
-      "kind": "earnings",
-      "title": "Google DeepMind partners with EVE Online for AI model testing",
-      "date": "2026-05-07",
-      "source": "Ars Technica AI",
-      "link": null,
-      "tickers": [
-        "GOOGL"
-      ],
-      "category": "🛠️ AI 工具與實戰"
-    },
-    {
-      "kind": "earnings",
-      "title": "FPGA Maker’s Strategic Pivot into Firmware World",
-      "date": "2026-05-06",
-      "source": "EE Times",
-      "link": null,
-      "tickers": [
-        "1983"
-      ],
-      "category": "🔬 半導體與硬體"
-    },
-    {
-      "kind": "earnings",
-      "title": "5 new ways to explore the web with generative AI in Search",
-      "date": "2026-05-06",
-      "source": "Google Blog",
-      "link": null,
-      "tickers": [
-        "GOOGL"
-      ],
-      "category": "🏢 科技廠動態"
-    },
-    {
-      "kind": "earnings",
-      "title": "NVIDIA Spectrum-X — the Open, AI-Native Ethernet Fabric — Sets the Standard for Gigascale AI, Now With MRC",
-      "date": "2026-05-06",
-      "source": "NVIDIA Newsroom",
-      "link": null,
-      "tickers": [
-        "NVDA"
-      ],
-      "category": "🏢 科技廠動態"
-    },
-    {
-      "kind": "earnings",
-      "title": "NVIDIA and Corning Announce Long-Term Partnership to Strengthen US Manufacturing for AI Infrastructure",
-      "date": "2026-05-06",
-      "source": "NVIDIA Newsroom",
-      "link": null,
-      "tickers": [
-        "NVDA",
-        "1933",
-        "1934"
-      ],
-      "category": "🏢 科技廠動態"
-    },
-    {
-      "kind": "earnings",
-      "title": "Microsoft Earnings, Apple Earnings",
-      "date": "2026-05-06",
-      "source": "Stratechery",
-      "link": null,
-      "tickers": [
-        "MSFT",
-        "AAPL"
-      ],
-      "category": "🧭 深度觀點與分析"
-    },
-    {
-      "kind": "capex",
-      "title": "Celestica: A Bet On AI CapEx Growth (NYSE:CLS) - Seeking Alpha",
-      "date": "2026-05-06",
-      "source": "AI 產業化與投資信號",
-      "link": null,
-      "tickers": [
-        "CLS"
-      ],
-      "category": "🧠 AI 研究與突破"
-    },
-    {
-      "kind": "earnings",
-      "title": "How Spain’s ICFO Helped Build a Quantum Security Startup for the AI Era",
-      "date": "2026-05-06",
-      "source": "EE Times",
-      "link": null,
-      "tickers": [
-        "1000"
-      ],
-      "category": "🔬 半導體與硬體"
-    },
-    {
-      "kind": "earnings",
-      "title": "AI財報帶動美台股創高，台積電逆勢收黑-財經焦點情報站 - CMoney投資網誌",
-      "date": "2026-05-06",
-      "source": "TSMC News",
-      "link": null,
-      "tickers": [
-        "2330"
-      ],
-      "category": "🏢 科技廠動態"
-    },
-    {
-      "kind": "earnings",
-      "title": "面板、AI動能爆發！群創進軍FOPLP技術猛奪量價雙增王 鴻海吃AI訂單釋亮眼營收入榜 - Yahoo股市",
-      "date": "2026-05-06",
-      "source": "鴻海/Foxconn",
-      "link": null,
-      "tickers": [
-        "2317"
-      ],
-      "category": "🏢 科技廠動態"
-    },
-    {
-      "kind": "earnings",
-      "title": "油價回落企業財報強勁! 美股標普那指創新高、台積電ADR跌1.79% | 財經 - Newtalk新聞",
-      "date": "2026-05-06",
-      "source": "TSMC News",
-      "link": null,
-      "tickers": [
-        "2330"
-      ],
-      "category": "🏢 科技廠動態"
-    },
-    {
-      "kind": "earnings",
-      "title": "油價回落+企業財報佳 標普那指再創新高「台積電ADR反挫1.79%」 - 太報 TaiSounds",
-      "date": "2026-05-06",
-      "source": "TSMC News",
-      "link": null,
-      "tickers": [
-        "2330"
-      ],
-      "category": "🏢 科技廠動態"
-    },
-    {
-      "kind": "earnings",
-      "title": "環球晶：復甦速度超過預期   今年營運逐季成長",
-      "date": "2026-05-06",
-      "source": "自由時報 財經",
-      "link": null,
-      "tickers": [
-        "6488"
-      ],
-      "category": "💰 財經與總經"
-    },
-    {
-      "kind": "earnings",
-      "title": "台積電中科廠升級，帶動供應鏈營收創高-財經焦點情報站 - CMoney投資網誌",
-      "date": "2026-05-06",
-      "source": "TSMC News",
-      "link": null,
-      "tickers": [
-        "2330"
-      ],
-      "category": "🏢 科技廠動態"
-    },
-    {
-      "kind": "capex",
-      "title": "【即時新聞】鴻海(2317)今日AI伺服器供應鏈受CSP資本支出上修，外資4月回補股價自低檔彈升 - CMoney投資網誌",
-      "date": "2026-05-06",
-      "source": "鴻海/Foxconn",
-      "link": null,
-      "tickers": [
-        "2317"
-      ],
-      "category": "🏢 科技廠動態"
-    },
-    {
-      "kind": "earnings",
-      "title": "美股收盤》英特爾飆近13％！標普那指續創高 台積電ADR反跌近2％",
-      "date": "2026-05-06",
-      "source": "自由時報 財經",
-      "link": null,
-      "tickers": [
-        "2330"
-      ],
-      "category": "💰 財經與總經"
-    },
-    {
-      "kind": "earnings",
-      "title": "4月營收速報》鴻海創同期新高 Q2淡季不淡 - 自由財經",
-      "date": "2026-05-06",
-      "source": "鴻海/Foxconn",
-      "link": null,
-      "tickers": [
-        "2317"
-      ],
-      "category": "🏢 科技廠動態"
-    },
-    {
-      "kind": "earnings",
-      "title": "Apple plans to make iOS 27 a Choose Your Own Adventure of AI models",
-      "date": "2026-05-06",
-      "source": "TechCrunch AI",
-      "link": null,
-      "tickers": [
-        "AAPL"
-      ],
-      "category": "🧠 AI 研究與突破"
-    },
-    {
-      "kind": "earnings",
-      "title": "AMD (NASDAQ:AMD) Surges After Strong Q1 Earnings Beat and Upbeat AI-Driven Forecast - ChartMill",
-      "date": "2026-05-06",
-      "source": "AMD News",
-      "link": null,
-      "tickers": [
-        "AMD"
-      ],
-      "category": "🏢 科技廠動態"
-    },
-    {
-      "kind": "earnings",
-      "title": "4月營收速報》鴻海創同期新高 Q2淡季不淡 - 自由時報",
-      "date": "2026-05-06",
-      "source": "鴻海/Foxconn",
-      "link": null,
-      "tickers": [
-        "2317"
-      ],
-      "category": "🏢 科技廠動態"
-    },
-    {
-      "kind": "earnings",
-      "title": "$AMD reports First Quarter 2026 financial results. View non-GAAP financial measures reconciliation & cautionary statement: https://ir.amd.com/news-eve...",
-      "date": "2026-05-06",
-      "source": "X @AMD",
-      "link": null,
-      "tickers": [
-        "AMD",
-        "1284"
-      ],
-      "category": "🔥 X 社群熱議"
-    },
-    {
-      "kind": "earnings",
-      "title": "雲端動能強 鴻海前四月營收創同期新高 - 中時新聞網",
-      "date": "2026-05-06",
-      "source": "鴻海/Foxconn",
-      "link": null,
-      "tickers": [
-        "2317"
-      ],
-      "category": "🏢 科技廠動態"
-    },
-    {
-      "kind": "earnings",
-      "title": "AI and HBM demand lift FormFactor (NASDAQ: FORM) Q1 2026 results - Stock Titan",
-      "date": "2026-05-06",
-      "source": "HBM/先進封裝",
-      "link": null,
-      "tickers": [
-        "FORM"
-      ],
-      "category": "🔬 半導體與硬體"
-    },
-    {
-      "kind": "earnings",
-      "title": "Dispatch from Kyiv: Europe steps up on security as the US steps back",
-      "date": "2026-05-06",
-      "source": "Atlantic Council",
-      "link": null,
-      "tickers": [
-        "1953"
-      ],
-      "category": "🧭 深度觀點與分析"
-    },
-    {
-      "kind": "earnings",
-      "title": "聯發科旗下達發「三箭齊發」攻AI　光通訊業務年增率上看3倍",
-      "date": "2026-05-06",
-      "source": "DIGITIMES 半導體",
-      "link": null,
-      "tickers": [
-        "2454"
-      ],
-      "category": "🔬 半導體與硬體"
-    },
-    {
-      "kind": "earnings",
-      "title": "Besi：三星混合鍵合估年中拍板　HBM三雄瞄準2027出貨NVIDIA",
-      "date": "2026-05-06",
-      "source": "DIGITIMES 半導體",
-      "link": null,
-      "tickers": [
-        "NVDA"
-      ],
-      "category": "🔬 半導體與硬體"
-    },
-    {
-      "kind": "earnings",
-      "title": "傳與蘋果談生產晶片　英特爾股價勁揚14%創新高",
-      "date": "2026-05-06",
-      "source": "中央社 財經",
-      "link": null,
-      "tickers": [
-        "AAPL",
-        "2330"
-      ],
-      "category": "💰 財經與總經"
-    },
-    {
-      "kind": "capex",
-      "title": "Netflix’s $25 Billion Buyback Looks Big. Microsoft’s $190 Billion AI Capex Bill Looks Bigger - TechStock²",
-      "date": "2026-05-05",
-      "source": "AI 產業化與投資信號",
-      "link": null,
-      "tickers": [
-        "MSFT"
-      ],
-      "category": "🧠 AI 研究與突破"
-    },
-    {
-      "kind": "earnings",
-      "title": "徐秀蘭：庫存去化進入尾聲，AI 與先進製程拉動下半年強勁復甦",
-      "date": "2026-05-05",
-      "source": "科技新報",
-      "link": null,
-      "tickers": [
-        "6488"
-      ],
-      "category": "🔬 半導體與硬體"
-    },
-    {
-      "kind": "earnings",
-      "title": "Huawei braces for $12 billion in AI chip revenue driven by homegrown AI model demand — Chinese fabs can barely keep up as Nvidia's market share craters within the region",
-      "date": "2026-05-05",
-      "source": "Tom's Hardware",
-      "link": null,
-      "tickers": [
-        "NVDA"
-      ],
-      "category": "🔬 半導體與硬體"
-    },
-    {
-      "kind": "earnings",
-      "title": "環球晶第一季 EPS 3.97 元，確定產業春燕到規劃下半年調漲價格",
-      "date": "2026-05-05",
-      "source": "科技新報",
-      "link": null,
-      "tickers": [
-        "6488"
-      ],
-      "category": "🔬 半導體與硬體"
-    },
-    {
-      "kind": "earnings",
-      "title": "Apple Manufacturing Academy accelerates AI use in U.S. supply chains",
-      "date": "2026-05-05",
-      "source": "Apple Newsroom",
-      "link": null,
-      "tickers": [
-        "AAPL"
-      ],
-      "category": "🏢 科技廠動態"
-    },
-    {
-      "kind": "earnings",
-      "title": "Meta raises AI capex forecast, stock drops despite Q1 earnings beat - AOL.com",
-      "date": "2026-05-05",
-      "source": "AI 產業化與投資信號",
-      "link": null,
-      "tickers": [
-        "META"
-      ],
-      "category": "🧠 AI 研究與突破"
-    },
-    {
-      "kind": "earnings",
-      "title": "Looming Quantum Threat as PQC Market Expands",
-      "date": "2026-05-05",
-      "source": "EE Times",
-      "link": null,
-      "tickers": [
-        "2035"
-      ],
-      "category": "🔬 半導體與硬體"
-    },
-    {
-      "kind": "earnings",
-      "title": "Amazon’s Durability",
-      "date": "2026-05-05",
-      "source": "Stratechery",
       "link": null,
       "tickers": [
         "AMZN"
       ],
-      "category": "🧭 深度觀點與分析"
-    },
-    {
-      "kind": "capex",
-      "title": "Big Tech AI Capex Frenzy: Meta, Alphabet Lead 2026 Spend - Gotrade",
-      "date": "2026-05-05",
-      "source": "AI 產業化與投資信號",
-      "link": null,
-      "tickers": [
-        "META",
-        "GOOGL"
-      ],
       "category": "🧠 AI 研究與突破"
     },
     {
       "kind": "earnings",
-      "title": "AI's big messaging pivot",
-      "date": "2026-05-05",
-      "source": "Noahpinion",
-      "link": null,
-      "tickers": [
-        "1940"
-      ],
-      "category": "🧭 深度觀點與分析"
-    },
-    {
-      "kind": "earnings",
-      "title": "Only Congress Can Fix American Trade",
-      "date": "2026-05-05",
-      "source": "Foreign Affairs",
-      "link": null,
-      "tickers": [
-        "1962",
-        "1974",
-        "1988",
-        "1890",
-        "1930"
-      ],
-      "category": "🧭 深度觀點與分析"
-    },
-    {
-      "kind": "earnings",
-      "title": "Putting educators at the center of AI learning",
-      "date": "2026-05-05",
-      "source": "Google Blog",
-      "link": null,
-      "tickers": [
-        "GOOGL"
-      ],
-      "category": "🏢 科技廠動態"
-    },
-    {
-      "kind": "earnings",
-      "title": "Andy Jassy says Amazon investors will be rewarded by all its AI spending",
-      "date": "2026-05-05",
-      "source": "CNBC Top News",
-      "link": null,
-      "tickers": [
-        "AMZN"
-      ],
-      "category": "💰 財經與總經"
-    },
-    {
-      "kind": "earnings",
-      "title": "The looks turning heads on the Met Gala carpet",
-      "date": "2026-05-05",
-      "source": "BBC World",
-      "link": null,
-      "tickers": [
-        "1954"
-      ],
-      "category": "🌏 地緣政治與科技政策"
-    },
-    {
-      "kind": "policy",
-      "title": "選擇美國投資高峰會　美商務部長舉台積電設廠為例",
-      "date": "2026-05-05",
-      "source": "中央社 財經",
-      "link": null,
-      "tickers": [
-        "2330"
-      ],
-      "category": "💰 財經與總經"
-    },
-    {
-      "kind": "earnings",
-      "title": "【即時新聞】聯發科AI ASIC營收展望上調至20億美元，股價連拉多根漲停 - CMoney投資網誌",
-      "date": "2026-05-05",
-      "source": "聯發科/MediaTek",
-      "link": null,
-      "tickers": [
-        "2454"
-      ],
-      "category": "🏢 科技廠動態"
-    },
-    {
-      "kind": "earnings",
-      "title": "【即時新聞】台積電產能配置改善，創意預期今年營收成長超越去年水準 - CMoney投資網誌",
-      "date": "2026-05-05",
-      "source": "TSMC News",
-      "link": null,
-      "tickers": [
-        "2330"
-      ],
-      "category": "🏢 科技廠動態"
-    },
-    {
-      "kind": "earnings",
-      "title": "南亞科4月營收255億 月增4成、年增717%創新高",
-      "date": "2026-05-05",
-      "source": "自由時報 財經",
-      "link": null,
-      "tickers": [
-        "2408"
-      ],
-      "category": "💰 財經與總經"
-    },
-    {
-      "kind": "earnings",
-      "title": "熱門股》AI占比提升 國巨*爆量強彈",
-      "date": "2026-05-05",
-      "source": "自由時報 財經",
-      "link": null,
-      "tickers": [
-        "2327"
-      ],
-      "category": "💰 財經與總經"
-    },
-    {
-      "kind": "earnings",
-      "title": "熱門股》沾光聯發科 京元電漲停",
-      "date": "2026-05-05",
-      "source": "自由時報 財經",
-      "link": null,
-      "tickers": [
-        "2449",
-        "2454"
-      ],
-      "category": "💰 財經與總經"
-    },
-    {
-      "kind": "earnings",
-      "title": "Berkshire shares trade lower even after Abel scores good marks at meeting, earnings jump",
-      "date": "2026-05-05",
-      "source": "CNBC Finance",
-      "link": null,
-      "tickers": [
-        "BRK-B"
-      ],
-      "category": "💰 財經與總經"
-    },
-    {
-      "kind": "earnings",
-      "title": "聯發科「老戰友」供應鏈火熱　ASIC業務挑戰6成營收比重不是夢",
-      "date": "2026-05-05",
-      "source": "DIGITIMES 半導體",
-      "link": null,
-      "tickers": [
-        "2454",
-        "2330"
-      ],
-      "category": "🔬 半導體與硬體"
-    },
-    {
-      "kind": "earnings",
-      "title": "The latest AI news we announced in April 2026",
-      "date": "2026-05-05",
-      "source": "Google Blog",
-      "link": null,
-      "tickers": [
-        "GOOGL"
-      ],
-      "category": "🏢 科技廠動態"
-    },
-    {
-      "kind": "earnings",
-      "title": "When Cleaning Gets Hard, Collaboration Gets to Work: KOKI and ZESTRON to Host Technical Webinar on Solving Low-Standoff Challenges",
-      "date": "2026-05-04",
-      "source": "3D InCites",
-      "link": null,
-      "tickers": [
-        "1964"
-      ],
-      "category": "🔬 半導體與硬體"
-    },
-    {
-      "kind": "capex",
-      "title": "Meta AI capex (up 7%) is a bad surprise -- could this be the next metaverse? - MSN",
-      "date": "2026-05-04",
-      "source": "AI 產業化與投資信號",
-      "link": null,
-      "tickers": [
-        "META"
-      ],
-      "category": "🧠 AI 研究與突破"
-    },
-    {
-      "kind": "capex",
-      "title": "Meta AI Capex (Up 7%) Is a Bad Surprise -- Could This Be the Next Metaverse? - Yahoo Finance",
-      "date": "2026-05-04",
-      "source": "AI 產業化與投資信號",
-      "link": null,
-      "tickers": [
-        "META"
-      ],
-      "category": "🧠 AI 研究與突破"
-    },
-    {
-      "kind": "earnings",
-      "title": "Google Earnings, Meta Earnings",
-      "date": "2026-05-04",
-      "source": "Stratechery",
-      "link": null,
-      "tickers": [
-        "GOOGL",
-        "META"
-      ],
-      "category": "🧭 深度觀點與分析"
-    },
-    {
-      "kind": "earnings",
-      "title": "Cheap Missiles, Not Drones, Will Win the Next Air War",
-      "date": "2026-05-04",
-      "source": "War on the Rocks",
-      "link": null,
-      "tickers": [
-        "3000"
-      ],
-      "category": "🧭 深度觀點與分析"
-    },
-    {
-      "kind": "earnings",
-      "title": "Xi’s Forever Purge",
-      "date": "2026-05-04",
-      "source": "Foreign Affairs",
-      "link": null,
-      "tickers": [
-        "1978",
-        "1945"
-      ],
-      "category": "🧭 深度觀點與分析"
-    },
-    {
-      "kind": "earnings",
-      "title": "Why the Next India-Pakistan War Will Escalate",
-      "date": "2026-05-04",
-      "source": "Foreign Affairs",
-      "link": null,
-      "tickers": [
-        "1960",
-        "1971"
-      ],
-      "category": "🧭 深度觀點與分析"
-    },
-    {
-      "kind": "capex",
-      "title": "Meta裁員以縮減資本支出　Mark Zuckerberg稱不排除再裁員",
-      "date": "2026-05-04",
-      "source": "DIGITIMES AI應用",
-      "link": null,
-      "tickers": [
-        "META"
-      ],
-      "category": "🔬 半導體與硬體"
-    },
-    {
-      "kind": "policy",
-      "title": "黃仁勳示警放棄中國市場缺乏戰略意義　NVIDIA投資強化美國供應鏈",
-      "date": "2026-05-04",
-      "source": "DIGITIMES AI應用",
-      "link": null,
-      "tickers": [
-        "NVDA"
-      ],
-      "category": "🔬 半導體與硬體"
-    },
-    {
-      "kind": "earnings",
-      "title": "美股創高帶動偏多氣氛　投顧：台股蓄勢叩關4萬點",
-      "date": "2026-05-04",
-      "source": "中央社 財經",
-      "link": null,
-      "tickers": [
-        "0050",
-        "2330"
-      ],
-      "category": "💰 財經與總經"
-    },
-    {
-      "kind": "earnings",
-      "title": "蘋果財報激勵美股三大指數創新高！台積電尾盤爆量突襲，資金轉進櫃買? 投本比排行: 旺宏、景碩、臻鼎KY - sinotrade.com.tw",
-      "date": "2026-05-04",
-      "source": "TSMC News",
-      "link": null,
-      "tickers": [
-        "2330"
-      ],
-      "category": "🏢 科技廠動態"
-    },
-    {
-      "kind": "earnings",
-      "title": "財報：聯發科(2454)115年全年歸屬母公司淨利241億5398萬元，EPS 15.17元 - 富聯網",
-      "date": "2026-05-04",
-      "source": "聯發科/MediaTek",
-      "link": null,
-      "tickers": [
-        "2454"
-      ],
-      "category": "🏢 科技廠動態"
-    },
-    {
-      "kind": "earnings",
-      "title": "目標價喊上5,000元創高！聯發科「ASIC+TPU商機」衝上480億美元 EPS預估最高飆到406.51元 - FTNN 新聞網",
-      "date": "2026-05-04",
-      "source": "聯發科/MediaTek",
-      "link": null,
-      "tickers": [
-        "2454"
-      ],
-      "category": "🏢 科技廠動態"
-    },
-    {
-      "kind": "earnings",
-      "title": "\"Google ranking optimization(TG:e10838).oky\" - Results on X | Live Posts & Updates - x.com",
-      "date": "2026-05-04",
-      "source": "X @ollama",
-      "link": null,
-      "tickers": [
-        "GOOGL"
-      ],
-      "category": "🔥 X 社群熱議"
-    },
-    {
-      "kind": "policy",
-      "title": "輝達中國市占率降至零！黃仁勳：出口管制適得其反",
-      "date": "2026-05-04",
-      "source": "自由時報 財經",
-      "link": null,
-      "tickers": [
-        "NVDA"
-      ],
-      "category": "💰 財經與總經"
-    },
-    {
-      "kind": "earnings",
-      "title": "🚨 Get Ready for Another Explosive Week of Trading with our Weekly Calendar of Market Moving Events Be Ready!! 🏛️ Fed Speakers All Week 🔥 Huge Earnings $PLTR $AMD $SMCI $NET $CRWV $COIN $MCD $UBER $RKLB & many more 📊 NFP, Average - x.com",
-      "date": "2026-05-04",
-      "source": "X @AMD",
-      "link": null,
-      "tickers": [
-        "PLTR",
-        "AMD",
-        "SMCI",
-        "NET",
-        "CRWV",
-        "COIN",
-        "MCD",
-        "UBER",
-        "RKLB"
-      ],
-      "category": "🔥 X 社群熱議"
-    },
-    {
-      "kind": "earnings",
-      "title": "\"Google Ranking für SEO(TG:e10838).kfb\" - Results on X | Live Posts & Updates - x.com",
-      "date": "2026-05-04",
-      "source": "X @perplexity_ai",
-      "link": null,
-      "tickers": [
-        "GOOGL"
-      ],
-      "category": "🔥 X 社群熱議"
-    },
-    {
-      "kind": "earnings",
-      "title": "\"Google External Ranking(TG:e10838).hps\" - Results on X | Live Posts & Updates - x.com",
-      "date": "2026-05-04",
-      "source": "X @perplexity_ai",
-      "link": null,
-      "tickers": [
-        "GOOGL"
-      ],
-      "category": "🔥 X 社群熱議"
-    },
-    {
-      "kind": "earnings",
-      "title": "$MU CEO said it directly after last earnings—the company can only supply 50% to 65% of what customers are asking for. 2026 HBM supply is already sold out. Multiyear volume and pricing agreements are already locked in. This is not a demand forecast. This - x.com",
-      "date": "2026-05-04",
-      "source": "X @vllm_project",
-      "link": null,
-      "tickers": [
-        "MU"
-      ],
-      "category": "🔥 X 社群熱議"
-    },
-    {
-      "kind": "earnings",
-      "title": "\"Google ranking optimization(TG:e10838).oky\" - Results on X | Live Posts & Updates - x.com",
-      "date": "2026-05-04",
-      "source": "X @perplexity_ai",
-      "link": null,
-      "tickers": [
-        "GOOGL"
-      ],
-      "category": "🔥 X 社群熱議"
-    },
-    {
-      "kind": "earnings",
-      "title": "Here is the earnings calendar for the week ... we are still in the thick of earnings season We will have earnings from companies including Palantir $PLTR Shopify $SHOP $AMD Disney $DIS $UBER and much more ... get ready! - x.com",
-      "date": "2026-05-04",
-      "source": "X @AMD",
-      "link": null,
-      "tickers": [
-        "PLTR",
-        "SHOP",
-        "AMD",
-        "DIS",
-        "UBER"
-      ],
-      "category": "🔥 X 社群熱議"
-    },
-    {
-      "kind": "earnings",
-      "title": "台積電EPS挑戰100元 竟是這檔CPO的3倍！瘋狂比價「喊到4095」誰在裸泳？ - 中時新聞網",
-      "date": "2026-05-04",
-      "source": "TSMC News",
-      "link": null,
-      "tickers": [
-        "2330"
-      ],
-      "category": "🏢 科技廠動態"
-    },
-    {
-      "kind": "earnings",
-      "title": "Weekend Round-Up: Apple's Record Quarter, Meta's Q1 Beat, Microsoft's AI Revenue Surge, Alphabet's Earnings Triumph And Spotify's Selloff. - x.com",
-      "date": "2026-05-04",
-      "source": "X @satyanadella",
-      "link": null,
-      "tickers": [
-        "AAPL",
-        "META",
-        "MSFT",
-        "GOOGL"
-      ],
-      "category": "🔥 X 社群熱議"
-    },
-    {
-      "kind": "earnings",
-      "title": "Some websites have figured out how to outsmart Google's AI overview system, planting spam in the site's code to stealthily poison the AI summary. To get reliable information, people have to click on the actual search results instead. - x.com",
-      "date": "2026-05-04",
-      "source": "X @sundarpichai",
-      "link": null,
-      "tickers": [
-        "GOOGL"
-      ],
-      "category": "🔥 X 社群熱議"
-    },
-    {
-      "kind": "earnings",
-      "title": "🔎 Broadcom's latest moves in AI chip deals are making waves across the market. The stock surged from $314 to over $350, driven by expanded partnerships with Google, Meta, and Anthropic. Their AI revenue leaped 106% year-over-year, underlining the skyr - x.com",
-      "date": "2026-05-04",
-      "source": "X @sundarpichai",
-      "link": null,
-      "tickers": [
-        "GOOGL",
-        "META"
-      ],
-      "category": "🔥 X 社群熱議"
-    },
-    {
-      "kind": "earnings",
-      "title": "\"Google optimization promotion(TG:e10838).tjz\" - Results on X | Live Posts & Updates - x.com",
-      "date": "2026-05-04",
-      "source": "X @perplexity_ai",
-      "link": null,
-      "tickers": [
-        "GOOGL"
-      ],
-      "category": "🔥 X 社群熱議"
-    },
-    {
-      "kind": "earnings",
-      "title": "Jim Chanos Warns AI Capex To Boost S&P 500 EPS Estimates - Meta Platforms (NASDAQ:META) - Benzinga",
-      "date": "2026-05-04",
-      "source": "AI 產業化與投資信號",
-      "link": null,
-      "tickers": [
-        "META"
-      ],
-      "category": "🧠 AI 研究與突破"
-    },
-    {
-      "kind": "earnings",
-      "title": "市場狂上修、找到對的人　聯發科ASIC業務目標「翻倍再翻倍」",
-      "date": "2026-05-04",
-      "source": "DIGITIMES 半導體",
-      "link": null,
-      "tickers": [
-        "2454",
-        "2330"
-      ],
-      "category": "🔬 半導體與硬體"
-    },
-    {
-      "kind": "earnings",
-      "title": "評析：陳立武罕點台積電重要合作夥伴　背後有誰讓英特爾重回牌桌？",
-      "date": "2026-05-04",
-      "source": "DIGITIMES 半導體",
-      "link": null,
-      "tickers": [
-        "2330"
-      ],
-      "category": "🔬 半導體與硬體"
-    },
-    {
-      "kind": "earnings",
-      "title": "蘋果iPhone、Mac銷售逆勢續強　評析：台積先進製程仍是「唯一拘束」",
-      "date": "2026-05-04",
-      "source": "DIGITIMES 半導體",
-      "link": null,
-      "tickers": [
-        "AAPL"
-      ],
-      "category": "🔬 半導體與硬體"
-    },
-    {
-      "kind": "earnings",
-      "title": "Bitcoin preps highest weekly close since January as BTC price nears $79K",
-      "date": "2026-05-04",
-      "source": "Cointelegraph",
-      "link": null,
-      "tickers": [
-        "BTC"
-      ],
-      "category": "💰 財經與總經"
-    },
-    {
-      "kind": "policy",
-      "title": "Jensen says Nvidia now has 'zero percent' market share in China — says US export policy 'has already largely backfired'",
-      "date": "2026-05-03",
-      "source": "Tom's Hardware",
-      "link": null,
-      "tickers": [
-        "NVDA"
-      ],
-      "category": "🔬 半導體與硬體"
-    },
-    {
-      "kind": "earnings",
-      "title": "台積電、鴻海發布營收 超微財報將優於預期？本週投資人得留意這3件事 - 財訊",
-      "date": "2026-05-03",
-      "source": "TSMC News",
+      "title": "台積電單月營收再創新高4169億 台達電營收年增率超過43％、鴻海超過39％ - 信傳媒",
+      "date": "2026-06-10",
+      "source": "鴻海/Foxconn",
       "link": null,
       "tickers": [
         "2330",
@@ -1830,8 +2119,19 @@
     },
     {
       "kind": "earnings",
-      "title": "法人：美科技股財報亮眼　台股5月有望再挑戰4萬點",
-      "date": "2026-05-03",
+      "title": "台積電營收／月增1.5%、年增30.1%，6月11日即將除息｜股市話題｜豐雲學堂 2026 年 06 月 - sinotrade.com.tw",
+      "date": "2026-06-10",
+      "source": "TSMC Investor (Google News)",
+      "link": null,
+      "tickers": [
+        "2330"
+      ],
+      "category": "🏛️ 法說與 IR 材料"
+    },
+    {
+      "kind": "capex",
+      "title": "台指期夜盤跌799點　法人：台股短線震盪加劇",
+      "date": "2026-06-10",
       "source": "中央社 財經",
       "link": null,
       "tickers": [
@@ -1841,437 +2141,91 @@
     },
     {
       "kind": "earnings",
-      "title": "\"Google optimiert SEO(TG:e10838).zsm\" - Results on X | Live Posts & Updates - x.com",
-      "date": "2026-05-03",
-      "source": "X @lmstudio",
+      "title": "Ascendis Pharma (ASND):10 Most Profitable Growth Stocks to Buy",
+      "date": "2026-06-10",
+      "source": "Insider Monkey",
       "link": null,
       "tickers": [
-        "GOOGL"
+        "ASND"
       ],
-      "category": "🔥 X 社群熱議"
+      "category": "👁️ 內部人與機構持股"
     },
     {
       "kind": "earnings",
-      "title": "'Godspeed my friend': Inside the final hours of Spirit Airlines",
-      "date": "2026-05-03",
-      "source": "CNBC Top News",
+      "title": "Here is Why Globus Medical (GMED) is One of the Most Profitable Growth Stocks to Buy",
+      "date": "2026-06-10",
+      "source": "Insider Monkey",
       "link": null,
       "tickers": [
-        "1940"
+        "GMED"
       ],
-      "category": "💰 財經與總經"
+      "category": "👁️ 內部人與機構持股"
     },
     {
       "kind": "earnings",
-      "title": "Peru’s electoral board calls for audit of election results",
-      "date": "2026-05-03",
-      "source": "Investing.com",
-      "link": null,
-      "tickers": [
-        "BRK-B"
-      ],
-      "category": "💰 財經與總經"
-    },
-    {
-      "kind": "earnings",
-      "title": "台積電業績即將揭曉！ 半導體法說周同步開打5月ETF除息潮！ 美股三大看點：AI財報、光通訊需求爆發、非農就業牽動Fed利率走向中油油價再度凍漲！｜投資早知道 - Yahoo股市",
-      "date": "2026-05-02",
-      "source": "TSMC News",
-      "link": null,
-      "tickers": [
-        "2330"
-      ],
-      "category": "🏢 科技廠動態"
-    },
-    {
-      "kind": "earnings",
-      "title": "Berkshire Operating Profits Rose 18% in First Quarter. The Company Bought Back $235 Million of Stock. - Barron's",
-      "date": "2026-05-02",
-      "source": "Barron's (Google News)",
-      "link": null,
-      "tickers": [
-        "BRK-B"
-      ],
-      "category": "💰 財經與總經"
-    },
-    {
-      "kind": "earnings",
-      "title": "Berkshire cash pile climbs to $380bn as stock sales streak hits 14th quarter - Financial Times",
-      "date": "2026-05-02",
-      "source": "FT (Google News)",
-      "link": null,
-      "tickers": [
-        "BRK-B"
-      ],
-      "category": "💰 財經與總經"
-    },
-    {
-      "kind": "earnings",
-      "title": "Q1大賺3.83元？鴻海法說開獎倒數官股龍頭先押寶目標價、EPS全面上調重要財報數據1表看- 上市櫃 - 旺得富理財網",
-      "date": "2026-05-02",
-      "source": "鴻海/Foxconn",
-      "link": null,
-      "tickers": [
-        "2317"
-      ],
-      "category": "🏢 科技廠動態"
-    },
-    {
-      "kind": "earnings",
-      "title": "科技業財報亮眼 那指標普續創新高！台積電ADR收紅 - 壹蘋新聞網",
-      "date": "2026-05-02",
-      "source": "TSMC News",
-      "link": null,
-      "tickers": [
-        "2330"
-      ],
-      "category": "🏢 科技廠動態"
-    },
-    {
-      "kind": "earnings",
-      "title": "科技巨頭財報優異！美股「標普、那指再創高」 台積電、鴻海ADR均收紅 - Yahoo股市",
-      "date": "2026-05-02",
-      "source": "TSMC News",
-      "link": null,
-      "tickers": [
-        "2330",
-        "2317"
-      ],
-      "category": "🏢 科技廠動態"
-    },
-    {
-      "kind": "earnings",
-      "title": "Replit’s Amjad Masad on the Cursor deal, fighting Apple, and why he’d rather not sell",
-      "date": "2026-05-02",
-      "source": "TechCrunch AI",
-      "link": null,
-      "tickers": [
-        "AAPL"
-      ],
-      "category": "🧠 AI 研究與突破"
-    },
-    {
-      "kind": "earnings",
-      "title": "Jim Cramer says the market powered through a tough earnings week but 'that doesn't mean we're out of the woods yet'",
-      "date": "2026-05-02",
-      "source": "CNBC Top News",
-      "link": null,
-      "tickers": [
-        "BRK-B"
-      ],
-      "category": "💰 財經與總經"
-    },
-    {
-      "kind": "earnings",
-      "title": "Study: AI models that consider user's feeling are more likely to make errors",
-      "date": "2026-05-02",
-      "source": "Ars Technica AI",
-      "link": null,
-      "tickers": [
-        "2409"
-      ],
-      "category": "🛠️ AI 工具與實戰"
-    },
-    {
-      "kind": "earnings",
-      "title": "科技業財報助攻！標普那指再創高 台積電ADR漲 - 中時新聞網",
-      "date": "2026-05-02",
-      "source": "TSMC News",
-      "link": null,
-      "tickers": [
-        "2330"
-      ],
-      "category": "🏢 科技廠動態"
-    },
-    {
-      "kind": "earnings",
-      "title": "Why Beijing now wants its spies executed in Taiwan back in the spotlight",
-      "date": "2026-05-02",
-      "source": "南華早報 科技",
-      "link": null,
-      "tickers": [
-        "1950"
-      ],
-      "category": "🌏 地緣政治與科技政策"
-    },
-    {
-      "kind": "earnings",
-      "title": "美股收盤》科技業財報助攻！標普那指再創高 台積電ADR上漲 - 自由財經",
-      "date": "2026-05-02",
-      "source": "TSMC News",
-      "link": null,
-      "tickers": [
-        "2330"
-      ],
-      "category": "🏢 科技廠動態"
-    },
-    {
-      "kind": "earnings",
-      "title": "美股收盤》科技業財報助攻！標普那指再創高 台積電ADR上漲",
-      "date": "2026-05-02",
+      "title": "5月營收速報》日月光5月營收年增28.6% 創歷年同期新高",
+      "date": "2026-06-10",
       "source": "自由時報 財經",
       "link": null,
       "tickers": [
-        "2330"
+        "3711"
       ],
       "category": "💰 財經與總經"
     },
     {
       "kind": "earnings",
-      "title": "蘋果財報雙喜 鴻海大贏家 Q2業績添柴火 - 聯合新聞網",
-      "date": "2026-05-02",
-      "source": "鴻海/Foxconn",
+      "title": "(6409) 旭隼科技法說會 2026/06、第一季財報、營運展望與 AI 資料中心電源布局投資亮點｜理柴知道:法說最速報! - 方格子 - Vocus",
+      "date": "2026-06-10",
+      "source": "台股法說會 (Google News)",
       "link": null,
       "tickers": [
-        "2317"
+        "6409"
+      ],
+      "category": "🏛️ 法說與 IR 材料"
+    },
+    {
+      "kind": "earnings",
+      "title": "(3376)新日興法說會 2026/06、新日興財報、新日興展望、新日興財報投資亮點｜理柴知道:法說最速報! - 方格子 - Vocus",
+      "date": "2026-06-10",
+      "source": "台股法說會 (Google News)",
+      "link": null,
+      "tickers": [
+        "3376"
+      ],
+      "category": "🏛️ 法說與 IR 材料"
+    },
+    {
+      "kind": "earnings",
+      "title": "Get travel-ready with Google Fi Wireless",
+      "date": "2026-06-10",
+      "source": "Google Blog",
+      "link": null,
+      "tickers": [
+        "GOOGL"
       ],
       "category": "🏢 科技廠動態"
     },
     {
       "kind": "earnings",
-      "title": "Apple's stock gains as company execs cite iPhone, Mac demand in boosting guidance",
-      "date": "2026-05-02",
-      "source": "CNBC Top News",
+      "title": "(2457) 飛宏科技法說會 2026/06、飛宏第一季與前一年度財報、電源轉型 2.0 展望、低軌衛星與 AI 電源投｜理柴知道:法說最速報! - 方格子 - Vocus",
+      "date": "2026-06-09",
+      "source": "台股法說會 (Google News)",
       "link": null,
       "tickers": [
-        "AAPL"
+        "2457"
       ],
-      "category": "💰 財經與總經"
-    },
-    {
-      "kind": "earnings",
-      "title": "Tesla (TSLA) Reports $500M Revenue from Elon Musk-Linked Ventures - GuruFocus",
-      "date": "2026-05-02",
-      "source": "Tesla/SpaceX",
-      "link": null,
-      "tickers": [
-        "TSLA"
-      ],
-      "category": "🏢 科技廠動態"
+      "category": "🏛️ 法說與 IR 材料"
     },
     {
       "kind": "capex",
-      "title": "Amazon vs. Microsoft and the Great AI Capex Divergence - 24/7 Wall St.",
-      "date": "2026-05-02",
+      "title": "Alphabet (GOOGL) Has a Cloud-Backlog and Search-Cash Engine Bigger Than the AI-Capex Debate - AlphaStreet",
+      "date": "2026-06-09",
       "source": "AI 產業化與投資信號",
       "link": null,
       "tickers": [
-        "AMZN",
-        "MSFT"
-      ],
-      "category": "🧠 AI 研究與突破"
-    },
-    {
-      "kind": "earnings",
-      "title": "Skyrocketing component prices push Big Tech capex to record $725 billion — Microsoft alone attributes $25 billion of AI budget to increased memory and chip costs",
-      "date": "2026-05-01",
-      "source": "Tom's Hardware",
-      "link": null,
-      "tickers": [
-        "MSFT"
-      ],
-      "category": "🔬 半導體與硬體"
-    },
-    {
-      "kind": "earnings",
-      "title": "The Price of Peace With Iran",
-      "date": "2026-05-01",
-      "source": "Foreign Affairs",
-      "link": null,
-      "tickers": [
-        "1989",
-        "1979"
-      ],
-      "category": "🧭 深度觀點與分析"
-    },
-    {
-      "kind": "capex",
-      "title": "Meta sinks, Alphabet jumps as AI capex gap widens - MSN",
-      "date": "2026-05-01",
-      "source": "AI 產業化與投資信號",
-      "link": null,
-      "tickers": [
-        "META",
         "GOOGL"
       ],
       "category": "🧠 AI 研究與突破"
-    },
-    {
-      "kind": "earnings",
-      "title": "Roundup #81: Back to our regular programming",
-      "date": "2026-05-01",
-      "source": "Noahpinion",
-      "link": null,
-      "tickers": [
-        "1963"
-      ],
-      "category": "🧭 深度觀點與分析"
-    },
-    {
-      "kind": "earnings",
-      "title": "Modern Combat Requires Warrior Medics Modeled After Machaon",
-      "date": "2026-05-01",
-      "source": "War on the Rocks",
-      "link": null,
-      "tickers": [
-        "1952",
-        "1864"
-      ],
-      "category": "🧭 深度觀點與分析"
-    },
-    {
-      "kind": "earnings",
-      "title": "Why Lebanon Is Nonnegotiable for Iran",
-      "date": "2026-05-01",
-      "source": "War on the Rocks",
-      "link": null,
-      "tickers": [
-        "1982"
-      ],
-      "category": "🧭 深度觀點與分析"
-    },
-    {
-      "kind": "earnings",
-      "title": "【即時新聞】聯發科公布Q1財報略優預期，AI ASIC 2026年營收展望調升100%至20億美元 - CMoney投資網誌",
-      "date": "2026-05-01",
-      "source": "聯發科/MediaTek",
-      "link": null,
-      "tickers": [
-        "2454"
-      ],
-      "category": "🏢 科技廠動態"
-    },
-    {
-      "kind": "earnings",
-      "title": "Libya’s False Peace",
-      "date": "2026-05-01",
-      "source": "Foreign Affairs",
-      "link": null,
-      "tickers": [
-        "2050"
-      ],
-      "category": "🧭 深度觀點與分析"
-    },
-    {
-      "kind": "earnings",
-      "title": "Bank of America resets Microsoft stock forecast after earnings",
-      "date": "2026-05-01",
-      "source": "Yahoo Finance",
-      "link": null,
-      "tickers": [
-        "MSFT"
-      ],
-      "category": "💰 財經與總經"
-    },
-    {
-      "kind": "earnings",
-      "title": "蘋果財報、展望雙超標：iPhone 17熱賣撐盤 但記憶體成本壓力浮現",
-      "date": "2026-05-01",
-      "source": "經濟日報 產經",
-      "link": null,
-      "tickers": [
-        "AAPL"
-      ],
-      "category": "💰 財經與總經"
-    },
-    {
-      "kind": "earnings",
-      "title": "Apple delivers a nearly perfect quarter, with a CEO change and an AI update ahead",
-      "date": "2026-05-01",
-      "source": "CNBC Top News",
-      "link": null,
-      "tickers": [
-        "AAPL"
-      ],
-      "category": "💰 財經與總經"
-    },
-    {
-      "kind": "earnings",
-      "title": "企業財報亮眼！道瓊狂飆近800點、台積電ADR翻紅 油價回落 - Yahoo新聞",
-      "date": "2026-05-01",
-      "source": "TSMC News",
-      "link": null,
-      "tickers": [
-        "2330"
-      ],
-      "category": "🏢 科技廠動態"
-    },
-    {
-      "kind": "earnings",
-      "title": "Apple revenue guidance tops estimates on booming iPhone, Mac demand",
-      "date": "2026-05-01",
-      "source": "CNBC Top News",
-      "link": null,
-      "tickers": [
-        "AAPL"
-      ],
-      "category": "💰 財經與總經"
-    },
-    {
-      "kind": "earnings",
-      "title": "企業財報強勁！ 美股道瓊飆近800點、台積電ADR上漲0.57％ - Yahoo新聞",
-      "date": "2026-05-01",
-      "source": "TSMC News",
-      "link": null,
-      "tickers": [
-        "2330"
-      ],
-      "category": "🏢 科技廠動態"
-    },
-    {
-      "kind": "earnings",
-      "title": "Apple was surprised by AI-driven demand for Macs",
-      "date": "2026-05-01",
-      "source": "TechCrunch AI",
-      "link": null,
-      "tickers": [
-        "AAPL"
-      ],
-      "category": "🧠 AI 研究與突破"
-    },
-    {
-      "kind": "earnings",
-      "title": "Stock Market Today, April 30: Meta Falls as Higher AI Capex Outlook Overshadows Strong Q1 Results - The Motley Fool",
-      "date": "2026-05-01",
-      "source": "AI 產業化與投資信號",
-      "link": null,
-      "tickers": [
-        "META"
-      ],
-      "category": "🧠 AI 研究與突破"
-    },
-    {
-      "kind": "earnings",
-      "title": "美股收盤》企業財報強勁！道瓊飆近800點 台積電ADR走高 - 自由財經",
-      "date": "2026-05-01",
-      "source": "TSMC News",
-      "link": null,
-      "tickers": [
-        "2330"
-      ],
-      "category": "🏢 科技廠動態"
-    },
-    {
-      "kind": "capex",
-      "title": "Meta CEO Zuckerberg blames layoffs on capital spending, won't rule out more job cuts - Reuters",
-      "date": "2026-05-01",
-      "source": "Reuters (Google News)",
-      "link": null,
-      "tickers": [
-        "META"
-      ],
-      "category": "🌏 地緣政治與科技政策"
-    },
-    {
-      "kind": "earnings",
-      "title": "今年AI ASIC營收翻倍 聯發科：目標搶15%市占 - 自由財經",
-      "date": "2026-05-01",
-      "source": "聯發科/MediaTek",
-      "link": null,
-      "tickers": [
-        "2454"
-      ],
-      "category": "🏢 科技廠動態"
     }
   ]
 }

@@ -1,0 +1,194 @@
+{
+  "ticker": "COIN",
+  "market": "us",
+  "bundle": {
+    "market": "us",
+    "ticker": "COIN",
+    "company_name": "Coinbase Global, Inc.",
+    "quarterly": {
+      "market": "us",
+      "ticker": "COIN",
+      "company_name": "Coinbase Global, Inc.",
+      "cik": "0001679788",
+      "source_type": "sec-companyfacts",
+      "source_confidence": "official",
+      "form_type": "10-Q",
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-03-31",
+      "filed_at": "2026-05-07",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000054/coin-20260331.htm",
+      "report_kind": "quarterly",
+      "revenue": 1412982000.0,
+      "monthly_revenue": null,
+      "net_income": -394117000.0,
+      "operating_income": -21421000.0,
+      "gross_profit": null,
+      "gross_margin": null,
+      "operating_margin": -0.015160136505631352,
+      "eps_diluted": -1.49,
+      "operating_cash_flow": 182744000.0,
+      "capex": 533000.0,
+      "free_cash_flow": 182211000.0,
+      "guidance_summary": "",
+      "filing_excerpt": "",
+      "payload_json": "{\"submissions\": {\"form_type\": \"10-Q\", \"filed_at\": \"2026-05-07\", \"period_end\": \"2026-03-31\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1679788/000167978826000054/coin-20260331.htm\"}, \"anchor_fact\": {\"start\": \"2026-01-01\", \"end\": \"2026-03-31\", \"val\": 1412982000, \"accn\": \"0001679788-26-000054\", \"fy\": 2026, \"fp\": \"Q1\", \"form\": \"10-Q\", \"filed\": \"2026-05-07\", \"frame\": \"CY2026Q1\"}}"
+    },
+    "monthly_revenue": null,
+    "latest_transcript": null,
+    "recent_insider_summary": null,
+    "latest_13f": null,
+    "short_interest": null
+  },
+  "transcripts": [],
+  "insider": [],
+  "short_interest": [],
+  "holdings": [],
+  "recent_news": [
+    {
+      "title": "🚨 Get Ready for Another Explosive Week of Trading with our Weekly Calendar of Market Moving Events Be Ready!! 🏛️ Fed Speakers All Week 🔥 Huge Earnings $PLTR $AMD $SMCI $NET $CRWV $COIN $MCD $UBER $RKLB & many more 📊 NFP, Average - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5saEU1WW1vNUpNOThSQThYNll3UGp3VV9WYmRaM2FPeFpwV1VlM3lWV192Y1NVMFN4aFQ2eDBuVWtuRm14cEdTQ1Rlc2dQWEdlZi1iTmF0ckpORno2MnRrVmZOSEV5RnM",
+      "source": "X @AMD",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-05-04T06:20:33+08:00",
+      "summary": "🚨 Get Ready for Another Explosive Week of Trading with our Weekly Calendar of Market Moving Events Be Ready!! 🏛️ Fed Speakers All Week 🔥 Huge Earnings $PLTR $AMD $SMCI $NET $CRWV $COIN $MCD $UBER $RKLB & many more 📊 NFP, Average&nbsp;&nbsp;x.com",
+      "body_text": "",
+      "event_type": "earnings",
+      "publisher": "Google News",
+      "tickers": [
+        "PLTR",
+        "AMD",
+        "SMCI",
+        "NET",
+        "CRWV",
+        "COIN",
+        "MCD",
+        "UBER",
+        "RKLB"
+      ],
+      "companies": [],
+      "guidance_direction": null
+    }
+  ],
+  "general_news": [
+    {
+      "title": "Coinbase (COIN) Launches SEC-Registered AI Investment Advisor for Coinbase One Subscribers",
+      "link": "https://www.insidermonkey.com/blog/coinbase-coin-launches-sec-registered-ai-investment-advisor-for-coinbase-one-subscribers-1785450",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-06-20T07:59:05+08:00",
+      "summary": "Coinbase Global Inc. (NASDAQ:COIN) is one of the best NASDAQ stocks with high upside potential. On June 17, Coinbase Global introduced “Coinbase Advisor,” an AI-powered investment tool designed to help users optimize their portfolios. Currently available to US “Coinbase One” premium subscribers, the tool is one of the first SEC-registered AI investment advisors in the [&#8230;]",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "COIN"
+      ],
+      "companies": []
+    }
+  ],
+  "history": [
+    {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-03-31",
+      "filed_at": "2026-05-07",
+      "source_type": "sec-companyfacts",
+      "form_type": "10-Q",
+      "revenue": 1412982000.0,
+      "monthly_revenue": null,
+      "net_income": -394117000.0,
+      "operating_income": -21421000.0,
+      "gross_profit": null,
+      "eps_diluted": -1.49,
+      "operating_cash_flow": 182744000.0,
+      "capex": 533000.0,
+      "free_cash_flow": 182211000.0,
+      "guidance_summary": ""
+    }
+  ],
+  "fundamentals": {
+    "ticker": "COIN",
+    "market": "us",
+    "company_name": "Coinbase Global, Inc.",
+    "latest": {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "revenue": 1412982000.0,
+      "gross_profit": null,
+      "operating_income": -21421000.0,
+      "net_income": -394117000.0,
+      "eps": -1.49,
+      "fcf": 182211000.0,
+      "ocf": 182744000.0,
+      "capex": 533000.0,
+      "gross_margin": null,
+      "op_margin": -0.015160136505631352,
+      "net_margin": -0.2789257046445036,
+      "fcf_margin": 0.12895493360849608,
+      "capex_intensity": 0.0003772164118155787,
+      "rev_yoy": null,
+      "eps_yoy": null,
+      "op_income_yoy": null,
+      "rev_qoq": null,
+      "prior_rev_yoy": null,
+      "rev_yoy_accel": null
+    },
+    "history": [
+      {
+        "fiscal_year": 2026,
+        "fiscal_period": "Q1",
+        "revenue": 1412982000.0,
+        "gross_profit": null,
+        "operating_income": -21421000.0,
+        "net_income": -394117000.0,
+        "eps_diluted": -1.49,
+        "fcf": 182211000.0,
+        "ocf": 182744000.0,
+        "capex": 533000.0,
+        "company_name": "Coinbase Global, Inc."
+      }
+    ],
+    "health": {
+      "tier": "watch",
+      "label": "觀望",
+      "summary": "營益率 -2% 偏弱",
+      "icon": "🟡",
+      "score": -1
+    }
+  },
+  "co_mentions": [
+    {
+      "ticker": "PLTR",
+      "count": 1
+    },
+    {
+      "ticker": "AMD",
+      "count": 1
+    },
+    {
+      "ticker": "SMCI",
+      "count": 1
+    },
+    {
+      "ticker": "NET",
+      "count": 1
+    },
+    {
+      "ticker": "CRWV",
+      "count": 1
+    },
+    {
+      "ticker": "MCD",
+      "count": 1
+    },
+    {
+      "ticker": "UBER",
+      "count": 1
+    },
+    {
+      "ticker": "RKLB",
+      "count": 1
+    }
+  ],
+  "generated_at": "2026-06-25T04:13:06Z"
+}

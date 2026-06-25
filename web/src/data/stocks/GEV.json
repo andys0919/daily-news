@@ -1,0 +1,150 @@
+{
+  "ticker": "GEV",
+  "market": "us",
+  "bundle": {
+    "market": "us",
+    "ticker": "GEV",
+    "company_name": "GE Vernova Inc.",
+    "quarterly": {
+      "market": "us",
+      "ticker": "GEV",
+      "company_name": "GE Vernova Inc.",
+      "cik": "0001996810",
+      "source_type": "sec-companyfacts",
+      "source_confidence": "official",
+      "form_type": "10-Q",
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-03-31",
+      "filed_at": "2026-04-22",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000064/gev-20260331.htm",
+      "report_kind": "quarterly",
+      "revenue": 9339000000.0,
+      "monthly_revenue": null,
+      "net_income": 4745000000.0,
+      "operating_income": 179000000.0,
+      "gross_profit": 1781000000.0,
+      "gross_margin": 0.1907056430024628,
+      "operating_margin": 0.01916693436128065,
+      "eps_diluted": 17.44,
+      "operating_cash_flow": 5188000000.0,
+      "capex": null,
+      "free_cash_flow": null,
+      "guidance_summary": "",
+      "filing_excerpt": "",
+      "payload_json": "{\"submissions\": {\"form_type\": \"10-Q\", \"filed_at\": \"2026-04-22\", \"period_end\": \"2026-03-31\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1996810/000199681026000064/gev-20260331.htm\"}, \"anchor_fact\": {\"start\": \"2026-01-01\", \"end\": \"2026-03-31\", \"val\": 9339000000, \"accn\": \"0001996810-26-000064\", \"fy\": 2026, \"fp\": \"Q1\", \"form\": \"10-Q\", \"filed\": \"2026-04-22\", \"frame\": \"CY2026Q1\"}}"
+    },
+    "monthly_revenue": null,
+    "latest_transcript": null,
+    "recent_insider_summary": null,
+    "latest_13f": null,
+    "short_interest": null
+  },
+  "transcripts": [],
+  "insider": [],
+  "short_interest": [],
+  "holdings": [],
+  "recent_news": [],
+  "general_news": [
+    {
+      "title": "Top 5 High Conviction Stocks to Buy According to Hedge Funds",
+      "link": "https://www.insidermonkey.com/blog/top-5-high-conviction-stocks-to-buy-according-to-hedge-funds-1784635",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-06-22T07:44:09+08:00",
+      "summary": "In this article, we will list the Top 5 High Conviction Stocks to Buy According to Hedge Funds. Please visit Top 10 High Conviction Stocks to Buy According to Hedge Funds if you would like to see the extended list and the methodology behind it. 5. GE Vernova Inc. (NYSE:GEV) Number of Hedge Fund Holders: 118 [&#8230;]",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "GEV"
+      ],
+      "companies": []
+    },
+    {
+      "title": "GE Vernova Inc. (GEV) Unveils GridOS for Transmission to Enhance Grid Stability and Operations",
+      "link": "https://www.insidermonkey.com/blog/ge-vernova-inc-gev-unveils-gridos-for-transmission-to-enhance-grid-stability-and-operations-1782068",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-06-16T05:19:49+08:00",
+      "summary": "GE Vernova Inc. (NYSE:GEV) is one of the most profitable industrial stocks to buy now. On June 9, GE Vernova (NYSE: GEV) unveiled a new unified software solution designed to enable real-time coordinated transmission operations. GridOS for Transmission is the new AI-powered solution that addresses grid planning and autonomous grid edge operations. GridOS for Transmission [&#8230;]",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "GEV"
+      ],
+      "companies": []
+    }
+  ],
+  "history": [
+    {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-03-31",
+      "filed_at": "2026-04-22",
+      "source_type": "sec-companyfacts",
+      "form_type": "10-Q",
+      "revenue": 9339000000.0,
+      "monthly_revenue": null,
+      "net_income": 4745000000.0,
+      "operating_income": 179000000.0,
+      "gross_profit": 1781000000.0,
+      "eps_diluted": 17.44,
+      "operating_cash_flow": 5188000000.0,
+      "capex": null,
+      "free_cash_flow": null,
+      "guidance_summary": ""
+    }
+  ],
+  "fundamentals": {
+    "ticker": "GEV",
+    "market": "us",
+    "company_name": "GE Vernova Inc.",
+    "latest": {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "revenue": 9339000000.0,
+      "gross_profit": 1781000000.0,
+      "operating_income": 179000000.0,
+      "net_income": 4745000000.0,
+      "eps": 17.44,
+      "fcf": null,
+      "ocf": 5188000000.0,
+      "capex": null,
+      "gross_margin": 0.1907056430024628,
+      "op_margin": 0.01916693436128065,
+      "net_margin": 0.5080843773423279,
+      "fcf_margin": null,
+      "capex_intensity": null,
+      "rev_yoy": null,
+      "eps_yoy": null,
+      "op_income_yoy": null,
+      "rev_qoq": null,
+      "prior_rev_yoy": null,
+      "rev_yoy_accel": null
+    },
+    "history": [
+      {
+        "fiscal_year": 2026,
+        "fiscal_period": "Q1",
+        "revenue": 9339000000.0,
+        "gross_profit": 1781000000.0,
+        "operating_income": 179000000.0,
+        "net_income": 4745000000.0,
+        "eps_diluted": 17.44,
+        "fcf": null,
+        "ocf": 5188000000.0,
+        "capex": null,
+        "company_name": "GE Vernova Inc."
+      }
+    ],
+    "health": {
+      "tier": "watch",
+      "label": "觀望",
+      "summary": "營益率 2% 偏弱",
+      "icon": "🟡",
+      "score": -1
+    }
+  },
+  "co_mentions": [],
+  "generated_at": "2026-06-25T04:13:09Z"
+}

@@ -1,0 +1,156 @@
+{
+  "ticker": "UWMC",
+  "market": "us",
+  "bundle": {
+    "market": "us",
+    "ticker": "UWMC",
+    "company_name": "UWM Holdings Corp",
+    "quarterly": {
+      "market": "us",
+      "ticker": "UWMC",
+      "company_name": "UWM Holdings Corp",
+      "cik": "0001783398",
+      "source_type": "sec-companyfacts",
+      "source_confidence": "official",
+      "form_type": "10-Q",
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-03-31",
+      "filed_at": "2026-05-11",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1783398/000178339826000051/uwmc-20260331.htm",
+      "report_kind": "quarterly",
+      "revenue": 901427000.0,
+      "monthly_revenue": null,
+      "net_income": 25301000.0,
+      "operating_income": -5859435.0,
+      "gross_profit": null,
+      "gross_margin": null,
+      "operating_margin": -0.006500176941671372,
+      "eps_diluted": 0.09,
+      "operating_cash_flow": -2229879000.0,
+      "capex": 19063000.0,
+      "free_cash_flow": -2248942000.0,
+      "guidance_summary": "",
+      "filing_excerpt": "",
+      "payload_json": "{\"submissions\": {\"form_type\": \"10-Q\", \"filed_at\": \"2026-05-11\", \"period_end\": \"2026-03-31\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1783398/000178339826000051/uwmc-20260331.htm\"}, \"anchor_fact\": {\"start\": \"2026-01-01\", \"end\": \"2026-03-31\", \"val\": 901427000, \"accn\": \"0001783398-26-000051\", \"fy\": 2026, \"fp\": \"Q1\", \"form\": \"10-Q\", \"filed\": \"2026-05-11\", \"frame\": \"CY2026Q1\"}}"
+    },
+    "monthly_revenue": null,
+    "latest_transcript": null,
+    "recent_insider_summary": null,
+    "latest_13f": null,
+    "short_interest": null
+  },
+  "transcripts": [],
+  "insider": [],
+  "short_interest": [],
+  "holdings": [],
+  "recent_news": [
+    {
+      "title": "UWM Holdings (UWMC) – Among the 11 Best Dividend Penny Stocks to Buy Right Now",
+      "link": "https://www.insidermonkey.com/blog/uwm-holdings-uwmc-among-the-11-best-dividend-penny-stocks-to-buy-right-now-1764605",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-05-19T07:59:37+08:00",
+      "summary": "UWM Holdings Corporation (NYSE:UWMC) is included among the 11 Best Dividend Penny Stocks to Buy Right Now. On May 8, Keefe Bruyette analyst Bose George lowered the firm’s price recommendation on UWM Holdings Corporation (NYSE:UWMC) to $4.50 from $5. The analyst reiterated a Market Perform rating on the shares. During the Q1 2026 earnings call, [&#8230;]",
+      "body_text": "UWM Holdings Corporation (NYSE: UWMC ) is included among the 11 Best Dividend Penny Stocks to Buy Right Now .\nOn May 8, Keefe Bruyette analyst Bose George lowered the firm’s price recommendation on UWM Holdings Corporation (NYSE:UWMC) to $4.50 from $5. The analyst reiterated a Market Perform rating on the shares.\nDuring the Q1 2026 earnings call, Chairman, President, and CEO Mat Ishbia discussed t",
+      "event_type": "earnings",
+      "publisher": "Insider Monkey",
+      "tickers": [
+        "UWMC"
+      ],
+      "companies": [
+        "Google",
+        "Berkshire"
+      ],
+      "guidance_direction": null
+    }
+  ],
+  "general_news": [
+    {
+      "title": "UWM Holdings (UWMC) Criticized Two Harbors’ Board, Here’s What You Need to Know",
+      "link": "https://www.insidermonkey.com/blog/uwm-holdings-uwmc-criticized-two-harbors-board-heres-what-you-need-to-know-1776072",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-06-07T05:59:01+08:00",
+      "summary": "UWM Holdings Corporation (NYSE:UWMC) is one of the Best Penny Stocks with Huge Upside Potential. On May 28, UWM Holdings Corporation (NYSE:UWMC) issued a public statement criticizing Two Harbors’ board for delaying a shareholder vote to obtain approval for the CCM transaction. ​The statement released on UWM Holdings’ investor relations page said that Two Harbors [&#8230;]",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "UWMC"
+      ],
+      "companies": []
+    }
+  ],
+  "history": [
+    {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-03-31",
+      "filed_at": "2026-05-11",
+      "source_type": "sec-companyfacts",
+      "form_type": "10-Q",
+      "revenue": 901427000.0,
+      "monthly_revenue": null,
+      "net_income": 25301000.0,
+      "operating_income": -5859435.0,
+      "gross_profit": null,
+      "eps_diluted": 0.09,
+      "operating_cash_flow": -2229879000.0,
+      "capex": 19063000.0,
+      "free_cash_flow": -2248942000.0,
+      "guidance_summary": ""
+    }
+  ],
+  "fundamentals": {
+    "ticker": "UWMC",
+    "market": "us",
+    "company_name": "UWM Holdings Corp",
+    "latest": {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "revenue": 901427000.0,
+      "gross_profit": null,
+      "operating_income": -5859435.0,
+      "net_income": 25301000.0,
+      "eps": 0.09,
+      "fcf": -2248942000.0,
+      "ocf": -2229879000.0,
+      "capex": 19063000.0,
+      "gross_margin": null,
+      "op_margin": -0.006500176941671372,
+      "net_margin": 0.028067719293963903,
+      "fcf_margin": -2.494868691530207,
+      "capex_intensity": 0.021147580447446104,
+      "rev_yoy": null,
+      "eps_yoy": null,
+      "op_income_yoy": null,
+      "rev_qoq": null,
+      "prior_rev_yoy": null,
+      "rev_yoy_accel": null
+    },
+    "history": [
+      {
+        "fiscal_year": 2026,
+        "fiscal_period": "Q1",
+        "revenue": 901427000.0,
+        "gross_profit": null,
+        "operating_income": -5859435.0,
+        "net_income": 25301000.0,
+        "eps_diluted": 0.09,
+        "fcf": -2248942000.0,
+        "ocf": -2229879000.0,
+        "capex": 19063000.0,
+        "company_name": "UWM Holdings Corp"
+      }
+    ],
+    "health": {
+      "tier": "warn",
+      "label": "警示",
+      "summary": "營益率 -1% 偏弱・FCF margin -249% 燒錢中",
+      "icon": "🔴",
+      "score": -2
+    }
+  },
+  "co_mentions": [],
+  "generated_at": "2026-06-25T04:13:07Z"
+}

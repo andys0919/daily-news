@@ -1,0 +1,150 @@
+{
+  "ticker": "IBKR",
+  "market": "us",
+  "bundle": {
+    "market": "us",
+    "ticker": "IBKR",
+    "company_name": "Interactive Brokers Group, Inc.",
+    "quarterly": {
+      "market": "us",
+      "ticker": "IBKR",
+      "company_name": "Interactive Brokers Group, Inc.",
+      "cik": "0001381197",
+      "source_type": "sec-companyfacts",
+      "source_confidence": "official",
+      "form_type": "10-Q",
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-03-31",
+      "filed_at": "2026-05-07",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119726000093/ibkr-20260331.htm",
+      "report_kind": "quarterly",
+      "revenue": 699000000.0,
+      "monthly_revenue": null,
+      "net_income": 16935000.0,
+      "operating_income": null,
+      "gross_profit": null,
+      "gross_margin": null,
+      "operating_margin": null,
+      "eps_diluted": 0.59,
+      "operating_cash_flow": 3611000000.0,
+      "capex": null,
+      "free_cash_flow": null,
+      "guidance_summary": "",
+      "filing_excerpt": "",
+      "payload_json": "{\"submissions\": {\"form_type\": \"10-Q\", \"filed_at\": \"2026-05-07\", \"period_end\": \"2026-03-31\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1381197/000138119726000093/ibkr-20260331.htm\"}, \"anchor_fact\": {\"start\": \"2026-01-01\", \"end\": \"2026-03-31\", \"val\": 699000000, \"accn\": \"0001381197-26-000093\", \"fy\": 2026, \"fp\": \"Q1\", \"form\": \"10-Q\", \"filed\": \"2026-05-07\", \"frame\": \"CY2026Q1\"}}"
+    },
+    "monthly_revenue": null,
+    "latest_transcript": null,
+    "recent_insider_summary": null,
+    "latest_13f": null,
+    "short_interest": null
+  },
+  "transcripts": [],
+  "insider": [],
+  "short_interest": [],
+  "holdings": [],
+  "recent_news": [],
+  "general_news": [
+    {
+      "title": "Interactive Brokers (IBKR) Launches Agentic Trading Integration with Claude",
+      "link": "https://www.insidermonkey.com/blog/interactive-brokers-ibkr-launches-agentic-trading-integration-with-claude-1778476",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-06-10T07:21:48+08:00",
+      "summary": "Interactive Brokers Group Inc. (NASDAQ:IBKR) is one of the most profitable growth stocks to buy. On June 1, Interactive Brokers introduced agentic trading by integrating directly with Claude, allowing clients to research stocks, analyze portfolio performance, and generate trade instructions using the AI platform. This secure integration enables users to connect their existing accounts through [&#8230;]",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "IBKR"
+      ],
+      "companies": []
+    },
+    {
+      "title": "5 Most Profitable Growth Stocks to Buy",
+      "link": "https://www.insidermonkey.com/blog/5-most-profitable-growth-stocks-to-buy-1776929",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-06-09T05:16:54+08:00",
+      "summary": "In this article, we will list the 5 Most Profitable Growth Stocks to Buy. Please visit 10 Most Profitable Growth Stocks to Buy to see the extended list and the methodology behind it. 5. Interactive Brokers Group Inc. (NASDAQ:IBKR) TTM Net Income: $1.04 billion Interactive Brokers Group Inc. (NASDAQ:IBKR) is one of the most profitable [&#8230;]",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "IBKR"
+      ],
+      "companies": []
+    }
+  ],
+  "history": [
+    {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-03-31",
+      "filed_at": "2026-05-07",
+      "source_type": "sec-companyfacts",
+      "form_type": "10-Q",
+      "revenue": 699000000.0,
+      "monthly_revenue": null,
+      "net_income": 16935000.0,
+      "operating_income": null,
+      "gross_profit": null,
+      "eps_diluted": 0.59,
+      "operating_cash_flow": 3611000000.0,
+      "capex": null,
+      "free_cash_flow": null,
+      "guidance_summary": ""
+    }
+  ],
+  "fundamentals": {
+    "ticker": "IBKR",
+    "market": "us",
+    "company_name": "Interactive Brokers Group, Inc.",
+    "latest": {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "revenue": 699000000.0,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 16935000.0,
+      "eps": 0.59,
+      "fcf": null,
+      "ocf": 3611000000.0,
+      "capex": null,
+      "gross_margin": null,
+      "op_margin": null,
+      "net_margin": 0.0242274678111588,
+      "fcf_margin": null,
+      "capex_intensity": null,
+      "rev_yoy": null,
+      "eps_yoy": null,
+      "op_income_yoy": null,
+      "rev_qoq": null,
+      "prior_rev_yoy": null,
+      "rev_yoy_accel": null
+    },
+    "history": [
+      {
+        "fiscal_year": 2026,
+        "fiscal_period": "Q1",
+        "revenue": 699000000.0,
+        "gross_profit": null,
+        "operating_income": null,
+        "net_income": 16935000.0,
+        "eps_diluted": 0.59,
+        "fcf": null,
+        "ocf": 3611000000.0,
+        "capex": null,
+        "company_name": "Interactive Brokers Group, Inc."
+      }
+    ],
+    "health": {
+      "tier": "watch",
+      "label": "觀望",
+      "summary": "資料不足",
+      "icon": "🟡",
+      "score": 0
+    }
+  },
+  "co_mentions": [],
+  "generated_at": "2026-06-25T04:13:10Z"
+}

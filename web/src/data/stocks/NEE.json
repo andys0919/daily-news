@@ -1,0 +1,164 @@
+{
+  "ticker": "NEE",
+  "market": "us",
+  "bundle": {
+    "market": "us",
+    "ticker": "NEE",
+    "company_name": "NEXTERA ENERGY INC",
+    "quarterly": {
+      "market": "us",
+      "ticker": "NEE",
+      "company_name": "NEXTERA ENERGY INC",
+      "cik": "0000753308",
+      "source_type": "sec-companyfacts",
+      "source_confidence": "official",
+      "form_type": "10-Q",
+      "fiscal_year": 2013,
+      "fiscal_period": "Q3",
+      "period_end": "2013-09-30",
+      "filed_at": "2013-11-01",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000031/nee-20260331.htm",
+      "report_kind": "quarterly",
+      "revenue": 11506000000.0,
+      "monthly_revenue": null,
+      "net_income": 2182000000.0,
+      "operating_income": 2208000000.0,
+      "gross_profit": null,
+      "gross_margin": null,
+      "operating_margin": 0.1918998783243525,
+      "eps_diluted": 1.04,
+      "operating_cash_flow": 2614000000.0,
+      "capex": 6131000000.0,
+      "free_cash_flow": -3517000000.0,
+      "guidance_summary": "",
+      "filing_excerpt": "",
+      "payload_json": "{\"submissions\": {\"form_type\": \"10-Q\", \"filed_at\": \"2026-04-23\", \"period_end\": \"2026-03-31\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/753308/000075330826000031/nee-20260331.htm\"}, \"anchor_fact\": {\"start\": \"2013-01-01\", \"end\": \"2013-09-30\", \"val\": 11506000000, \"accn\": \"0000753308-13-000091\", \"fy\": 2013, \"fp\": \"Q3\", \"form\": \"10-Q\", \"filed\": \"2013-11-01\"}}"
+    },
+    "monthly_revenue": null,
+    "latest_transcript": null,
+    "recent_insider_summary": null,
+    "latest_13f": null,
+    "short_interest": null
+  },
+  "transcripts": [],
+  "insider": [],
+  "short_interest": [],
+  "holdings": [],
+  "recent_news": [],
+  "general_news": [
+    {
+      "title": "5 Reliable Dividend Stocks to Buy for Long-Term Investors",
+      "link": "https://www.insidermonkey.com/blog/5-reliable-dividend-stocks-to-buy-for-long-term-investors-1788906",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-06-25T07:20:11+08:00",
+      "summary": "In this article, we will take a look at the 5 Reliable Dividend Stocks to Buy for Long-Term Investors. For deeper discussion and analysis, read 10 Reliable Dividend Stocks to Buy for Long-Term Investors. 5. NextEra Energy, Inc. (NYSE:NEE) Number of Hedge Fund Holders: 74 Dividend Yield as of June 24: 2.85% On June 24, [&#8230;]",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "NEE"
+      ],
+      "companies": []
+    },
+    {
+      "title": "Bernstein Initiates NextEra Energy (NEE) with a Bullish View. Here is Why",
+      "link": "https://www.insidermonkey.com/blog/bernstein-initiates-nextera-energy-nee-with-a-bullish-view-here-is-why-1786964",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-06-23T05:32:01+08:00",
+      "summary": "NextEra Energy, Inc. (NYSE:NEE) is included among the 13 Best Electrical Infrastructure Stocks to Buy in 2026. With a market cap of almost $181 billion as of the writing of this article, NextEra Energy, Inc. (NYSE:NEE) is the most valuable utility company in the world. The company boasts a diverse mix of energy sources, including [&#8230;]",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "NEE"
+      ],
+      "companies": []
+    },
+    {
+      "title": "NextEra Energy (NEE) Gets A Higher Target As A Key Deal Moves Closer",
+      "link": "https://www.insidermonkey.com/blog/nextera-energy-nee-gets-a-higher-target-as-a-key-deal-moves-closer-1776344",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-06-08T06:43:39+08:00",
+      "summary": "With 74 hedge fund holders as of Q1 2026, NextEra Energy, Inc. (NYSE:NEE) is among the Top 10 Stocks That Members of Congress Own. On May 26, Barclays increased its price target on NextEra Energy, Inc. (NYSE:NEE) to $90 from $89 while maintaining an Equal Weight rating on the stock. The firm highlighted its expectation that the proposed [&#8230;]",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "NEE"
+      ],
+      "companies": []
+    }
+  ],
+  "history": [
+    {
+      "fiscal_year": 2013,
+      "fiscal_period": "Q3",
+      "period_end": "2013-09-30",
+      "filed_at": "2013-11-01",
+      "source_type": "sec-companyfacts",
+      "form_type": "10-Q",
+      "revenue": 11506000000.0,
+      "monthly_revenue": null,
+      "net_income": 2182000000.0,
+      "operating_income": 2208000000.0,
+      "gross_profit": null,
+      "eps_diluted": 1.04,
+      "operating_cash_flow": 2614000000.0,
+      "capex": 6131000000.0,
+      "free_cash_flow": -3517000000.0,
+      "guidance_summary": ""
+    }
+  ],
+  "fundamentals": {
+    "ticker": "NEE",
+    "market": "us",
+    "company_name": "NEXTERA ENERGY INC",
+    "latest": {
+      "fiscal_year": 2013,
+      "fiscal_period": "Q3",
+      "revenue": 11506000000.0,
+      "gross_profit": null,
+      "operating_income": 2208000000.0,
+      "net_income": 2182000000.0,
+      "eps": 1.04,
+      "fcf": -3517000000.0,
+      "ocf": 2614000000.0,
+      "capex": 6131000000.0,
+      "gross_margin": null,
+      "op_margin": 0.1918998783243525,
+      "net_margin": 0.18964018772814184,
+      "fcf_margin": -0.30566660872588214,
+      "capex_intensity": 0.532852424821832,
+      "rev_yoy": null,
+      "eps_yoy": null,
+      "op_income_yoy": null,
+      "rev_qoq": null,
+      "prior_rev_yoy": null,
+      "rev_yoy_accel": null
+    },
+    "history": [
+      {
+        "fiscal_year": 2013,
+        "fiscal_period": "Q3",
+        "revenue": 11506000000.0,
+        "gross_profit": null,
+        "operating_income": 2208000000.0,
+        "net_income": 2182000000.0,
+        "eps_diluted": 1.04,
+        "fcf": -3517000000.0,
+        "ocf": 2614000000.0,
+        "capex": 6131000000.0,
+        "company_name": "NEXTERA ENERGY INC"
+      }
+    ],
+    "health": {
+      "tier": "watch",
+      "label": "觀望",
+      "summary": "營益率 19% 健康・FCF margin -31% 燒錢中",
+      "icon": "🟡",
+      "score": 0
+    }
+  },
+  "co_mentions": [],
+  "generated_at": "2026-06-25T04:13:06Z"
+}

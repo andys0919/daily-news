@@ -54,9 +54,9 @@
       "summary": "Relay Therapeutics, Inc. (NASDAQ:RLAY) is one of the 10 Best Biotech Stocks to Invest In According to Billionaire Steve Cohen. On April 29, 2026, H.C. Wainwright hiked Relay Therapeutics, Inc. (NASDAQ:RLAY)’ price target from $19 to $25. It also maintained a Buy rating on the stock. The firm noted Phase 1 zovegalisib triplet results that [&#8230;]",
       "body_text": "Relay Therapeutics, Inc. (NASDAQ:RLAY) is one of the 10 Best Biotech Stocks to Invest In According to Billionaire Steve Cohen .\nOn April 29, 2026, H.C. Wainwright hiked Relay Therapeutics, Inc. (NASDAQ:RLAY)’ price target from $19 to $25. It also maintained a Buy rating on the stock. The firm noted Phase 1 zovegalisib triplet results that “derisk” the anticipated Phase 3 study.\nOn May 5, 2026, Rel",
       "event_type": "earnings",
+      "publisher": "Insider Monkey",
       "tickers": [
-        "RLAY",
-        "BRK-B"
+        "RLAY"
       ],
       "companies": [
         "Google",
@@ -136,11 +136,6 @@
       "score": -2
     }
   },
-  "co_mentions": [
-    {
-      "ticker": "BRK-B",
-      "count": 1
-    }
-  ],
-  "generated_at": "2026-05-12T03:24:37Z"
+  "co_mentions": [],
+  "generated_at": "2026-06-25T04:13:08Z"
 }

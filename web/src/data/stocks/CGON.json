@@ -54,9 +54,11 @@
       "published": "2026-05-11T07:14:32+08:00",
       "summary": "CG Oncology, Inc. (NASDAQ:CGON) is one of the best performing healthcare stocks so far in 2026. RBC Capital lifted the price target on CG Oncology, Inc. (NASDAQ:CGON) to $79 from $73 on April 27, reaffirming an Outperform rating on the shares. The firm told investors in a research note that one of the most complex catalysts [&#8230;]",
       "event_type": "news",
+      "publisher": "",
       "tickers": [
         "CGON"
-      ]
+      ],
+      "companies": []
     }
   ],
   "history": [
@@ -130,5 +132,5 @@
     }
   },
   "co_mentions": [],
-  "generated_at": "2026-05-12T03:24:37Z"
+  "generated_at": "2026-06-25T04:13:07Z"
 }

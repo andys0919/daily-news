@@ -6,50 +6,99 @@
   "insider": [],
   "short_interest": [],
   "holdings": [],
-  "recent_news": [],
+  "recent_news": [
+    {
+      "title": "Why TSMC’s CoWoS Role Keeps Taiwan Semiconductor (TSM) Central to the HBM-Driven AI Chip Boom - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObkJTSE1abHpyNU9ic25LdXVnS2lWWHk3ZEwwS25mMGp0TlNHWXdhTHoySnpNUk5VbEo3ZEpDelpOVExsMW5POFc4Zm1LRGdLcDlnSG5MQ0hsNndLeVl4WlVPOW5kM0VGZmR6c0JkLWlFNTVnT3d3a21vUGY5amtFcTdvRmZNT01RblRCbTNrcFpiY2c?oc=5",
+      "source": "HBM/先進封裝",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-24T00:10:05+08:00",
+      "summary": "Why TSMC’s CoWoS Role Keeps Taiwan Semiconductor (TSM) Central to the HBM-Driven AI Chip Boom&nbsp;&nbsp;Yahoo Finance",
+      "body_text": "",
+      "event_type": "earnings",
+      "publisher": "",
+      "tickers": [
+        "TSM"
+      ],
+      "companies": [
+        "TSMC"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "TSMC Stock Forecast: TSM Reported $35.9B Revenue. Why Is Demand Still Outpacing Supply? - TradingKey",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRDNVeXY1UmNhRlc1N0Vrb2cxc0VzVTJsSFdqUUk0bTFNdUE0WElNeGFtS3I1ZjlwRjg5WVRRWjR0THJDZkl0SXAzOE5DNVhqREtJMm5PUFc1bjM5MkJ5cmNuckRZODlwQVFGdk5MSEVVSDc0d2xlbjI0V2FHYlp2Z0tTdnlOeW1UZ0V4M1ZRa2V4M1JmcXZramdTVjA0OVRqNkRvMkl3a1V6ZjZQcFdGUjFFMk9WZG92aVlHVTdhQld5OW9PMVBPWG5R?oc=5",
+      "source": "HBM/先進封裝",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-09T21:06:44+08:00",
+      "summary": "TSMC Stock Forecast: TSM Reported $35.9B Revenue. Why Is Demand Still Outpacing Supply?&nbsp;&nbsp;TradingKey",
+      "body_text": "",
+      "event_type": "earnings",
+      "publisher": "",
+      "tickers": [
+        "TSM"
+      ],
+      "companies": [
+        "TSMC"
+      ],
+      "guidance_direction": null
+    }
+  ],
   "general_news": [
     {
-      "title": "Three AI Chip Stocks Trading Below Their Potential: Micron (MU), AMD, and TSMC (TSM) - Blockonomi",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZXFCeElFM2p2UlptT3V5RjkzZjNKOGYxMEhUZ291MS01ZVgzbjIzRU5XT25oVGNadGhMLTZFWm0tb0J6ZFZNOVdiMkhFNlc5WnEtZ2ROcGxHOTFpNDlKMXZxQXdWTXJKQTI0UUktem9JN2llV01Tb0NJbzUxaVRldU1yc2Ywem1zTkMtenZQSl9JU3ZfVE5lWEF0bV9Ra1hqYnVZ?oc=5",
-      "source": "記憶體產業",
+      "title": "TSMC and Amkor Technology Announce Long Term Partnership to Accelerate Advanced Packaging in the United States",
+      "link": "https://www.3dincites.com/2026/06/tsmc-and-amkor-technology-announce-long-term-partnership-to-accelerate-advanced-packaging-in-the-united-states",
+      "source": "3D InCites",
       "category": "🔬 半導體與硬體",
-      "published": "2026-04-12T22:06:21+08:00",
-      "summary": "Three AI Chip Stocks Trading Below Their Potential: Micron (MU), AMD, and TSMC (TSM)&nbsp;&nbsp;Blockonomi",
+      "published": "2026-06-18T21:28:11+08:00",
+      "summary": "Taiwan Semiconductor Manufacturing Company (NYSE: TSM) and Amkor Technology, Inc. (Nasdaq: AMKR) today announced a 10-year agreement to foster a strong partnership that will enhance advanced semiconductor packaging capabilities in Arizona, strengthening and accelerating investment in the U.S. semiconductor supply chain ecosystem. The collaboration is expected to enable a more integrated and resilient semiconductor supply [&#8230;] The post TSMC and Amkor Technology Announce Long Term Partnership",
       "event_type": "news",
+      "publisher": "",
       "tickers": [
         "TSM"
+      ],
+      "companies": [
+        "TSMC"
       ]
     },
     {
-      "title": "TSMC: Much More Than Just An AI Play, Recent Jitters Present A Great Opportunity $TSM #business #stockmarket #markets - x.com",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5FdVRqdnZTQWpSNDlnLTIwSmlMMVB1SGd5aTNKM1E0M3VVLUh5VmJFWUtVYzdIc3g5eF9RTXgxUV9UeHJwdXdqWWctMi10a3NOSDkxTDNCcUowU0o0VmwtU3BQOA?oc=5",
-      "source": "X 半導體供應鏈熱議",
-      "category": "🔥 X 社群熱議",
-      "published": "2026-04-03T01:45:06+08:00",
-      "summary": "TSMC: Much More Than Just An AI Play, Recent Jitters Present A Great Opportunity $TSM #business #stockmarket #markets&nbsp;&nbsp;x.com",
+      "title": "Taiwan Semiconductor (TSM) Posts Strong May Sales, UBS Names Stock a Top Pick on Agentic AI Outlook - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaGhDcnVzUkxMbXE0ZTRpdlJuVVh5Sm9OOG93dWdvYkpaWXlHZ3FZdWFNbFc2cDZadWc5RkpsSlJtRzBpZmxWdVNkdHp1eHd6aUx4ZnpwNEJlVkNXd0tDVXRzRHdzV2NBWmdsZllMZzhrSklGY0lKcGtRdG9SVUJVakRzOVVMdzktb3J5aTM2ZzJTdWFMNHM1QkNYcmpPbkJFdzB1QQ?oc=5",
+      "source": "LLM 應用與商用化",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-06-14T01:59:52+08:00",
+      "summary": "Taiwan Semiconductor (TSM) Posts Strong May Sales, UBS Names Stock a Top Pick on Agentic AI Outlook&nbsp;&nbsp;Yahoo Finance",
       "event_type": "news",
+      "publisher": "",
       "tickers": [
         "TSM"
+      ],
+      "companies": [
+        "TSMC"
       ]
     },
     {
-      "title": "TSMC is reportedly preparing to begin 3nm mass production as early as the 2H 2027 at its Arizona fab, with all overseas capacity expected to account for 20% of its total capacity by 2028. $TSM $NVDA $AMD $AVGO - x.com",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1tdDZydlJQV2poMXQtRmhBa3lENXFqYzAyNGNvQThRbDNuWGp6WWl3N3IxX1M3OXlSZHZ3U2xPb1JTZ2F6dTNMNEZhSVpoRlJKNEdIaW9NRUZEcmlHa1kzdVdB",
-      "source": "X 半導體供應鏈熱議",
+      "title": "Nvidia is reportedly testing Intel’s 18A for manufacturing a new design integrating four GPU dies into a single package. $NVDA $INTC $TSM $AMD - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPb0pGR1lRSGxZZ2M0TGhPZExISDBxMlpraVBUQWdoSmphdmpFS3RsN0Y2YWNrc0pSUTdjNlNsekRwNWhRVERxejMtN3pidUJFaEJvUG9udHU5MjhVNXZad293",
+      "source": "X @NVIDIA",
       "category": "🔥 X 社群熱議",
-      "published": "2026-03-29T06:22:27+08:00",
-      "summary": "TSMC is reportedly preparing to begin 3nm mass production as early as the 2H 2027 at its Arizona fab, with all overseas capacity expected to account for 20% of its total capacity by 2028. $TSM $NVDA $AMD $AVGO&nbsp;&nbsp;x.com",
+      "published": "2026-06-12T08:10:00+08:00",
+      "summary": "Nvidia is reportedly testing Intel’s 18A for manufacturing a new design integrating four GPU dies into a single package. $NVDA $INTC $TSM $AMD&nbsp;&nbsp;x.com",
       "event_type": "news",
+      "publisher": "Google News",
       "tickers": [
-        "TSM",
         "NVDA",
-        "AMD",
-        "AVGO"
+        "INTC",
+        "TSM",
+        "AMD"
+      ],
+      "companies": [
+        "NVIDIA"
       ]
     }
   ],
   "history": [],
   "fundamentals": null,
   "co_mentions": [],
-  "generated_at": "2026-05-12T03:24:40Z"
+  "generated_at": "2026-06-25T04:13:12Z"
 }

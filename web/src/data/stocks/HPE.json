@@ -1,0 +1,190 @@
+{
+  "ticker": "HPE",
+  "market": "us",
+  "bundle": {
+    "market": "us",
+    "ticker": "HPE",
+    "company_name": "Hewlett Packard Enterprise Co",
+    "quarterly": {
+      "market": "us",
+      "ticker": "HPE",
+      "company_name": "Hewlett Packard Enterprise Co",
+      "cik": "0001645590",
+      "source_type": "sec-companyfacts",
+      "source_confidence": "official",
+      "form_type": "10-Q",
+      "fiscal_year": 2026,
+      "fiscal_period": "Q2",
+      "period_end": "2026-04-30",
+      "filed_at": "2026-06-02",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000055/hpe-20260430.htm",
+      "report_kind": "quarterly",
+      "revenue": 19979000000.0,
+      "monthly_revenue": null,
+      "net_income": 1076000000.0,
+      "operating_income": 1217000000.0,
+      "gross_profit": null,
+      "gross_margin": null,
+      "operating_margin": 0.06091395965764052,
+      "eps_diluted": 0.75,
+      "operating_cash_flow": 2588000000.0,
+      "capex": null,
+      "free_cash_flow": null,
+      "guidance_summary": "The words “believe”, “expect”, “anticipate”, “guide”, “optimistic”, “intend”, “aim”, “will”, “estimates”, “may”, \"likely\", “could”, “should” and similar expressions are intended to identify such forward-looking statements.",
+      "filing_excerpt": "HPE is also announcing a quarterly dividend of $0.1425 common per share, the second in Hewlett Packard Enterprise's fiscal year 2026, payable on or about July 15, 2026, to stockholders of record as of the close of business on June 16, 2026.",
+      "payload_json": "{\"submissions\": {\"form_type\": \"10-Q\", \"filed_at\": \"2026-06-02\", \"period_end\": \"2026-04-30\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1645590/000164559026000055/hpe-20260430.htm\"}, \"anchor_fact\": {\"start\": \"2025-11-01\", \"end\": \"2026-04-30\", \"val\": 19979000000, \"accn\": \"0001645590-26-000055\", \"fy\": 2026, \"fp\": \"Q2\", \"form\": \"10-Q\", \"filed\": \"2026-06-02\"}}"
+    },
+    "monthly_revenue": null,
+    "latest_transcript": null,
+    "recent_insider_summary": null,
+    "latest_13f": null,
+    "short_interest": null
+  },
+  "transcripts": [],
+  "insider": [],
+  "short_interest": [],
+  "holdings": [],
+  "recent_news": [
+    {
+      "title": "Hewlett Packard Soars to All-Time High on Q2 Blowout, Dividends",
+      "link": "https://www.insidermonkey.com/blog/hewlett-packard-soars-to-all-time-high-on-q2-blowout-dividends-1774097",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-06-03T08:06:01+08:00",
+      "summary": "Hewlett Packard Enterprise Company (NYSE:HPE) is one of the 10 Stocks Delivering Massive Returns. Hewlett-Packard extended its winning streak to a fourth consecutive day on Tuesday, soaring to a new all-time high as investors took heart from its second-quarter earnings blowout, while positioning portfolios ahead of its dividend cutoff. In intra-day trading, Hewlett Packard Enterprise [&#8230;]",
+      "body_text": "Hewlett Packard Enterprise Company (NYSE:HPE) is one of the 10 Stocks Delivering Massive Returns.\nHewlett-Packard extended its winning streak to a fourth consecutive day on Tuesday, soaring to a new all-time high as investors took heart from its second-quarter earnings blowout, while positioning portfolios ahead of its dividend cutoff.\nIn intra-day trading, Hewlett Packard Enterprise Company (NYSE",
+      "event_type": "earnings",
+      "publisher": "Insider Monkey",
+      "tickers": [
+        "HPE",
+        "1425"
+      ],
+      "companies": [
+        "Google",
+        "Berkshire"
+      ],
+      "guidance_direction": null
+    }
+  ],
+  "general_news": [
+    {
+      "title": "5 Best Big Tech Stocks to Buy According to Wall Street Analysts",
+      "link": "https://www.insidermonkey.com/blog/5-best-big-tech-stocks-to-buy-according-to-wall-street-analysts-1786139",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-06-22T08:39:06+08:00",
+      "summary": "In this article, we will list the 5 Best Big Tech Stocks to Buy According to Wall Street Analysts. Please visit 12 Best Big Tech Stocks to Buy According to Wall Street Analysts if you would like to see the extended list and the methodology behind it. 5. Hewlett Packard Enterprise Company (NYSE:HPE) Analyst Upside: 46.06% [&#8230;]",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "HPE"
+      ],
+      "companies": []
+    },
+    {
+      "title": "Why Hewlett Packard Enterprise Is The Ultimate Pure-Play On Enterprise AI (NYSE:HPE) - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSTdtZGtfREY4RWNscHhpdFFpQzR6cGprYjVWNkRFRUtJYjZyZUoybWx0clRxWm1XdDZkenEwR0ZIZ0QzRTFFYUkxWkNaRlV2S1dLX0RieW96aW1LdWVvSC1XUDFFTXBseFNxTzFneEo0aEtwWnVBb2NvclB3Zm8wVERsWGZlRkVDczNaZlJZRWpyenQ0T0RkV1R3XzFhQTB5RkppZUlKMVljTXVRdzNpUzhIbGI?oc=5",
+      "source": "LLM 應用與商用化",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-06-18T06:28:43+08:00",
+      "summary": "Why Hewlett Packard Enterprise Is The Ultimate Pure-Play On Enterprise AI (NYSE:HPE)&nbsp;&nbsp;Seeking Alpha",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "HPE"
+      ],
+      "companies": []
+    },
+    {
+      "title": "HPE outlines fiscal 2027 framework with at least $4.5B free cash flow (NYSE:HPE) - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbjJzaC1Vbk4wLVhMd0w2NmNqRGVacG5OZXhvQkwyTUdmeHVLTFdLOHE4ajU4eks1a2FHYXpfOGdxWDZOaFdOQ0FZczZvWHhRbnlSQUhRWFMtNGZRQ0ZzZnFDVzBVSVZJT0N4NWZYWmlpRmtTZzRxbUpWQXdlcmRlTksxU3YxZTJsZDROb083OUwyMHp0eVBCNlJxc2ExeDM2YXptTjdPdGNFdw?oc=5",
+      "source": "Seeking Alpha Earnings Transcripts (Google News)",
+      "category": "🏛️ 法說與 IR 材料",
+      "published": "2026-06-02T09:15:04+08:00",
+      "summary": "HPE outlines fiscal 2027 framework with at least $4.5B free cash flow (NYSE:HPE)&nbsp;&nbsp;Seeking Alpha",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "HPE"
+      ],
+      "companies": []
+    }
+  ],
+  "history": [
+    {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q2",
+      "period_end": "2026-04-30",
+      "filed_at": "2026-06-02",
+      "source_type": "sec-companyfacts",
+      "form_type": "10-Q",
+      "revenue": 19979000000.0,
+      "monthly_revenue": null,
+      "net_income": 1076000000.0,
+      "operating_income": 1217000000.0,
+      "gross_profit": null,
+      "eps_diluted": 0.75,
+      "operating_cash_flow": 2588000000.0,
+      "capex": null,
+      "free_cash_flow": null,
+      "guidance_summary": "The words “believe”, “expect”, “anticipate”, “guide”, “optimistic”, “intend”, “aim”, “will”, “estimates”, “may”, \"likely\", “could”, “should” and similar expressions are intended to identify such forward-looking statements."
+    }
+  ],
+  "fundamentals": {
+    "ticker": "HPE",
+    "market": "us",
+    "company_name": "Hewlett Packard Enterprise Co",
+    "latest": {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q2",
+      "revenue": 19979000000.0,
+      "gross_profit": null,
+      "operating_income": 1217000000.0,
+      "net_income": 1076000000.0,
+      "eps": 0.75,
+      "fcf": null,
+      "ocf": 2588000000.0,
+      "capex": null,
+      "gross_margin": null,
+      "op_margin": 0.06091395965764052,
+      "net_margin": 0.05385654937684569,
+      "fcf_margin": null,
+      "capex_intensity": null,
+      "rev_yoy": null,
+      "eps_yoy": null,
+      "op_income_yoy": null,
+      "rev_qoq": null,
+      "prior_rev_yoy": null,
+      "rev_yoy_accel": null
+    },
+    "history": [
+      {
+        "fiscal_year": 2026,
+        "fiscal_period": "Q2",
+        "revenue": 19979000000.0,
+        "gross_profit": null,
+        "operating_income": 1217000000.0,
+        "net_income": 1076000000.0,
+        "eps_diluted": 0.75,
+        "fcf": null,
+        "ocf": 2588000000.0,
+        "capex": null,
+        "company_name": "Hewlett Packard Enterprise Co"
+      }
+    ],
+    "health": {
+      "tier": "watch",
+      "label": "觀望",
+      "summary": "營益率 6% 偏低",
+      "icon": "🟡",
+      "score": 0
+    }
+  },
+  "co_mentions": [
+    {
+      "ticker": "1425",
+      "count": 1
+    }
+  ],
+  "generated_at": "2026-06-25T04:13:08Z"
+}

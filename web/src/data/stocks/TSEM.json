@@ -1,0 +1,141 @@
+{
+  "ticker": "TSEM",
+  "market": "us",
+  "bundle": {
+    "market": "us",
+    "ticker": "TSEM",
+    "company_name": "TOWER SEMICONDUCTOR LTD",
+    "quarterly": {
+      "market": "us",
+      "ticker": "TSEM",
+      "company_name": "TOWER SEMICONDUCTOR LTD",
+      "cik": "0000928876",
+      "source_type": "sec-companyfacts",
+      "source_confidence": "official",
+      "form_type": "20-F",
+      "fiscal_year": 2025,
+      "fiscal_period": "FY",
+      "period_end": "2025-12-31",
+      "filed_at": "2026-04-30",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/928876/000117891326002318/zk2635149.htm",
+      "report_kind": "quarterly",
+      "revenue": 1566104000.0,
+      "monthly_revenue": null,
+      "net_income": 220470000.0,
+      "operating_income": 194172000.0,
+      "gross_profit": 363854000.0,
+      "gross_margin": 0.23233067535744753,
+      "operating_margin": 0.12398410322686106,
+      "eps_diluted": 1.94,
+      "operating_cash_flow": 395482000.0,
+      "capex": 444425000.0,
+      "free_cash_flow": -48943000.0,
+      "guidance_summary": "",
+      "filing_excerpt": "",
+      "payload_json": "{\"submissions\": {\"form_type\": \"20-F\", \"filed_at\": \"2026-04-30\", \"period_end\": \"2025-12-31\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/928876/000117891326002318/zk2635149.htm\"}, \"anchor_fact\": {\"start\": \"2025-01-01\", \"end\": \"2025-12-31\", \"val\": 1566104000, \"accn\": \"0001178913-26-002318\", \"fy\": 2025, \"fp\": \"FY\", \"form\": \"20-F\", \"filed\": \"2026-04-30\", \"frame\": \"CY2025\"}}"
+    },
+    "monthly_revenue": null,
+    "latest_transcript": null,
+    "recent_insider_summary": null,
+    "latest_13f": null,
+    "short_interest": null
+  },
+  "transcripts": [],
+  "insider": [],
+  "short_interest": [],
+  "holdings": [],
+  "recent_news": [
+    {
+      "title": "Tower Semiconductor Ltd. (TSEM): Leopold Aschenbrenner Is Bearish on This Company",
+      "link": "https://www.insidermonkey.com/blog/tower-semiconductor-ltd-tsem-leopold-aschenbrenner-is-bearish-on-this-company-1771606",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-06-01T06:00:25+08:00",
+      "summary": "We just covered the From Fired Researcher to $13.7 Billion King: How Leopold Aschenbrenner Broke the Hedge Fund World and Tower Semiconductor Ltd. (NASDAQ:TSEM) ranks 34th on this list. Filings for the first quarter of 2026 show that Leopold Aschenbrenner has sold off the stake his hedge fund had in Tower Semiconductor Ltd. (NASDAQ:TSEM). The [&#8230;]",
+      "body_text": "We just covered the From Fired Researcher to $13.7 Billion King: How Leopold Aschenbrenner Broke the Hedge Fund World and Tower Semiconductor Ltd. (NASDAQ:TSEM) ranks 34th on this list.\nFilings for the first quarter of 2026 show that Leopold Aschenbrenner has sold off the stake his hedge fund had in Tower Semiconductor Ltd. (NASDAQ:TSEM). The stock had first appeared in the 13F portfolio of the fu",
+      "event_type": "earnings",
+      "publisher": "Insider Monkey",
+      "tickers": [
+        "TSEM"
+      ],
+      "companies": [
+        "Google",
+        "Berkshire"
+      ],
+      "guidance_direction": null
+    }
+  ],
+  "general_news": [],
+  "history": [
+    {
+      "fiscal_year": 2025,
+      "fiscal_period": "FY",
+      "period_end": "2025-12-31",
+      "filed_at": "2026-04-30",
+      "source_type": "sec-companyfacts",
+      "form_type": "20-F",
+      "revenue": 1566104000.0,
+      "monthly_revenue": null,
+      "net_income": 220470000.0,
+      "operating_income": 194172000.0,
+      "gross_profit": 363854000.0,
+      "eps_diluted": 1.94,
+      "operating_cash_flow": 395482000.0,
+      "capex": 444425000.0,
+      "free_cash_flow": -48943000.0,
+      "guidance_summary": ""
+    }
+  ],
+  "fundamentals": {
+    "ticker": "TSEM",
+    "market": "us",
+    "company_name": "TOWER SEMICONDUCTOR LTD",
+    "latest": {
+      "fiscal_year": 2025,
+      "fiscal_period": "FY",
+      "revenue": 1566104000.0,
+      "gross_profit": 363854000.0,
+      "operating_income": 194172000.0,
+      "net_income": 220470000.0,
+      "eps": 1.94,
+      "fcf": -48943000.0,
+      "ocf": 395482000.0,
+      "capex": 444425000.0,
+      "gross_margin": 0.23233067535744753,
+      "op_margin": 0.12398410322686106,
+      "net_margin": 0.14077609149839346,
+      "fcf_margin": -0.031251436686197086,
+      "capex_intensity": 0.2837774502842723,
+      "rev_yoy": null,
+      "eps_yoy": null,
+      "op_income_yoy": null,
+      "rev_qoq": null,
+      "prior_rev_yoy": null,
+      "rev_yoy_accel": null
+    },
+    "history": [
+      {
+        "fiscal_year": 2025,
+        "fiscal_period": "FY",
+        "revenue": 1566104000.0,
+        "gross_profit": 363854000.0,
+        "operating_income": 194172000.0,
+        "net_income": 220470000.0,
+        "eps_diluted": 1.94,
+        "fcf": -48943000.0,
+        "ocf": 395482000.0,
+        "capex": 444425000.0,
+        "company_name": "TOWER SEMICONDUCTOR LTD"
+      }
+    ],
+    "health": {
+      "tier": "watch",
+      "label": "觀望",
+      "summary": "營益率 12% 偏低・FCF margin -3% 燒錢中",
+      "icon": "🟡",
+      "score": -1
+    }
+  },
+  "co_mentions": [],
+  "generated_at": "2026-06-25T04:13:08Z"
+}

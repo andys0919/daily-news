@@ -1,152 +1,182 @@
 {
-  "generated_at": "2026-05-12T03:24:35Z",
+  "generated_at": "2026-06-25T04:13:01Z",
   "coverage": [
     {
       "ticker": "2024",
       "market": "tw",
       "articles": 0,
-      "reports": 36
+      "reports": 63
     },
     {
       "ticker": "2025",
       "market": "tw",
       "articles": 0,
-      "reports": 28
-    },
-    {
-      "ticker": "2023",
-      "market": "tw",
-      "articles": 0,
-      "reports": 25
+      "reports": 58
     },
     {
       "ticker": "2330",
       "market": "tw",
-      "articles": 943,
-      "reports": 22
-    },
-    {
-      "ticker": "2020",
-      "market": "tw",
-      "articles": 0,
-      "reports": 18
-    },
-    {
-      "ticker": "2015",
-      "market": "tw",
-      "articles": 0,
-      "reports": 14
+      "articles": 1683,
+      "reports": 40
     },
     {
       "ticker": "2022",
       "market": "tw",
       "articles": 0,
-      "reports": 14
+      "reports": 39
     },
     {
-      "ticker": "2014",
+      "ticker": "2023",
       "market": "tw",
       "articles": 0,
-      "reports": 12
+      "reports": 39
+    },
+    {
+      "ticker": "2020",
+      "market": "tw",
+      "articles": 0,
+      "reports": 34
+    },
+    {
+      "ticker": "2015",
+      "market": "tw",
+      "articles": 0,
+      "reports": 23
     },
     {
       "ticker": "2017",
       "market": "tw",
       "articles": 0,
-      "reports": 12
+      "reports": 21
     },
     {
       "ticker": "2028",
       "market": "tw",
       "articles": 0,
-      "reports": 12
-    },
-    {
-      "ticker": "2317",
-      "market": "tw",
-      "articles": 373,
-      "reports": 11
-    },
-    {
-      "ticker": "2454",
-      "market": "tw",
-      "articles": 334,
-      "reports": 11
-    },
-    {
-      "ticker": "2027",
-      "market": "tw",
-      "articles": 0,
-      "reports": 10
-    },
-    {
-      "ticker": "2030",
-      "market": "tw",
-      "articles": 0,
-      "reports": 9
+      "reports": 21
     },
     {
       "ticker": "2010",
       "market": "tw",
       "articles": 0,
-      "reports": 8
+      "reports": 18
     },
     {
-      "ticker": "2012",
+      "ticker": "2014",
       "market": "tw",
       "articles": 0,
-      "reports": 8
+      "reports": 18
+    },
+    {
+      "ticker": "2027",
+      "market": "tw",
+      "articles": 0,
+      "reports": 18
+    },
+    {
+      "ticker": "2317",
+      "market": "tw",
+      "articles": 719,
+      "reports": 16
+    },
+    {
+      "ticker": "2454",
+      "market": "tw",
+      "articles": 593,
+      "reports": 16
+    },
+    {
+      "ticker": "1231",
+      "market": "tw",
+      "articles": 0,
+      "reports": 15
     },
     {
       "ticker": "2006",
       "market": "tw",
       "articles": 0,
-      "reports": 6
+      "reports": 14
     },
     {
-      "ticker": "2009",
+      "ticker": "2030",
       "market": "tw",
       "articles": 0,
-      "reports": 6
-    },
-    {
-      "ticker": "2013",
-      "market": "tw",
-      "articles": 0,
-      "reports": 6
-    },
-    {
-      "ticker": "2029",
-      "market": "tw",
-      "articles": 0,
-      "reports": 6
+      "reports": 14
     },
     {
       "ticker": "2002",
       "market": "tw",
       "articles": 0,
-      "reports": 5
+      "reports": 13
+    },
+    {
+      "ticker": "2012",
+      "market": "tw",
+      "articles": 0,
+      "reports": 13
+    },
+    {
+      "ticker": "2009",
+      "market": "tw",
+      "articles": 0,
+      "reports": 12
+    },
+    {
+      "ticker": "2013",
+      "market": "tw",
+      "articles": 0,
+      "reports": 9
+    },
+    {
+      "ticker": "2029",
+      "market": "tw",
+      "articles": 0,
+      "reports": 9
     },
     {
       "ticker": "2007",
       "market": "tw",
       "articles": 0,
+      "reports": 8
+    },
+    {
+      "ticker": "2008",
+      "market": "tw",
+      "articles": 0,
+      "reports": 8
+    },
+    {
+      "ticker": "2031",
+      "market": "tw",
+      "articles": 0,
       "reports": 5
+    },
+    {
+      "ticker": "2032",
+      "market": "tw",
+      "articles": 0,
+      "reports": 4
     },
     {
       "ticker": "GOOGL",
       "market": "us",
-      "articles": 347,
+      "articles": 669,
       "reports": 3
     },
     {
       "ticker": "AAPL",
       "market": "us",
-      "articles": 124,
+      "articles": 226,
       "reports": 3
     },
     {
       "ticker": "2308",
+      "market": "tw",
+      "articles": 2,
+      "reports": 3
+    },
+    {
+      "ticker": "6770",
       "market": "tw",
       "articles": 2,
       "reports": 3
@@ -158,9 +188,33 @@
       "reports": 3
     },
     {
+      "ticker": "1795",
+      "market": "tw",
+      "articles": 1,
+      "reports": 3
+    },
+    {
+      "ticker": "2481",
+      "market": "tw",
+      "articles": 1,
+      "reports": 3
+    },
+    {
+      "ticker": "4919",
+      "market": "tw",
+      "articles": 1,
+      "reports": 3
+    },
+    {
       "ticker": "4949",
       "market": "tw",
       "articles": 1,
+      "reports": 3
+    },
+    {
+      "ticker": "1904",
+      "market": "tw",
+      "articles": 0,
       "reports": 3
     },
     {
@@ -170,57 +224,177 @@
       "reports": 3
     },
     {
-      "ticker": "TSLA",
-      "market": "us",
-      "articles": 178,
-      "reports": 2
+      "ticker": "3501",
+      "market": "tw",
+      "articles": 0,
+      "reports": 3
     },
     {
-      "ticker": "META",
+      "ticker": "NVDA",
       "market": "us",
-      "articles": 154,
+      "articles": 593,
       "reports": 2
     },
     {
       "ticker": "MSFT",
       "market": "us",
-      "articles": 137,
+      "articles": 263,
+      "reports": 2
+    },
+    {
+      "ticker": "TSLA",
+      "market": "us",
+      "articles": 253,
+      "reports": 2
+    },
+    {
+      "ticker": "META",
+      "market": "us",
+      "articles": 249,
       "reports": 2
     },
     {
       "ticker": "AMZN",
       "market": "us",
-      "articles": 95,
+      "articles": 173,
       "reports": 2
     },
     {
-      "ticker": "1231",
-      "market": "tw",
-      "articles": 16,
+      "ticker": "AVGO",
+      "market": "us",
+      "articles": 12,
       "reports": 2
     },
     {
-      "ticker": "2031",
+      "ticker": "AMD",
+      "market": "us",
+      "articles": 9,
+      "reports": 2
+    },
+    {
+      "ticker": "2035",
       "market": "tw",
       "articles": 0,
       "reports": 2
     },
     {
-      "ticker": "NVDA",
+      "ticker": "MU",
       "market": "us",
-      "articles": 233,
+      "articles": 18,
       "reports": 1
     },
     {
-      "ticker": "AMD",
+      "ticker": "PLTR",
       "market": "us",
-      "articles": 4,
+      "articles": 3,
       "reports": 1
     },
     {
-      "ticker": "AVGO",
+      "ticker": "UBER",
       "market": "us",
-      "articles": 4,
+      "articles": 3,
+      "reports": 1
+    },
+    {
+      "ticker": "ADBE",
+      "market": "us",
+      "articles": 2,
+      "reports": 1
+    },
+    {
+      "ticker": "ADI",
+      "market": "us",
+      "articles": 2,
+      "reports": 1
+    },
+    {
+      "ticker": "CLS",
+      "market": "us",
+      "articles": 2,
+      "reports": 1
+    },
+    {
+      "ticker": "COIN",
+      "market": "us",
+      "articles": 2,
+      "reports": 1
+    },
+    {
+      "ticker": "CRWD",
+      "market": "us",
+      "articles": 2,
+      "reports": 1
+    },
+    {
+      "ticker": "DASH",
+      "market": "us",
+      "articles": 2,
+      "reports": 1
+    },
+    {
+      "ticker": "DIS",
+      "market": "us",
+      "articles": 2,
+      "reports": 1
+    },
+    {
+      "ticker": "INTC",
+      "market": "us",
+      "articles": 2,
+      "reports": 1
+    },
+    {
+      "ticker": "IREN",
+      "market": "us",
+      "articles": 2,
+      "reports": 1
+    },
+    {
+      "ticker": "LLY",
+      "market": "us",
+      "articles": 2,
+      "reports": 1
+    },
+    {
+      "ticker": "NEE",
+      "market": "us",
+      "articles": 2,
+      "reports": 1
+    },
+    {
+      "ticker": "SE",
+      "market": "us",
+      "articles": 2,
+      "reports": 1
+    },
+    {
+      "ticker": "TE",
+      "market": "us",
+      "articles": 2,
+      "reports": 1
+    },
+    {
+      "ticker": "TGT",
+      "market": "us",
+      "articles": 2,
+      "reports": 1
+    },
+    {
+      "ticker": "UWMC",
+      "market": "us",
+      "articles": 2,
+      "reports": 1
+    },
+    {
+      "ticker": "5340",
+      "market": "tw",
+      "articles": 1,
+      "reports": 1
+    },
+    {
+      "ticker": "5703",
+      "market": "tw",
+      "articles": 1,
       "reports": 1
     },
     {
@@ -242,13 +416,37 @@
       "reports": 1
     },
     {
-      "ticker": "INTC",
+      "ticker": "COHR",
       "market": "us",
       "articles": 1,
       "reports": 1
     },
     {
-      "ticker": "IREN",
+      "ticker": "GD",
+      "market": "us",
+      "articles": 1,
+      "reports": 1
+    },
+    {
+      "ticker": "HPE",
+      "market": "us",
+      "articles": 1,
+      "reports": 1
+    },
+    {
+      "ticker": "KEEL",
+      "market": "us",
+      "articles": 1,
+      "reports": 1
+    },
+    {
+      "ticker": "QUBT",
+      "market": "us",
+      "articles": 1,
+      "reports": 1
+    },
+    {
+      "ticker": "RAL",
       "market": "us",
       "articles": 1,
       "reports": 1
@@ -260,13 +458,115 @@
       "reports": 1
     },
     {
+      "ticker": "SACH",
+      "market": "us",
+      "articles": 1,
+      "reports": 1
+    },
+    {
+      "ticker": "STX",
+      "market": "us",
+      "articles": 1,
+      "reports": 1
+    },
+    {
+      "ticker": "TSEM",
+      "market": "us",
+      "articles": 1,
+      "reports": 1
+    },
+    {
       "ticker": "TWST",
       "market": "us",
       "articles": 1,
       "reports": 1
     },
     {
+      "ticker": "TXT",
+      "market": "us",
+      "articles": 1,
+      "reports": 1
+    },
+    {
+      "ticker": "VVX",
+      "market": "us",
+      "articles": 1,
+      "reports": 1
+    },
+    {
+      "ticker": "WDC",
+      "market": "us",
+      "articles": 1,
+      "reports": 1
+    },
+    {
+      "ticker": "6411",
+      "market": "tw",
+      "articles": 0,
+      "reports": 1
+    },
+    {
+      "ticker": "7703",
+      "market": "tw",
+      "articles": 0,
+      "reports": 1
+    },
+    {
       "ticker": "APO",
+      "market": "us",
+      "articles": 0,
+      "reports": 1
+    },
+    {
+      "ticker": "AXTI",
+      "market": "us",
+      "articles": 0,
+      "reports": 1
+    },
+    {
+      "ticker": "BDX",
+      "market": "us",
+      "articles": 0,
+      "reports": 1
+    },
+    {
+      "ticker": "CAT",
+      "market": "us",
+      "articles": 0,
+      "reports": 1
+    },
+    {
+      "ticker": "CEG",
+      "market": "us",
+      "articles": 0,
+      "reports": 1
+    },
+    {
+      "ticker": "COF",
+      "market": "us",
+      "articles": 0,
+      "reports": 1
+    },
+    {
+      "ticker": "CORZ",
+      "market": "us",
+      "articles": 0,
+      "reports": 1
+    },
+    {
+      "ticker": "CSGP",
+      "market": "us",
+      "articles": 0,
+      "reports": 1
+    },
+    {
+      "ticker": "DHR",
+      "market": "us",
+      "articles": 0,
+      "reports": 1
+    },
+    {
+      "ticker": "GEV",
       "market": "us",
       "articles": 0,
       "reports": 1
@@ -278,247 +578,325 @@
       "reports": 1
     },
     {
+      "ticker": "GTLB",
+      "market": "us",
+      "articles": 0,
+      "reports": 1
+    },
+    {
+      "ticker": "HESM",
+      "market": "us",
+      "articles": 0,
+      "reports": 1
+    },
+    {
+      "ticker": "HON",
+      "market": "us",
+      "articles": 0,
+      "reports": 1
+    },
+    {
+      "ticker": "IBKR",
+      "market": "us",
+      "articles": 0,
+      "reports": 1
+    },
+    {
+      "ticker": "INGR",
+      "market": "us",
+      "articles": 0,
+      "reports": 1
+    },
+    {
+      "ticker": "ISRG",
+      "market": "us",
+      "articles": 0,
+      "reports": 1
+    },
+    {
       "ticker": "JPM",
       "market": "us",
       "articles": 0,
       "reports": 1
     },
     {
-      "ticker": "BRK-B",
+      "ticker": "KR",
       "market": "us",
-      "articles": 36,
-      "reports": 0
+      "articles": 0,
+      "reports": 1
     },
     {
-      "ticker": "2035",
-      "market": "tw",
-      "articles": 22,
-      "reports": 0
+      "ticker": "LRCX",
+      "market": "us",
+      "articles": 0,
+      "reports": 1
     },
     {
-      "ticker": "1979",
-      "market": "tw",
-      "articles": 13,
-      "reports": 0
+      "ticker": "MGY",
+      "market": "us",
+      "articles": 0,
+      "reports": 1
+    },
+    {
+      "ticker": "ONDS",
+      "market": "us",
+      "articles": 0,
+      "reports": 1
+    },
+    {
+      "ticker": "PEP",
+      "market": "us",
+      "articles": 0,
+      "reports": 1
+    },
+    {
+      "ticker": "PFE",
+      "market": "us",
+      "articles": 0,
+      "reports": 1
+    },
+    {
+      "ticker": "PR",
+      "market": "us",
+      "articles": 0,
+      "reports": 1
+    },
+    {
+      "ticker": "PRKS",
+      "market": "us",
+      "articles": 0,
+      "reports": 1
+    },
+    {
+      "ticker": "QURE",
+      "market": "us",
+      "articles": 0,
+      "reports": 1
+    },
+    {
+      "ticker": "RBLX",
+      "market": "us",
+      "articles": 0,
+      "reports": 1
+    },
+    {
+      "ticker": "SHLS",
+      "market": "us",
+      "articles": 0,
+      "reports": 1
+    },
+    {
+      "ticker": "TMO",
+      "market": "us",
+      "articles": 0,
+      "reports": 1
+    },
+    {
+      "ticker": "VEEV",
+      "market": "us",
+      "articles": 0,
+      "reports": 1
+    },
+    {
+      "ticker": "WYNN",
+      "market": "us",
+      "articles": 0,
+      "reports": 1
+    },
+    {
+      "ticker": "XYZ",
+      "market": "us",
+      "articles": 0,
+      "reports": 1
     },
     {
       "ticker": "1000",
       "market": "tw",
-      "articles": 13,
-      "reports": 0
-    },
-    {
-      "ticker": "6000",
-      "market": "tw",
-      "articles": 11,
+      "articles": 36,
       "reports": 0
     },
     {
       "ticker": "2881",
       "market": "tw",
-      "articles": 11,
+      "articles": 29,
       "reports": 0
     },
     {
-      "ticker": "1989",
+      "ticker": "6000",
       "market": "tw",
-      "articles": 8,
-      "reports": 0
-    },
-    {
-      "ticker": "1974",
-      "market": "tw",
-      "articles": 7,
-      "reports": 0
-    },
-    {
-      "ticker": "HBM",
-      "market": "us",
-      "articles": 7,
-      "reports": 0
-    },
-    {
-      "ticker": "1973",
-      "market": "tw",
-      "articles": 6,
-      "reports": 0
-    },
-    {
-      "ticker": "MU",
-      "market": "us",
-      "articles": 6,
-      "reports": 0
-    },
-    {
-      "ticker": "0050",
-      "market": "tw",
-      "articles": 6,
-      "reports": 0
-    },
-    {
-      "ticker": "1984",
-      "market": "tw",
-      "articles": 6,
-      "reports": 0
-    },
-    {
-      "ticker": "1981",
-      "market": "tw",
-      "articles": 6,
-      "reports": 0
-    },
-    {
-      "ticker": "1988",
-      "market": "tw",
-      "articles": 6,
-      "reports": 0
-    },
-    {
-      "ticker": "1982",
-      "market": "tw",
-      "articles": 6,
-      "reports": 0
-    },
-    {
-      "ticker": "1956",
-      "market": "tw",
-      "articles": 5,
-      "reports": 0
-    },
-    {
-      "ticker": "2600",
-      "market": "tw",
-      "articles": 5,
-      "reports": 0
-    },
-    {
-      "ticker": "1964",
-      "market": "tw",
-      "articles": 5,
-      "reports": 0
-    },
-    {
-      "ticker": "1980",
-      "market": "tw",
-      "articles": 5,
-      "reports": 0
-    },
-    {
-      "ticker": "9600",
-      "market": "tw",
-      "articles": 5,
-      "reports": 0
-    },
-    {
-      "ticker": "1976",
-      "market": "tw",
-      "articles": 5,
-      "reports": 0
-    },
-    {
-      "ticker": "1971",
-      "market": "tw",
-      "articles": 5,
-      "reports": 0
-    },
-    {
-      "ticker": "1983",
-      "market": "tw",
-      "articles": 5,
-      "reports": 0
-    },
-    {
-      "ticker": "1986",
-      "market": "tw",
-      "articles": 5,
-      "reports": 0
-    },
-    {
-      "ticker": "6488",
-      "market": "tw",
-      "articles": 5,
-      "reports": 0
-    },
-    {
-      "ticker": "2142",
-      "market": "tw",
-      "articles": 4,
-      "reports": 0
-    },
-    {
-      "ticker": "1950",
-      "market": "tw",
-      "articles": 4,
-      "reports": 0
-    },
-    {
-      "ticker": "2040",
-      "market": "tw",
-      "articles": 4,
-      "reports": 0
-    },
-    {
-      "ticker": "0500",
-      "market": "tw",
-      "articles": 4,
-      "reports": 0
-    },
-    {
-      "ticker": "1972",
-      "market": "tw",
-      "articles": 4,
-      "reports": 0
-    },
-    {
-      "ticker": "1940",
-      "market": "tw",
-      "articles": 4,
+      "articles": 19,
       "reports": 0
     },
     {
       "ticker": "2303",
       "market": "tw",
-      "articles": 4,
+      "articles": 13,
       "reports": 0
     },
     {
-      "ticker": "1987",
+      "ticker": "2323",
       "market": "tw",
-      "articles": 4,
+      "articles": 10,
       "reports": 0
     },
     {
-      "ticker": "1930",
+      "ticker": "0050",
       "market": "tw",
-      "articles": 4,
+      "articles": 9,
       "reports": 0
     },
     {
-      "ticker": "1952",
+      "ticker": "2600",
       "market": "tw",
-      "articles": 3,
+      "articles": 8,
       "reports": 0
     },
     {
-      "ticker": "1942",
-      "market": "tw",
-      "articles": 3,
+      "ticker": "HBM",
+      "market": "us",
+      "articles": 8,
       "reports": 0
     },
     {
-      "ticker": "2048",
+      "ticker": "6488",
       "market": "tw",
-      "articles": 3,
+      "articles": 8,
       "reports": 0
     },
     {
-      "ticker": "1933",
+      "ticker": "0500",
       "market": "tw",
-      "articles": 3,
+      "articles": 7,
+      "reports": 0
+    },
+    {
+      "ticker": "9600",
+      "market": "tw",
+      "articles": 7,
+      "reports": 0
+    },
+    {
+      "ticker": "3000",
+      "market": "tw",
+      "articles": 7,
+      "reports": 0
+    },
+    {
+      "ticker": "2700",
+      "market": "tw",
+      "articles": 7,
+      "reports": 0
+    },
+    {
+      "ticker": "2327",
+      "market": "tw",
+      "articles": 7,
+      "reports": 0
+    },
+    {
+      "ticker": "2408",
+      "market": "tw",
+      "articles": 6,
+      "reports": 0
+    },
+    {
+      "ticker": "2142",
+      "market": "tw",
+      "articles": 5,
+      "reports": 0
+    },
+    {
+      "ticker": "5090",
+      "market": "tw",
+      "articles": 5,
       "reports": 0
     },
     {
       "ticker": "3081",
+      "market": "tw",
+      "articles": 5,
+      "reports": 0
+    },
+    {
+      "ticker": "5347",
+      "market": "tw",
+      "articles": 5,
+      "reports": 0
+    },
+    {
+      "ticker": "4500",
+      "market": "tw",
+      "articles": 5,
+      "reports": 0
+    },
+    {
+      "ticker": "2382",
+      "market": "tw",
+      "articles": 5,
+      "reports": 0
+    },
+    {
+      "ticker": "9500",
+      "market": "tw",
+      "articles": 4,
+      "reports": 0
+    },
+    {
+      "ticker": "1500",
+      "market": "tw",
+      "articles": 4,
+      "reports": 0
+    },
+    {
+      "ticker": "5080",
+      "market": "tw",
+      "articles": 4,
+      "reports": 0
+    },
+    {
+      "ticker": "2404",
+      "market": "tw",
+      "articles": 4,
+      "reports": 0
+    },
+    {
+      "ticker": "2313",
+      "market": "tw",
+      "articles": 4,
+      "reports": 0
+    },
+    {
+      "ticker": "3909",
+      "market": "tw",
+      "articles": 4,
+      "reports": 0
+    },
+    {
+      "ticker": "1565",
+      "market": "tw",
+      "articles": 4,
+      "reports": 0
+    },
+    {
+      "ticker": "1569",
+      "market": "tw",
+      "articles": 4,
+      "reports": 0
+    },
+    {
+      "ticker": "1813",
+      "market": "tw",
+      "articles": 4,
+      "reports": 0
+    },
+    {
+      "ticker": "2603",
+      "market": "tw",
+      "articles": 3,
+      "reports": 0
+    },
+    {
+      "ticker": "3231",
       "market": "tw",
       "articles": 3,
       "reports": 0
@@ -530,19 +908,31 @@
       "reports": 0
     },
     {
-      "ticker": "2050",
+      "ticker": "9100",
       "market": "tw",
       "articles": 3,
       "reports": 0
     },
     {
-      "ticker": "1500",
+      "ticker": "0056",
       "market": "tw",
       "articles": 3,
       "reports": 0
     },
     {
-      "ticker": "1960",
+      "ticker": "2500",
+      "market": "tw",
+      "articles": 3,
+      "reports": 0
+    },
+    {
+      "ticker": "3481",
+      "market": "tw",
+      "articles": 3,
+      "reports": 0
+    },
+    {
+      "ticker": "3491",
       "market": "tw",
       "articles": 3,
       "reports": 0
@@ -554,115 +944,91 @@
       "reports": 0
     },
     {
-      "ticker": "1945",
+      "ticker": "TSM",
+      "market": "us",
+      "articles": 3,
+      "reports": 0
+    },
+    {
+      "ticker": "4005",
       "market": "tw",
       "articles": 3,
       "reports": 0
     },
     {
-      "ticker": "1958",
+      "ticker": "5274",
       "market": "tw",
       "articles": 3,
       "reports": 0
     },
     {
-      "ticker": "1953",
+      "ticker": "3661",
       "market": "tw",
       "articles": 3,
       "reports": 0
     },
     {
-      "ticker": "3000",
+      "ticker": "9999",
       "market": "tw",
       "articles": 3,
       "reports": 0
     },
     {
-      "ticker": "1963",
+      "ticker": "4000",
       "market": "tw",
       "articles": 3,
       "reports": 0
     },
     {
-      "ticker": "1961",
+      "ticker": "2376",
       "market": "tw",
       "articles": 3,
       "reports": 0
     },
     {
-      "ticker": "1962",
+      "ticker": "8005",
       "market": "tw",
       "articles": 3,
       "reports": 0
     },
     {
-      "ticker": "1975",
+      "ticker": "3443",
       "market": "tw",
       "articles": 3,
       "reports": 0
     },
     {
-      "ticker": "1934",
+      "ticker": "WMT",
+      "market": "us",
+      "articles": 3,
+      "reports": 0
+    },
+    {
+      "ticker": "2545",
       "market": "tw",
       "articles": 3,
       "reports": 0
     },
     {
-      "ticker": "1978",
+      "ticker": "2243",
       "market": "tw",
       "articles": 3,
       "reports": 0
     },
     {
-      "ticker": "2700",
-      "market": "tw",
+      "ticker": "SPCX",
+      "market": "us",
       "articles": 3,
       "reports": 0
     },
     {
-      "ticker": "2408",
-      "market": "tw",
-      "articles": 3,
-      "reports": 0
-    },
-    {
-      "ticker": "7372",
-      "market": "tw",
-      "articles": 3,
-      "reports": 0
-    },
-    {
-      "ticker": "9070",
+      "ticker": "3017",
       "market": "tw",
       "articles": 2,
       "reports": 0
     },
     {
-      "ticker": "1944",
-      "market": "tw",
-      "articles": 2,
-      "reports": 0
-    },
-    {
-      "ticker": "1957",
-      "market": "tw",
-      "articles": 2,
-      "reports": 0
-    },
-    {
-      "ticker": "2038",
-      "market": "tw",
-      "articles": 2,
-      "reports": 0
-    },
-    {
-      "ticker": "2603",
-      "market": "tw",
-      "articles": 2,
-      "reports": 0
-    },
-    {
-      "ticker": "9100",
+      "ticker": "6223",
       "market": "tw",
       "articles": 2,
       "reports": 0
@@ -674,25 +1040,13 @@
       "reports": 0
     },
     {
-      "ticker": "2323",
-      "market": "tw",
-      "articles": 2,
-      "reports": 0
-    },
-    {
-      "ticker": "1931",
-      "market": "tw",
+      "ticker": "UNH",
+      "market": "us",
       "articles": 2,
       "reports": 0
     },
     {
       "ticker": "2383",
-      "market": "tw",
-      "articles": 2,
-      "reports": 0
-    },
-    {
-      "ticker": "0056",
       "market": "tw",
       "articles": 2,
       "reports": 0
@@ -716,13 +1070,7 @@
       "reports": 0
     },
     {
-      "ticker": "3481",
-      "market": "tw",
-      "articles": 2,
-      "reports": 0
-    },
-    {
-      "ticker": "3491",
+      "ticker": "8299",
       "market": "tw",
       "articles": 2,
       "reports": 0
@@ -758,25 +1106,7 @@
       "reports": 0
     },
     {
-      "ticker": "1954",
-      "market": "tw",
-      "articles": 2,
-      "reports": 0
-    },
-    {
-      "ticker": "5080",
-      "market": "tw",
-      "articles": 2,
-      "reports": 0
-    },
-    {
-      "ticker": "1965",
-      "market": "tw",
-      "articles": 2,
-      "reports": 0
-    },
-    {
-      "ticker": "1949",
+      "ticker": "1815",
       "market": "tw",
       "articles": 2,
       "reports": 0
@@ -788,13 +1118,25 @@
       "reports": 0
     },
     {
-      "ticker": "1951",
+      "ticker": "APLD",
+      "market": "us",
+      "articles": 2,
+      "reports": 0
+    },
+    {
+      "ticker": "5536",
       "market": "tw",
       "articles": 2,
       "reports": 0
     },
     {
-      "ticker": "4005",
+      "ticker": "8000",
+      "market": "tw",
+      "articles": 2,
+      "reports": 0
+    },
+    {
+      "ticker": "3008",
       "market": "tw",
       "articles": 2,
       "reports": 0
@@ -806,31 +1148,19 @@
       "reports": 0
     },
     {
-      "ticker": "1929",
-      "market": "tw",
-      "articles": 2,
-      "reports": 0
-    },
-    {
-      "ticker": "9999",
-      "market": "tw",
-      "articles": 2,
-      "reports": 0
-    },
-    {
       "ticker": "1895",
       "market": "tw",
       "articles": 2,
       "reports": 0
     },
     {
-      "ticker": "1948",
+      "ticker": "1700",
       "market": "tw",
       "articles": 2,
       "reports": 0
     },
     {
-      "ticker": "1985",
+      "ticker": "1799",
       "market": "tw",
       "articles": 2,
       "reports": 0
@@ -842,37 +1172,7 @@
       "reports": 0
     },
     {
-      "ticker": "2045",
-      "market": "tw",
-      "articles": 2,
-      "reports": 0
-    },
-    {
-      "ticker": "1935",
-      "market": "tw",
-      "articles": 2,
-      "reports": 0
-    },
-    {
-      "ticker": "1939",
-      "market": "tw",
-      "articles": 2,
-      "reports": 0
-    },
-    {
-      "ticker": "2036",
-      "market": "tw",
-      "articles": 2,
-      "reports": 0
-    },
-    {
-      "ticker": "4000",
-      "market": "tw",
-      "articles": 2,
-      "reports": 0
-    },
-    {
-      "ticker": "1941",
+      "ticker": "2610",
       "market": "tw",
       "articles": 2,
       "reports": 0
@@ -880,12 +1180,6 @@
     {
       "ticker": "TRUMP",
       "market": "us",
-      "articles": 2,
-      "reports": 0
-    },
-    {
-      "ticker": "2313",
-      "market": "tw",
       "articles": 2,
       "reports": 0
     },
@@ -908,20 +1202,8 @@
       "reports": 0
     },
     {
-      "ticker": "2049",
+      "ticker": "1142",
       "market": "tw",
-      "articles": 2,
-      "reports": 0
-    },
-    {
-      "ticker": "1969",
-      "market": "tw",
-      "articles": 2,
-      "reports": 0
-    },
-    {
-      "ticker": "PLTR",
-      "market": "us",
       "articles": 2,
       "reports": 0
     },
@@ -932,7 +1214,205 @@
       "reports": 0
     },
     {
-      "ticker": "UBER",
+      "ticker": "1890",
+      "market": "tw",
+      "articles": 2,
+      "reports": 0
+    },
+    {
+      "ticker": "6600",
+      "market": "tw",
+      "articles": 2,
+      "reports": 0
+    },
+    {
+      "ticker": "3560",
+      "market": "tw",
+      "articles": 2,
+      "reports": 0
+    },
+    {
+      "ticker": "2344",
+      "market": "tw",
+      "articles": 2,
+      "reports": 0
+    },
+    {
+      "ticker": "6472",
+      "market": "tw",
+      "articles": 2,
+      "reports": 0
+    },
+    {
+      "ticker": "1802",
+      "market": "tw",
+      "articles": 2,
+      "reports": 0
+    },
+    {
+      "ticker": "5871",
+      "market": "tw",
+      "articles": 2,
+      "reports": 0
+    },
+    {
+      "ticker": "7730",
+      "market": "tw",
+      "articles": 2,
+      "reports": 0
+    },
+    {
+      "ticker": "8044",
+      "market": "tw",
+      "articles": 2,
+      "reports": 0
+    },
+    {
+      "ticker": "LEGN",
+      "market": "us",
+      "articles": 2,
+      "reports": 0
+    },
+    {
+      "ticker": "3363",
+      "market": "tw",
+      "articles": 2,
+      "reports": 0
+    },
+    {
+      "ticker": "2440",
+      "market": "tw",
+      "articles": 2,
+      "reports": 0
+    },
+    {
+      "ticker": "LMT",
+      "market": "us",
+      "articles": 2,
+      "reports": 0
+    },
+    {
+      "ticker": "VRT",
+      "market": "us",
+      "articles": 2,
+      "reports": 0
+    },
+    {
+      "ticker": "3189",
+      "market": "tw",
+      "articles": 2,
+      "reports": 0
+    },
+    {
+      "ticker": "3711",
+      "market": "tw",
+      "articles": 2,
+      "reports": 0
+    },
+    {
+      "ticker": "V",
+      "market": "us",
+      "articles": 2,
+      "reports": 0
+    },
+    {
+      "ticker": "RIOT",
+      "market": "us",
+      "articles": 2,
+      "reports": 0
+    },
+    {
+      "ticker": "2333",
+      "market": "tw",
+      "articles": 2,
+      "reports": 0
+    },
+    {
+      "ticker": "0603",
+      "market": "tw",
+      "articles": 2,
+      "reports": 0
+    },
+    {
+      "ticker": "0805",
+      "market": "tw",
+      "articles": 2,
+      "reports": 0
+    },
+    {
+      "ticker": "6951",
+      "market": "tw",
+      "articles": 2,
+      "reports": 0
+    },
+    {
+      "ticker": "1519",
+      "market": "tw",
+      "articles": 2,
+      "reports": 0
+    },
+    {
+      "ticker": "5386",
+      "market": "tw",
+      "articles": 2,
+      "reports": 0
+    },
+    {
+      "ticker": "4946",
+      "market": "tw",
+      "articles": 2,
+      "reports": 0
+    },
+    {
+      "ticker": "2948",
+      "market": "tw",
+      "articles": 2,
+      "reports": 0
+    },
+    {
+      "ticker": "3200",
+      "market": "tw",
+      "articles": 2,
+      "reports": 0
+    },
+    {
+      "ticker": "8432",
+      "market": "tw",
+      "articles": 2,
+      "reports": 0
+    },
+    {
+      "ticker": "QCOM",
+      "market": "us",
+      "articles": 2,
+      "reports": 0
+    },
+    {
+      "ticker": "6272",
+      "market": "tw",
+      "articles": 2,
+      "reports": 0
+    },
+    {
+      "ticker": "5312",
+      "market": "tw",
+      "articles": 2,
+      "reports": 0
+    },
+    {
+      "ticker": "5425",
+      "market": "tw",
+      "articles": 2,
+      "reports": 0
+    },
+    {
+      "ticker": "5328",
+      "market": "tw",
+      "articles": 2,
+      "reports": 0
+    },
+    {
+      "ticker": "CBRS",
       "market": "us",
       "articles": 2,
       "reports": 0
@@ -962,25 +1442,7 @@
       "reports": 0
     },
     {
-      "ticker": "1910",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
       "ticker": "6805",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "3017",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "6223",
       "market": "tw",
       "articles": 1,
       "reports": 0
@@ -992,43 +1454,7 @@
       "reports": 0
     },
     {
-      "ticker": "1905",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "1917",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "3231",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
       "ticker": "3665",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "1977",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "5090",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "9500",
       "market": "tw",
       "articles": 1,
       "reports": 0
@@ -1094,32 +1520,8 @@
       "reports": 0
     },
     {
-      "ticker": "1909",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
       "ticker": "5174",
       "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "1947",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "1908",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "UNH",
-      "market": "us",
       "articles": 1,
       "reports": 0
     },
@@ -1172,24 +1574,6 @@
       "reports": 0
     },
     {
-      "ticker": "1913",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "2500",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "5347",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
       "ticker": "2342",
       "market": "tw",
       "articles": 1,
@@ -1203,12 +1587,6 @@
     },
     {
       "ticker": "2889",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "8299",
       "market": "tw",
       "articles": 1,
       "reports": 0
@@ -1233,12 +1611,6 @@
     },
     {
       "ticker": "5205",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "4500",
       "market": "tw",
       "articles": 1,
       "reports": 0
@@ -1310,12 +1682,6 @@
       "reports": 0
     },
     {
-      "ticker": "1815",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
       "ticker": "3455",
       "market": "tw",
       "articles": 1,
@@ -1340,12 +1706,6 @@
       "reports": 0
     },
     {
-      "ticker": "1970",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
       "ticker": "1400",
       "market": "tw",
       "articles": 1,
@@ -1358,31 +1718,13 @@
       "reports": 0
     },
     {
-      "ticker": "APLD",
-      "market": "us",
-      "articles": 1,
-      "reports": 0
-    },
-    {
       "ticker": "2426",
       "market": "tw",
       "articles": 1,
       "reports": 0
     },
     {
-      "ticker": "2404",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
       "ticker": "6139",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "5536",
       "market": "tw",
       "articles": 1,
       "reports": 0
@@ -1418,12 +1760,6 @@
       "reports": 0
     },
     {
-      "ticker": "TSM",
-      "market": "us",
-      "articles": 1,
-      "reports": 0
-    },
-    {
       "ticker": "6274",
       "market": "tw",
       "articles": 1,
@@ -1448,12 +1784,6 @@
       "reports": 0
     },
     {
-      "ticker": "8000",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
       "ticker": "CAMT",
       "market": "us",
       "articles": 1,
@@ -1467,336 +1797,6 @@
     },
     {
       "ticker": "1047",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "WLFI",
-      "market": "us",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "3049",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "5274",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "6187",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "0005",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "3661",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "3105",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "1214",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "1924",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "6683",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "3653",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "1281",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "9842",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "3008",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "1099",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "2412",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "4904",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "6285",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "3152",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "2485",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "3138",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "7717",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "3734",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "2926",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "0522",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "1700",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "4747",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "4130",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "4121",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "1799",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "2077",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "1499",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "2610",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "6770",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "6857",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "1664",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "6388",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "7693",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "2876",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "2150",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "0002",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "9555",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "0424",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "0324",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "1922",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "1844",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "3444",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "GOPATH",
-      "market": "us",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "0600",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "4090",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "3374",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "2337",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "FBOT",
-      "market": "us",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "0053",
-      "market": "tw",
-      "articles": 1,
-      "reports": 0
-    },
-    {
-      "ticker": "0144",
       "market": "tw",
       "articles": 1,
       "reports": 0

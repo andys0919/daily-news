@@ -1,0 +1,141 @@
+{
+  "ticker": "QUBT",
+  "market": "us",
+  "bundle": {
+    "market": "us",
+    "ticker": "QUBT",
+    "company_name": "Quantum Computing Inc.",
+    "quarterly": {
+      "market": "us",
+      "ticker": "QUBT",
+      "company_name": "Quantum Computing Inc.",
+      "cik": "0001758009",
+      "source_type": "sec-companyfacts",
+      "source_confidence": "official",
+      "form_type": "10-Q",
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-03-31",
+      "filed_at": "2026-05-11",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1758009/000121390026054473/ea0289133-10q_quantum.htm",
+      "report_kind": "quarterly",
+      "revenue": 3691000.0,
+      "monthly_revenue": null,
+      "net_income": -4050000.0,
+      "operating_income": -20550000.0,
+      "gross_profit": -721000.0,
+      "gross_margin": -0.19534001625575725,
+      "operating_margin": -5.567596857220265,
+      "eps_diluted": -0.02,
+      "operating_cash_flow": -9423000.0,
+      "capex": 1822000.0,
+      "free_cash_flow": -11245000.0,
+      "guidance_summary": "",
+      "filing_excerpt": "",
+      "payload_json": "{\"submissions\": {\"form_type\": \"10-Q\", \"filed_at\": \"2026-05-11\", \"period_end\": \"2026-03-31\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1758009/000121390026054473/ea0289133-10q_quantum.htm\"}, \"anchor_fact\": {\"start\": \"2026-01-01\", \"end\": \"2026-03-31\", \"val\": 3691000, \"accn\": \"0001213900-26-054473\", \"fy\": 2026, \"fp\": \"Q1\", \"form\": \"10-Q\", \"filed\": \"2026-05-11\", \"frame\": \"CY2026Q1\"}}"
+    },
+    "monthly_revenue": null,
+    "latest_transcript": null,
+    "recent_insider_summary": null,
+    "latest_13f": null,
+    "short_interest": null
+  },
+  "transcripts": [],
+  "insider": [],
+  "short_interest": [],
+  "holdings": [],
+  "recent_news": [
+    {
+      "title": "Quantum Computing (QUBT) Revenues Soar 9,300%, Shares Climb 15.7%",
+      "link": "https://www.insidermonkey.com/blog/quantum-computing-qubt-revenues-soar-9300-shares-climb-15-7-1760463",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-05-13T07:29:28+08:00",
+      "summary": "Quantum Computing Inc. (NASDAQ:QUBT) is one of the 10 Stocks With Stunning Gains. Quantum Computing climbed by 15.72 percent on Tuesday to finish at $11.78 apiece, as investor sentiment was boosted by the 9,364 percent jump in its revenues in the first quarter of the year, thanks to the share of newly acquired companies. In [&#8230;]",
+      "body_text": "Quantum Computing Inc. (NASDAQ:QUBT) is one of the 10 Stocks With Stunning Gains.\nQuantum Computing climbed by 15.72 percent on Tuesday to finish at $11.78 apiece, as investor sentiment was boosted by the 9,364 percent jump in its revenues in the first quarter of the year, thanks to the share of newly acquired companies.\nIn an updated report, Quantum Computing Inc. (NASDAQ:QUBT) said that it incur",
+      "event_type": "earnings",
+      "publisher": "Insider Monkey",
+      "tickers": [
+        "QUBT"
+      ],
+      "companies": [
+        "Google",
+        "Berkshire"
+      ],
+      "guidance_direction": null
+    }
+  ],
+  "general_news": [],
+  "history": [
+    {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-03-31",
+      "filed_at": "2026-05-11",
+      "source_type": "sec-companyfacts",
+      "form_type": "10-Q",
+      "revenue": 3691000.0,
+      "monthly_revenue": null,
+      "net_income": -4050000.0,
+      "operating_income": -20550000.0,
+      "gross_profit": -721000.0,
+      "eps_diluted": -0.02,
+      "operating_cash_flow": -9423000.0,
+      "capex": 1822000.0,
+      "free_cash_flow": -11245000.0,
+      "guidance_summary": ""
+    }
+  ],
+  "fundamentals": {
+    "ticker": "QUBT",
+    "market": "us",
+    "company_name": "Quantum Computing Inc.",
+    "latest": {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "revenue": 3691000.0,
+      "gross_profit": -721000.0,
+      "operating_income": -20550000.0,
+      "net_income": -4050000.0,
+      "eps": -0.02,
+      "fcf": -11245000.0,
+      "ocf": -9423000.0,
+      "capex": 1822000.0,
+      "gross_margin": -0.19534001625575725,
+      "op_margin": -5.567596857220265,
+      "net_margin": -1.0972636141966947,
+      "fcf_margin": -3.0465998374424275,
+      "capex_intensity": 0.4936331617447846,
+      "rev_yoy": null,
+      "eps_yoy": null,
+      "op_income_yoy": null,
+      "rev_qoq": null,
+      "prior_rev_yoy": null,
+      "rev_yoy_accel": null
+    },
+    "history": [
+      {
+        "fiscal_year": 2026,
+        "fiscal_period": "Q1",
+        "revenue": 3691000.0,
+        "gross_profit": -721000.0,
+        "operating_income": -20550000.0,
+        "net_income": -4050000.0,
+        "eps_diluted": -0.02,
+        "fcf": -11245000.0,
+        "ocf": -9423000.0,
+        "capex": 1822000.0,
+        "company_name": "Quantum Computing Inc."
+      }
+    ],
+    "health": {
+      "tier": "warn",
+      "label": "警示",
+      "summary": "營益率 -557% 偏弱・FCF margin -305% 燒錢中",
+      "icon": "🔴",
+      "score": -2
+    }
+  },
+  "co_mentions": [],
+  "generated_at": "2026-06-25T04:13:08Z"
+}

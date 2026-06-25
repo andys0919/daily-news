@@ -46,6 +46,23 @@
   "holdings": [],
   "recent_news": [
     {
+      "title": "AI Capex Hits $800B As Goldman Lifts 2026 Call - Intel (NASDAQ:INTC), Micron Technology (NASDAQ:MU) - Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWTJXRHgxY05GLWdfbFc4X3A1cDFkVnZISkxlZ1hCZ3p3R2Y2cmN0NV9mZ0lNbkxZTVF2UWMzc0NCY3NhOTRvQmJvU2VETHhGLUhjZEdtMXhRYTlyOGZ4bHJZVGU4MXpPZXpROWZKTjJnQkdvR3VUOVlRcVZwdHNfdFVrZW9uVjNnRHNSVm5rTUhDZEFHcmxnR1Z0eUNYMDlmOWFWc2VxZUQyd05rT0RTNjVaMjVUMmlJTkE",
+      "source": "AI 產業化與投資信號",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-05-26T22:09:04+08:00",
+      "summary": "AI Capex Hits $800B As Goldman Lifts 2026 Call - Intel (NASDAQ:INTC), Micron Technology (NASDAQ:MU)&nbsp;&nbsp;Benzinga",
+      "body_text": "",
+      "event_type": "capex",
+      "publisher": "Google News",
+      "tickers": [
+        "INTC",
+        "MU"
+      ],
+      "companies": [],
+      "guidance_direction": null
+    },
+    {
       "title": "$INTC | 𝐈𝐧𝐭𝐞𝐥 關鍵要點 - 回購愛爾蘭晶圓廠49%股權（142億美元），提升控制權與產能利用率。 - 3nm產能短缺預計將惡化至2027年。 - AI加速器轉向3nm製程，進一步緊縮供應。 - 此交易預計將增加每股盈餘（EPS），並改善信用評級。 - 愛爾蘭晶圓廠未來有升級至1 - x.com",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5TSlVTa0FBNmp5eVZIODZiVHNCUzRiTkpGUUhBaWlpTDRIRFgxM0RRRS1QckFvVE84RHl3c2RQMWt0dTRsWnVwa1AxRDhGRmZTbEduZnBZd3FEUTQ5Wmc?oc=5",
       "source": "X 中文科技熱議",
@@ -54,6 +71,7 @@
       "summary": "$INTC | 𝐈𝐧𝐭𝐞𝐥 關鍵要點 - 回購愛爾蘭晶圓廠49%股權（142億美元），提升控制權與產能利用率。 - 3nm產能短缺預計將惡化至2027年。 - AI加速器轉向3nm製程，進一步緊縮供應。 - 此交易預計將增加每股盈餘（EPS），並改善信用評級。 - 愛爾蘭晶圓廠未來有升級至1&nbsp;&nbsp;x.com",
       "body_text": "",
       "event_type": "earnings",
+      "publisher": "",
       "tickers": [
         "INTC"
       ],
@@ -61,7 +79,48 @@
       "guidance_direction": null
     }
   ],
-  "general_news": [],
+  "general_news": [
+    {
+      "title": "Here is every stock in the S&P 500 that has more than doubled so far in 2026 Sandisk $SNDK +734%🟢 Micron $MU +244%🟢 Seagate $STX +238%🟢 Intel $INTC +238%🟢 Western Digital $WDC +227%🟢 $DELL +214%🟢 Lumentum $LITE +150%🟢 $AMD +1 - x.com",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5BZDF3T0pRUklBNnRvOTRxeDI1UUxLaGYwZXpWTVh6elZwSUwzUk03dGZyZVpSeV92bjMySTlmR2gxRlhsQ3VWNWlBa3BxNmJKckx2dDRtSl9SUGlhM2lpTXdCRjR4ZjgzdkJsQkJzTks?oc=5",
+      "source": "X @AMD",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-14T05:51:52+08:00",
+      "summary": "Here is every stock in the S&amp;P 500 that has more than doubled so far in 2026 Sandisk $SNDK +734%🟢 Micron $MU +244%🟢 Seagate $STX +238%🟢 Intel $INTC +238%🟢 Western Digital $WDC +227%🟢 $DELL +214%🟢 Lumentum $LITE +150%🟢 $AMD +1&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "SNDK",
+        "MU",
+        "STX",
+        "INTC",
+        "WDC",
+        "DELL",
+        "LITE",
+        "AMD"
+      ],
+      "companies": []
+    },
+    {
+      "title": "Nvidia is reportedly testing Intel’s 18A for manufacturing a new design integrating four GPU dies into a single package. $NVDA $INTC $TSM $AMD - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPb0pGR1lRSGxZZ2M0TGhPZExISDBxMlpraVBUQWdoSmphdmpFS3RsN0Y2YWNrc0pSUTdjNlNsekRwNWhRVERxejMtN3pidUJFaEJvUG9udHU5MjhVNXZad293",
+      "source": "X @NVIDIA",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-12T08:10:00+08:00",
+      "summary": "Nvidia is reportedly testing Intel’s 18A for manufacturing a new design integrating four GPU dies into a single package. $NVDA $INTC $TSM $AMD&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "NVDA",
+        "INTC",
+        "TSM",
+        "AMD"
+      ],
+      "companies": [
+        "NVIDIA"
+      ]
+    }
+  ],
   "history": [
     {
       "fiscal_year": 2025,
@@ -132,6 +191,11 @@
       "score": -2
     }
   },
-  "co_mentions": [],
-  "generated_at": "2026-05-12T03:24:37Z"
+  "co_mentions": [
+    {
+      "ticker": "MU",
+      "count": 1
+    }
+  ],
+  "generated_at": "2026-06-25T04:13:06Z"
 }

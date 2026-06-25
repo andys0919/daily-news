@@ -1,0 +1,136 @@
+{
+  "ticker": "5703",
+  "market": "tw",
+  "bundle": {
+    "market": "tw",
+    "ticker": "5703",
+    "company_name": "亞都麗緻大飯店股份有限公司",
+    "quarterly": {
+      "market": "tw",
+      "ticker": "5703",
+      "company_name": "亞都麗緻大飯店股份有限公司",
+      "cik": "",
+      "source_type": "tpex-finance-report",
+      "source_confidence": "official-tpex",
+      "form_type": "TPEX-Q",
+      "fiscal_year": 2025,
+      "fiscal_period": "Q4",
+      "period_end": "2025Q4",
+      "filed_at": "2025Q4",
+      "source_url": "https://dsp.tpex.org.tw/storage/finance_report/company_finance_report.php",
+      "report_kind": "quarterly",
+      "revenue": 448619.0,
+      "monthly_revenue": null,
+      "net_income": 37056.0,
+      "operating_income": null,
+      "gross_profit": null,
+      "gross_margin": null,
+      "operating_margin": null,
+      "eps_diluted": 0.53,
+      "operating_cash_flow": 81550.0,
+      "capex": null,
+      "free_cash_flow": null,
+      "guidance_summary": "會計師意見：標準式無保留核閱報告（2025Q4）",
+      "filing_excerpt": "投資活動現金流量 -13,084、籌資活動現金流量 -6,508",
+      "payload_json": "{\"company\": {\"COMPANY_TEL\": \"0225971234\", \"PRESIDENT_NAME_E\": \"Newman Yen\", \"INTERNET_ADDRESS\": \"http://taipei.landishotelsresorts.com/chinese-trad\", \"LAWSUIT_EADR\": \"\", \"COMPANY_ADDRESS\": \"台北市中山區民權東路二段41號\", \"CHAIRMAN_NAME_E\": \"CHOW,YUNG-YU\", \"ENGLISH_NAME\": \"The Landis Taipei Hotel Co., Ltd\", \"CHAIRMAN_NAME\": \"周永裕\", \"MAR_KIND\": \"otc\", \"LAWSUIT_CADR\": \"\", \"LAWSUIT_TEL\": \"\", \"CAPITAL_AMT\": \"702395940\", \"COMPANY_ID\": \"5703\", \"SPOKENMAN\": \"蔡逸文\", \"ENAME\": \"Tourism and Hospitality\", \"INVO_NO\": \"12144501\", \"ENGLISH_ABBR_NAME\": \"Landis Taipei\", \"ESTABLISH_DATE\": \"19770525\", \"STK_ASSIGN_ORG\": \"凱基證券股份有限公司\", \"LAWSUIT_CNAME\": \"\", \"PSB_RISK\": \"\", \"FIN_CODE\": \"\", \"SPOKENMAN_E\": \"Anderson Tsai\", \"STK_ASSIGN_TEL\": \"0223892999\", \"NAME\": \"觀光餐旅\", \"GDR_NUM\": \"新台幣                 10.0000元\", \"PRESIDENT_NAME\": \"徐宜寧\", \"MAIN_BUSINESS3\": \"會議室出租業\", \"LAWSUIT_ENAME\": \"\", \"MAIN_BUSINESS2\": \"餐廳業\", \"COMPANY_NAME\": \"亞都麗緻大飯店股份有限公司\", \"CODE\": \"16\", \"PSB_FLAG\": \"\", \"COMPANY_ABBR_NAME\": \"亞都麗緻\", \"MAIN_BUSINESS4\": \"The Landis Taipei Hotel           \\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\nYesterday’s Europe in Today’s Asia\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\nDecorated and furnished in the comfort and luxury of French Art Deco, The \\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\nLandis Taipei Hotel combines old-world elegance with all modern trappings.\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\nCatering to the individual business and leisure traveler, The Landis is well \\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\nknown for its warm personalized and professional service.\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\nThe hotel also houses a few of the critically acclaimed restaurants in Taiwan\", \"CUR_ID\": \"NTD\", \"ENGLISH_ADDRESS_2\": \"TAIPEI, TAIWAN,104, R.O.C.　\", \"MAIN_BUSINESS1\": \"觀光旅館業\", \"GDR_NUM_2\": \"10.0000\", \"ENGLISH_ADDRESS_1\": \"41, MIN CHUAN EAST ROAD.,SEC. 2,　\", \"LISTING_DATE\": \"19990615\"}, \"finance\": {\"AccOp\": [{\"accYear\": 2025, \"accRptKind\": 2, \"accType\": [{\"type27\": \"N\", \"type26\": \"N\", \"type25\": \"N\", \"type24\": \"N\", \"type23\": \"N\", \"type22\": \"N\", \"type21\": \"N\", \"type1\": \"3 \", \"type28\": \"N\"}], \"accSeason\": 4}], \"Bank_Code\": \"1\", \"Company_ID\": \"5703\", \"Data\": [{\"BookValue\": \"7.44\", \"ReportKind\": \"A\", \"year\": 2025, \"detail\": [{\"Account_ID_X\": \"11XX\", \"Amont\": 365487, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"15XX\", \"Amont\": 622416, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"1XXX\", \"Amont\": 987903, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"21XX\", \"Amont\": 255790, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"25XX\", \"Amont\": 209755, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"2XXX\", \"Amont\": 465545, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3999\", \"Amont\": 0, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3XXX\", \"Amont\": 522358, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3100\", \"Amont\": 702396, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3110\", \"Amont\": 702396, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"31XX\", \"Amont\": 522358, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3300\", \"Amont\": -152321, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3400\", \"Amont\": -27717, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3998\", \"Amont\": 0, \"Date_Kind\": \"A\"}], \"Season\": 4}, {\"ReportKind\": \"B\", \"year\": 2025, \"detail\": [{\"Account_ID_X\": \"4000\", \"Amont\": 448619, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"5000\", \"Amont\": 251588, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"5950\", \"Amont\": 197031, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"6000\", \"Amont\": 152275, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"6900\", \"Amont\": 44756, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"7000\", \"Amont\": 1791, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"9750\", \"Amont\": 0.53, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"7900\", \"Amont\": 46547, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"7950\", \"Amont\": 9491, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"8000\", \"Amont\": 37056, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"8200\", \"Amont\": 37056, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"8300\", \"Amont\": -3883, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"8500\", \"Amont\": 33173, \"Date_Kind\": \"F\"}], \"Season\": 4}, {\"ReportKind\": \"C\", \"year\": 2025, \"detail\": [{\"Account_ID_X\": \"AAAA\", \"Report_Kind\": \"C\", \"Report_Type\": \"C\", \"Amont\": 81550, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"BBBB\", \"Report_Kind\": \"C\", \"Report_Type\": \"C\", \"Amont\": -13084, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"CCCC\", \"Report_Kind\": \"C\", \"Report_Type\": \"C\", \"Amont\": -6508, \"Date_Kind\": \"F\"}], \"Season\": 4}, {\"BookValue\": \"7.05\", \"ReportKind\": \"A\", \"year\": 2025, \"detail\": [{\"Account_ID_X\": \"11XX\", \"Amont\": 304061, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"15XX\", \"Amont\": 639983, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"1XXX\", \"Amont\": 944044, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"21XX\", \"Amont\": 211926, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"25XX\", \"Amont\": 236953, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"2XXX\", \"Amont\": 448879, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3999\", \"Amont\": 0, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3XXX\", \"Amont\": 495165, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3100\", \"Amont\": 702396, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3110\", \"Amont\": 702396, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"31XX\", \"Amont\": 495165, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3300\", \"Amont\": -183990, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3400\", \"Amont\": -23241, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3998\", \"Amont\": 0, \"Date_Kind\": \"A\"}], \"Season\": 3}, {\"ReportKind\": \"B\", \"year\": 2025, \"detail\": [{\"Account_ID_X\": \"4000\", \"Amont\": 304116, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"5000\", \"Amont\": 186666, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"5950\", \"Amont\": 117450, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"6000\", \"Amont\": 110819, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"6900\", \"Amont\": 6631, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"7000\", \"Amont\": 1091, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"9750\", \"Amont\": 0.09, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"7900\", \"Amont\": 7722, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"7950\", \"Amont\": 1742, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"8000\", \"Amont\": 5980, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"8200\", \"Amont\": 5980, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"8300\", \"Amont\": 0, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"8500\", \"Amont\": 5980, \"Date_Kind\": \"F\"}], \"Season\": 3}, {\"ReportKind\": \"C\", \"year\": 2025, \"detail\": [{\"Account_ID_X\": \"AAAA\", \"Report_Kind\": \"C\", \"Report_Type\": \"C\", \"Amont\": 29522, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"BBBB\", \"Report_Kind\": \"C\", \"Report_Type\": \"C\", \"Amont\": -11205, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"CCCC\", \"Report_Kind\": \"C\", \"Report_Type\": \"C\", \"Amont\": -4867, \"Date_Kind\": \"F\"}], \"Season\": 3}, {\"BookValue\": \"7.10\", \"ReportKind\": \"A\", \"year\": 2025, \"detail\": [{\"Account_ID_X\": \"11XX\", \"Amont\": 301869, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"15XX\", \"Amont\": 643230, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"1XXX\", \"Amont\": 945099, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"21XX\", \"Amont\": 208066, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"25XX\", \"Amont\": 238375, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"2XXX\", \"Amont\": 446441, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3999\", \"Amont\": 0, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3XXX\", \"Amont\": 498658, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3100\", \"Amont\": 702396, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3110\", \"Amont\": 702396, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"31XX\", \"Amont\": 498658, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3300\", \"Amont\": -180497, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3400\", \"Amont\": -23241, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3998\", \"Amont\": 0, \"Date_Kind\": \"A\"}], \"Season\": 2}, {\"ReportKind\": \"B\", \"year\": 2025, \"detail\": [{\"Account_ID_X\": \"4000\", \"Amont\": 217526, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"5000\", \"Amont\": 128293, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"5950\", \"Amont\": 89233, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"6000\", \"Amont\": 77976, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"6900\", \"Amont\": 11257, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"7000\", \"Amont\": 699, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"9750\", \"Amont\": 0.13, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"7900\", \"Amont\": 11956, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"7950\", \"Amont\": 2483, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"8000\", \"Amont\": 9473, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"8200\", \"Amont\": 9473, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"8300\", \"Amont\": 0, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"8500\", \"Amont\": 9473, \"Date_Kind\": \"F\"}], \"Season\": 2}, {\"ReportKind\": \"C\", \"year\": 2025, \"detail\": [{\"Account_ID_X\": \"AAAA\", \"Report_Kind\": \"C\", \"Report_Type\": \"C\", \"Amont\": 23118, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"BBBB\", \"Report_Kind\": \"C\", \"Report_Type\": \"C\", \"Amont\": -10011, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"CCCC\", \"Report_Kind\": \"C\", \"Report_Type\": \"C\", \"Amont\": -3236, \"Date_Kind\": \"F\"}], \"Season\": 2}, {\"BookValue\": \"7.12\", \"ReportKind\": \"A\", \"year\": 2025, \"detail\": [{\"Account_ID_X\": \"11XX\", \"Amont\": 298805, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"15XX\", \"Amont\": 645513, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"1XXX\", \"Amont\": 944318, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"21XX\", \"Amont\": 204681, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"25XX\", \"Amont\": 239868, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"2XXX\", \"Amont\": 444549, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3999\", \"Amont\": 0, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3XXX\", \"Amont\": 499769, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3100\", \"Amont\": 702396, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3110\", \"Amont\": 702396, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"31XX\", \"Amont\": 499769, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3300\", \"Amont\": -179386, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3400\", \"Amont\": -23241, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3998\", \"Amont\": 0, \"Date_Kind\": \"A\"}], \"Season\": 1}, {\"ReportKind\": \"B\", \"year\": 2025, \"detail\": [{\"Account_ID_X\": \"4000\", \"Amont\": 116220, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"5000\", \"Amont\": 65148, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"5950\", \"Amont\": 51072, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"6000\", \"Amont\": 37812, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"6900\", \"Amont\": 13260, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"7000\", \"Amont\": 6, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"8500\", \"Amont\": 10584, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"9750\", \"Amont\": 0.15, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"7900\", \"Amont\": 13266, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"7950\", \"Amont\": 2682, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"8000\", \"Amont\": 10584, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"8100\", \"Amont\": 0, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"8200\", \"Amont\": 10584, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"8300\", \"Amont\": 0, \"Date_Kind\": \"A\"}], \"Season\": 1}, {\"ReportKind\": \"C\", \"year\": 2025, \"detail\": [{\"Account_ID_X\": \"AAAA\", \"Report_Kind\": \"C\", \"Report_Type\": \"C\", \"Amont\": 11028, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"BBBB\", \"Report_Kind\": \"C\", \"Report_Type\": \"C\", \"Amont\": -4997, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"CCCC\", \"Report_Kind\": \"C\", \"Report_Type\": \"C\", \"Amont\": -1614, \"Date_Kind\": \"F\"}], \"Season\": 1}]}}"
+    },
+    "monthly_revenue": null,
+    "latest_transcript": null,
+    "recent_insider_summary": null,
+    "latest_13f": null,
+    "short_interest": null
+  },
+  "transcripts": [],
+  "insider": [],
+  "short_interest": [],
+  "holdings": [],
+  "recent_news": [],
+  "general_news": [
+    {
+      "title": "個股：亞都麗緻(5703)5/15受邀參加凱基證券舉辦之線上法人說明會 - 富聯網",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWHdQa2EwaGFnTUx0eGxmQnM5c3BEemZXUGp1bVNtYW40SVZoeTlDVEl5NWpGSVpvSUJRU2VxTmw1Tk9yWjJSd0dQVEpkWHVWWGtFeC0yVUhNYjdqUTVHdVBHLUtSN1VoQ3FoTXJLaG5Pd3h6Z3pibzRvTVZBS3JmTWh0cE1oM3c2",
+      "source": "台股法說會 (Google News)",
+      "category": "🏛️ 法說與 IR 材料",
+      "published": "2026-05-15T07:18:00+08:00",
+      "summary": "個股：亞都麗緻(5703)5/15受邀參加凱基證券舉辦之線上法人說明會&nbsp;&nbsp;富聯網",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "5703"
+      ],
+      "companies": []
+    }
+  ],
+  "history": [
+    {
+      "fiscal_year": 2025,
+      "fiscal_period": "Q4",
+      "period_end": "2025Q4",
+      "filed_at": "2025Q4",
+      "source_type": "tpex-finance-report",
+      "form_type": "TPEX-Q",
+      "revenue": 448619.0,
+      "monthly_revenue": null,
+      "net_income": 37056.0,
+      "operating_income": null,
+      "gross_profit": null,
+      "eps_diluted": 0.53,
+      "operating_cash_flow": 81550.0,
+      "capex": null,
+      "free_cash_flow": null,
+      "guidance_summary": "會計師意見：標準式無保留核閱報告（2025Q4）"
+    }
+  ],
+  "fundamentals": {
+    "ticker": "5703",
+    "market": "tw",
+    "company_name": "亞都麗緻大飯店股份有限公司",
+    "latest": {
+      "fiscal_year": 2025,
+      "fiscal_period": "Q4",
+      "revenue": 448619.0,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 37056.0,
+      "eps": 0.53,
+      "fcf": null,
+      "ocf": 81550.0,
+      "capex": null,
+      "gross_margin": null,
+      "op_margin": null,
+      "net_margin": 0.0826001573718456,
+      "fcf_margin": null,
+      "capex_intensity": null,
+      "rev_yoy": null,
+      "eps_yoy": null,
+      "op_income_yoy": null,
+      "rev_qoq": null,
+      "prior_rev_yoy": null,
+      "rev_yoy_accel": null
+    },
+    "history": [
+      {
+        "fiscal_year": 2025,
+        "fiscal_period": "Q4",
+        "revenue": 448619.0,
+        "gross_profit": null,
+        "operating_income": null,
+        "net_income": 37056.0,
+        "eps_diluted": 0.53,
+        "fcf": null,
+        "ocf": 81550.0,
+        "capex": null,
+        "company_name": "亞都麗緻大飯店股份有限公司"
+      }
+    ],
+    "health": {
+      "tier": "watch",
+      "label": "觀望",
+      "summary": "資料不足",
+      "icon": "🟡",
+      "score": 0
+    }
+  },
+  "co_mentions": [],
+  "generated_at": "2026-06-25T04:13:07Z"
+}

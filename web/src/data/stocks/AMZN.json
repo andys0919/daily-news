@@ -46,6 +46,590 @@
   "holdings": [],
   "recent_news": [
     {
+      "title": "Tech interviews with NeetCode",
+      "link": "https://newsletter.pragmaticengineer.com/p/tech-interviews-with-neetcode",
+      "source": "The Pragmatic Engineer",
+      "category": "🧭 深度觀點與分析",
+      "published": "2026-06-25T01:32:34+08:00",
+      "summary": "NeetCode shares his journey from Amazon and Google to building a startup, and why deep expertise still matters in the age of AI.",
+      "body_text": "Listen and watch now on YouTube , Spotify , and Apple . See the episode transcript at the top of this page, and timestamps for the episode at the bottom.\n• Antithesis – If you’re using agents to code, the problem isn’t writing the code but making sure it didn’t break anything. Antithesis runs your whole system in a hostile environment and identifies hard-to-find bugs before users hit them in produ",
+      "event_type": "earnings",
+      "publisher": "The Pragmatic Engineer",
+      "tickers": [
+        "1706",
+        "GOOGL",
+        "AMZN"
+      ],
+      "companies": [
+        "Apple",
+        "Google",
+        "Amazon"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "NVIDIA and AWS Collaborate to Bring AI to Production at Scale",
+      "link": "https://blogs.nvidia.com/blog/nvidia-aws-ai-production-scale",
+      "source": "NVIDIA Newsroom",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-24T08:05:37+08:00",
+      "summary": "Building AI systems at scale is demanding, requiring low-latency inference, fast vector search, strong GPU price-performance and infrastructure that can grow without multiplying operational complexity. NVIDIA’s latest work with Amazon Web Services (AWS) addresses each of those constraints. Across Amazon OpenSearch and Amazon EC2, NVIDIA AI infrastructure is giving enterprises more practical paths to deploy […]",
+      "body_text": "Share This Article\nX\nFacebook\nLinkedIn\nCopy link\nBuilding AI systems at scale is demanding, requiring low-latency inference, fast vector search, strong GPU price-performance and infrastructure that can grow without multiplying operational complexity.\nNVIDIA’s latest work with Amazon Web Services (AWS) addresses each of those constraints. Across Amazon OpenSearch and Amazon EC2, NVIDIA AI infrastru",
+      "event_type": "earnings",
+      "publisher": "NVIDIA Blog",
+      "tickers": [
+        "4500",
+        "NVDA",
+        "AMZN"
+      ],
+      "companies": [
+        "NVIDIA",
+        "Amazon",
+        "Meta"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "The CEO of AWS on why Amazon is hiring 11,000 interns and junior employees",
+      "link": "https://www.platformer.news/matt-garman-aws-ceo-interview-ai-jobs",
+      "source": "Platformer",
+      "category": "🧭 深度觀點與分析",
+      "published": "2026-06-24T08:00:32+08:00",
+      "summary": "Matt Garman argues that junior employees are as necessary as ever. But AWS now sells agents that can recruit, code, and process claims. Will the balance hold?",
+      "body_text": "Matt Garman argues that junior employees are as necessary as ever. But AWS now sells agents that can recruit, code, and process claims. Will the balance hold?\nThis is an interview about AI. My fiancé works at Anthropic. See my full ethics disclosure here .\nFew people have a better vantage point on the AI economy than Matt Garman. He joined Amazon as an MBA intern in 2005, before Amazon Web Service",
+      "event_type": "earnings",
+      "publisher": "Platformer",
+      "tickers": [
+        "AMZN"
+      ],
+      "companies": [
+        "Amazon"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Amazon, Google face scrutiny over AI capex amid tech selloff - Crypto Briefing",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81azRlaFFaZGFoOFRRZFVwZE5va3FJVW5fVF9tR0JRRXcyWUh4LUZONVZuY1c4cHF4bDFxVmI5NzVSOGNMZ0ZvSl9SZGVPd3FrUjJQWUF4YXN5Z2VGRG91Q2pEb0JIaXNaNHNoVEdoeGJMdlpOWnc",
+      "source": "AI 產業化與投資信號",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-06-24T06:23:15+08:00",
+      "summary": "Amazon, Google face scrutiny over AI capex amid tech selloff&nbsp;&nbsp;Crypto Briefing",
+      "body_text": "",
+      "event_type": "capex",
+      "publisher": "Google News",
+      "tickers": [
+        "AMZN",
+        "GOOGL"
+      ],
+      "companies": [
+        "Amazon",
+        "Google"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Why corporate AI super PACs spent $27 million on a local election",
+      "link": "https://www.theverge.com/policy/954970/ai-super-pacs-alex-bores-new-york-12th-district",
+      "source": "The Verge AI",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-06-24T01:00:00+08:00",
+      "summary": "Hello and welcome to Regulator, the newsletter for Verge subscribers chronicling the misadventures of their favorite tech overlords and Washington swamp creatures. (\"Favorite\" is, of course, subjective.) Not a subscriber yet? Sign up here, especially if you want the hot scoop on quality Amazon Prime Day deals recommended by the wonderful humans of The Verge's [&#8230;]",
+      "body_text": "Posts from this topic will be added to your daily email digest and your homepage feed.\nSee All Policy\nPosts from this topic will be added to your daily email digest and your homepage feed.\nSee All AI\nPosts from this topic will be added to your daily email digest and your homepage feed.\nSee All Column\nTonight’s NY-12 House primary will test the influence of corporate tech money in politics.\nTonight",
+      "event_type": "earnings",
+      "publisher": "The Verge",
+      "tickers": [
+        "AMZN"
+      ],
+      "companies": [
+        "Amazon",
+        "Meta"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "AWS ASIC伺服器量產在即！　散熱、組裝、滑軌供應鏈摩拳擦掌",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000759442_D665TA9U3IEK8M3C15677",
+      "source": "DIGITIMES 半導體",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-23T03:00:00+08:00",
+      "summary": "亞馬遜（Amazon）AWS最新款的特用晶片（ASIC）「Trainium...",
+      "body_text": "亞馬遜（Amazon）AWS最新款的特用晶片（ASIC）「Trainium 3」所搭載的AI伺服器傳出量產消息。\n熟悉AI伺服器供應鏈業者透露，主機板級的L6訂單從2026年5月出貨，機櫃級的L11訂單將於7月量產，目前仍在出貨爬坡期，第3季可望放量，且一路將會上衝到第4季、甚至到2027年第1季，為下半年除NVIDIA之外，最具動能的伺服器出貨潮之一。\n雲端服務大廠（CSP）自行開發的ASIC伺服器，是2026年高階AI伺服器的主要推動力，其中AWS為全球CSP龍頭，其自行開發的ASIC：Trainium 3所搭配的伺服器，2026年5月已開始量產，供應鏈正摩拳擦掌，準備迎接大客戶拉貨潮。\nAWS的Trainium 3伺服器供應鏈，諸如散熱廠奇鋐、邁科、訊凱國際（Cooler Master），滑軌（導軌）廠川湖、南俊國際，L6組裝廠智邦，L11組裝廠緯穎，都將在2026年下半開始陸續出貨",
+      "event_type": "earnings",
+      "publisher": "DIGITIMES Inc.",
+      "tickers": [
+        "AMZN"
+      ],
+      "companies": [
+        "Amazon",
+        "NVIDIA",
+        "Google"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Alphabet Sinks 6%, Amazon Slides 4% Amid AI Capex Anxiety Across the Hyperscalers - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV3FUVWxhb2RObDhKeW5FYVY3NDZwSUxmemhDaFZOWm5KdkZMZ05BQy04VmNiZTN2eVZiWFpOeGdhaDdEZVVMZ0dYdkpDWXZnOE1GQ1poRzZDVTVHbVlYc2hFdkpOaGhxTFJDbmNrQVZRam9lbThfN3M0cUtrVEdtUVJnV1NhcUNaTDNtM19TOVBjenc2LUltSVFTVQ",
+      "source": "AI 產業化與投資信號",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-06-23T00:00:05+08:00",
+      "summary": "Alphabet Sinks 6%, Amazon Slides 4% Amid AI Capex Anxiety Across the Hyperscalers&nbsp;&nbsp;Yahoo Finance",
+      "body_text": "",
+      "event_type": "capex",
+      "publisher": "Google News",
+      "tickers": [
+        "GOOGL",
+        "AMZN"
+      ],
+      "companies": [
+        "Alphabet",
+        "Amazon"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Amazon Stock Analysis 2026: AWS Acceleration and AI Capex - Top1 Markets",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTGdDZ05fSVJDLTQybjRrT3YydnpOZjdaQ2FyM1VlS1VSTHNaX1hhUlYwa3UxZFc5OXZhamJ1Z2hoUXRRUE1fcS1mdnAzcHZKak5iWVB3RDZiby04UjZESU8zeDcweEFJRUZFaUw3TVJlQUJtSEJYSmcwVlpIRVVmcEdsNXZkamkxQklnLQ",
+      "source": "AI 產業化與投資信號",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-06-20T17:58:17+08:00",
+      "summary": "Amazon Stock Analysis 2026: AWS Acceleration and AI Capex&nbsp;&nbsp;Top1 Markets",
+      "body_text": "",
+      "event_type": "capex",
+      "publisher": "Google News",
+      "tickers": [
+        "AMZN"
+      ],
+      "companies": [
+        "Amazon"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "模型已商品化，算力不再是萬靈丹：a16z 前合夥人曝 AI 新創的真正護城河",
+      "link": "https://technews.tw/2026/06/20/enterprises-spend-400-billion-ai-most-rarely-use-former-a16z-partner-highlights-true-pmf-threshold-startups",
+      "source": "科技新報",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-20T11:00:12+08:00",
+      "summary": "Meta、Google、Microsoft、亞馬遜（Amazon），2025 年的 AI 基礎建設資本支出合計 [&#8230;]",
+      "body_text": "",
+      "event_type": "capex",
+      "publisher": "",
+      "tickers": [
+        "META",
+        "GOOGL",
+        "MSFT",
+        "AMZN"
+      ],
+      "companies": [
+        "Meta",
+        "Google",
+        "Microsoft",
+        "Amazon"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Catalyst Watch: Micron earnings, Amazon Prime Day, and stress tests for major banks",
+      "link": "https://seekingalpha.com/news/4604927-catalyst-watch-micron-earnings-amazon-prime-day-and-stress-tests-for-major-banks?feed_item_type=news",
+      "source": "Seeking Alpha",
+      "category": "💰 財經與總經",
+      "published": "2026-06-20T00:00:10+08:00",
+      "summary": "",
+      "body_text": "",
+      "event_type": "earnings",
+      "publisher": "",
+      "tickers": [
+        "AMZN"
+      ],
+      "companies": [
+        "Amazon"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Amazon’s Newest Gambit: Selling AI Chips",
+      "link": "https://www.eetimes.com/amazon-newest-gambit-selling-ai-chips",
+      "source": "EE Times",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-19T20:19:36+08:00",
+      "summary": "The world’s largest hyperscaler wants to seize the semiconductor moment by selling AI accelerators at scale. The post Amazon’s Newest Gambit: Selling AI Chips appeared first on EE Times.",
+      "body_text": "Nvidia’s $5 trillion chip empire apparently has a new challenge: Two of its largest customers are planning to sell their in-house AI chips directly to data center companies. In April this year, Google unveiled plans to sell its custom tensor processing units (TPUs) to select customers, and now Amazon is in talks to sell its Trainium AI chips directly to other companies for use in their data center",
+      "event_type": "earnings",
+      "publisher": "EE Times",
+      "tickers": [
+        "AMZN"
+      ],
+      "companies": [
+        "Amazon",
+        "NVIDIA",
+        "Google",
+        "Apple",
+        "Meta"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Amazon employees say they’re facing termination for backing data center limits",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/952180/amazon-seattle-data-center-moratorium-aecj-disciplinary-action",
+      "source": "The Verge AI",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-06-19T00:00:00+08:00",
+      "summary": "When three Amazon software engineers testified earlier this month at Seattle City Council hearings about data centers, they started their testimony by citing a city law barring employment discrimination over political speech. Now, they're accusing their employer of breaking that law by retaliating against them. On June 10th - one week after the hearing, and [&#8230;]",
+      "body_text": "Posts from this topic will be added to your daily email digest and your homepage feed.\nSee All AI\nPosts from this topic will be added to your daily email digest and your homepage feed.\nSee All Report\nPosts from this topic will be added to your daily email digest and your homepage feed.\nSee All Tech\nAfter speaking up for regulation on data centers, Seattle activists say they were called into meetin",
+      "event_type": "earnings",
+      "publisher": "The Verge",
+      "tickers": [
+        "AMZN"
+      ],
+      "companies": [
+        "Amazon",
+        "Microsoft"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "SpaceX rises 4% to leapfrog Amazon in market cap, closes short of Microsoft",
+      "link": "https://www.cnbc.com/2026/06/16/spacex-stock-rally-market-cap.html",
+      "source": "CNBC Top News",
+      "category": "💰 財經與總經",
+      "published": "2026-06-17T06:03:23+08:00",
+      "summary": "CEO Elon Musk said Sunday that the company \"might be able to reach approximately\" $1 trillion revenue in 2030.",
+      "body_text": "",
+      "event_type": "earnings",
+      "publisher": "",
+      "tickers": [
+        "AMZN",
+        "MSFT"
+      ],
+      "companies": [
+        "Amazon",
+        "Microsoft"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "SpaceX valuation balloons to $2.6T, briefly passes Amazon",
+      "link": "https://techcrunch.com/2026/06/16/spacex-valuation-balloons-to-2-6t-briefly-passes-amazon",
+      "source": "TechCrunch AI",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-06-17T04:11:00+08:00",
+      "summary": "SpaceX's valuation has increased by $1 trillion since its shares started trading on Friday.",
+      "body_text": "SpaceX briefly passed Amazon to become the fifth-most valuable company in the world, and nearly eclipsed Microsoft, before the company’s shares pared back those gains before the market closed Tuesday.\nThe newly public company’s stock had already climbed 20% on Monday — its first full day of trading. Tuesday’s news that SpaceX was acquiring AI coding company Cursor , along with the start of options",
+      "event_type": "earnings",
+      "publisher": "TechCrunch",
+      "tickers": [
+        "AMZN"
+      ],
+      "companies": [
+        "Amazon",
+        "Microsoft",
+        "Google",
+        "Tesla"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "NEW: Inside the 24-hrs before WH slapped export controls on Anthropic - Last Thursday, Amazon CEO Andy Jassy raised concerns about Fable jailbreak to Trump admin - Friday AM, Sean Cairncross, Bessent, Susie etc. held WH call to discuss - Then White H - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB0WWVId3p2MlcwQm5SNFMzb0cwTnVxbF9IR21VQ3QteVNGazNoZlJpSV9OUHlqa1pZOUVOcEdPYWh6Z2k0UEdJa1lRTWowMW5hSmd1ajRvLWFWNmxiY3NiZ3p3",
+      "source": "X @AnthropicAI",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-14T07:41:16+08:00",
+      "summary": "NEW: Inside the 24-hrs before WH slapped export controls on Anthropic - Last Thursday, Amazon CEO Andy Jassy raised concerns about Fable jailbreak to Trump admin - Friday AM, Sean Cairncross, Bessent, Susie etc. held WH call to discuss - Then White H&nbsp;&nbsp;x.com",
+      "body_text": "",
+      "event_type": "policy",
+      "publisher": "Google News",
+      "tickers": [
+        "AMZN"
+      ],
+      "companies": [
+        "Amazon"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Amazon security research reportedly led to the White House’s Anthropic Fable ban",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/949601/amazon-anthropic-fablemythos-government-ban",
+      "source": "The Verge AI",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-06-14T05:39:26+08:00",
+      "summary": "According to the Wall Street Journal, the export control directive that led to Anthropic cutting off access to Fable 5 and Mythos 5 was triggered in part by cybersecurity research from Amazon and conversations between CEO Andy Jassy and the White House. According to the report, the paper from Amazon claims that, through a series [&#8230;]",
+      "body_text": "Posts from this topic will be added to your daily email digest and your homepage feed.\nSee All AI\nPosts from this topic will be added to your daily email digest and your homepage feed.\nSee All News\nPosts from this topic will be added to your daily email digest and your homepage feed.\nSee All Policy\nCEO Andy Jassy spoke with officials about security concerns shortly before the export control direct",
+      "event_type": "policy",
+      "publisher": "The Verge",
+      "tickers": [
+        "AMZN"
+      ],
+      "companies": [
+        "Amazon"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "科技領袖向川普政府示警　憂Anthropic先進模型風險",
+      "link": "https://www.cna.com.tw/news/aopl/202606140007.aspx",
+      "source": "中央社 國際",
+      "category": "🌏 地緣政治與科技政策",
+      "published": "2026-06-14T04:29:35+08:00",
+      "summary": "（中央社華盛頓13日綜合外電報導）知情人士透露，亞馬遜（Amazon）執行長賈西（Andy Jassy）本週與多位科技業領袖會見美國川普政府高層時，對人工智慧（AI）公司Anthropic最先進模型可能帶來的安全風險表達憂慮。",
+      "body_text": "（中央社華盛頓13日綜合外電報導）知情人士透露，亞馬遜（Amazon）執行長賈西（Andy Jassy）本週與多位科技業領袖會見美國川普政府高層時，對人工智慧（AI）公司Anthropic最先進模型可能帶來的安全風險表達憂慮。\n針對相關評論請求，亞馬遜未立即回應路透社置評請求。\n川普政府昨天以國安為由，下令Anthropic必須禁止所有外籍人士使用旗下最新AI模型Fable 5和Mythos 5，無論這些外籍人士是居住在美國境內還是境外。\n作為回應，Anthropic宣布將在全球範圍內停用相關模型的存取權限。\nAnthropic昨天在部落格發文指出，美國政府認為有方法可以繞過（也就是「越獄」）防護機制，若真如此，不肖人士就能利用AI模型Fable 5辨識軟體漏洞。\nAnthropic在部落格文章中表示，美國政府的限制以出口管制形式實施。負責出口管制的美國商務部工業暨安全局（BIS）尚未針對",
+      "event_type": "policy",
+      "publisher": "中央社 CNA",
+      "tickers": [
+        "AMZN"
+      ],
+      "companies": [
+        "Amazon"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Amazon CEO reportedly raised Anthropic model concerns before government crackdown",
+      "link": "https://techcrunch.com/2026/06/13/amazon-ceo-reportedly-raised-anthropic-model-concerns-before-government-crackdown",
+      "source": "TechCrunch AI",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-06-14T03:11:41+08:00",
+      "summary": "Amazon CEO Andy Jassy may have been the source of security concerns that led Anthropic to cut off worldwide access to two models on Friday.",
+      "body_text": "Amazon CEO Andy Jassy may have been the source of security concerns that led Anthropic to cut off worldwide access to two models on Friday.\nThe Wall Street Journal reports that Jassy told Treasury Secretary Scott Bessent and other government officials that Amazon researchers used Anthropic’s Claude Fable 5 to obtain information that could be used in cyberattacks. The government subsequently impose",
+      "event_type": "policy",
+      "publisher": "TechCrunch",
+      "tickers": [
+        "AMZN"
+      ],
+      "companies": [
+        "Amazon"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Amazon data centers used 2.5bn gallons of water in 2025",
+      "link": "https://www.datacenterdynamics.com/en/news/amazon-data-centers-used-25bn-gallons-of-water-in-2025",
+      "source": "Data Center Dynamics",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-13T01:40:30+08:00",
+      "summary": "AWS shares the small number, as anti-data center protests focus on water usage",
+      "body_text": "AWS shares the small number, as anti-data center protests focus on water usage\nAmazon's data centers consumed 2.5 billion gallons of water last year, the company said.\nAt the facilities the company owns and operates directly, the total amount of water Amazon withdrew decreased two percent from 2024 to 2025, despite the number of data centers increasing. The company did not disclose any change in w",
+      "event_type": "filing",
+      "publisher": "",
+      "tickers": [
+        "AMZN"
+      ],
+      "companies": [
+        "Amazon",
+        "Google",
+        "Meta"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Smart Money Bets On Amazon At $240 Amid AI CapEx Concerns | Smart Money Option - Moomoo",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNM2tTQVgtbzJwTDRDZjRWTC1VRkI1X01hLWFPeExQVVd6WkFXdm85ei1hMHlxUHl2MlJOR0pfakh3elJQa2N5R29COGNPcHAxbUNKOHlXMkdGRTA2ekd1YUZFc1hLRlI0V1NhMmtQMmhqQlFDLWRSYl9iZ3AwYWdEZDNjMGZZdU84cWJiRWlKVHlicTJrM1JQcUc1MGhTUktKMC1n?oc=5",
+      "source": "AI 產業化與投資信號",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-06-11T11:47:00+08:00",
+      "summary": "Smart Money Bets On Amazon At $240 Amid AI CapEx Concerns | Smart Money Option&nbsp;&nbsp;Moomoo",
+      "body_text": "",
+      "event_type": "capex",
+      "publisher": "",
+      "tickers": [
+        "AMZN"
+      ],
+      "companies": [
+        "Amazon"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Fresh off bond sale, Amazon borrows $17.5B from banks as AI spending continues",
+      "link": "https://techcrunch.com/2026/06/10/fresh-off-bond-sale-amazon-borrows-17-5-billion-from-banks-as-ai-spending-continues",
+      "source": "TechCrunch AI",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-06-11T04:19:31+08:00",
+      "summary": "Companies are burning through exorbitant sums of money to keep pace in the AI arms race. Debt is climbing.",
+      "body_text": "Companies are burning through exorbitant sums of money to keep pace in the AI arms race. Debt is climbing . Amidst this flurry of activity, Amazon has signed a deal to borrow some $17.5 billion from a number of financial lenders, according to Bloomberg .\nThe banks behind the loan reportedly include Citigroup, JPMorgan Chase, Wells Fargo, HSBC, and BofA Securities. The deal has been characterized a",
+      "event_type": "capex",
+      "publisher": "TechCrunch",
+      "tickers": [
+        "AMZN"
+      ],
+      "companies": [
+        "Amazon",
+        "JPMorgan",
+        "Google",
+        "Alphabet",
+        "Meta"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Amazon secures $17.5 billion credit line to fund AI capex - mezha.net",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFByN3BlZWEzdUpSNzZuVHcxdDVhQVJYeWpoUGstQk43OVZISkYxS1JnaTJzQ1lQSWdkVFZiUEpEVFZsbUJiQnFETWR3UEtYY2owVVdpVEIxREdpYnpKeDNUa0cydllyaFV2YXc?oc=5",
+      "source": "AI 產業化與投資信號",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-06-10T21:43:46+08:00",
+      "summary": "Amazon secures $17.5 billion credit line to fund AI capex&nbsp;&nbsp;mezha.net",
+      "body_text": "",
+      "event_type": "capex",
+      "publisher": "",
+      "tickers": [
+        "AMZN"
+      ],
+      "companies": [
+        "Amazon"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Amazon’s Insane AI CapEx - Genius Or Catastrophic? Amber Alert Bc (0VnhBdPsiX) - Mshale",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMYmk5NHZmSllHa3JNeUJZbVN0THJtbUpkT0VXMnkzMUo1eE1SMENOd0RPQjhva1U4bTdLWjI3Z1VUbHlnTGJMNXBNM0ZEV3FNSkJWV05kTGxudExKMVVKWg?oc=5",
+      "source": "AI 產業化與投資信號",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-06-05T10:13:07+08:00",
+      "summary": "Amazon’s Insane AI CapEx - Genius Or Catastrophic? Amber Alert Bc (0VnhBdPsiX)&nbsp;&nbsp;Mshale",
+      "body_text": "",
+      "event_type": "capex",
+      "publisher": "",
+      "tickers": [
+        "AMZN"
+      ],
+      "companies": [
+        "Amazon"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Amazon engineers in Seattle slam employer for building AI data centers while laying off 30,000 staffers",
+      "link": "https://www.cnbc.com/2026/06/03/amazon-engineers-in-seattle-slam-employer-for-ai-data-amid-layoffs.html",
+      "source": "CNBC Top News",
+      "category": "💰 財經與總經",
+      "published": "2026-06-04T08:00:02+08:00",
+      "summary": "Amazon engineers called out their employer for conducting mass layoffs while it commits to spending $200 billion this year on AI infrastructure.",
+      "body_text": "A group of Amazon engineers appeared at Seattle City Council hearings on Wednesday to throw their support behind efforts to regulate the development of giant AI data centers in the area, which are getting constructed while their employer is engaged in mass layoffs.\n\"It's been reported that this year, Amazon is spending $200 billion dollars on capital, with most of it going to data centers and AI,\"",
+      "event_type": "capex",
+      "publisher": "CNBC",
+      "tickers": [
+        "AMZN"
+      ],
+      "companies": [
+        "Amazon",
+        "Microsoft",
+        "Google",
+        "Alphabet",
+        "Meta"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Amazon will show AI product images when you search for some reason",
+      "link": "https://techcrunch.com/2026/06/03/amazon-will-show-ai-product-images-when-you-search-for-some-reason",
+      "source": "TechCrunch AI",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-06-03T23:50:26+08:00",
+      "summary": "Amazon will use visual search and AI to show AI-generated product images that match your search queries. The retailer says it will help guide users to products.",
+      "body_text": "In what may be one of the more questionable uses of AI to date, Amazon announced on Wednesday that it will display AI-generated images of products within its shopping app based on users’ search queries. That’s right — a retailer where people shop for real-world products thinks that displaying fake photos will “help” consumers better find what they’re looking for.\nHere’s how Amazon says in a blog p",
+      "event_type": "earnings",
+      "publisher": "TechCrunch",
+      "tickers": [
+        "AMZN"
+      ],
+      "companies": [
+        "Amazon",
+        "Microsoft"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Wolfe Names Amazon (AMZN) a Top Internet Sector Pick",
+      "link": "https://www.insidermonkey.com/blog/wolfe-names-amazon-amzn-a-top-internet-sector-pick-1769525",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-05-27T18:27:57+08:00",
+      "summary": "Amazon.com Inc. (NASDAQ:AMZN) ranks among the best stocks for a couch potato portfolio. On May 15, Wolfe Research issued its newest internet sector study, which included Amazon.com Inc. (NASDAQ:AMZN) as one of its top picks. The firm anticipates that AWS acceleration will boost sales and EBITDA expectations. Wolfe forecasts AWS revenue growth in Q2 of [&#8230;]",
+      "body_text": "",
+      "event_type": "earnings",
+      "publisher": "",
+      "tickers": [
+        "AMZN"
+      ],
+      "companies": [
+        "Amazon"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Consumers sue Amazon for not refunding Trump tariff costs",
+      "link": "https://www.investing.com/news/stock-market-news/consumers-sue-amazon-for-not-refunding-trump-tariff-costs-4694313",
+      "source": "Investing.com",
+      "category": "💰 財經與總經",
+      "published": "2026-05-16T08:42:26+08:00",
+      "summary": "",
+      "body_text": "",
+      "event_type": "policy",
+      "publisher": "",
+      "tickers": [
+        "AMZN"
+      ],
+      "companies": [
+        "Amazon"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "David Tepper’s Appaloosa nearly doubles Amazon stake, adds Sandisk in the first quarter",
+      "link": "https://www.cnbc.com/2026/05/15/david-teppers-appaloosa-nearly-doubles-amazon-stake-in-q1-adds-sandisk.html",
+      "source": "CNBC Top News",
+      "category": "💰 財經與總經",
+      "published": "2026-05-16T05:40:10+08:00",
+      "summary": "Amazon became Appaloosa's largest disclosed equity holding at the end of March, a regulatory filing showed.",
+      "body_text": "Got a confidential news tip? We want to hear from you.\nSign up for free newsletters and get more CNBC delivered to your inbox\nGet this delivered to your inbox, and more info about our products and services.\n© 2026 Versant Media, LLC. All Rights Reserved. A Versant Media Company.\nData is a real-time snapshot *Data is delayed at least 15 minutes. Global Business and Financial News, Stock Quotes, and",
+      "event_type": "earnings",
+      "publisher": "CNBC",
+      "tickers": [
+        "AMZN"
+      ],
+      "companies": [
+        "Amazon"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Trump went big on tech stocks in first quarter of 2026, new filings show",
+      "link": "https://www.cnbc.com/2026/05/15/trump-stock-trade-tech-oge.html",
+      "source": "CNBC Top News",
+      "category": "💰 財經與總經",
+      "published": "2026-05-16T03:34:05+08:00",
+      "summary": "Trump bought shares of Amazon, Meta, Oracle, Broadcom, Motorola and Dell worth millions, new ethics disclosure filings show.",
+      "body_text": "",
+      "event_type": "earnings",
+      "publisher": "",
+      "tickers": [
+        "AMZN",
+        "META"
+      ],
+      "companies": [
+        "Amazon",
+        "Meta"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Amazon Bedrock introduces new advanced prompt optimization and migration tool",
+      "link": "https://aws.amazon.com/blogs/aws/amazon-bedrock-introduces-new-advanced-prompt-optimization-and-migration-tool",
+      "source": "AWS Blog",
+      "category": "🏢 科技廠動態",
+      "published": "2026-05-15T06:03:39+08:00",
+      "summary": "Amazon Bedrock Advanced Prompt Optimization enables customers to optimize their prompts for their current model or migrate prompts to new models faster than before with built-in evaluation feedback loops. Optimize your prompts and compare results for up to 5 models simultaneously.",
+      "body_text": "Today, we’re announcing Amazon Bedrock Advanced Prompt Optimization , a new tool that you can use to optimize your prompts for any model on Amazon Bedrock , while comparing your original prompts to optimized prompts across up to 5 models simultaneously. With the new prompt optimization, you can migrate to a new model or improve performance from your current model. You can test them to make sure th",
+      "event_type": "earnings",
+      "publisher": "Amazon Web Services",
+      "tickers": [
+        "AMZN"
+      ],
+      "companies": [
+        "Amazon"
+      ],
+      "guidance_direction": null
+    },
+    {
       "title": "AiOnX secures hyperscale tenant for Irish data center campus outside Dublin",
       "link": "https://www.datacenterdynamics.com/en/news/aionx-secures-hyperscale-tenant-for-irish-data-center-campus-outside-dublin",
       "source": "Data Center Dynamics",
@@ -54,6 +638,7 @@
       "summary": "Tenant likely Amazon, first phase due to launch later this year",
       "body_text": "Tenant likely Amazon, first phase due to launch later this year\nData center firm AiOnX has secured a US hyperscaler for its debut campus outside Dublin, Ireland.\nThe company is owned by the SWI group, which is also looking to pivot some of its logistics and warehouse sites into data center developments.\nSWI is also set to acquire a cryptominer in the US and pivot some of those company's sites to A",
       "event_type": "earnings",
+      "publisher": "",
       "tickers": [
         "AMZN"
       ],
@@ -71,6 +656,7 @@
       "summary": "Amazon Stock's Real 2026 Test: Can Logistics Pay for the AI Capex Boom?&nbsp;&nbsp;techi.com",
       "body_text": "",
       "event_type": "capex",
+      "publisher": "",
       "tickers": [
         "AMZN"
       ],
@@ -88,6 +674,7 @@
       "summary": "When OpenAI was busy experimenting with AI-powered gaming bots, Microsoft CEO Satya Nadella and OpenAI CEO Sam Altman were in the early days of forming an AI partnership. Court documents from the ongoing Musk v. Altman trial have provided a rare look at the communications between Microsoft's top executives about investing in OpenAI and fears [&#8230;]",
       "body_text": "Posts from this topic will be added to your daily email digest and your homepage feed.\nSee All Report\nPosts from this topic will be added to your daily email digest and your homepage feed.\nSee All AI\nPosts from this topic will be added to your daily email digest and your homepage feed.\nSee All Gaming\nThe early days of Microsoft’s OpenAI partnership have been revealed in detail in court documents t",
       "event_type": "earnings",
+      "publisher": "The Verge",
       "tickers": [
         "MSFT",
         "AMZN"
@@ -108,6 +695,7 @@
       "summary": "Amazon looked behind in AI in the training era, but is well place in the inference era, thanks to its continued investment in the long-term.",
       "body_text": "When it comes to the AI soap opera — there is news every day, and the company on top and the bottom seems to shift by the quarter if not the month — the news that I find most intriguing and instructive this week is about physical goods and logistics. From Bloomberg :\nAmazon.com Inc. unveiled a suite of logistics services that will let businesses buy its existing freight and distribution offerings ",
       "event_type": "earnings",
+      "publisher": "Stratechery by Ben Thompson",
       "tickers": [
         "AMZN"
       ],
@@ -125,6 +713,7 @@
       "summary": "CEO Andy Jassy said Amazon’s massive AI spending reflects a once-in-a-generation opportunity and will ultimately reward investors.",
       "body_text": "Andy Jassy said Amazon's massive spending on artificial intelligence isn't something investors should fear — it's exactly why they'll be rewarded over time.\n\"We believe that AI is the biggest technology transformation in our lifetimes,\" the CEO said on \" Mad Money .\" \"It's going to reinvent every single customer experience we know and altogether new ones we never imagined.\"\nIn February, Amazon ann",
       "event_type": "earnings",
+      "publisher": "CNBC",
       "tickers": [
         "AMZN"
       ],
@@ -142,6 +731,7 @@
       "summary": "Amazon vs. Microsoft and the Great AI Capex Divergence&nbsp;&nbsp;24/7 Wall St.",
       "body_text": "",
       "event_type": "capex",
+      "publisher": "Google News",
       "tickers": [
         "AMZN",
         "MSFT"
@@ -161,6 +751,7 @@
       "summary": "Google, Amazon, Microsoft, and Meta plan to spend a combined $725 billion on capital expenditure in 2026, a 77% increase over last year's record $410 billion.",
       "body_text": "Meta cited the same pressure, raising its spending forecast by $10 billion. Google Cloud grew 63%.\nWhen you purchase through links on our site, we may earn an affiliate commission. Here’s how it works .\nGoogle , Amazon , Microsoft , and Meta plan to spend a combined $725 billion on capital expenditure in 2026, a 77% increase over last year's record $410 billion, according to first-quarter earnings",
       "event_type": "earnings",
+      "publisher": "Tom's Hardware",
       "tickers": [
         "MSFT",
         "META",
@@ -187,6 +778,7 @@
       "summary": "Amazon, Google and Microsoft all reported better-than-expected first-quarter cloud results, signaling an acceleration of AI demand",
       "body_text": "",
       "event_type": "earnings",
+      "publisher": "",
       "tickers": [
         "GOOGL",
         "MSFT",
@@ -208,6 +800,7 @@
       "summary": "Amazon's cloud sales are growing the most in 15 quarters. Investors sent the stock down on AI capex fears&nbsp;&nbsp;Fortune",
       "body_text": "",
       "event_type": "earnings",
+      "publisher": "",
       "tickers": [
         "AMZN"
       ],
@@ -225,6 +818,7 @@
       "summary": "Google, Amazon, Microsoft, and Meta collectively plan to spend $725 billion on capex in 2026, up 77% from last year's record $410 billion.",
       "body_text": "",
       "event_type": "capex",
+      "publisher": "",
       "tickers": [
         "GOOGL",
         "MSFT",
@@ -235,485 +829,6 @@
         "Google",
         "Microsoft",
         "Meta",
-        "Amazon"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "The 'Prove It' Quarter: How Meta, Microsoft, Amazon, And Alphabet Backed AI Capex With Real Run Rates - Benzinga",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNa2tsNkFRSGVnRnZWTlZtaWhheG5KWkF1SjRTTFlLWGpnUDhiaHB2VmhVLVNvWjlNYzhfbkdPbUFkOEUzYUFRZjJ5R0RGUWFNdHNLQWE0Z2VXbjhlcXQ1MDdTWkctNnAxTEdPc2Z6U24xNGp3dy1CTVFvRWFHRm1PS0dkc1lobXVXbDAwVlVOdDR2UllqTE16SkVyQ2JrM19kSzdEYlQxMGNQbXhjMnFTVnRsdHFrQWJrV2JKNWg5eDVsMnNMMlFmcG9MdVBYNDl0ZV9wS0wtVVVpVnBxWFhJbFM5Rzl5djg?oc=5",
-      "source": "AI 產業化與投資信號",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-04-30T21:05:09+08:00",
-      "summary": "The 'Prove It' Quarter: How Meta, Microsoft, Amazon, And Alphabet Backed AI Capex With Real Run Rates&nbsp;&nbsp;Benzinga",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "META",
-        "MSFT",
-        "AMZN",
-        "GOOGL"
-      ],
-      "companies": [
-        "Meta",
-        "Microsoft",
-        "Amazon",
-        "Alphabet"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Amazon Earnings, Trainium and Commodity Markets, Additional Amazon Notes",
-      "link": "https://stratechery.com/2026/amazon-earnings-trainium-and-commodity-markets-additional-amazon-notes",
-      "source": "Stratechery",
-      "category": "🧭 深度觀點與分析",
-      "published": "2026-04-30T18:00:00+08:00",
-      "summary": "Amazon's earnings suggest that the shift away from training towards inference and agents means their bet on Trainium is paying off. Plus, additional notes on ads, agents, and sports rights.",
-      "body_text": "Amazon’s earnings suggest that the shift away from training towards inference and agents means their bet on Trainium is paying off. Plus, additional notes on ads, agents, and sports rights.\nSubscribe to Stratechery Plus for full access.\nWith Stratechery Plus you get access to the subscriber-only Stratechery Update and Stratechery Interviews , and the Sharp Tech, Sharp China, Dithering, Greatest of",
-      "event_type": "earnings",
-      "tickers": [
-        "AMZN"
-      ],
-      "companies": [
-        "Amazon"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Tech Earnings Show AI Is Driving A Massive Spending Race",
-      "link": "https://www.bloomberg.com/news/videos/2026-04-30/tech-earnings-show-ai-is-driving-a-massive-spending-race-video",
-      "source": "Bloomberg Markets",
-      "category": "💰 財經與總經",
-      "published": "2026-04-30T08:38:14+08:00",
-      "summary": "Amazon, Meta, Microsoft and Google's quarterly earnings all tell the same story. AI demand is exploding, and it’s driving a massive spending race. Ed Ludlow reports. (Source: Bloomberg)",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "AMZN",
-        "META",
-        "MSFT",
-        "GOOGL"
-      ],
-      "companies": [
-        "Amazon",
-        "Meta",
-        "Microsoft",
-        "Google"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "亞馬遜財報／擴建資料中心花大錢得到回報 雲端營收上季大增近30%",
-      "link": "https://money.udn.com/money/story/5599/9473262",
-      "source": "經濟日報 產經",
-      "category": "💰 財經與總經",
-      "published": "2026-04-30T08:36:15+08:00",
-      "summary": "亞馬遜（Amazon）第1季為擴建資料中心的算力，支出超出預期，不過旗下雲端事業的銷售因而出現三年多來最快成長。上季公司整體營收與獲利均優於市場預期。",
-      "body_text": "本文共1092字\n亞馬遜（Amazon）第1季為擴建資料中心的算力，支出超出預期，不過旗下雲端事業的銷售因而出現三年多來最快成長。上季公司整體營收與獲利均優於市場預期。\n亞馬遜股價在周三（29日）盤後交易先跌再漲，一度勁揚5%，後來漲幅收斂至2.7%；正常交易時收漲1.29%，報263.04美元。截至周三收盤，亞馬遜股價今年以來漲幅14%，居美股科技七雄前段班。\n亞馬遜周三表示，截至3月31日的過去12個月裡，公司在不動產與設備方面的支出達到1,510億美元，較去年同期增加579億美元，這些針對資料中心的開銷，目的在爭取人工智慧（AI）領導公司Anthropic和OpenAI更多業務。\n亞馬遜雲端事業AWS的營收，約占公司總體營收的五分之一，並貢獻大部分營業利益。今年第1季，AWS銷售額年增28%至376億美元，是2022年第2季以來的最大增幅。\nInvesting.com資深分析師Jes",
-      "event_type": "earnings",
-      "tickers": [
-        "AMZN"
-      ],
-      "companies": [
-        "Amazon",
-        "Google"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Amazon’s cloud business is surging — and so is its capital spending",
-      "link": "https://techcrunch.com/2026/04/29/amazons-cloud-business-is-surging-and-so-is-its-capital-spending",
-      "source": "TechCrunch AI",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-04-30T08:14:23+08:00",
-      "summary": "The e-commerce giant is making more money than expected from AWS but it's also spending a lot, and will continue to do so in the near term, its chief executive said.",
-      "body_text": "The first StrictlyVC of 2026 hits SF on April 30. Tickets are going fast. Register now.\nThe first StrictlyVC of 2026 hits SF on April 30. Tickets are going fast. Register now.\nAmazon was one of several tech giants that on Wednesday beat Wall Street’s first-quarter earnings expectations, offering more financial evidence that the AI boom continues to reward companies that supply the picks and shovel",
-      "event_type": "earnings",
-      "tickers": [
-        "AMZN"
-      ],
-      "companies": [
-        "Amazon"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "We're raising our price target on Amazon after its all-around killer quarter",
-      "link": "https://www.cnbc.com/2026/04/29/were-raising-our-price-target-on-amazon-by-50-after-killer-quarter.html",
-      "source": "CNBC Top News",
-      "category": "💰 財經與總經",
-      "published": "2026-04-30T07:50:50+08:00",
-      "summary": "The stock's April rally set a high bar heading into Wednesday's print. But the company's results resoundingly cleared it.",
-      "body_text": "Got a confidential news tip? We want to hear from you.\nSign up for free newsletters and get more CNBC delivered to your inbox\nGet this delivered to your inbox, and more info about our products and services.\n© 2026 Versant Media, LLC. All Rights Reserved. A Versant Media Company.\nData is a real-time snapshot *Data is delayed at least 15 minutes. Global Business and Financial News, Stock Quotes, and",
-      "event_type": "earnings",
-      "tickers": [
-        "AMZN"
-      ],
-      "companies": [
-        "Amazon"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Amazon chips no longer just a side dish, they're a $20B biz",
-      "link": "https://www.theregister.com/2026/04/29/amazon_chips_20b_business",
-      "source": "The Register",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-04-30T07:47:45+08:00",
-      "summary": "The Trainium train keeps a-rollin' Amazon is now among the top three datacenter chip businesses in the world, as its semiconductor business surpassed a $20 billion annual run rate ... and it would be closer to $50 billion if it included itself among the customers, CEO Andy Jassy said during the company’s first quarter earnings call on Wednesday.…",
-      "body_text": "Amazon is now among the top three datacenter chip businesses in the world, as its semiconductor business surpassed a $20 billion annual run rate ... and it would be closer to $50 billion if it included itself among the customers, CEO Andy Jassy said during the company’s first quarter earnings call on Wednesday.\n“If our chips business was a standalone business and sold chips produced this year to A",
-      "event_type": "earnings",
-      "tickers": [
-        "AMZN"
-      ],
-      "companies": [
-        "Amazon",
-        "Meta"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Amazon earnings beat expectations with strong cloud growth",
-      "link": "https://www.cnbc.com/2026/04/29/amazon-amzn-q1-earnings-report-2026.html",
-      "source": "CNBC Top News",
-      "category": "💰 財經與總經",
-      "published": "2026-04-30T06:57:06+08:00",
-      "summary": "Revenue in Amazon's cloud computing segment expanded 28% year over year, topping analysts' estimates.",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "AMZN"
-      ],
-      "companies": [
-        "Amazon"
-      ],
-      "guidance_direction": "up"
-    },
-    {
-      "title": "Traders brace for $800 billion in earnings-related stock movement",
-      "link": "https://www.cnbc.com/2026/04/29/traders-brace-for-800-billion-in-earnings-related-stock-movement.html",
-      "source": "CNBC Finance",
-      "category": "💰 財經與總經",
-      "published": "2026-04-30T01:24:27+08:00",
-      "summary": "Wenesday night is the main event for earnings season, with Alphabet, Amazon, Meta and Microsoft – four of the \"Magnificent Seven\" — set to report.",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "GOOGL",
-        "AMZN",
-        "META",
-        "MSFT"
-      ],
-      "companies": [
-        "Alphabet",
-        "Amazon",
-        "Meta",
-        "Microsoft"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "微軟不再獨家代理後 亞馬遜也將銷售OpenAI技術",
-      "link": "https://money.udn.com/money/story/5599/9470748",
-      "source": "經濟日報 產經",
-      "category": "💰 財經與總經",
-      "published": "2026-04-29T08:49:46+08:00",
-      "summary": "雲端服務巨人亞馬遜（Amazon）在人工智慧（AI）熱潮的前三年裡，看著追求OpenAI最新技術的客戶，將業務訂單轉向微軟（Microsoft），原因是微軟靠著搶先對OpenAI投資，掌握了OpenA",
-      "body_text": "本文共947字\n雲端服務巨人亞馬遜（Amazon）在人工智慧（AI）熱潮的前三年裡，看著追求OpenAI最新技術的客戶，將業務訂單轉向微軟（Microsoft），原因是微軟靠著搶先對OpenAI投資，掌握了OpenAI產品的獨家權利。\n如今，就在微軟同意放棄代售OpenAI產品獨家權利的隔天，亞馬遜就表示，終於能將ChatGPT開發商OpenAI的AI模型提供給自家雲端客戶。微軟是亞馬遜最大雲端市場競爭對手。\n亞馬遜雲端事業AWS執行長賈曼（Matt Garman）在彭博電視的訪談中說：「這是我們的客戶長期以來一直在要求的事。」他提及AWS從周二起就提供OpenAI部分最新模型的預覽，而最強大的GPT模型則會在「接下來幾周內」推出。\n微軟由於早期即對OpenAI進行大規模投資，因此微軟在AI的大型語言模型（LLM）時代搶得先機，旗下雲端事業 Azure取得銷售OpenAI最強模型的獨家權利",
-      "event_type": "earnings",
-      "tickers": [
-        "AMZN",
-        "MSFT"
-      ],
-      "companies": [
-        "Amazon",
-        "Microsoft"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "OpenAI ends its exclusive partnership with Microsoft",
-      "link": "https://arstechnica.com/ai/2026/04/no-longer-exclusive-microsoft-agrees-to-let-openai-see-other-cloud-providers",
-      "source": "Ars Technica AI",
-      "category": "🛠️ AI 工具與實戰",
-      "published": "2026-04-28T04:10:11+08:00",
-      "summary": "Amended agreement clears the way for OpenAI models to run on Amazon Bedrock.",
-      "body_text": "Amended agreement clears the way for OpenAI models to run on Amazon Bedrock.\nSince Microsoft invested $1 billion in OpenAI in 2019 , the exclusive partnership between the two firms has been one of the strongest and most consequential in the AI industry. Today, though, OpenAI and Microsoft jointly announced an amended agreement that will allow the company to go beyond Microsoft’s Azure and “serve a",
-      "event_type": "earnings",
-      "tickers": [
-        "MSFT",
-        "AMZN"
-      ],
-      "companies": [
-        "Microsoft",
-        "Amazon"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Microsoft and OpenAI end exclusivity agreement, opening up potential partnerships with Amazon and Google — Microsoft will continue to receive revenue share through 2030",
-      "link": "https://www.tomshardware.com/tech-industry/microsoft-and-openai-end-exclusivity-agreement-opening-up-potential-partnerships-with-amazon-and-google-microsoft-will-continue-to-receive-revenue-share-through-2030",
-      "source": "Tom's Hardware",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-04-28T00:13:56+08:00",
-      "summary": "Microsoft and OpenAI are ending their long-standing exclusivity agreement, allowing OpenAI to leverage cloud providers like Amazon and Google.",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "MSFT",
-        "AMZN",
-        "GOOGL"
-      ],
-      "companies": [
-        "Microsoft",
-        "Amazon",
-        "Google"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Learnings from conducting ~1,000 interviews at Amazon",
-      "link": "https://newsletter.pragmaticengineer.com/p/learnings-from-conducting-1000-interviews",
-      "source": "The Pragmatic Engineer",
-      "category": "🧭 深度觀點與分析",
-      "published": "2026-04-21T20:49:16+08:00",
-      "summary": "Steve Huynh, formerly Principal Engineer at Amazon, shares observations from 10+ years of interviewing software engineers, and an excerpt from his new book, Technical Behavioral Interview",
-      "body_text": "Steve Huynh, formerly Principal Engineer at Amazon, shares observations from Bar Raiser, and an excerpt from his new book, Technical Behavioral Interview\nTech interviews have two parts: the technical interview – with a focus on things like coding, software architecture, problem solving – and the behavioral part – with a focus on past experience, and the situations that show you’d be a good fit at ",
-      "event_type": "earnings",
-      "tickers": [
-        "AMZN"
-      ],
-      "companies": [
-        "Amazon"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "AI chip startup Cerebras files for IPO",
-      "link": "https://techcrunch.com/2026/04/18/ai-chip-startup-cerebras-files-for-ipo",
-      "source": "TechCrunch AI",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-04-19T03:19:11+08:00",
-      "summary": "In recent months, the company announced an agreement with Amazon Web Services to use Cerebras chips in Amazon data centers, as well as a deal with OpenAI reportedly worth more than $10 billion.",
-      "body_text": "The first StrictlyVC of 2026 hits SF on April 30. Tickets are going fast. Register now.\nSave up to $680 on your Disrupt 2026 pass. Ends 11:59 p.m. PT tonight. REGISTER NOW .\nCerebras Systems , a startup building what CEO Andrew Feldman describes as “the fastest AI hardware for training and inference,” has filed to go public .\nThe company previously filed for an initial public offering in 2024, but",
-      "event_type": "earnings",
-      "tickers": [
-        "AMZN"
-      ],
-      "companies": [
-        "Amazon",
-        "NVIDIA"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Data center lobby secured EU provision to keep environmental impact data confidential - report",
-      "link": "https://www.datacenterdynamics.com/en/news/data-center-lobby-secured-eu-provision-to-keep-environmental-impact-data-confidential-report",
-      "source": "Data Center Dynamics",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-04-18T16:00:28+08:00",
-      "summary": "Includes the likes of Microsoft, Amazon, Google, and Meta",
-      "body_text": "Includes the likes of Microsoft, Amazon, Google, and Meta\nSeveral of the largest data center operators have been accused of using a secrecy provision in EU law to block public access to crucial information about the environmental impact of their data centers.\nAccording to reporting from Investigate Europe , Microsoft and DigitalEurope, a lobbying group that includes the likes of Amazon, Google, an",
-      "event_type": "earnings",
-      "tickers": [
-        "MSFT",
-        "AMZN",
-        "GOOGL",
-        "META"
-      ],
-      "companies": [
-        "Microsoft",
-        "Amazon",
-        "Google",
-        "Meta"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "These stocks reporting next week are seeing their earnings momentum rise",
-      "link": "https://www.cnbc.com/2026/04/17/these-stocks-reporting-next-week-are-seeing-their-earnings-momentum-rise.html",
-      "source": "CNBC Top News",
-      "category": "💰 財經與總經",
-      "published": "2026-04-18T04:01:39+08:00",
-      "summary": "Stocks reporting earnings next week that are also seeing accelerating earnings momentum include Vertiv and Amazon.",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "AMZN"
-      ],
-      "companies": [
-        "Amazon"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Amazon (NSDQ:AMZN) US$200B AI Capex Bill, and Why AWS Still Wins - Stocks Down Under",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaC1nRU5vR1ZfeWVRZVpoZmFybFJ5ejVOaTFzNFBmUVVjeE9PZksyeDdQUnYtaHFKZG1TY005bWU1M2dFd3RsVEtVMGp1M0tUdjY4Q0YyQjF5UXV2WTJMZDdMRmZPR245MmpzbTlUZng4RnJOaHUtZkQzUlpOV0FsbkI0RUY5dFFHVkdBM2JfQm9TQQ",
-      "source": "AI 產業化與投資信號",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-04-10T08:54:13+08:00",
-      "summary": "Amazon (NSDQ:AMZN) US$200B AI Capex Bill, and Why AWS Still Wins&nbsp;&nbsp;Stocks Down Under",
-      "body_text": "",
-      "event_type": "capex",
-      "tickers": [
-        "AMZN"
-      ],
-      "companies": [
-        "Amazon"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "亞馬遜考慮將自家晶片成櫃賣給第三方公司 股價大漲5.6%",
-      "link": "https://money.udn.com/money/story/5599/9432906",
-      "source": "經濟日報 產經",
-      "category": "💰 財經與總經",
-      "published": "2026-04-10T08:12:18+08:00",
-      "summary": "亞馬遜（Amazon.com）執行長賈西周四表示，考慮向其他公司出售自家研發的晶片；他說，該公司的晶片事業年營收預計將突破 200 億美元。",
-      "body_text": "本文共449字\n亞馬遜（Amazon.com）執行長賈西周四表示，考慮向其他公司出售自家研發的晶片；他說，該公司的晶片事業年營收預計將突破 200 億美元。\n這一揭露讓外界得以一窺亞馬遜自研晶片事業的規模，這部門生產通用型運算晶片、AI 加速器，以及能提升伺服器運作效率的晶片。\n受此消息激勵，亞馬遜周四股價大漲5.6%至233.65美元。\n目前亞馬遜是將這些硬體租賃給旗下雲端事業 AWS（Amazon Web Services）的客戶使用。不過，具備建置人工智慧（AI）模型能力的處理器需求極其旺盛，導致供應吃緊，促使各家公司紛紛尋求輝達（NVIDIA）領先市場的圖形處理器（GPU）以外的替代方案。\n賈西在年度股東信中說：「市場對我們晶片的需求非常大，未來很有可能以成櫃的方式賣給第三方。」\n這位接掌亞馬遜近五年的執行長說，如果他們的晶片事業是一家向 AWS 客戶及其他第三方銷售半導體的獨立企",
-      "event_type": "earnings",
-      "tickers": [
-        "AMZN"
-      ],
-      "companies": [
-        "Amazon",
-        "NVIDIA"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Amazon CEO takes aim at Nvidia, Intel, Starlink, more in annual shareholder letter",
-      "link": "https://techcrunch.com/2026/04/09/amazon-ceo-takes-aim-at-nvidia-intel-starlink-more-in-annual-shareholder-letter",
-      "source": "TechCrunch AI",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-04-09T22:27:57+08:00",
-      "summary": "Andy Jassy's annual shareholder letter reads something like a diss track to a wide range of competitors as he defends spending $200 billion in capex.",
-      "body_text": "",
-      "event_type": "capex",
-      "tickers": [
-        "AMZN",
-        "NVDA"
-      ],
-      "companies": [
-        "Amazon",
-        "NVIDIA"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Amazon AI Capex Concerns 'Overdone,' Says Analyst—Urges Focus On These Two Metrics To Unlock 50% Upside - Benzinga",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPOU9Cc3VpTWFmdGJtRkk3RWtEaXNCZDF0Um1zVjRiVTZhRU9CM0ZaYnd3SkpET1NjZFh1TERJOFlZQzhsLTNGNmlWVGllZjhvdzRwSjY2N005ZjJaWGc3dWx5aFRZeENyejBWTk1BMmoyRlBkR19zQzYycHlqVHNtMml2cnUxWFZEamFOSGhicURrWGJNVVZpWlZXdnM3NTE2OXRmamZkdEl3dnVyejZEbE1IaWFZT0JHUFZzZlo0cENHc19tMEdSTXdlSy1tMW92a3hIVzVyZldWWkFJMV9MQWtGZXE5Sm8",
-      "source": "AI 產業化與投資信號",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-04-08T18:30:17+08:00",
-      "summary": "Amazon AI Capex Concerns 'Overdone,' Says Analyst—Urges Focus On These Two Metrics To Unlock 50% Upside&nbsp;&nbsp;Benzinga",
-      "body_text": "",
-      "event_type": "capex",
-      "tickers": [
-        "AMZN"
-      ],
-      "companies": [
-        "Amazon"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "A new Anthropic model found security problems &#8216;in every major operating system and web browser&#8217;",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/908114/anthropic-project-glasswing-cybersecurity",
-      "source": "The Verge AI",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-04-08T02:00:00+08:00",
-      "summary": "Anthropic is debuting a new AI model as part of a cybersecurity partnership with Nvidia, Google, Amazon Web Services, Apple, Microsoft, and other companies. Project Glasswing, as it's called, is billed as a way for large companies, and potentially even the government, to flag vulnerabilities in their systems with virtually no human intervention. Anthropic is [&#8230;]",
-      "body_text": "Posts from this topic will be added to your daily email digest and your homepage feed.\nSee All AI\nPosts from this topic will be added to your daily email digest and your homepage feed.\nSee All News\nPosts from this topic will be added to your daily email digest and your homepage feed.\nSee All Anthropic\nFor now, the company is only releasing Project Glasswing to “defensive security” partners.\nFor no",
-      "event_type": "earnings",
-      "tickers": [
-        "NVDA",
-        "GOOGL",
-        "AMZN",
-        "AAPL",
-        "MSFT"
-      ],
-      "companies": [
-        "NVIDIA",
-        "Google",
-        "Amazon",
-        "Apple",
-        "Microsoft",
-        "JPMorgan"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Iran threatens to attack OpenAI's Stargate data center in UAE",
-      "link": "https://www.datacenterdynamics.com/en/news/iran-threatens-to-attack-openais-stargate-data-center-in-uae-war",
-      "source": "Data Center Dynamics",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-04-08T00:36:00+08:00",
-      "summary": "After hitting Amazon and Oracle data centers",
-      "body_text": "DCD>Magazine #60 is out now! Download and read for free here\nAfter hitting Amazon and Oracle data centers\nIran’s Islamic Revolutionary Guard Corps (IRGC) threatened to attack G42's giant planned data center in the United Arab Emirates.\nThe 10-square-mile UAE-US AI Campus is currently under construction, with up to 1GW set to go to OpenAI under its Stargate initiative. The wider campus could grow t",
-      "event_type": "earnings",
-      "tickers": [
-        "AMZN"
-      ],
-      "companies": [
-        "Amazon",
-        "NVIDIA",
-        "Microsoft"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "The AI capital stack is rewritten! OpenAI secures a $122B funding round at an $852B valuation, crossing a critical 40% enterprise revenue threshold. Amazon's AGI reset clause, Sam Altman's super app plan #DjamgaMind #AI #TechNews #OpenAI - x.com",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE56ZmNhOC1zNjZQVVprUm52bTNOaHZUR2c5X3FfOFp1WGNzTkYxNk1HZjhtVmItRFlDdWdwU3BxdVdxY0s1a3VQSDBJcm91ckh0ZUE2VURSMUpzTnZE?oc=5",
-      "source": "X AI KOL 熱議",
-      "category": "🔥 X 社群熱議",
-      "published": "2026-04-02T05:01:26+08:00",
-      "summary": "The AI capital stack is rewritten! OpenAI secures a $122B funding round at an $852B valuation, crossing a critical 40% enterprise revenue threshold. Amazon's AGI reset clause, Sam Altman's super app plan #DjamgaMind #AI #TechNews #OpenAI&nbsp;&nbsp;x.com",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "AMZN"
-      ],
-      "companies": [
-        "Amazon"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "OpenAI, not yet public, raises $3B from retail investors in monster $122B fund raise",
-      "link": "https://techcrunch.com/2026/03/31/openai-not-yet-public-raises-3b-from-retail-investors-in-monster-122b-fund-raise",
-      "source": "TechCrunch AI",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-04-01T05:25:04+08:00",
-      "summary": "OpenAI's latest funding round, led by Amazon, Nvidia, and SoftBank, values the AI lab at $852 billion as it nears an IPO.",
-      "body_text": "OpenAI has closed a deal to raise $122 billion at an $852 billion valuation, its largest funding round to date as the company is expected to hit the public markets this year.\nThe round will add to OpenAI’s war chest as it spends enormous amounts of money on AI chips, data center buildouts, and hiring top talent.\nSoftBank co-led the round alongside Andreessen Horowitz, D.E. Shaw Ventures, MGX, TPG,",
-      "event_type": "earnings",
-      "tickers": [
-        "AMZN",
-        "NVDA"
-      ],
-      "companies": [
-        "Amazon",
-        "NVIDIA",
-        "Microsoft",
-        "Meta",
-        "Alphabet"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Amazon.com Inc Stock Faces Pressure from $200 Billion AI Capex Forecast Amid Free Cash Flow Concerns - AD HOC NEWS",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQamFJMlllVkVJaHJpa000OVdMMHdrVGFCVmpnaE1vZUFEaVpnNFp2eHhDTEFSZjRMdTBTS3RaZzRiYklhVDlGSjBzbmwxOXlLZjE3ZWFtLUZlV1BlcGVzbTdXUG5ONVRhdWotWlNQRHBzXzBSMmNxS0Z4eVFzclRnYktfNFRsNEVsWXVfWVdkd2V6LU8tMTRBaUpYVzY0OF9sdUFBZUxlRkdKaFZIZG1HN3BodVRYM0FyR0NxaHBOOVpPSTk1NlphRQ",
-      "source": "AI 產業化與投資信號",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-03-30T13:15:42+08:00",
-      "summary": "Amazon.com Inc Stock Faces Pressure from $200 Billion AI Capex Forecast Amid Free Cash Flow Concerns&nbsp;&nbsp;AD HOC NEWS",
-      "body_text": "",
-      "event_type": "capex",
-      "tickers": [
-        "AMZN"
-      ],
-      "companies": [
         "Amazon"
       ],
       "guidance_direction": null
@@ -721,304 +836,395 @@
   ],
   "general_news": [
     {
-      "title": "Introducing Claude Platform on AWS: Anthropic’s native platform, through your AWS account - Amazon Web Services (AWS)",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUmZxSGR3dWhwMkRBNVgwSl91ZFVRLVptdTVhUERmcmF3dVROU21WT2hTeGExWldvNDBpN2RaNDY5MmxEa1llWGozcGRsZmNOeFJVLUFhVXoyYTlKMFhmWjc1dmRIckEyZVk4aTlGUk1jNGpuc2ZrMkhMN2xYRDM1dzBfWXN1SmtsRjRxaXJmYWtsMFJCb01UcEJkOWs2NEZGdWVhUjhmaktkLURIS0pnRzRham9JTldWNUREVmRLRERVNG1CLU5pSlBHbks2QQ",
-      "source": "Anthropic News",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-05-12T02:43:03+08:00",
-      "summary": "Introducing Claude Platform on AWS: Anthropic’s native platform, through your AWS account&nbsp;&nbsp;Amazon Web Services (AWS)",
+      "title": "Acer Predator Gaming Monitor | 26.5\" WQHD 2560x1440 QD-OLED | AMD FreeSync Premium | 240Hz is $314.99 on Amazon Prime amzn.to/4g5NbC8 #ad - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NNjJVQ2RDcmxwdUZubDJEcFlMeWpVaURHNmd6T1JEVEJMWTZjY0lJNWJZODRXYXJnY3BVa0NNcGRNZDZGa2ROWGpyVkhSWjJESnR3Y2xOVlZ3QkF4?oc=5",
+      "source": "X @AMD",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-25T07:19:57+08:00",
+      "summary": "Acer Predator Gaming Monitor | 26.5\" WQHD 2560x1440 QD-OLED | AMD FreeSync Premium | 240Hz is $314.99 on Amazon Prime amzn.to/4g5NbC8 #ad&nbsp;&nbsp;x.com",
       "event_type": "news",
+      "publisher": "",
       "tickers": [
         "AMZN"
+      ],
+      "companies": [
+        "Amazon"
       ]
     },
     {
-      "title": "Amazon knocks exceptional mid-range RX 9070 XT, Ryzen 7 7700X gaming PC down by $100 in latest Amazon deal - PC Guide",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdjFpcmwydVgyaDBLSXVpbWE3WnF6dXREM2ZNdjhZM0F2ZHBTWGhCM09VNFZydWhfUVJ5Tkt0RVE4OEZQSW1VRW53NE1SUnEyNExrRUZCUVg1S0ljV1hEa0dWQ09MbFhGOFBLSzIwcjhGa1RtZFpjVnhKSGpNWjA1NWVyM1hzVTI4NUp6cTY4QVpwb0FDNFVRWVhFYkdBUmVDY0ZRZ1p4N0NuM0JWM0s1YkpndjhyWkp3Tk5ya0FfbjQ2dFdCMGhSMXVqTF9CQUdL",
-      "source": "AMD News",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-12T01:38:05+08:00",
-      "summary": "Amazon knocks exceptional mid-range RX 9070 XT, Ryzen 7 7700X gaming PC down by $100 in latest Amazon deal&nbsp;&nbsp;PC Guide",
+      "title": "Right sure but would you describe Amazon google meta or Microsoft as “young growth companies”? - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE51NFlRXzY3UU9jUXc4WW9neWJJaVJwRWRpWE50Ymd2d2ZaOHdndUdEUEx5X1dHcnU5aFdUa2MxVkhYRldKYWVaYTB2YjVHc0ZINVlyWHlSN1ZsT1cwdnc",
+      "source": "X @satyanadella",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-25T06:46:25+08:00",
+      "summary": "Right sure but would you describe Amazon google meta or Microsoft as “young growth companies”?&nbsp;&nbsp;x.com",
       "event_type": "news",
-      "tickers": [
-        "9070",
-        "AMZN"
-      ]
-    },
-    {
-      "title": "Ryzen 7 7700X and RX 9070 XT gaming PC with 16GB VRAM now $100 on Amazon - WePC",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc2NTeWh2RWQ2by1FUVdtUGxHa0d4X0VrcS1faVJpMU5iM3luczdZTmI2cF9lVkR6U19vVUZCam9TM2hQUEhwRF9NT1dNc3hQNEQ2dHpweTFkNVVMNk5Xa3lfTUlZQnRMRGNfTlJrOHkwaW1ZbEJtMy1UMUxzU2pKbGtKN0hqZ3hZM29uVWlpVHJPbnpvZHlHaFJTWW5mMjQ?oc=5",
-      "source": "AMD News",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-12T01:09:45+08:00",
-      "summary": "Ryzen 7 7700X and RX 9070 XT gaming PC with 16GB VRAM now $100 on Amazon&nbsp;&nbsp;WePC",
-      "event_type": "news",
-      "tickers": [
-        "9070",
-        "AMZN"
-      ]
-    },
-    {
-      "title": "AWS Weekly Roundup: Amazon Bedrock AgentCore payments, Agent Toolkit for AWS, and more (May 11, 2026)",
-      "link": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-amazon-bedrock-agentcore-payments-agent-toolkit-for-aws-and-more-may-11-2026",
-      "source": "AWS Blog",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-12T00:08:26+08:00",
-      "summary": "My most exciting news of last week: Amazon Bedrock AgentCore previewed the first managed payment capabilities enabling AI agents to autonomously access and pay for APIs, MCP servers, web content, and other agents. Built in partnership with Coinbase and Stripe, it removes the undifferentiated heavy lifting of building customized systems for billing, credential management, and […]",
-      "event_type": "news",
-      "tickers": [
-        "AMZN"
-      ]
-    },
-    {
-      "title": "HP OmniBook 3 16 Next Gen AI drops to $939.99 on Amazon - Technobezz",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ0s1RjNxb1pqWENhMlpXZW9WYVEyV1BQMTZQR2dMUXUxUm5DbTVqTUhqQmlJc0JLcVVvWkJhMlNiNnRfSFRNSllPN3hVcDZvTVBOdHptTmpSZ0d6WXRhS2VReUt3SEZ6LXlrS0w4Rk9qWFV0VDAyMnFmOVhXUW9OaU95QVhQNGp6RnkwbU5n",
-      "source": "AMD News",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-10T20:42:57+08:00",
-      "summary": "HP OmniBook 3 16 Next Gen AI drops to $939.99 on Amazon&nbsp;&nbsp;Technobezz",
-      "event_type": "news",
-      "tickers": [
-        "AMZN"
-      ]
-    },
-    {
-      "title": "The most powerful CPU for gaming AND productivity work gets an enticing price cut in this Amazon deal - PC Guide",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaFFjbW1teTcycGt2YmJHRXdJV1ZZeEhIeWJDTWhRYW5RWjBTSnZSTlVkNUNWcGNMaXBGV19wWlNTYUhEaDU2WDM0ZWpTS3N2NXpHOG5WWFc3N1NoU2FOR3lvcmpzWWZxNG4tQ194SXU3ODdYc3BUYVF0LXNQZkJxbE91dmVrT3hNc0VpNWYwajc0aUZiNG1TVEJodjBrVlRkNGpGUzZVREtQOEFCakR2ckFhTFRKS19oT2p4ZGR0cnM2QkZyaTlyLWpRSFY",
-      "source": "AMD News",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-10T20:36:30+08:00",
-      "summary": "The most powerful CPU for gaming AND productivity work gets an enticing price cut in this Amazon deal&nbsp;&nbsp;PC Guide",
-      "event_type": "news",
-      "tickers": [
-        "AMZN"
-      ]
-    },
-    {
-      "title": "Ryzen 9 9850HX laptop with RTX 5070 GPU and 300Hz 2.5K screen is amazingly affordable at just $1,599 in this Amazon deal - PC Guide",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNVd6OWNOMHdqWnhwRDRIV010bHlpUGE5UjFUcHh0MFEtaU05c2RxT01nV3l6TEh4bURHLUF3cnFEQ3dqYTRaNzNmc2pZVWpydFZZazdkcEp3eGlHOGxMNnhnalJzWG9saTRlVnVIUnlXaXIwbXRiUDE3djFOaUZjMlpjZmYtSnFUekQ2ci03V2MwMmJNb0tWZ1MwT0otNE5OLUVyT2pLU2FKQW43VE9GcFJ2RGtrQk5VakYwcGxpb2NQUWI1ZVprVW9kWjNSb1JENDdPbW1DWFhyX3lyNkdZRVVkdw?oc=5",
-      "source": "AMD News",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-10T20:05:13+08:00",
-      "summary": "Ryzen 9 9850HX laptop with RTX 5070 GPU and 300Hz 2.5K screen is amazingly affordable at just $1,599 in this Amazon deal&nbsp;&nbsp;PC Guide",
-      "event_type": "news",
-      "tickers": [
-        "5070",
-        "AMZN"
-      ]
-    },
-    {
-      "title": "Lenovo ThinkPad T16 Gen 2 drops to $1147.09 on Amazon - Technobezz",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWFNtU19lcW8xLTZIbExlWnpDZGVyb2liVGxNYlZDMjJ0NWcxTlBiQWZwR3RXQjRlNGk5bkdMeXVuckh2WnMzMzNJWFAySTAzTndmTXlVc3FPNjhTWWdaZkVhOWEyLTVLaEE2Z25UenJuY3NjVmdXajlUOXpUeWpYMUdPNTBHOVZXQUhZ",
-      "source": "AMD News",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-10T00:06:32+08:00",
-      "summary": "Lenovo ThinkPad T16 Gen 2 drops to $1147.09 on Amazon&nbsp;&nbsp;Technobezz",
-      "event_type": "news",
-      "tickers": [
-        "1147",
-        "AMZN"
-      ]
-    },
-    {
-      "title": "Amazon Prime Day 2026 is in June. Get a $150 Amazon gift card and extra rewards with the right credit card",
-      "link": "https://www.cnbc.com/select/amazon-prime-day-2026",
-      "source": "CNBC Top News",
-      "category": "💰 財經與總經",
-      "published": "2026-05-09T05:06:52+08:00",
-      "summary": "Amazon Prime Day is coming early this year; it's time to prepare. We explain when the sale is actually worth it and the right cards to use for added perks.",
-      "event_type": "news",
-      "tickers": [
-        "AMZN"
-      ]
-    },
-    {
-      "title": "Musk v. Altman Evidence Shows What Microsoft Executives Thought of OpenAI",
-      "link": "https://www.wired.com/story/microsoft-executives-discuss-openai-sam-altman-2018",
-      "source": "Wired AI",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-05-08T09:42:14+08:00",
-      "summary": "Leaders at the tech giant were skeptical of OpenAI—but wary of pushing it into the arms of Amazon, according to emails dating back to 2018.",
-      "event_type": "news",
-      "tickers": [
-        "MSFT",
-        "AMZN"
-      ]
-    },
-    {
-      "title": "Amazon’s new AI wallet: AWS, Coinbase, and Stripe build payment rails for bots",
-      "link": "https://www.coindesk.com/business/2026/05/07/amazon-rolls-out-ai-agent-stablecoin-payments-platform-with-coinbase-and-stripe",
-      "source": "CoinDesk",
-      "category": "💰 財經與總經",
-      "published": "2026-05-08T00:50:58+08:00",
-      "summary": "",
-      "event_type": "news",
-      "tickers": [
-        "AMZN"
-      ]
-    },
-    {
-      "title": "The Pulse: Did capacity shortages turn Anthropic hostile to devs?",
-      "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-did-capacity-shortages",
-      "source": "The Pragmatic Engineer",
-      "category": "🧭 深度觀點與分析",
-      "published": "2026-05-08T00:45:31+08:00",
-      "summary": "Also: Amazon finally allows engineers to use Claude Code and Codex, Meta forcefully assigns engineers to data labelling work ahead of layoffs, more small &#8220;AI-forward&#8221; teams, and more",
-      "event_type": "news",
+      "publisher": "Google News",
       "tickers": [
         "AMZN",
-        "META"
+        "GOOGL",
+        "META",
+        "MSFT"
+      ],
+      "companies": [
+        "Amazon",
+        "Google",
+        "Meta",
+        "Microsoft"
       ]
     },
     {
-      "title": "Intel targets entry-level advanced packaging, draws interest from Google and Amazon - digitimes",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYzNhWmhpLXg2ZklGWE13RHZic3dBQTIzSkFKb3p1ZjdFSXRRdWxRbXd3OTV4Z2g2Z01CanV1TkZNU0EyaTA3eTN0SDNSYVpwNU4wRHlVeUdyLXJPT3kzX0kyNFo0RVNfZUhiemUtRDB0UDBRVEZETjFOQy1SczRrRXdFbVRlckNLd0JrTmwzSENyeTZCc0E",
-      "source": "HBM/先進封裝",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-05-07T06:59:52+08:00",
-      "summary": "Intel targets entry-level advanced packaging, draws interest from Google and Amazon&nbsp;&nbsp;digitimes",
+      "title": "User receives Intel Core i9-10900K in sealed AMD Ryzen 7 9800X3D box from Amazon in CPU swap scam - TweakTown",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNWlqUkJEMUhVajhGSXk0T0R1UERjX21sbzd2dGhuQ2I2ZUVEaTFlbHlKUDdZcVM0bDhTRTlGWTZSMXBEdTZXR1E0UHZnV1JMUnFIZW5FbzduVGM4WWpJbWFyS2JDOFhuYS0tZVUzbnIxdXV4QjdwZ0hSZHBzMFpMX1RqZk9OdEw1R2hWc1ZHQ0FZVVJHQ19WV0xaQVktLVdXeFdKTndVMlZzTklKaTQ0QllHNnFRUkcwV0NmZDJhd2N1d08ydmZTUUNPNm1RWXhqT0c0dUZjOGYzVE5Vd0dv",
+      "source": "AMD News",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-25T04:10:04+08:00",
+      "summary": "User receives Intel Core i9-10900K in sealed AMD Ryzen 7 9800X3D box from Amazon in CPU swap scam&nbsp;&nbsp;TweakTown",
       "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "AMZN"
+      ],
+      "companies": [
+        "Amazon"
+      ]
+    },
+    {
+      "title": "Prime Day brings huge savings on affordable 3D printers — top value picks from Anycubic, Bambu Lab, Elegoo, and Creality hit rock-bottom pricing, can’t-miss deals on filament bundles",
+      "link": "https://www.tomshardware.com/3d-printing/prime-day-brings-huge-savings-on-affordable-3d-printers-top-value-picks-from-anycubic-bambu-lab-elegoo-and-creality-hit-rock-bottom-pricing-cant-miss-deals-on-filament-bundles",
+      "source": "Tom's Hardware",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-25T03:10:13+08:00",
+      "summary": "We’ve got our sights set on Amazon Prime Day, and the bargains for some of the best 3D printers are hot!",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "AMZN"
+      ],
+      "companies": [
+        "Amazon"
+      ]
+    },
+    {
+      "title": "You can still build a great $1000 budget gaming PC with Amazon Prime Day parts — 32GB of RAM and RTX 5060 Ti power beats out the Steam Machine and cheap prebuilts",
+      "link": "https://www.tomshardware.com/desktops/pc-building/you-can-still-build-a-great-usd1000-budget-gaming-pc-with-amazon-prime-day-parts-32gb-of-ram-and-rtx-5060-ti-power-beats-out-the-steam-machine-and-cheap-prebuilts",
+      "source": "Tom's Hardware",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-25T02:38:02+08:00",
+      "summary": "We built a $1000 budget gaming PC using parts on sale at Amazon (and, of course, some rivals) during the 2026 Prime Day event.",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "1000",
+        "AMZN"
+      ],
+      "companies": [
+        "Amazon"
+      ]
+    },
+    {
+      "title": "Want a $389 laptop on Amazon Prime Day? This Ryzen 5 7430U with 16GB RAM is the best deal I've seen so far - TechRadar",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQbE5aNm0xY3R4QWtSbzJWZ3ppTmMtd2pZaFhRd1NPaGsxWWp0dFRXbWRPdm03SG1UVHF5WWJwZ3VXUGZTVzFYZk5vTDR0SFExX0dUazNiWFo0aFJlWjZBT1c0TENELTgtSGtoNC01a3ZNZHZpSGdoU2tkOUlrLU9XLWdfb3Racm9nUXF4SnBSOGNtWUQ0Y1VCcG9nX0VETTBXdXZjeDlhSUhOYzAybm1odHBfVEtPeGtjbGhLNlpFelB5OXlrZVV3TTVyRUIyVVdTSzRFemwzQ2RvTmdiajlyV0FBM1lFdUV4Wk4xejV4bE9CV0U",
+      "source": "AMD News",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-25T02:27:26+08:00",
+      "summary": "Want a $389 laptop on Amazon Prime Day? This Ryzen 5 7430U with 16GB RAM is the best deal I've seen so far&nbsp;&nbsp;TechRadar",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "AMZN"
+      ],
+      "companies": [
+        "Amazon"
+      ]
+    },
+    {
+      "title": "Geekom Prime Day deals take up to 34% off a new mini PC with our exclusive promo code — Get an AMD or Intel mini PC for less now",
+      "link": "https://www.tomshardware.com/desktops/mini-pcs/mini-pc-amazon-prime-day-sale-geekom",
+      "source": "Tom's Hardware",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-24T23:10:10+08:00",
+      "summary": "Mini PC specialist Geekom has stuffed its Amazon webstore with a multitude of diminutive computers with discounts as deep as 34% off.",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "AMZN"
+      ],
+      "companies": [
+        "Amazon"
+      ]
+    },
+    {
+      "title": "CPU Clearance on Amazon Starts With 50% Off the AMD Ryzen 7 7700X 8-Core, 16-Thread Processor - Gizmodo",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZmlKdThuRURUcXcyZDlrTEl2QjZsdm52Z3J0clUyRWtQX2J3WUhZczFJcjBaSmp4Uzd1cVkxcXR3UHhUQXVmS0R1VWRxU0tvMHIwVEhQME9UdTZJUDJzMzR6bHhlaE1JUlpETWVJMHNJeU9WN09sam9NY0cwZkxoV1pOanZ6TUhxOFFsci16UHFXODRvUzVFcUJWYlZjY2otVmY5b25fU240ZkF6YXp2Ymw3QXlLcndGM0s5UWlIOA?oc=5",
+      "source": "AMD News",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-24T20:25:55+08:00",
+      "summary": "CPU Clearance on Amazon Starts With 50% Off the AMD Ryzen 7 7700X 8-Core, 16-Thread Processor&nbsp;&nbsp;Gizmodo",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "AMZN"
+      ],
+      "companies": [
+        "Amazon"
+      ]
+    },
+    {
+      "title": "Opportunity In Amazon Today Feels Similar To Google Last Year",
+      "link": "https://seekingalpha.com/article/4917168-opportunity-in-amazon-today-feels-similar-to-google-last-year?source=feed_all_articles",
+      "source": "Seeking Alpha Top Ideas",
+      "category": "📊 券商與分析師研究",
+      "published": "2026-06-24T09:00:00+08:00",
+      "summary": "",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "AMZN",
+        "GOOGL"
+      ],
+      "companies": [
+        "Amazon",
+        "Google"
+      ]
+    },
+    {
+      "title": "AWS CEO Matt Garman on why enterprise AI is finally delivering real returns - About Amazon",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQlEtTmZaOUZpSjZoOFZBLVJLdDE1VmxaSXlyUVhPQ09CaGNpZzZ6NFBWRk1ycllFQ3NTZnRaSEx4RzdsRy1VQ2VXejdYNFVBdFI4SUNNVU1zaTgyWnh4OW54VTFvMmFQcmt3ZHZhaUI2WTFmVTdJdW82UWNrdlJUR1dacnFSMTBJNU1SWnByNTk0Rmc?oc=5",
+      "source": "LLM 應用與商用化",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-06-24T08:48:42+08:00",
+      "summary": "AWS CEO Matt Garman on why enterprise AI is finally delivering real returns&nbsp;&nbsp;About Amazon",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "AMZN"
+      ],
+      "companies": [
+        "Amazon"
+      ]
+    },
+    {
+      "title": "Best Amazon Prime Day Gaming Chairs Deals 2026 — deals on Secretlab, Libernovo, Razer, and more",
+      "link": "https://www.tomshardware.com/peripherals/gaming-chairs/best-gaming-chair-deals-prime-day",
+      "source": "Tom's Hardware",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-24T04:58:06+08:00",
+      "summary": "The best deals on gaming chairs for every budget, style, and comfort level during Amazon Prime Day 2026. Upgrade your gaming chair with something high-quality and on sale, now!",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "AMZN"
+      ],
+      "companies": [
+        "Amazon"
+      ]
+    },
+    {
+      "title": "The best Prime Day soldering iron deals for hobbyists and makers right now — take advantage of these limited-time sale discounts on digital irons, premium solder, heat-proof accessories, and more",
+      "link": "https://www.tomshardware.com/maker-stem/soldering-irons/the-best-prime-day-soldering-iron-deals-for-hobbyists-and-makers-right-now-take-advantage-of-these-limited-time-sale-discounts-on-digital-irons-premium-solder-heat-proof-accessories-and-more",
+      "source": "Tom's Hardware",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-24T02:31:43+08:00",
+      "summary": "Grab a new soldiering iron or accessories during this Amazon Prime Day sales week, with the best recommendations included here.",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "AMZN"
+      ],
+      "companies": [
+        "Amazon"
+      ]
+    },
+    {
+      "title": "Best Amazon Prime Day gaming laptop PC deals 2026 — epic discounts on Dell, Alienware, MSI, ROG, and others",
+      "link": "https://www.tomshardware.com/laptops/gaming-laptops/best-gaming-laptop-deals-discount",
+      "source": "Tom's Hardware",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-24T01:19:10+08:00",
+      "summary": "Here are the best gaming laptop deals during Amazon Prime Day 2026. We're constantly updating this list with the best deals still available across all of the major retailers.",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "AMZN"
+      ],
+      "companies": [
+        "Amazon"
+      ]
+    },
+    {
+      "title": "These are the best CPU cooler deals we found this Prime Day, up to 33% off — deals from Cooler Master, Arctic, Tryx, Corsair, and PCCooler for every budget",
+      "link": "https://www.tomshardware.com/pc-components/these-are-the-best-cpu-cooler-deals-we-found-this-prime-day-up-to-33-percent-off-deals-from-cooler-master-arctic-tryx-corsair-and-pccooler-for-every-budget",
+      "source": "Tom's Hardware",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-24T00:56:12+08:00",
+      "summary": "As Amazon's Prime Day gets started, now's your chance to snag some awesome deals on CPU coolers. We have singled out options from across the board, highlighting the best offers at each price point. Arctic's Liquid Freezer III Pro is the stand-out deal at the moment, but you can't go wrong with any other option either.",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "AMZN"
+      ],
+      "companies": [
+        "Amazon"
+      ]
+    },
+    {
+      "title": "🇺🇸 Markets overnight #DowJones +0.29%, led by a nearly 4% gain in Caterpillar #Nasdaq -1.3% S&P500 -0.37% Rotation out of the Mag 7 continues: • Alphabet -5% amid concerns over AI talent departures • Amazon -4.8% • Microsoft -3% • Meta -2.3% Temp - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1lVF9LcFdYVmtRYjJfTEIwT2w4VkJTOHp2aWcyWUcyb3F3WUh3NXpOMFlaWXRKdHJVS1psRmJxVTBaZHdEdWJnb3lrQ2IwV0YyV2EtUjN3dFJocWltMjdFeDY4bzM",
+      "source": "X @satyanadella",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-23T08:18:00+08:00",
+      "summary": "🇺🇸 Markets overnight #DowJones +0.29%, led by a nearly 4% gain in Caterpillar #Nasdaq -1.3% S&amp;P500 -0.37% Rotation out of the Mag 7 continues: • Alphabet -5% amid concerns over AI talent departures • Amazon -4.8% • Microsoft -3% • Meta -2.3% Temp&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "Google News",
       "tickers": [
         "GOOGL",
-        "AMZN"
-      ]
-    },
-    {
-      "title": "Anthropic raises Claude Code usage limits, credits new deal with SpaceX",
-      "link": "https://arstechnica.com/ai/2026/05/anthropic-raises-claude-code-usage-limits-credits-new-deal-with-spacex",
-      "source": "Ars Technica AI",
-      "category": "🛠️ AI 工具與實戰",
-      "published": "2026-05-07T06:09:14+08:00",
-      "summary": "Deal follows others with Microsoft, Amazon, and more.",
-      "event_type": "news",
-      "tickers": [
+        "AMZN",
         "MSFT",
-        "AMZN"
+        "META"
+      ],
+      "companies": [
+        "Alphabet",
+        "Amazon",
+        "Microsoft",
+        "Meta"
       ]
     },
     {
-      "title": "Modernize your workflows: Amazon WorkSpaces now gives AI agents their own desktop (preview)",
-      "link": "https://aws.amazon.com/blogs/aws/modernize-your-workflows-amazon-workspaces-now-gives-ai-agents-their-own-desktop-preview",
-      "source": "AWS Blog",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-06T01:23:40+08:00",
-      "summary": "Amazon WorkSpaces now lets AI agents securely operate legacy desktop applications—without APIs or modernization—using IAM authentication, MCP support, and computer vision within existing security frameworks.",
-      "event_type": "news",
-      "tickers": [
-        "AMZN"
-      ]
-    },
-    {
-      "title": "亞馬遜物流正式對外開放 ASCS 整合海陸空方案 FedEx、UPS 聞風重挫",
-      "link": "https://money.udn.com/money/story/5599/9481955",
-      "source": "經濟日報 產經",
+      "title": "Amazon Prime vs. Target Circle 360: Comparing membership benefits, cost and more",
+      "link": "https://www.cnbc.com/select/amazon-prime-vs-target-circle-360",
+      "source": "CNBC Top News",
       "category": "💰 財經與總經",
-      "published": "2026-05-05T08:11:14+08:00",
-      "summary": "亞馬遜（Amazon.com）推出了一套物流服務，讓企業能以套裝形式購買其現有的貨運和配送方案。此消息一出，聯邦快遞（FedEx）和優比速（UPS）等同業聞風重挫。",
+      "published": "2026-06-23T05:04:55+08:00",
+      "summary": "Depending on how often you shop with Amazon and Target, either (or both) of these memberships could be a no-brainer investment. Here’s how to decide.",
       "event_type": "news",
+      "publisher": "",
       "tickers": [
         "AMZN"
+      ],
+      "companies": [
+        "Amazon"
       ]
     },
     {
-      "title": "Amazon employees pushed for Claude Code. Now they're getting it — and Codex, too. - Business Insider",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQd084UHF5U1drcmZ1eTdnZE5yYTRpVm9ydjRtbmxNRElrTTdsa0EtYk50SVFxWlVxZ3M2ZG5zbi1ibXJPOWFuc3FaV2RIMEtRVlAxdktWRW9Zbkd1UHF6UkFfaExRcXhncktVZ3BxR3c5LTE2MkFCRVBtNGctcWhRdzBidjhkMFhwVkhvMmdIUUVNYUpXM3Jz",
-      "source": "Anthropic News",
+      "title": "Amazon Prime Day arrives earlier this year. Here's why Wall Street is watching closely",
+      "link": "https://www.cnbc.com/2026/06/22/amazon-prime-day-arrives-earlier-this-year-heres-why-wall-street-is-watching-closely.html",
+      "source": "CNBC Top News",
+      "category": "💰 財經與總經",
+      "published": "2026-06-23T04:10:29+08:00",
+      "summary": "This year could see a major drive to everyday essentials, a growing category for the e-commerce giant's annual shopping event.",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "AMZN"
+      ],
+      "companies": [
+        "Amazon"
+      ]
+    },
+    {
+      "title": "This $1,089 MSI Cyborg 15 gaming laptop sports an RTX 5070 and 1TB SSD — 32% off ahead of Amazon Prime Day",
+      "link": "https://www.tomshardware.com/laptops/gaming-laptops/this-usd1-089-msi-cyborg-15-gaming-laptop-sports-an-rtx-5070-and-1tb-ssd-32-percent-off-ahead-of-amazon-prime-day",
+      "source": "Tom's Hardware",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-23T02:12:44+08:00",
+      "summary": "The MSI Cyborg 15 is $1,089 at Walmart during Amazon Prime Day.",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "AMZN"
+      ],
+      "companies": [
+        "Amazon"
+      ]
+    },
+    {
+      "title": "Amazon is testing Alexa+ in India with Hindi support",
+      "link": "https://techcrunch.com/2026/06/22/amazon-is-testing-alexa-in-india-with-hindi-support",
+      "source": "TechCrunch AI",
       "category": "🧠 AI 研究與突破",
-      "published": "2026-05-05T04:59:17+08:00",
-      "summary": "Amazon employees pushed for Claude Code. Now they're getting it — and Codex, too.&nbsp;&nbsp;Business Insider",
+      "published": "2026-06-23T01:31:29+08:00",
+      "summary": "Amazon is planning to increase the footprint of its new conversational AI assistant Alexa+ to India and is inviting users in the country to test out a Hindi-language version.",
       "event_type": "news",
+      "publisher": "",
       "tickers": [
         "AMZN"
+      ],
+      "companies": [
+        "Amazon"
       ]
     },
     {
-      "title": "Strong 1440p gaming PC with RTX 5070 Ti GPU is $200 off on Amazon right now - WePC",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMjU1RTFYeVVqOE56NmJTZmg0VVFTT2t5cFZXT1JxQkxqRk1VX3p5T3lTOTRhcENGVG5BajAyZEk1MUZZb28tNXI3RERrdTlpdk5qbkdxOFNJMHRtb1JGa1BveHplbS1famdxVk9yLWVzbUJrcFVSRTZWYnRzQldNTmMwcmh0TFZURUxGeVpDNF8wUTZmYUgtTTh3QmJHSC0zZk5r",
+      "title": "CyberPowerPC prebuild with RTX 5060 Ti hits lowest price ever on Amazon - PC Guide",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcTJiTGVra2JBSkxSN3MwQnBvd1VuTDBIUDJjWU1EZWwwOEpxTkdTZTFJQzRIR3RLVkVBNTFCVmlrUFdTd01IVjNJQXNKbUxCcVpGT2hZV3Q2NGFpMUtac2pZejlBR1RlSm1vYjJiQUJzeGdid3l6eEpBWWFCZUpxbjVUcEN6bm5FM0hoWXU5a3lkRzBkaDBQMlRTaXFzaVZCNW5kdA?oc=5",
       "source": "AMD News",
       "category": "🏢 科技廠動態",
-      "published": "2026-05-05T04:17:43+08:00",
-      "summary": "Strong 1440p gaming PC with RTX 5070 Ti GPU is $200 off on Amazon right now&nbsp;&nbsp;WePC",
+      "published": "2026-06-22T17:54:38+08:00",
+      "summary": "CyberPowerPC prebuild with RTX 5060 Ti hits lowest price ever on Amazon&nbsp;&nbsp;PC Guide",
       "event_type": "news",
+      "publisher": "",
       "tickers": [
-        "5070",
         "AMZN"
+      ],
+      "companies": [
+        "Amazon"
       ]
     },
     {
-      "title": "RTX 5070 Ti and Ryzen 7 gaming PC gets a $200 discount on Amazon - WePC",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNN2R2bWFsMmZ1eHZhR25uUUNMUVk0RVdYRkdtSmtOaDI4bUpBblQzRUp0dkg3ZGQyMllzZDhuYV9QY3JySzFiR21yUWZSaE1iS3dOanl5LXk0OWF5REx5UXRVNnFDcXZCYWtHSl9tQlFEY2F3bGlnMFRZTXZ4UTh2d3FyMmtKQVZhRkFwc0FJLWROSUdU?oc=5",
-      "source": "AMD News",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-05T02:45:35+08:00",
-      "summary": "RTX 5070 Ti and Ryzen 7 gaming PC gets a $200 discount on Amazon&nbsp;&nbsp;WePC",
+      "title": "POV: You told her you're a part owner of Apple, Microsoft, Nvidia, Amazon, and Google (You own $12 of SPY) - x.com",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90WmdlQlRoQk5pYWNOX0RGWWxmcHFwc01FSlgtdWtVTXJnaEtsLTBubWZYNThPeHFyeHNNZUFjRmE1OW9aa0NyLXBCWGhQUGZnUEZFTUdWTEJpN3Z1RnRqc3B1V0JJTjdZd1Br",
+      "source": "X @NVIDIA",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-22T05:36:34+08:00",
+      "summary": "POV: You told her you're a part owner of Apple, Microsoft, Nvidia, Amazon, and Google (You own $12 of SPY)&nbsp;&nbsp;x.com",
       "event_type": "news",
+      "publisher": "Google News",
       "tickers": [
-        "5070",
-        "AMZN"
+        "AAPL",
+        "MSFT",
+        "NVDA",
+        "AMZN",
+        "GOOGL"
+      ],
+      "companies": [
+        "Apple",
+        "Microsoft",
+        "NVIDIA",
+        "Amazon",
+        "Google"
       ]
     },
     {
-      "title": "AWS Weekly Roundup: What’s Next with AWS 2026, Amazon Quick, OpenAI partnership, and more (May 4, 2026)",
-      "link": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-whats-next-with-aws-2026-amazon-quick-openai-partnership-and-more-may-4-2026",
-      "source": "AWS Blog",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-05T01:05:41+08:00",
-      "summary": "Last week, I took some time off in York, England, often described as the most haunted city in the country. I wandered through the ruins of abbeys that have stood for nearly a thousand years, walked along medieval walls, and spent an evening on a ghost tour hearing stories passed down through centuries. There’s something […]",
-      "event_type": "news",
-      "tickers": [
-        "AMZN"
-      ]
-    },
-    {
-      "title": "Inside Amazon Web Services' plan to make networking disappear",
-      "link": "https://go.theregister.com/feed/www.theregister.com/2026/05/04/amazon_web_services_cupertino_networking_lab",
-      "source": "The Register",
+      "title": "One of our favorite budget gaming keyboards drops back down to its lowest-ever price of $45 at Amazon — RK R65 packs lubed switches, metallic knob, and gasket mount for excellent sound and feel",
+      "link": "https://www.tomshardware.com/peripherals/mechanical-keyboards/one-of-our-favorite-budget-gaming-keyboards-drops-back-down-to-its-lowest-ever-price-of-usd45-at-amazon-rk-r65-packs-lubed-switches-metallic-knob-and-gasket-mount-for-excellent-sound-and-feel",
+      "source": "Tom's Hardware",
       "category": "🔬 半導體與硬體",
-      "published": "2026-05-04T23:39:08+08:00",
-      "summary": "The Register gets a look inside AWS' networking lab in Cupertino FEATURE In an unassuming three-story office building in Cupertino, California, engineers from Amazon Web Services are busy trying to make networking inconspicuous.…",
+      "published": "2026-06-21T21:41:14+08:00",
+      "summary": "Our favorite 60% budget gaming keyboard, the Royal Kludge R65, is back down to just $44 with coupon at Amazon, its lowest-ever price. This wired clacker delivers excellent sound and feel for the price, thanks to lubed switches, a gasket mount, and silicone pads. It also has a metal knob and QMK/VIA support.",
       "event_type": "news",
+      "publisher": "",
       "tickers": [
         "AMZN"
+      ],
+      "companies": [
+        "Amazon",
+        "Meta"
       ]
     },
     {
-      "title": "AI應用催化消費電子5倍速成長　亞馬遜全球開店賦能台企布局全球",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000754110_8H80ZDAE201BOHL29YHL2",
-      "source": "DIGITIMES AI應用",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-05-04T11:59:01+08:00",
-      "summary": "AI除對工作方式、效率評估等帶來轉變外，對消費產品的銷售也產生一定的影響。亞馬遜全球開店（Amazon Global Selling）表示，依日前發表的《2026年全球消費趨勢報告》顯示，消費電子產品的需求成長動能，已逐...",
-      "event_type": "news",
-      "tickers": [
-        "AMZN"
-      ]
-    },
-    {
-      "title": "*Last Evenings with Teresa*",
-      "link": "https://marginalrevolution.com/marginalrevolution/2026/05/last-evenings-with-teresa.html",
-      "source": "Marginal Revolution",
-      "category": "🧭 深度觀點與分析",
-      "published": "2026-05-04T07:39:06+08:00",
-      "summary": "The author is Juan Marsé, this novel is set in 1956, first published in Spain in 1966, and only now appearing in English. Here is the Amazon link. Marsé is one of the handful of great authors who has no real presence in the Anglo world, Bioy Casares would be another. You can think of [&#8230;] The post *Last Evenings with Teresa* appeared first on Marginal REVOLUTION.",
-      "event_type": "news",
-      "tickers": [
-        "1956",
-        "1966",
-        "AMZN"
-      ]
-    },
-    {
-      "title": "Dell Inspiron 15 5515 with AMD Ryzen 5 drops to $520.54 on Amazon - Technobezz",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNb01UdFRPNHBNQnhYSjg0b2dRN0JJd2V0WEp0QWI4U3BYOVJid25jNEJheUZsbjhaaGVvYURDWXV6Vl9Ndk9Jcmg4cFAtdTA3ZVpoNzhRREtoQTRpYWMtNDN3cVQ1VC1UOVNDRmdsLUg4Ykt1Rjh0d2FZbVZtUzRWY28xaC1FSEZpSkNaUE1PbE1vSkNZYmF1S09uUQ?oc=5",
+      "title": "Ryzen Threadripper deals ahead of Prime Day drop prices of the 9980X, 9970X and 9960X to their lowest ever on Amazon - PC Guide",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVHV5MllCS0k5TGJtbWpaYU13TkFDelNJZTZFRUY4UWNNV1JYTk5ja2tZWGZDT01pYmQwa096YmJsdmd4VkhiYUpfM1ZicS1abXByem16Q2hlZS14eXRvUG5OS08zV2tGZnRyaUZSUFBIYVZFaHJzbWN5dExhaUNGM3ZIT0ZtaGlRUkRVb285RTFiZ2J3YW9oUG5zYXhXb3dVLXVWTG5xUHlpT1lGWENBQ1ZBX1RmR1AtLU5NSHpKRko0bWdjNGltQUNGd2pHbmI4c1IyemhIalB4YWRpd1lv?oc=5",
       "source": "AMD News",
       "category": "🏢 科技廠動態",
-      "published": "2026-05-04T00:29:07+08:00",
-      "summary": "Dell Inspiron 15 5515 with AMD Ryzen 5 drops to $520.54 on Amazon&nbsp;&nbsp;Technobezz",
+      "published": "2026-06-21T09:18:05+08:00",
+      "summary": "Ryzen Threadripper deals ahead of Prime Day drop prices of the 9980X, 9970X and 9960X to their lowest ever on Amazon&nbsp;&nbsp;PC Guide",
       "event_type": "news",
+      "publisher": "",
       "tickers": [
-        "5515",
         "AMZN"
+      ],
+      "companies": [
+        "Amazon"
       ]
     }
   ],
@@ -1125,25 +1331,29 @@
   },
   "co_mentions": [
     {
-      "ticker": "MSFT",
-      "count": 13
+      "ticker": "GOOGL",
+      "count": 7
     },
     {
-      "ticker": "GOOGL",
-      "count": 9
+      "ticker": "MSFT",
+      "count": 7
     },
     {
       "ticker": "META",
-      "count": 6
+      "count": 4
+    },
+    {
+      "ticker": "1706",
+      "count": 1
+    },
+    {
+      "ticker": "4500",
+      "count": 1
     },
     {
       "ticker": "NVDA",
-      "count": 3
-    },
-    {
-      "ticker": "AAPL",
       "count": 1
     }
   ],
-  "generated_at": "2026-05-12T03:24:36Z"
+  "generated_at": "2026-06-25T04:13:05Z"
 }

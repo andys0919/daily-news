@@ -1,0 +1,169 @@
+{
+  "ticker": "DASH",
+  "market": "us",
+  "bundle": {
+    "market": "us",
+    "ticker": "DASH",
+    "company_name": "DoorDash, Inc.",
+    "quarterly": {
+      "market": "us",
+      "ticker": "DASH",
+      "company_name": "DoorDash, Inc.",
+      "cik": "0001792789",
+      "source_type": "sec-companyfacts",
+      "source_confidence": "official",
+      "form_type": "10-Q",
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-03-31",
+      "filed_at": "2026-05-06",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000037/dash-20260331.htm",
+      "report_kind": "quarterly",
+      "revenue": 4036000000.0,
+      "monthly_revenue": null,
+      "net_income": 184000000.0,
+      "operating_income": 151000000.0,
+      "gross_profit": null,
+      "gross_margin": null,
+      "operating_margin": 0.037413280475718534,
+      "eps_diluted": 0.42,
+      "operating_cash_flow": 594000000.0,
+      "capex": 57000000.0,
+      "free_cash_flow": 537000000.0,
+      "guidance_summary": "",
+      "filing_excerpt": "",
+      "payload_json": "{\"submissions\": {\"form_type\": \"10-Q\", \"filed_at\": \"2026-05-06\", \"period_end\": \"2026-03-31\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1792789/000179278926000037/dash-20260331.htm\"}, \"anchor_fact\": {\"start\": \"2026-01-01\", \"end\": \"2026-03-31\", \"val\": 4036000000, \"accn\": \"0001792789-26-000037\", \"fy\": 2026, \"fp\": \"Q1\", \"form\": \"10-Q\", \"filed\": \"2026-05-06\", \"frame\": \"CY2026Q1\"}}"
+    },
+    "monthly_revenue": null,
+    "latest_transcript": null,
+    "recent_insider_summary": null,
+    "latest_13f": null,
+    "short_interest": null
+  },
+  "transcripts": [],
+  "insider": [],
+  "short_interest": [],
+  "holdings": [],
+  "recent_news": [
+    {
+      "title": "5 Most Promising Growth Stocks to Buy Now",
+      "link": "https://www.insidermonkey.com/blog/5-most-promising-growth-stocks-to-buy-now-1779396",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-06-13T07:02:12+08:00",
+      "summary": "In this article, we will list the 5 Most Promising Growth Stocks to Buy Now. Please visit 12 Most Promising Growth Stocks to Buy Now if you would like to see the extended list and the methodology behind it. 5. DoorDash, Inc. (NASDAQ:DASH) Stock Upside Potential: 58.19% Expected 5-Year Earnings Growth: 48.96% Number of Hedge Fund [&#8230;]",
+      "body_text": "In this article, we will list the 5 Most Promising Growth Stocks to Buy Now. Please visit 12 Most Promising Growth Stocks to Buy Now if you would like to see the extended list and the methodology behind it.\nStock Upside Potential: 58.19%\nExpected 5-Year Earnings Growth: 48.96%\nNumber of Hedge Fund Holders: 117\nDoorDash (NYSE:DASH) is one of the most promising growth stocks to buy now. On June 8, B",
+      "event_type": "earnings",
+      "publisher": "Insider Monkey",
+      "tickers": [
+        "DASH"
+      ],
+      "companies": [
+        "Berkshire"
+      ],
+      "guidance_direction": null
+    }
+  ],
+  "general_news": [
+    {
+      "title": "DoorDash (DASH) Launches AI-Powered Chatbot to Streamline Ordering and Reservations",
+      "link": "https://www.insidermonkey.com/blog/doordash-dash-launches-ai-powered-chatbot-to-streamline-ordering-and-reservations-1785446",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-06-20T07:58:29+08:00",
+      "summary": "DoorDash Inc. (NASDAQ:DASH) is one of the best NASDAQ stocks with high upside potential. On June 11, DoorDash launched “Ask DoorDash,” a new AI-powered chatbot that allows users to place food and grocery orders and make reservations using photos and text prompts. Currently debuting in select markets, the feature is part of a broader industry [&#8230;]",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "DASH"
+      ],
+      "companies": []
+    },
+    {
+      "title": "DoorDash Inc. (DASH) Shows How Local Commerce Can Expand Beyond Restaurant Delivery",
+      "link": "https://www.insidermonkey.com/blog/doordash-inc-dash-shows-how-local-commerce-can-expand-beyond-restaurant-delivery-1781662",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-06-15T04:05:54+08:00",
+      "summary": "DoorDash, Inc. (NASDAQ:DASH) is one of the best e-commerce stocks to buy as global sales hit records. The company is increasingly positioning itself as a local commerce platform rather than just a restaurant delivery app. On June 4, DoorDash said DoorDash Ads was becoming a global commerce media platform, with new ad formats, offsite reach, [&#8230;]",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "DASH"
+      ],
+      "companies": []
+    }
+  ],
+  "history": [
+    {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-03-31",
+      "filed_at": "2026-05-06",
+      "source_type": "sec-companyfacts",
+      "form_type": "10-Q",
+      "revenue": 4036000000.0,
+      "monthly_revenue": null,
+      "net_income": 184000000.0,
+      "operating_income": 151000000.0,
+      "gross_profit": null,
+      "eps_diluted": 0.42,
+      "operating_cash_flow": 594000000.0,
+      "capex": 57000000.0,
+      "free_cash_flow": 537000000.0,
+      "guidance_summary": ""
+    }
+  ],
+  "fundamentals": {
+    "ticker": "DASH",
+    "market": "us",
+    "company_name": "DoorDash, Inc.",
+    "latest": {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "revenue": 4036000000.0,
+      "gross_profit": null,
+      "operating_income": 151000000.0,
+      "net_income": 184000000.0,
+      "eps": 0.42,
+      "fcf": 537000000.0,
+      "ocf": 594000000.0,
+      "capex": 57000000.0,
+      "gross_margin": null,
+      "op_margin": 0.037413280475718534,
+      "net_margin": 0.04558969276511397,
+      "fcf_margin": 0.13305252725470762,
+      "capex_intensity": 0.014122893954410307,
+      "rev_yoy": null,
+      "eps_yoy": null,
+      "op_income_yoy": null,
+      "rev_qoq": null,
+      "prior_rev_yoy": null,
+      "rev_yoy_accel": null
+    },
+    "history": [
+      {
+        "fiscal_year": 2026,
+        "fiscal_period": "Q1",
+        "revenue": 4036000000.0,
+        "gross_profit": null,
+        "operating_income": 151000000.0,
+        "net_income": 184000000.0,
+        "eps_diluted": 0.42,
+        "fcf": 537000000.0,
+        "ocf": 594000000.0,
+        "capex": 57000000.0,
+        "company_name": "DoorDash, Inc."
+      }
+    ],
+    "health": {
+      "tier": "watch",
+      "label": "觀望",
+      "summary": "營益率 4% 偏弱",
+      "icon": "🟡",
+      "score": -1
+    }
+  },
+  "co_mentions": [],
+  "generated_at": "2026-06-25T04:13:06Z"
+}

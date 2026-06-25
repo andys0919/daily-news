@@ -4,35 +4,35 @@
   "bundle": {
     "market": "tw",
     "ticker": "2454",
-    "company_name": "聯發科",
+    "company_name": "聯發科技股份有限公司",
     "quarterly": {
       "market": "tw",
       "ticker": "2454",
-      "company_name": "聯發科",
+      "company_name": "聯發科技股份有限公司",
       "cik": "",
-      "source_type": "mops-api",
-      "source_confidence": "official-mops",
-      "form_type": "MOPS-Q",
-      "fiscal_year": 114,
-      "fiscal_period": "Q4",
-      "period_end": "114Q4",
-      "filed_at": "114Q4",
-      "source_url": "https://mops.twse.com.tw/mops/api/t164sb04",
+      "source_type": "tpex-finance-report",
+      "source_confidence": "official-tpex",
+      "form_type": "TPEX-Q",
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026Q1",
+      "filed_at": "2026Q1",
+      "source_url": "https://dsp.tpex.org.tw/storage/finance_report/company_finance_report.php",
       "report_kind": "quarterly",
-      "revenue": 595965682.0,
+      "revenue": 149150510.0,
       "monthly_revenue": null,
-      "net_income": 106117575.0,
-      "operating_income": 103469695.0,
+      "net_income": 24376384.0,
+      "operating_income": null,
       "gross_profit": null,
       "gross_margin": null,
       "operating_margin": null,
-      "eps_diluted": 66.16,
-      "operating_cash_flow": 162792872.0,
-      "capex": 15059115.0,
+      "eps_diluted": 15.17,
+      "operating_cash_flow": -17656664.0,
+      "capex": null,
       "free_cash_flow": null,
-      "guidance_summary": "",
-      "filing_excerpt": "",
-      "payload_json": "{\"income\": {\"code\": 200, \"message\": \"查詢成功\", \"result\": {\"reportType\": \"合併\", \"year\": \"114\", \"reportList\": [[\"營業收入合計\", \"595,965,682\", \"100.00\", \"530,585,886\", \"100.00\"], [\"營業成本合計\", \"312,885,741\", \"52.50\", \"267,200,185\", \"50.36\"], [\"營業毛利（毛損）\", \"283,079,941\", \"47.50\", \"263,385,701\", \"49.64\"], [\"營業毛利（毛損）淨額\", \"283,079,941\", \"47.50\", \"263,385,701\", \"49.64\"], [\"營業費用\", \"\", \"\", \"\", \"\"], [\"　　推銷費用\", \"20,447,681\", \"3.43\", \"17,089,713\", \"3.22\"], [\"　　管理費用\", \"10,856,762\", \"1.82\", \"11,946,997\", \"2.25\"], [\"　　研究發展費用\", \"148,306,389\", \"24.89\", \"131,993,135\", \"24.88\"], [\"　　預期信用減損損失（利益）\", \"-586\", \"0.00\", \"-56,111\", \"-0.01\"], [\"　營業費用合計\", \"179,610,246\", \"30.14\", \"160,973,734\", \"30.34\"], [\"營業利益（損失）\", \"103,469,695\", \"17.36\", \"102,411,967\", \"19.30\"], [\"營業外收入及支出\", \"\", \"\", \"\", \"\"], [\"　　利息收入\", \"10,819,306\", \"1.82\", \"11,149,734\", \"2.10\"], [\"　　其他收入\", \"5,944,689\", \"1.00\", \"3,934,113\", \"0.74\"], [\"　　其他利益及損失淨額\", \"4,521,114\", \"0.76\", \"1,959,681\", \"0.37\"], [\"　　財務成本淨額\", \"652,032\", \"0.11\", \"453,291\", \"0.09\"], [\"　　採用權益法認列之關聯企業及合資損益之份額淨額\", \"785,029\", \"0.13\", \"516,576\", \"0.10\"], [\"　營業外收入及支出合計\", \"21,418,106\", \"3.59\", \"17,106,813\", \"3.22\"], [\"稅前淨利（淨損）\", \"124,887,801\", \"20.96\", \"119,518,780\", \"22.53\"], [\"所得稅費用（利益）合計\", \"18,770,226\", \"3.15\", \"12,378,157\", \"2.33\"], [\"繼續營業單位本期淨利（淨損）\", \"106,117,575\", \"17.81\", \"107,140,623\", \"20.19\"], [\"本期淨利（淨損）\", \"106,117,575\", \"17.81\", \"107,140,623\", \"20.19\"], [\"其他綜合損益(淨額)\", \"\", \"\", \"\", \"\"], [\"　　　確定福利計畫之再衡量數\", \"1,286\", \"0.00\", \"84,794\", \"0.02\"], [\"　　　透過其他綜合損益按公允價值衡量之權益工具投資未實現評價損益\", \"-8,244,552\", \"-1.38\", \"-2,088,221\", \"-0.39\"], [\"　　　採用權益法認列之關聯企業及合資之其他綜合損益之份額-不重分類至損益之項目\", \"55,558\", \"0.01\", \"-718\", \"0.00\"], [\"　　　與不重分類之項目相關之所得稅\", \"100,732\", \"0.02\", \"-150,917\", \"-0.03\"], [\"　不重分類至損益之項目：\", \"-8,288,440\", \"-1.39\", \"-1,853,228\", \"-0.35\"], [\"　　　國外營運機構財務報表換算之兌換差額\", \"-9,825,978\", \"-1.65\", \"17,212,011\", \"3.24\"], [\"　　　透過其他綜合損益按公允價值衡量之債務工具投資未實現評價損益\", \"8,658\", \"0.00\", \"14,028\", \"0.00\"], [\"　　　採用權益法認列之關聯企業及合資之其他綜合損益之份額-可能重分類至損益之項目\", \"336,268\", \"0.06\", \"-177,166\", \"-0.03\"], [\"　後續可能重分類至損益之項目：\", \"-9,481,052\", \"-1.59\", \"17,048,873\", \"3.21\"], [\"　其他綜合損益（淨額）\", \"-17,769,492\", \"-2.98\", \"15,195,645\", \"2.86\"], [\"本期綜合損益總額\", \"88,348,083\", \"14.82\", \"122,336,268\", \"23.06\"], [\"淨利（損）歸屬於：\", \"\", \"\", \"\", \"\"], [\"　母公司業主（淨利∕損）\", \"105,319,255\", \"17.67\", \"106,386,578\", \"20.05\"], [\"　非控制權益（淨利∕損）\", \"798,320\", \"0.13\", \"754,045\", \"0.14\"], [\"　母公司業主（綜合損益）\", \"87,554,841\", \"14.69\", \"121,555,605\", \"22.91\"], [\"　非控制權益（綜合損益）\", \"793,242\", \"0.13\", \"780,663\", \"0.15\"], [\"基本每股盈餘\", \"\", \"\", \"\", \"\"], [\"　　繼續營業單位淨利（淨損）\", \"66.16\", \"\", \"66.92\", \"\"], [\"　基本每股盈餘\", \"66.16\", \"\", \"66.92\", \"\"], [\"稀釋每股盈餘\", \"\", \"\", \"\", \"\"], [\"　　繼續營業單位淨利（淨損）\", \"66.03\", \"\", \"66.78\", \"\"], [\"　稀釋每股盈餘\", \"66.03\", \"\", \"66.78\", \"\"]], \"season\": \"4\", \"urlList\": [{\"url\": \"https://mopsov.twse.com.tw/server-java/t164sb01?step=1&CO_ID=2454&SYEAR=2025&SSEASON=4&REPORT_ID=C\", \"name\": \"XBRL資訊平台\"}, {\"url\": \"http://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=2454&year=114&mtype=A\", \"name\": \"電子書查詢\"}], \"titles\": [{\"sub\": [], \"main\": \"會計項目\"}, {\"sub\": [{\"sub\": [], \"main\": \"金額\"}, {\"sub\": [], \"main\": \"%\"}], \"main\": \"114年度\"}, {\"sub\": [{\"sub\": [], \"main\": \"金額\"}, {\"sub\": [], \"main\": \"%\"}], \"main\": \"113年度\"}], \"fiscalYear\": \" \", \"subsidiary\": [], \"companyAbbreviation\": \"聯發科\"}, \"datetime\": \"115/05/12 10:18:00\"}, \"balance\": {\"code\": 200, \"message\": \"查詢成功\", \"result\": {\"reportType\": \"合併\", \"year\": \"114\", \"reportList\": [[\"　流動資產\", \"\", \"\", \"\", \"\"], [\"　　　現金及約當現金\", \"235,290,082\", \"31.63\", \"203,695,892\", \"29.19\"], [\"　　　透過損益按公允價值衡量之金融資產－流動\", \"1,837,821\", \"0.25\", \"5,271,003\", \"0.76\"], [\"　　　透過其他綜合損益按公允價值衡量之金融資產－流動\", \"6,378,814\", \"0.86\", \"6,266,087\", \"0.90\"], [\"　　　按攤銷後成本衡量之金融資產－流動\", \"4,202,385\", \"0.57\", \"4,390,824\", \"0.63\"], [\"　　　應收帳款淨額\", \"62,056,117\", \"8.34\", \"43,944,786\", \"6.30\"], [\"　　　應收帳款－關係人淨額\", \"62,703\", \"0.01\", \"40,666\", \"0.01\"], [\"　　　應收融資租賃款淨額\", \"2,130\", \"0.00\", \"727,892\", \"0.10\"], [\"　　　其他應收款淨額\", \"6,476,022\", \"0.87\", \"7,056,968\", \"1.01\"], [\"　　　本期所得稅資產\", \"1,782,046\", \"0.24\", \"1,574,062\", \"0.23\"], [\"　　　存貨\", \"67,234,559\", \"9.04\", \"58,414,245\", \"8.37\"], [\"　　　預付款項\", \"10,823,016\", \"1.46\", \"15,865,797\", \"2.27\"], [\"　　　其他流動資產\", \"1,310,496\", \"0.18\", \"3,777,240\", \"0.54\"], [\"　　流動資產合計\", \"397,456,191\", \"53.44\", \"351,025,462\", \"50.30\"], [\"　非流動資產\", \"\", \"\", \"\", \"\"], [\"　　　透過損益按公允價值衡量之金融資產－非流動\", \"3,577,731\", \"0.48\", \"4,528,285\", \"0.65\"], [\"　　　透過其他綜合損益按公允價值衡量之金融資產－非流動\", \"64,383,526\", \"8.66\", \"74,233,421\", \"10.64\"], [\"　　　按攤銷後成本衡量之金融資產－非流動\", \"81,012,036\", \"10.89\", \"72,942,395\", \"10.45\"], [\"　　　採用權益法之投資\", \"19,938,312\", \"2.68\", \"18,266,368\", \"2.62\"], [\"　　　不動產、廠房及設備\", \"60,427,356\", \"8.12\", \"56,917,043\", \"8.16\"], [\"　　　使用權資產\", \"8,652,450\", \"1.16\", \"8,918,559\", \"1.28\"], [\"　　　投資性不動產淨額\", \"2,589,782\", \"0.35\", \"2,554,285\", \"0.37\"], [\"　　　無形資產\", \"80,261,705\", \"10.79\", \"82,257,042\", \"11.79\"], [\"　　　遞延所得稅資產\", \"19,556,960\", \"2.63\", \"14,390,228\", \"2.06\"], [\"　　　其他非流動資產\", \"5,928,756\", \"0.80\", \"11,834,442\", \"1.70\"], [\"　　非流動資產合計\", \"346,328,614\", \"46.56\", \"346,842,068\", \"49.70\"], [\"　資產總額\", \"743,784,805\", \"100.00\", \"697,867,530\", \"100.00\"], [\"　流動負債\", \"\", \"\", \"\", \"\"], [\"　　　短期借款\", \"940,000\", \"0.13\", \"940,000\", \"0.13\"], [\"　　　透過損益按公允價值衡量之金融負債－流動\", \"3,313\", \"0.00\", \"4,229\", \"0.00\"], [\"　　　合約負債－流動\", \"7,298,470\", \"0.98\", \"4,318,428\", \"0.62\"], [\"　　　應付帳款\", \"46,169,969\", \"6.21\", \"38,735,333\", \"5.55\"], [\"　　　應付帳款－關係人\", \"2,539,929\", \"0.34\", \"2,041,173\", \"0.29\"], [\"　　　其他應付款\", \"107,468,066\", \"14.45\", \"110,342,579\", \"15.81\"], [\"　　　其他應付款項－關係人\", \"347,123\", \"0.05\", \"61,710\", \"0.01\"], [\"　　　本期所得稅負債\", \"29,630,928\", \"3.98\", \"13,059,756\", \"1.87\"], [\"　　　租賃負債－流動\", \"1,024,052\", \"0.14\", \"995,267\", \"0.14\"], [\"　　　其他流動負債\", \"107,927,958\", \"14.51\", \"96,403,851\", \"13.81\"], [\"　　流動負債合計\", \"303,349,808\", \"40.78\", \"266,902,326\", \"38.25\"], [\"　非流動負債\", \"\", \"\", \"\", \"\"], [\"　　　長期借款\", \"60,000\", \"0.01\", \"0\", \"0.00\"], [\"　　　遞延所得稅負債\", \"11,205,646\", \"1.51\", \"10,556,716\", \"1.51\"], [\"　　　租賃負債－非流動\", \"8,165,194\", \"1.10\", \"8,375,041\", \"1.20\"], [\"　　　其他非流動負債\", \"11,809,136\", \"1.59\", \"6,978,100\", \"1.00\"], [\"　　非流動負債合計\", \"31,239,976\", \"4.20\", \"25,909,857\", \"3.71\"], [\"　負債總額\", \"334,589,784\", \"44.98\", \"292,812,183\", \"41.96\"], [\"　歸屬於母公司業主之權益\", \"\", \"\", \"\", \"\"], [\"　　股本\", \"\", \"\", \"\", \"\"], [\"　　　　普通股股本\", \"16,039,122\", \"2.16\", \"16,016,880\", \"2.30\"], [\"　　　股本合計\", \"16,039,122\", \"2.16\", \"16,016,880\", \"2.30\"], [\"　　資本公積\", \"\", \"\", \"\", \"\"], [\"　　　資本公積合計\", \"34,599,724\", \"4.65\", \"31,636,053\", \"4.53\"], [\"　　保留盈餘\", \"\", \"\", \"\", \"\"], [\"　　　　法定盈餘公積\", \"100,019,777\", \"13.45\", \"89,308,524\", \"12.80\"], [\"　　　　未分配盈餘（或待彌補虧損）\", \"219,519,259\", \"29.51\", \"210,598,743\", \"30.18\"], [\"　　　保留盈餘合計\", \"319,539,036\", \"42.96\", \"299,907,267\", \"42.97\"], [\"　　其他權益\", \"\", \"\", \"\", \"\"], [\"　　　其他權益合計\", \"30,479,076\", \"4.10\", \"49,122,847\", \"7.04\"], [\"　　　庫藏股票\", \"-55,970\", \"-0.01\", \"-55,970\", \"-0.01\"], [\"　　歸屬於母公司業主之權益合計\", \"400,600,988\", \"53.86\", \"396,627,077\", \"56.83\"], [\"　　非控制權益\", \"8,594,033\", \"1.16\", \"8,428,270\", \"1.21\"], [\"　權益總額\", \"409,195,021\", \"55.02\", \"405,055,347\", \"58.04\"], [\"　負債及權益總計\", \"743,784,805\", \"100.00\", \"697,867,530\", \"100.00\"], [\"　預收股款（權益項下）之約當發行股數（單位：股）\", \"0\", \"\", \"0\", \"\"], [\"　母公司暨子公司所持有之母公司庫藏股股數（單位：股）\", \"7,794,085\", \"\", \"7,794,085\", \"\"]], \"season\": \"4\", \"urlList\": [{\"url\": \"https://mopsov.twse.com.tw/server-java/t164sb01?step=1&CO_ID=2454&SYEAR=2025&SSEASON=4&REPORT_ID=C\", \"name\": \"XBRL資訊平台\"}, {\"url\": \"http://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=2454&year=114&mtype=A\", \"name\": \"電子書查詢\"}], \"titles\": [{\"sub\": [], \"main\": \"會計項目\"}, {\"sub\": [{\"sub\": [], \"main\": \"金額\"}, {\"sub\": [], \"main\": \"%\"}], \"main\": \"114年12月31日\"}, {\"sub\": [{\"sub\": [], \"main\": \"金額\"}, {\"sub\": [], \"main\": \"%\"}], \"main\": \"113年12月31日\"}], \"fiscalYear\": \" \", \"subsidiary\": [], \"companyAbbreviation\": \"聯發科\"}, \"datetime\": \"115/05/12 10:18:00\"}, \"cashflow\": {\"code\": 200, \"message\": \"查詢成功\", \"result\": {\"reportType\": \"合併\", \"year\": \"114\", \"reportList\": [[\"營業活動之現金流量－間接法\", \"\", \"\"], [\"　繼續營業單位稅前淨利（淨損）\", \"124,887,801\", \"119,518,780\"], [\"　本期稅前淨利（淨損）\", \"124,887,801\", \"119,518,780\"], [\"　　　折舊費用\", \"13,335,843\", \"12,560,224\"], [\"　　　攤銷費用\", \"9,638,513\", \"8,375,769\"], [\"　　　預期信用減損損失（利益）數∕呆帳費用提列（轉列收入）數\", \"-586\", \"-56,111\"], [\"　　　透過損益按公允價值衡量金融資產及負債之淨損失（利益）\", \"12,848\", \"-786,901\"], [\"　　　利息費用\", \"652,032\", \"453,291\"], [\"　　　除列按攤銷後成本衡量金融資產淨損失（利益）\", \"0\", \"31,165\"], [\"　　　利息收入\", \"-10,819,306\", \"-11,149,734\"], [\"　　　股利收入\", \"-5,208,705\", \"-3,421,872\"], [\"　　　股份基礎給付酬勞成本\", \"2,173,895\", \"1,216,286\"], [\"　　　採用權益法認列之關聯企業及合資損失（利益）之份額\", \"-785,029\", \"-516,576\"], [\"　　　處分及報廢不動產、廠房及設備損失（利益）\", \"-20,190\", \"3,813\"], [\"　　　不動產、廠房及設備轉列費用數\", \"566\", \"0\"], [\"　　　處分投資損失（利益）\", \"11,662\", \"0\"], [\"　　　處分採用權益法之投資損失（利益）\", \"89\", \"-1,007,936\"], [\"　　　非金融資產減損損失\", \"0\", \"74,233\"], [\"　　　其他項目\", \"8,047\", \"64\"], [\"　　　收益費損項目合計\", \"8,999,679\", \"5,775,715\"], [\"　　　　強制透過損益按公允價值衡量之金融資產（增加）減少\", \"4,520,065\", \"2,147,889\"], [\"　　　　應收票據（增加）減少\", \"0\", \"3,142\"], [\"　　　　應收帳款（增加）減少\", \"-18,843,845\", \"12,314,417\"], [\"　　　　應收帳款－關係人（增加）減少\", \"-22,037\", \"12,796\"], [\"　　　　其他應收款（增加）減少\", \"-220,410\", \"1,275,372\"], [\"　　　　存貨（增加）減少\", \"-8,575,594\", \"-15,291,975\"], [\"　　　　預付款項（增加）減少\", \"10,209,459\", \"-324,265\"], [\"　　　　其他流動資產（增加）減少\", \"1,909,688\", \"-815,312\"], [\"　　　　其他營業資產（增加）減少\", \"2,504,242\", \"8,335,323\"], [\"　　　　與營業活動相關之資產之淨變動合計\", \"-8,518,432\", \"7,657,387\"], [\"　　　　合約負債增加（減少）\", \"2,980,042\", \"929,217\"], [\"　　　　應付帳款增加（減少）\", \"7,434,636\", \"1,839,351\"], [\"　　　　應付帳款－關係人增加（減少）\", \"498,756\", \"121,521\"], [\"　　　　其他應付款增加（減少）\", \"1,267,739\", \"11,394,238\"], [\"　　　　其他應付款－關係人增加（減少）\", \"24,733\", \"28,119\"], [\"　　　　其他流動負債增加（減少）\", \"17,268,544\", \"11,747,867\"], [\"　　　　淨確定福利負債增加(減少)\", \"-82,292\", \"-16,153\"], [\"　　　　其他營業負債增加（減少）\", \"-931,732\", \"-1,953,421\"], [\"　　　　與營業活動相關之負債之淨變動合計\", \"28,460,426\", \"24,090,739\"], [\"　　　與營業活動相關之資產及負債之淨變動合計\", \"19,941,994\", \"31,748,126\"], [\"　　調整項目合計\", \"28,941,673\", \"37,523,841\"], [\"　營運產生之現金流入（流出）\", \"153,829,474\", \"157,042,621\"], [\"　收取之利息\", \"11,114,337\", \"9,391,270\"], [\"　收取之股利\", \"5,584,608\", \"3,534,226\"], [\"　支付之利息\", \"-709,800\", \"-567,162\"], [\"　退還（支付）之所得稅\", \"-7,025,747\", \"-13,346,348\"], [\"營業活動之淨現金流入（流出）\", \"162,792,872\", \"156,054,607\"], [\"投資活動之現金流量\", \"\", \"\"], [\"　取得透過其他綜合損益按公允價值衡量之金融資產\", \"-3,344,350\", \"-3,802,236\"], [\"　處分透過其他綜合損益按公允價值衡量之金融資產\", \"2,801,014\", \"3,868,758\"], [\"　透過其他綜合損益按公允價值衡量之金融資產減資退回股款\", \"474,032\", \"216,705\"], [\"　取得按攤銷後成本衡量之金融資產\", \"-21,227,227\", \"-25,728,091\"], [\"　按攤銷後成本衡量之金融資產到期還本\", \"11,534,576\", \"10,748,222\"], [\"　取得採用權益法之投資\", \"-909,303\", \"0\"], [\"　處分採用權益法之投資\", \"0\", \"25,997\"], [\"　對子公司之收購（扣除所取得之現金）\", \"-232,431\", \"219,037\"], [\"　採用權益法之被投資公司減資退回股款\", \"22,685\", \"0\"], [\"　取得不動產、廠房及設備\", \"-15,059,115\", \"-13,786,506\"], [\"　處分不動產、廠房及設備\", \"49,921\", \"15,770\"], [\"　存出保證金增加\", \"-2,229,649\", \"0\"], [\"　存出保證金減少\", \"0\", \"293,039\"], [\"　取得無形資產\", \"-10,360,474\", \"-8,726,280\"], [\"　取得投資性不動產\", \"-1,920\", \"0\"], [\"　長期應收租賃款減少\", \"728,273\", \"727,892\"], [\"　投資活動之淨現金流入（流出）\", \"-37,753,968\", \"-35,927,693\"], [\"籌資活動之現金流量\", \"\", \"\"], [\"　短期借款減少\", \"0\", \"-1,260,000\"], [\"　償還長期借款\", \"60,000\", \"0\"], [\"　存入保證金增加\", \"81,175\", \"0\"], [\"　存入保證金減少\", \"0\", \"-16,003\"], [\"　租賃本金償還\", \"-1,162,690\", \"-901,987\"], [\"　發放現金股利\", \"-86,069,629\", \"-87,550,792\"], [\"　取得子公司股權\", \"0\", \"-221,528\"], [\"　非控制權益變動\", \"-628,372\", \"-204,440\"], [\"　其他籌資活動\", \"44,765\", \"35,374\"], [\"　籌資活動之淨現金流入（流出）\", \"-87,674,751\", \"-90,119,376\"], [\"匯率變動對現金及約當現金之影響\", \"-5,769,963\", \"8,292,344\"], [\"本期現金及約當現金增加（減少）數\", \"31,594,190\", \"38,299,882\"], [\"期初現金及約當現金餘額\", \"203,695,892\", \"165,396,010\"], [\"期末現金及約當現金餘額\", \"235,290,082\", \"203,695,892\"], [\"　資產負債表帳列之現金及約當現金\", \"235,290,082\", \"203,695,892\"]], \"season\": \"4\", \"urlList\": [{\"url\": \"https://mopsov.twse.com.tw/server-java/t164sb01?step=1&CO_ID=2454&SYEAR=2025&SSEASON=4&REPORT_ID=C\", \"name\": \"XBRL資訊平台\"}, {\"url\": \"http://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=2454&year=114&mtype=A\", \"name\": \"電子書查詢\"}], \"titles\": [{\"sub\": [], \"main\": \"會計項目\"}, {\"sub\": [{\"sub\": [], \"main\": \"金額\"}], \"main\": \"114年度\"}, {\"sub\": [{\"sub\": [], \"main\": \"金額\"}], \"main\": \"113年度\"}], \"fiscalYear\": \" \", \"subsidiary\": [], \"companyAbbreviation\": \"聯發科\"}, \"datetime\": \"115/05/12 10:18:01\"}}"
+      "guidance_summary": "會計師意見：標準式無保留核閱報告（2026Q1）",
+      "filing_excerpt": "投資活動現金流量 -4,090,712、籌資活動現金流量 -31,137,661",
+      "payload_json": "{\"company\": {\"COMPANY_TEL\": \"(03)5670766\", \"PRESIDENT_NAME_E\": \"Joe Chen\", \"INTERNET_ADDRESS\": \"http://www.mediatek.com\", \"LAWSUIT_EADR\": \"\", \"COMPANY_ADDRESS\": \"新竹科學園區篤行一路1號\", \"CHAIRMAN_NAME_E\": \"Ming-Kai Tsai\", \"ENGLISH_NAME\": \"MediaTek Inc.\", \"CHAIRMAN_NAME\": \"蔡明介\", \"MAR_KIND\": \"sii\", \"LAWSUIT_CADR\": \"\", \"LAWSUIT_TEL\": \"\", \"CAPITAL_AMT\": \"16038954070\", \"COMPANY_ID\": \"2454\", \"SPOKENMAN\": \"顧大為\", \"ENAME\": \"Semiconductor\", \"INVO_NO\": \"84149961\", \"ENGLISH_ABBR_NAME\": \"MediaTek\", \"ESTABLISH_DATE\": \"19970528\", \"STK_ASSIGN_ORG\": \"中國信託商業銀行股務代理部\", \"LAWSUIT_CNAME\": \"\", \"PSB_RISK\": \"\", \"FIN_CODE\": \"\", \"SPOKENMAN_E\": \"David Ku\", \"STK_ASSIGN_TEL\": \"02-6636-5566\", \"NAME\": \"半導體業\", \"GDR_NUM\": \"新台幣                 10.0000元\", \"PRESIDENT_NAME\": \"陳冠州\", \"MAIN_BUSINESS3\": \"\", \"LAWSUIT_ENAME\": \"\", \"MAIN_BUSINESS2\": \"\", \"COMPANY_NAME\": \"聯發科技股份有限公司\", \"CODE\": \"24\", \"PSB_FLAG\": \"0\", \"COMPANY_ABBR_NAME\": \"聯發科\", \"MAIN_BUSINESS4\": \"The Company's business scope mainly includes the following:\\nA. Research, development, manufacturing and sales of the following products:\\na. Multi-media integrated circuit (IC).\\nb. IC for computer peripherals.\\nc. IC for advanced consumer electronics.\\nd. IC for other special applications.\\nB. Software application design, testing, maintenance and technical \\n   consultation services for the above products.\\nC. Import and export of products related to the above products.\", \"CUR_ID\": \"NTD\", \"ENGLISH_ADDRESS_2\": \"Hsinchu City 300, Taiwan, R.O.C.\", \"MAIN_BUSINESS1\": \"多媒體IC 、電腦週邊IC、高階消費性IC、其他特殊應用IC\", \"GDR_NUM_2\": \"10.0000\", \"ENGLISH_ADDRESS_1\": \"No.1, Dusing 1st Rd., Hsinchu Science Park,\", \"LISTING_DATE\": \"20010723\"}, \"finance\": {\"AccOp\": [{\"accYear\": 2026, \"accRptKind\": 1, \"accType\": [{\"type27\": \"N\", \"type26\": \"N\", \"type25\": \"N\", \"type24\": \"N\", \"type23\": \"N\", \"type22\": \"N\", \"type21\": \"N\", \"type1\": \"3 \", \"type28\": \"N\"}], \"accSeason\": 1}], \"Bank_Code\": \"1\", \"Company_ID\": \"2454\", \"Data\": [{\"BookValue\": \"244.52\", \"ReportKind\": \"A\", \"year\": 2026, \"detail\": [{\"Account_ID_X\": \"11XX\", \"Amont\": 378185472, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"15XX\", \"Amont\": 360590585, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"1XXX\", \"Amont\": 738776057, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"21XX\", \"Amont\": 309807293, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"25XX\", \"Amont\": 30521809, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"2XXX\", \"Amont\": 340329102, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3500\", \"Amont\": -55970, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"36XX\", \"Amont\": 8166808, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3998\", \"Amont\": 0, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3999\", \"Amont\": 7794085, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3XXX\", \"Amont\": 398446955, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3100\", \"Amont\": 16039043, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3110\", \"Amont\": 16039043, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"31XX\", \"Amont\": 390280147, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3200\", \"Amont\": 34821142, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3300\", \"Amont\": 304415867, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3400\", \"Amont\": 35060065, \"Date_Kind\": \"A\"}], \"Season\": 1}, {\"ReportKind\": \"B\", \"year\": 2026, \"detail\": [{\"Account_ID_X\": \"4000\", \"Amont\": 149150510, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"5000\", \"Amont\": 80095157, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"5950\", \"Amont\": 69055353, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"6000\", \"Amont\": 46164508, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"6900\", \"Amont\": 22890845, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"7000\", \"Amont\": 4128545, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"9750\", \"Amont\": 15.17, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"7900\", \"Amont\": 27019390, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"7950\", \"Amont\": 2643006, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"8000\", \"Amont\": 24376384, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"8200\", \"Amont\": 24376384, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"8300\", \"Amont\": 4109464, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"8500\", \"Amont\": 28485848, \"Date_Kind\": \"A\"}], \"Season\": 1}, {\"ReportKind\": \"C\", \"year\": 2026, \"detail\": [{\"Account_ID_X\": \"AAAA\", \"Report_Kind\": \"C\", \"Report_Type\": \"C\", \"Amont\": -17656664, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"BBBB\", \"Report_Kind\": \"C\", \"Report_Type\": \"C\", \"Amont\": -4090712, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"CCCC\", \"Report_Kind\": \"C\", \"Report_Type\": \"C\", \"Amont\": -31137661, \"Date_Kind\": \"F\"}], \"Season\": 1}, {\"BookValue\": \"250.98\", \"ReportKind\": \"A\", \"year\": 2025, \"detail\": [{\"Account_ID_X\": \"11XX\", \"Amont\": 397456191, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"15XX\", \"Amont\": 346328614, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"1XXX\", \"Amont\": 743784805, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"21XX\", \"Amont\": 303349808, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"25XX\", \"Amont\": 31239976, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"2XXX\", \"Amont\": 334589784, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3500\", \"Amont\": -55970, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"36XX\", \"Amont\": 8594033, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3998\", \"Amont\": 0, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3999\", \"Amont\": 7794085, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3XXX\", \"Amont\": 409195021, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3100\", \"Amont\": 16039122, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3110\", \"Amont\": 16039122, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"31XX\", \"Amont\": 400600988, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3200\", \"Amont\": 34599724, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3300\", \"Amont\": 319539036, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3400\", \"Amont\": 30479076, \"Date_Kind\": \"A\"}], \"Season\": 4}, {\"ReportKind\": \"B\", \"year\": 2025, \"detail\": [{\"Account_ID_X\": \"4000\", \"Amont\": 595965682, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"5000\", \"Amont\": 312885741, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"5950\", \"Amont\": 283079941, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"6000\", \"Amont\": 179610246, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"6900\", \"Amont\": 103469695, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"7000\", \"Amont\": 21418106, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"9750\", \"Amont\": 66.16, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"7900\", \"Amont\": 124887801, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"7950\", \"Amont\": 18770226, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"8000\", \"Amont\": 106117575, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"8200\", \"Amont\": 106117575, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"8300\", \"Amont\": -17769492, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"8500\", \"Amont\": 88348083, \"Date_Kind\": \"F\"}], \"Season\": 4}, {\"ReportKind\": \"C\", \"year\": 2025, \"detail\": [{\"Account_ID_X\": \"AAAA\", \"Report_Kind\": \"C\", \"Report_Type\": \"C\", \"Amont\": 162792872, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"BBBB\", \"Report_Kind\": \"C\", \"Report_Type\": \"C\", \"Amont\": -37753968, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"CCCC\", \"Report_Kind\": \"C\", \"Report_Type\": \"C\", \"Amont\": -87674751, \"Date_Kind\": \"F\"}], \"Season\": 4}, {\"BookValue\": \"263.22\", \"ReportKind\": \"A\", \"year\": 2025, \"detail\": [{\"Account_ID_X\": \"11XX\", \"Amont\": 358950639, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"15XX\", \"Amont\": 328901094, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"1XXX\", \"Amont\": 687851733, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"21XX\", \"Amont\": 231505027, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"25XX\", \"Amont\": 27803055, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"2XXX\", \"Amont\": 259308082, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3500\", \"Amont\": -55970, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"36XX\", \"Amont\": 8411098, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3998\", \"Amont\": 0, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3999\", \"Amont\": 7794085, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3XXX\", \"Amont\": 428543651, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3100\", \"Amont\": 16039286, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3110\", \"Amont\": 16039286, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"31XX\", \"Amont\": 420132553, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3200\", \"Amont\": 35125385, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3300\", \"Amont\": 342819326, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3400\", \"Amont\": 26204526, \"Date_Kind\": \"A\"}], \"Season\": 3}, {\"ReportKind\": \"B\", \"year\": 2025, \"detail\": [{\"Account_ID_X\": \"4000\", \"Amont\": 445777672, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"5000\", \"Amont\": 231978639, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"5950\", \"Amont\": 213799033, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"6000\", \"Amont\": 132179264, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"6900\", \"Amont\": 81619769, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"7000\", \"Amont\": 16120559, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"9750\", \"Amont\": 51.76, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"7900\", \"Amont\": 97740328, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"7950\", \"Amont\": 14696288, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"8000\", \"Amont\": 83044040, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"8200\", \"Amont\": 83044040, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"8300\", \"Amont\": -21220556, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"8500\", \"Amont\": 61823484, \"Date_Kind\": \"F\"}], \"Season\": 3}, {\"ReportKind\": \"C\", \"year\": 2025, \"detail\": [{\"Account_ID_X\": \"AAAA\", \"Report_Kind\": \"C\", \"Report_Type\": \"C\", \"Amont\": 98272589, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"BBBB\", \"Report_Kind\": \"C\", \"Report_Type\": \"C\", \"Amont\": -21115251, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"CCCC\", \"Report_Kind\": \"C\", \"Report_Type\": \"C\", \"Amont\": -73095988, \"Date_Kind\": \"F\"}], \"Season\": 3}, {\"BookValue\": \"236.15\", \"ReportKind\": \"A\", \"year\": 2025, \"detail\": [{\"Account_ID_X\": \"11XX\", \"Amont\": 349132017, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"15XX\", \"Amont\": 320082384, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"1XXX\", \"Amont\": 669214401, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"21XX\", \"Amont\": 258215059, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"25XX\", \"Amont\": 26471670, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"2XXX\", \"Amont\": 284686729, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3500\", \"Amont\": -55970, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"36XX\", \"Amont\": 8136373, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3998\", \"Amont\": 0, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3999\", \"Amont\": 7794085, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3XXX\", \"Amont\": 384527672, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3100\", \"Amont\": 16016580, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3110\", \"Amont\": 16016580, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"31XX\", \"Amont\": 376391299, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3200\", \"Amont\": 32297807, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3300\", \"Amont\": 317467052, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3400\", \"Amont\": 10665830, \"Date_Kind\": \"A\"}], \"Season\": 2}, {\"ReportKind\": \"B\", \"year\": 2025, \"detail\": [{\"Account_ID_X\": \"4000\", \"Amont\": 303680808, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"5000\", \"Amont\": 155993666, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"5950\", \"Amont\": 147687142, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"6000\", \"Amont\": 88254878, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"6900\", \"Amont\": 59432264, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"7000\", \"Amont\": 8348502, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"9750\", \"Amont\": 35.92, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"7900\", \"Amont\": 67780766, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"7950\", \"Amont\": 10187408, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"8000\", \"Amont\": 57593358, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"8200\", \"Amont\": 57593358, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"8300\", \"Amont\": -39037354, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"8500\", \"Amont\": 18556004, \"Date_Kind\": \"F\"}], \"Season\": 2}, {\"ReportKind\": \"C\", \"year\": 2025, \"detail\": [{\"Account_ID_X\": \"AAAA\", \"Report_Kind\": \"C\", \"Report_Type\": \"C\", \"Amont\": 59091662, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"BBBB\", \"Report_Kind\": \"C\", \"Report_Type\": \"C\", \"Amont\": -17745219, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"CCCC\", \"Report_Kind\": \"C\", \"Report_Type\": \"C\", \"Amont\": -42076029, \"Date_Kind\": \"F\"}], \"Season\": 2}]}}"
     },
     "monthly_revenue": {
       "market": "tw",
@@ -43,13 +43,13 @@
       "source_confidence": "official-openapi",
       "form_type": "TWSE-MONTHLY",
       "fiscal_year": null,
-      "fiscal_period": "11504",
-      "period_end": "11504",
-      "filed_at": "1150511",
+      "fiscal_period": "11505",
+      "period_end": "11505",
+      "filed_at": "1150613",
       "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
       "report_kind": "monthly_revenue",
       "revenue": null,
-      "monthly_revenue": 46736664.0,
+      "monthly_revenue": 47434191.0,
       "net_income": null,
       "operating_income": null,
       "gross_profit": null,
@@ -61,7 +61,7 @@
       "free_cash_flow": null,
       "guidance_summary": "",
       "filing_excerpt": "",
-      "payload_json": "{\"出表日期\": \"1150511\", \"資料年月\": \"11504\", \"公司代號\": \"2454\", \"公司名稱\": \"聯發科\", \"產業別\": \"半導體業\", \"營業收入-當月營收\": \"46736664\", \"營業收入-上月營收\": \"63219184\", \"營業收入-去年當月營收\": \"48754424\", \"營業收入-上月比較增減(%)\": \"-26.07202269488325\", \"營業收入-去年同月增減(%)\": \"-4.138619297399555\", \"累計營業收入-當月累計營收\": \"195887174\", \"累計營業收入-去年累計營收\": \"202066661\", \"累計營業收入-前期比較增減(%)\": \"-3.058142777941978\", \"備註\": \"海外子公司之營收係以當月平均匯率換算之\"}"
+      "payload_json": "{\"出表日期\": \"1150613\", \"資料年月\": \"11505\", \"公司代號\": \"2454\", \"公司名稱\": \"聯發科\", \"產業別\": \"半導體業\", \"營業收入-當月營收\": \"47434191\", \"營業收入-上月營收\": \"46736664\", \"營業收入-去年當月營收\": \"45180526\", \"營業收入-上月比較增減(%)\": \"1.4924621064096488\", \"營業收入-去年同月增減(%)\": \"4.98813360428783\", \"累計營業收入-當月累計營收\": \"243321365\", \"累計營業收入-去年累計營收\": \"247247187\", \"累計營業收入-前期比較增減(%)\": \"-1.587812604719341\", \"備註\": \"海外子公司之營收係以當月平均匯率換算之\"}"
     },
     "latest_transcript": null,
     "recent_insider_summary": null,
@@ -74,6 +74,232 @@
   "holdings": [],
   "recent_news": [
     {
+      "title": "聯發科9月喊漲有譜 外資目標價衝6500元、明年營收飆93％ - Yahoo新聞",
+      "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOdmVLZXlFS3dEY0hGY3o2RTlRRURsQ3l3eGwxTC1jX01xZWhQSm9sNklzTGtJQkFaVTJ1UzhfZC1hWnBwOUtvYmhfQnBlMUozMzdvMkJUUlJRb2t2cS1pSTMydjF6T3g4WFZHWklIWldoa0oxUGZGNHUxZ0lKWFl1elRqZVRFbmZncXF4Y1JvNkZ4ZDVLRkNzSXVGeVZIR29XZEZkd3RCLXdaVWdOZGhQTGZKWHB3aWExbFlMcGxoeXRlSnhqNC1lbmZxUnh6YlRxajBkOUUzMHJxRmdHUkp0eWotcG9UOVMtMnJWTHpKNEpXbWtMakZWbmYydjV6emctOTBWek4zQTcyZy15OXBVMERVNzNfRVVWTXJ5UzNJZXBHa043dEItZFVaWGQ0T2tSUTVkRTMwU3dsUkdjX1EyVWt5WVZNeGQ2N1NwRjhWUQ?oc=5",
+      "source": "聯發科/MediaTek",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-25T10:00:05+08:00",
+      "summary": "聯發科9月喊漲有譜 外資目標價衝6500元、明年營收飆93％&nbsp;&nbsp;Yahoo新聞",
+      "body_text": "",
+      "event_type": "earnings",
+      "publisher": "",
+      "tickers": [
+        "2454"
+      ],
+      "companies": [
+        "聯發科"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Google TPU訂單大搬風　聯發科、Marvell、博通三分天下",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000758531_OGY4TIZG46VTKF0OXU3DV",
+      "source": "DIGITIMES 半導體",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-12T03:00:00+08:00",
+      "summary": "晶片設計大廠博通（Broadcom）在先前的財報會議上，公開承認博通不會接到所有Google的TPU訂單，這更另類證實，TPU現在已是多家廠商彼此競爭的重點項目。隨後博通執行長陳福陽在接受外媒專訪時直言，博通認...",
+      "body_text": "晶片設計大廠博通（Broadcom）在先前的財報會議上，公開承認博通不會接到所有Google的TPU訂單，這更另類證實，TPU現在已是多家廠商彼此競爭的重點項目。隨後博通執行長陳福陽在接受外媒專訪時直言，博通認定的主要競爭對手是N... 會員登入 【範例：user@company.com】 忘記密碼 | 重寄啟用信 記住帳號密碼 登入 ★ 若您是第一次使用會員資料庫，請先點選 【帳號啟用】 會員服務申請/試用 試用申請 產業研究諮詢 會員服務介紹 常見問題 申請專線： +886-02-87125398。 (週一至週五工作日9:00~18:00) 會員信箱： member@digitimes.com (一個工作日內將回覆您的來信) 訂閱DIGITIMES 行動版 會員服務申請/試用 申請專線： +886-02-87125398。 (週一至週五工作日9:00~18:00) 會員信箱： memb",
+      "event_type": "earnings",
+      "publisher": "DIGITIMES Inc.",
+      "tickers": [
+        "GOOGL",
+        "2454"
+      ],
+      "companies": [
+        "Google",
+        "聯發科"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "聯發科5月營收年增近5% ASIC放量前各應用合作支撐成長 - DIGITIMES",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWGNBc0Jjb0lOLVU5UkZUVFdyNzBWaFA3d0dURTktMEJ1Sl9fYnVDNTlqQTI4S2lraG9NMk5za1ZNb3RkbGFpWFBvY2tnYmVNaFRHOVA2Ql93d0NDcWhjRkh5aVF2UkJiWHMwZkdHazZxV2MwRnZiQ1dkS05la0VkaE1uMG12dDFsWDZhbE9R?oc=5",
+      "source": "聯發科/MediaTek",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-11T15:44:00+08:00",
+      "summary": "聯發科5月營收年增近5% ASIC放量前各應用合作支撐成長&nbsp;&nbsp;DIGITIMES",
+      "body_text": "",
+      "event_type": "earnings",
+      "publisher": "",
+      "tickers": [
+        "2454"
+      ],
+      "companies": [
+        "聯發科"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "營收速報》聯發科營收年月雙增 Q2估持平至小減 - 自由財經",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9feVFtTWFTSHZTX0RtT3RIQzNsZHc0d1RuZnZMSlhzNndTanRNdFBmeHI5OFpoR2EyMDdmS24xcnJQZ2NmcVR2MzVjQ2V3OUhZLWxaTFRn0gFbQVVfeXFMTS1JTHVwQ1hGM1lsbU5sNTR0MjRaZFpkVW1BUUsyMllydFRtcmpHXzllcEFfVHFZd3dJTFBBT1luZF9raFFVTWlwTGRqUjdNT0l4SFdBMU5YaWZxZw",
+      "source": "聯發科/MediaTek",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-11T05:30:00+08:00",
+      "summary": "營收速報》聯發科營收年月雙增 Q2估持平至小減&nbsp;&nbsp;自由財經",
+      "body_text": "",
+      "event_type": "earnings",
+      "publisher": "Google News",
+      "tickers": [
+        "2454"
+      ],
+      "companies": [
+        "聯發科"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "聯發科5月營收474億創今年次高 AI ASIC業務表現成市場焦點 - 壹蘋新聞網",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOc2lTQkx5NEppaXQyWlcxUGFQb2Y1OFV0dXh6c3R3UzBvTGxESHBrVHNySDBtV296TVdqSy14REJJd2hLMTVlRW1KMzRBaURJQmlLS201aW5RLUNUS2xieGdIVFFIU0tQZjFVT1R2Mk51XzNuZ0VJMWJjWk16YXlmNDd1RHJkUW1Zd3c?oc=5",
+      "source": "聯發科/MediaTek",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-11T02:27:00+08:00",
+      "summary": "聯發科5月營收474億創今年次高 AI ASIC業務表現成市場焦點&nbsp;&nbsp;壹蘋新聞網",
+      "body_text": "",
+      "event_type": "earnings",
+      "publisher": "",
+      "tickers": [
+        "2454"
+      ],
+      "companies": [
+        "聯發科"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "聯發科5月營收小增 AI 業務亮眼 - 經濟日報",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGekFWeDhISWtvTWNHLUJEUFNmcTJ0OEJ4UnZsdm8teGtOeTVKS2t0bVZ6a2dPeW1Xdk5hWU90TkxfMURtVDY5NUx0cHBxMXlWZVZNQlRYUi1mUdIBX0FVX3lxTE1zdk1mSDgwdlpJdC1TWmMyLUtCcVlTbXNTYXRpcFdVcEhUWW84VnJ2YVlXWU9jbi15NllzREthMms5bGNROXFmOVVaR29jVEpOb2VySkpWeDhlczF3MVJr?oc=5",
+      "source": "聯發科/MediaTek",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-11T01:55:28+08:00",
+      "summary": "聯發科5月營收小增 AI 業務亮眼&nbsp;&nbsp;經濟日報",
+      "body_text": "",
+      "event_type": "earnings",
+      "publisher": "",
+      "tickers": [
+        "2454"
+      ],
+      "companies": [
+        "聯發科"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Factset 最新調查：聯發科(2454-TW)EPS預估上修至66.01元，預估目標價為4290元｜新聞快訊｜豐雲學堂 - sinotrade.com.tw",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kNWRXR1l1WnJfTU9MYy16NVI1LXYzYWp6dnBhVjBIY3Z3MXN4V1FKUk5iejVHTGx2OWxOU0hiNmV0TlVkN1J0VXBFVm9XNUlsVHhkQk1LTldiSEZnTmdBaTUxRFBGRjJ6UGhCWG9uWF9HUF82NlE?oc=5",
+      "source": "聯發科/MediaTek",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-05T17:10:00+08:00",
+      "summary": "Factset 最新調查：聯發科(2454-TW)EPS預估上修至66.01元，預估目標價為4290元｜新聞快訊｜豐雲學堂&nbsp;&nbsp;sinotrade.com.tw",
+      "body_text": "",
+      "event_type": "earnings",
+      "publisher": "",
+      "tickers": [
+        "2454"
+      ],
+      "companies": [
+        "聯發科"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "每日椽真：x86最大難關並非新對手 | 全球低軌衛星進入新周期 | 華為徐直軍詳解何氏定律",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000757331_IUT2ES864SCIPI0KVR73R",
+      "source": "DIGITIMES 半導體",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-02T05:55:21+08:00",
+      "summary": "NVIDIA在COMPUTEX開幕前舉辦「韓國夥伴之夜」，執行長黃仁勳證實即將與家人前往南韓，他指出，台灣與南韓在科技定位完全不同，並不需要做出選擇和比較，南韓雖然身為製造業國家，且面臨人口限制的挑戰，但南韓的想像力、創造力和雄心壯志是非常宏大的，也特別提及與SK海力士（SK...",
+      "body_text": "NVIDIA在COMPUTEX開幕前舉辦「韓國夥伴之夜」，執行長黃仁勳證實即將與家人前往南韓，他指出，台灣與南韓在科技定位完全不同，並不需要做出選擇和比較，南韓雖然身為製造業國家，且面臨人口限制的挑戰，但南韓的想像力、創造力和雄心壯志是非常宏大的，也特別提及與SK海力士（SK Hynix）的長遠合作關係，未來不排除將在首爾舉辦GTC活動。\n談到南韓的科技實力，黃仁勳點名了SK海力士、三星電子（Samsung Electronics）、樂金電子（LG Electronics）、Naver、斗山（Doosan）等南韓頂尖企業，以及當地的機器人公司、新創與 雲端運算夥伴 。\n鴻海、法國互連解決方案製造商Radiall，以及全球先進科技集團Thales，於法國時間6月1日在法國新阿基坦大區（Nouvelle-Aquitaine）勒巴爾普（Le Barp）舉行合資公司動土典禮，正式宣告三方合資企業T",
+      "event_type": "policy",
+      "publisher": "DIGITIMES Inc.",
+      "tickers": [
+        "NVDA",
+        "2317",
+        "2454"
+      ],
+      "companies": [
+        "NVIDIA",
+        "鴻海",
+        "聯發科"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "【即時新聞】聯發科獲高盛點名One MediaTek策略，2028年EPS預估406.51元 - CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTkQzNzlRRjNZUUFub1RPMTFXMDdzU2VXazh4TS1HQTFCQi0zNHVVNWh0QWsxbjlnem5SQ0o1aHNqb1RQSGZyVjg4cXBZLURmRnNVNktHbWVGZlBPaUZWN2dWcVNuODZVUEVKLXVSWXhTN25sYVR5QjlvdFRRNFFzY082MWlBQVhGYVZPRlRQOVY",
+      "source": "聯發科/MediaTek",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-02T05:46:57+08:00",
+      "summary": "【即時新聞】聯發科獲高盛點名One MediaTek策略，2028年EPS預估406.51元&nbsp;&nbsp;CMoney投資網誌",
+      "body_text": "",
+      "event_type": "earnings",
+      "publisher": "Google News",
+      "tickers": [
+        "2454"
+      ],
+      "companies": [
+        "聯發科"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "聯發科於 COMPUTEX 2026將端雲整合！資料中心營收目標拼 20 億美元 - 壹哥的科技生活",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAwMmxwa3lDMk9IQnJ0Wl92Wk5HZXZHc1lDajF3aUJQNDVKTDZKSFZlNDlOMHd1YmZhdVJzVVZuV3B4eFBwZHM2QXVn?oc=5",
+      "source": "聯發科/MediaTek",
+      "category": "🏢 科技廠動態",
+      "published": "2026-05-31T23:05:43+08:00",
+      "summary": "聯發科於 COMPUTEX 2026將端雲整合！資料中心營收目標拼 20 億美元&nbsp;&nbsp;壹哥的科技生活",
+      "body_text": "",
+      "event_type": "earnings",
+      "publisher": "",
+      "tickers": [
+        "2454"
+      ],
+      "companies": [
+        "聯發科"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "聯發科、博通ASIC成長拚「連續倍增」　產能上限漸解鎖",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000756581_KMT4865L90J6AT0XT7R2O",
+      "source": "DIGITIMES 半導體",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-05-27T03:00:00+08:00",
+      "summary": "各大IC設計業者針對雲端特用晶片（ASIC）接下來的成長表現，這段時間可以說是持續上修，不僅美系的博通（Broadcom）穩定地站穩市場龍頭，台系的聯發科、世芯、創意等，都準備從2026年開始迎接主力專案放量的挹注。更值得關注的是，對於2027...",
+      "body_text": "各大IC設計業者針對雲端特用晶片（ASIC）接下來的成長表現，這段時間可以說是持續上修，不僅美系的博通（Broadcom）穩定地站穩市場龍頭，台系的聯發科、世芯、創意等，都準備從2026年開始迎接主力專案放量的挹注。\n更值得關注的是，對於2027~2028年的ASIC營收預期，雖然廠商本身對於明後年的營收，態度都是正向但偏審慎，但外界的預估持續上修，強調幾個雲端服務（CSP）大客戶的拉貨需求龐大，且產能的上限陸續解鎖，成為未來「連續倍增」的關鍵。\n熟悉ASIC業界人士直言，雖然各界都在擔心AI是否泡沫化，但CSP大廠眼下面對到的AI算力需求，是隨時都在向上成長，以目前各家ASIC的最大客戶Anthropic來說，其AI Token的成本還是降不下來，甚至需要開始調整使用方案來節約Token的使用。\n而現在也有愈來愈多大企業，開始擴大對AI的使用，加上這些CSP業者自己本身的AI應用發展，也",
+      "event_type": "earnings",
+      "publisher": "DIGITIMES Inc.",
+      "tickers": [
+        "2454",
+        "2330"
+      ],
+      "companies": [
+        "聯發科",
+        "NVIDIA",
+        "Google",
+        "台積電"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "【即時新聞】聯發科法說會調升2026年AI ASIC營收展望 翻倍突破20億美元 - CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRXNCdTUxZk1SNGhfVG1uZ185NHRKbTYydlFjVXd6THppUXpFLVNyamVOdnN5dG1DMjNSNWxicDFDSmZwLUt0R3QzVXU4cTBWWGtRYTE5Nk9ncVI2eElfc2NfOGhBOFdfSmJQQ0NGZWx1OGdPcXZaZmRkNjhZdzZUU2MwbURZdUN4ZXJqN3Y2Z0k",
+      "source": "聯發科/MediaTek",
+      "category": "🏢 科技廠動態",
+      "published": "2026-05-19T06:56:21+08:00",
+      "summary": "【即時新聞】聯發科法說會調升2026年AI ASIC營收展望 翻倍突破20億美元&nbsp;&nbsp;CMoney投資網誌",
+      "body_text": "",
+      "event_type": "earnings",
+      "publisher": "Google News",
+      "tickers": [
+        "2454"
+      ],
+      "companies": [
+        "聯發科"
+      ],
+      "guidance_direction": null
+    },
+    {
       "title": "AI ASIC好熱，聯發科小金雞EPS從11.77元到上看20元，本益比26倍挾成長實力，中長線看好嗎？ - 經濟日報",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJSlBLR1h0Vm0zYlo4WUE3cFpZUkVpdUtBQ0U1VnhWU2w5NmFfS3p5N1FqWFl0TFV5TkpzNVJxZEVzczZlME1TbGQxbFQ3end0TmZpeFpaZE1vQdIBX0FVX3lxTE53eng5SjJ3WUI1TkVtc2VhWlJuanVCeFRlQk1NOGxlWnJjOXZEVEduVXl2emd5M1RqUGF6VHd3eTIzZ19xeUZ1RG10azJUcVZKWWZHcEZfU1RMR18xRlRR",
       "source": "聯發科/MediaTek",
@@ -82,6 +308,7 @@
       "summary": "AI ASIC好熱，聯發科小金雞EPS從11.77元到上看20元，本益比26倍挾成長實力，中長線看好嗎？&nbsp;&nbsp;經濟日報",
       "body_text": "",
       "event_type": "earnings",
+      "publisher": "Google News",
       "tickers": [
         "2454"
       ],
@@ -99,6 +326,7 @@
       "summary": "被處置照樣衝！聯發科飆天價「晉升台股2哥」、週線狂漲39% 4月營收出爐&nbsp;&nbsp;Yahoo股市",
       "body_text": "",
       "event_type": "earnings",
+      "publisher": "Google News",
       "tickers": [
         "2454"
       ],
@@ -116,6 +344,7 @@
       "summary": "聯發科4月營收降溫 要靠AI回春&nbsp;&nbsp;中時新聞網",
       "body_text": "",
       "event_type": "earnings",
+      "publisher": "",
       "tickers": [
         "2454"
       ],
@@ -133,6 +362,7 @@
       "summary": "（中央社記者張建中新竹7日電）IC設計廠聯發科（2454）近3個交易日累計大漲820元，漲幅高達31.42%，市值達到5.5兆元。證交所公告，自5月7日起至20日止，聯發科列入處置交易，處置期間以人工撮合約每5分鐘撮合一次。聯發科將成為台股史上市值最大的處置股。",
       "body_text": "（中央社記者 張建中 新竹7日電）IC設計廠聯發科（2454）近3個交易日累計大漲820元，漲幅高達31.42%，市值達到5.5兆元。證交所公告，自5月7日起至20日止，聯發科列入處置交易，處置期間以人工撮合約每5分鐘撮合一次。聯發科將成為台股史上市值最大的處置股。\n證交所6日公告指出，聯發科因連續3個營業日達「公布注意交易資訊」標準，自5月7日至20日列入處置交易，期間以人工管制之撮合終端機執行撮合作業，約每5分鐘撮合一次。\n此外，投資人每日委託買賣該有價證券數量單筆達10交易單位或多筆累積達30交易單位以上時，應就其當日已委託的買賣，向該投資人收取全部的買進價金或賣出證券。信用交易部分，應收足融資自備款或融券保證金。\n聯發科對於人工智慧（AI）特殊應用晶片（ASIC）業務展望樂觀，預期今年可望貢獻20億美元營收，2027年AI ASIC市場規模將達到700億至800億美元，較預期加速成",
       "event_type": "earnings",
+      "publisher": "中央社 CNA",
       "tickers": [
         "2454"
       ],
@@ -150,6 +380,7 @@
       "summary": "聯發科集團旗下達發舉行法說會，達發指出，2026年第1季營運符合預期，產品組合續改善是成長關鍵，上季曾提到的「光通訊、乙太網、固網寬頻」三大成長動能，發展狀況都不錯，有線網通基礎建設事業群的營收比重已...",
       "body_text": "聯發科集團旗下達發舉行法說會，達發指出，2026年第1季營運符合預期，產品組合續改善是成長關鍵，上季曾提到的「光通訊、乙太網、固網寬頻」三大成長動能，發展狀況都不錯，有線網通基礎建設事業群的營收比重已接近5成，初估第2季營收、獲利都仍繼續向上。達發光通訊相關... 會員登入 【範例：user@company.com】 忘記密碼 | 重寄啟用信 記住帳號密碼 登入 ★ 若您是第一次使用會員資料庫，請先點選 【帳號啟用】 會員服務申請/試用 試用申請 產業研究諮詢 會員服務介紹 常見問題 申請專線： +886-02-87125398。 (週一至週五工作日9:00~18:00) 會員信箱： member@digitimes.com (一個工作日內將回覆您的來信) 訂閱DIGITIMES 行動版 會員服務申請/試用 申請專線： +886-02-87125398。 (週一至週五工作日9:00~18:",
       "event_type": "earnings",
+      "publisher": "DIGITIMES Inc.",
       "tickers": [
         "2454"
       ],
@@ -167,6 +398,7 @@
       "summary": "聯發科（2454）飆漲停刷新天價！法人喊上看5000元 網嗨：取代台積電（2330）&nbsp;&nbsp;聯合新聞網",
       "body_text": "",
       "event_type": "news",
+      "publisher": "Google News",
       "tickers": [
         "2454",
         "2330"
@@ -186,6 +418,7 @@
       "summary": "【即時新聞】聯發科AI ASIC營收展望上調至20億美元，股價連拉多根漲停&nbsp;&nbsp;CMoney投資網誌",
       "body_text": "",
       "event_type": "earnings",
+      "publisher": "",
       "tickers": [
         "2454"
       ],
@@ -203,6 +436,7 @@
       "summary": "台灣IC設計龍頭聯發科在2026年第1季法說會上，針對特用晶片（ASIC）業務的發展前景進一步上修，並且拋出了正向的市場震撼彈。聯發科供應鏈的「老戰友」們，像是封測大廠日月光集團、京元電子、測試介面領域的...",
       "body_text": "台灣IC設計龍頭聯發科在2026年第1季法說會上，針對特用晶片（ASIC）業務的發展前景進一步上修，並且拋出了正向的市場震撼彈。聯發科供應鏈的「老戰友」們，像是封測大廠日月光集團、京元電子、測試介面領域的穎崴、中華精測、雍智、旺矽等，或是IP設計服務的創意電子，以及晶圓代工大哥台積電，都可持續感受到這股來自AI ASIC的熱度。\n無論是新訂單還是對既有客戶的貢獻價值提升，聯發科都表示，這會繼續向上成長，這也讓聯發科接下來ASIC業務定價調升的潛力，有了更大的想像空間。\n同時，執行長蔡力行大幅上修ASIC市場的總體潛在市場（TAM），也幾乎預示接下來ASIC的出貨量會再提升，聯發科未來一兩年的ASIC專案，有望迎來「價量齊升」榮景。\n聯發科的ASIC業務持續熱絡，對於半導體供應鏈來說也是一大喜訊，畢竟聯發科勢必得花更多的資源來確保供應端的狀況無虞，才能滿足大客戶Google的加單力度。\n熟悉",
       "event_type": "earnings",
+      "publisher": "DIGITIMES Inc.",
       "tickers": [
         "2454",
         "2330"
@@ -223,6 +457,7 @@
       "summary": "財報：聯發科(2454)115年全年歸屬母公司淨利241億5398萬元，EPS 15.17元&nbsp;&nbsp;富聯網",
       "body_text": "",
       "event_type": "earnings",
+      "publisher": "Google News",
       "tickers": [
         "2454"
       ],
@@ -240,6 +475,7 @@
       "summary": "目標價喊上5,000元創高！聯發科「ASIC+TPU商機」衝上480億美元 EPS預估最高飆到406.51元&nbsp;&nbsp;FTNN 新聞網",
       "body_text": "",
       "event_type": "earnings",
+      "publisher": "Google News",
       "tickers": [
         "2454"
       ],
@@ -257,6 +493,7 @@
       "summary": "聯發科的特用晶片（ASIC）業務近期成為外界關注焦點，在本次的法說會上，聯發科執行長蔡力行釋出的關鍵訊息，證明ASIC市場的熱度還在向上攀升。同時，近期聯發科也對外證實，找來台積電研發六騎士之一的退休大將余振華，擔任非正式顧問一職，市場看好將強化先進封裝、高階半導體系統整合的能力。聯發科不僅上修了202......",
       "body_text": "聯發科的特用晶片（ASIC）業務近期成為外界關注焦點，在本次的法說會上，聯發科執行長蔡力行釋出的關鍵訊息，證明ASIC市場的熱度還在向上攀升。同時，近期聯發科也對外證實，找來台積電研發六騎士之一的退休大將余振華，擔任非正式顧問一職，市場看好將強化先進封裝、高階半導體系統整合的能力。\n聯發科不僅上修了2026年ASIC營收的目標，從原先預估的10億美元倍增到20億美元，根據現在掌握的產能，2027年也確定會有數十億美元的規模，就連整個ASIC領域的總潛在市場（TAM），也從原先預估2028年才會到達700億~800億美元的時程，直接提前到2027年達標。\n蔡力行強調，過去1季以來整個ASIC市場的熱度進一步攀升，客戶對於相關晶片的需求只比先前更加急迫，這也是為何聯發科有信心，光是2026年第4季開始量產的客戶ASIC新方案，就可以做到比原先預估營收規模的2倍數字。\n而2027年ASIC市場的",
       "event_type": "earnings",
+      "publisher": "DIGITIMES Inc.",
       "tickers": [
         "2454",
         "2330"
@@ -276,6 +513,7 @@
       "summary": "【即時新聞】聯發科公布Q1財報略優預期，AI ASIC 2026年營收展望調升100%至20億美元&nbsp;&nbsp;CMoney投資網誌",
       "body_text": "",
       "event_type": "earnings",
+      "publisher": "",
       "tickers": [
         "2454"
       ],
@@ -293,6 +531,7 @@
       "summary": "今年AI ASIC營收翻倍 聯發科：目標搶15%市占&nbsp;&nbsp;自由財經",
       "body_text": "",
       "event_type": "earnings",
+      "publisher": "Google News",
       "tickers": [
         "2454"
       ],
@@ -310,6 +549,7 @@
       "summary": "聯發科上修今年客製化晶片營收 未來目標15%市占｜#鏡新聞&nbsp;&nbsp;Yahoo新聞",
       "body_text": "",
       "event_type": "earnings",
+      "publisher": "",
       "tickers": [
         "2454"
       ],
@@ -327,6 +567,7 @@
       "summary": "外資喊出史上最狂3400元目標價！聯發科再爆雙客戶＋TPU訂單翻倍 ASIC營收直衝200億美元&nbsp;&nbsp;FTNN 新聞網",
       "body_text": "",
       "event_type": "earnings",
+      "publisher": "Google News",
       "tickers": [
         "2454"
       ],
@@ -344,6 +585,7 @@
       "summary": "【即時新聞】聯發科3月營收創歷史新高，年增12.9%優於預期&nbsp;&nbsp;CMoney投資網誌",
       "body_text": "",
       "event_type": "earnings",
+      "publisher": "Google News",
       "tickers": [
         "2454"
       ],
@@ -361,6 +603,7 @@
       "summary": "錯過聯發科、台積電不怕！五月9檔財報AI股準備「暴力上漲」？&nbsp;&nbsp;news.cnyes.com",
       "body_text": "",
       "event_type": "earnings",
+      "publisher": "Google News",
       "tickers": [
         "2454",
         "2330"
@@ -380,6 +623,7 @@
       "summary": "15天狂飆78％直衝2615元！聯發科目標價2,800元成新地板 外資上看70億美元&nbsp;&nbsp;Yahoo股市",
       "body_text": "",
       "event_type": "news",
+      "publisher": "",
       "tickers": [
         "2454"
       ],
@@ -387,741 +631,514 @@
         "聯發科"
       ],
       "guidance_direction": "up"
-    },
-    {
-      "title": "【即時新聞】聯發科股價觸及2575元新高，Google TPU需求帶動ASIC營收比重躍升 - CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOemNMOC14UFkyZnNuSWhZVkRxLU1rbFJlclItRFNZR3pUR3MtZGFVNk5zZGxnU0FORkhVSElfU2M2UTZadnVlSWZrTVRsc2ZidVoyby0wR3hmcWJhTGNjTlZPenRYbU9fSm5WLXNuWWs5bXRwZVl3Y3gtR3B6N2ttdUY0WTl3bHhkeTZLazVCLXI?oc=5",
-      "source": "聯發科/MediaTek",
-      "category": "🏢 科技廠動態",
-      "published": "2026-04-28T06:10:03+08:00",
-      "summary": "【即時新聞】聯發科股價觸及2575元新高，Google TPU需求帶動ASIC營收比重躍升&nbsp;&nbsp;CMoney投資網誌",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "2454",
-        "GOOGL"
-      ],
-      "companies": [
-        "聯發科",
-        "Google"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "英特爾產能先供Xeon伺服器處理器    聯發科、超微大啖CPU缺貨商機",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000753509_HMM6FQXTLS5JHAL7ZR0RB",
-      "source": "DIGITIMES 半導體",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-04-28T03:00:00+08:00",
-      "summary": "生成式AI應用推升圖像處理器（GPU）需求爆發，全球半導體業也進入由AI驅動的結構性重組，然值得注意的是，中央處理器（CPU）在歷經行動裝置時代與GPU崛起的壓抑後，再度重返主戰場，需求來得又急又快，也使得英特爾（Intel）產能罕見陷入供不應求盛況。英特爾經營層於財報會議上直言：「目前需求遠大於供給，產能......",
-      "body_text": "生成式AI應用推升圖像處理器（GPU）需求爆發，全球半導體業也進入由AI驅動的結構性重組，然值得注意的是，中央處理器（CPU）在歷經行動裝置時代與GPU崛起的壓抑後，再度重返主戰場，需求來得又急又快，也使得英特爾（Intel）產能罕見陷入供不應求盛況。\n英特爾經營層於財報會議上直言：「目前需求遠大於供給，產能不足已流失數十億美元營收機會。」\n供應鏈人士表示，在英特爾決定將有限產能優先供給高價的Xeon伺服器處理器為主後，NB、桌上型電腦（DT）城門大開，不僅超微（AMD）全線處理器市佔率明顯拉升，甚至傳出台系IC設計大廠聯發科，於Chrombook平台深耕多年，2026年出貨可望首度迎來逾4成高成長。而聯發科表示，2026年公司展望將在4月30日法說會說明。\n英特爾日前表示，AI正快速從訓練走向推論與代理式（Agentic AI）應用，帶動資料中心對CPU需求結構性轉強。過去以GPU為主的",
-      "event_type": "earnings",
-      "tickers": [
-        "2454",
-        "2330"
-      ],
-      "companies": [
-        "聯發科",
-        "台積電",
-        "NVIDIA"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "聯發科還有好消息！ 外資傳擁Meta眼鏡+Open AI手機SoC 目標價上看2850元 - 太報 TaiSounds",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE40cFYzWEthanppTnEtbXBUQ2FWY2FiSHdDcFhleUVDUmRwSmZQRWt4R1pTTnJ6MFVUVlpZTHJhdDZLcjA4WkRzTHR2MjUySVhkc1pMSkxEdTRocWIx?oc=5",
-      "source": "聯發科/MediaTek",
-      "category": "🏢 科技廠動態",
-      "published": "2026-04-28T00:15:00+08:00",
-      "summary": "聯發科還有好消息！ 外資傳擁Meta眼鏡+Open AI手機SoC 目標價上看2850元&nbsp;&nbsp;太報 TaiSounds",
-      "body_text": "",
-      "event_type": "news",
-      "tickers": [
-        "2454",
-        "META"
-      ],
-      "companies": [
-        "聯發科",
-        "Meta"
-      ],
-      "guidance_direction": "up"
-    },
-    {
-      "title": "TPU效應2027年見真章！ 聯發科ASIC業務有望成最大營收來源 - DIGITIMES",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE13NVRsZWV1X1dseHBnc1pJWlJ1bjRZcHdLSnVfWm5qRDdNRDBFWnIyd2hRLUxEQzJqdXBTSVBPd1pOT0Q5V0dSYVhrWnFJQlRRRUtmWi1NRjdJUmxqcVdHcThkcnpyV3NLczFXVE85aDkyVWZLMmc?oc=5",
-      "source": "聯發科/MediaTek",
-      "category": "🏢 科技廠動態",
-      "published": "2026-04-27T03:00:00+08:00",
-      "summary": "TPU效應2027年見真章！ 聯發科ASIC業務有望成最大營收來源&nbsp;&nbsp;DIGITIMES",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "2454"
-      ],
-      "companies": [
-        "聯發科"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "TPU效應2027年見真章！　聯發科ASIC業務有望成最大營收來源",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000753334_FVN2UUNG4ELBZC3CMMY9X",
-      "source": "DIGITIMES 半導體",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-04-27T03:00:00+08:00",
-      "summary": "聯發科的特用晶片（ASIC）營收成長力道，現在是外界關注的焦點之一，Google的TPU量產動能，會從2026年下半開始一路發酵，而這波營收成長速度究竟有多快，市場上的看法非常多元。現在已有不少非常樂觀的意見，認為ASIC營收在2027年就會高過智慧型手機晶片營收，成為聯發科最大的單一營收來源。事實上，聯發科先前......",
-      "body_text": "聯發科的特用晶片（ASIC）營收成長力道，現在是外界關注的焦點之一，Google的TPU量產動能，會從2026年下半開始一路發酵，而這波營收成長速度究竟有多快，市場上的看法非常多元。現在已有不少非常樂觀的意見，認為ASIC營收在2027年就會高過智慧型手機晶片營收，成為聯發科最大的單一營收來源。\n事實上，聯發科先前就有對今明兩年的ASIC營收提出預估，2026年將會挑戰10億美元，2027年則是「數十億」美元，營收佔比上看20%。\n而目前市場上最樂觀的預估，則是認為聯發科2027年ASIC業務有機會做到「百億美元」以上，若以2025年聯發科全年營收數字近新台幣6,000億元，以及手機營收佔比約佔50%左右，那ASIC業務只要做到百億美元左右，就有機會超過手機業務的營收。\n晶片業界人士表示，固然聯發科說的數十億美元，其實是個很大的範圍，但聯發科初估營收上看20%，計算下來大概就是做到60億~",
-      "event_type": "earnings",
-      "tickers": [
-        "2454",
-        "GOOGL"
-      ],
-      "companies": [
-        "聯發科",
-        "Google"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "【即時新聞】聯發科最新切入AI ASIC領域，AI營收占比2027年預期達27% - CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeE9CWlpwV1RCM3UzbWdOOF9GYWVtdS1CdmI3S0gyTFFiNk1DcFRQdk5CMEt2Z2dEU1NyejZwOU43MHhxNF9YU0trb3VscEg5NXJEYk9yVmRSUVdjUGJ6Y2ozdWcybV8xZTl0eDVfYnhwMklWNXVleS1aYXRWN0kwc1NaaXI1U3o1RG5SZzRrdGw",
-      "source": "聯發科/MediaTek",
-      "category": "🏢 科技廠動態",
-      "published": "2026-04-26T06:30:31+08:00",
-      "summary": "【即時新聞】聯發科最新切入AI ASIC領域，AI營收占比2027年預期達27%&nbsp;&nbsp;CMoney投資網誌",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "2454"
-      ],
-      "companies": [
-        "聯發科"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "聯發科強什麼？大摩三原因列為「首選」、目標價上看2,588元 - 聯合新聞網",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9UWDJQd2k4UUFycG9KYVZLdzFfalV1eEJsellIQnVCOHBsWDBiSWltd2t3b3pmTFRTWjdDLVNLRzE1M2NBRmIxOFhyNUdGc0Zp0gFWQVVfeXFMTVhRR3ZnUUxNeEpqWGZBbGk5MV9TNFRjSVBzZTFqVnM2MXdtUlBILXlFek5EaVF5RUpFdWxTa0ltU3VoWDZZNm96dFh2RFozUWk4YUdkYnc?oc=5",
-      "source": "聯發科/MediaTek",
-      "category": "🏢 科技廠動態",
-      "published": "2026-04-24T20:14:25+08:00",
-      "summary": "聯發科強什麼？大摩三原因列為「首選」、目標價上看2,588元&nbsp;&nbsp;聯合新聞網",
-      "body_text": "",
-      "event_type": "news",
-      "tickers": [
-        "2454"
-      ],
-      "companies": [
-        "聯發科"
-      ],
-      "guidance_direction": "up"
-    },
-    {
-      "title": "《半導體》外資喊買聯發科！目標價上看2454元、AI ASIC成最大底氣- 上市櫃 - 旺得富理財網",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1kUmlNRGxWcVV5ZVZlZTlkWmZVLUVsQ3hkaVdUVi1CUUxBNTRVZF9WaHdNYXRiUEhFV0taM3BWUkdjOTliaW1MY20tYTFZU0JGdlNFM2hpMkY2Z0xOZkJraldTcjZJb0ZDMUE?oc=5",
-      "source": "聯發科/MediaTek",
-      "category": "🏢 科技廠動態",
-      "published": "2026-04-17T15:05:37+08:00",
-      "summary": "《半導體》外資喊買聯發科！目標價上看2454元、AI ASIC成最大底氣- 上市櫃&nbsp;&nbsp;旺得富理財網",
-      "body_text": "",
-      "event_type": "news",
-      "tickers": [
-        "2454"
-      ],
-      "companies": [
-        "聯發科"
-      ],
-      "guidance_direction": "up"
-    },
-    {
-      "title": "連6漲創新高 日月光挑戰500元",
-      "link": "https://ec.ltn.com.tw/article/paper/1751114",
-      "source": "自由時報 財經",
-      "category": "💰 財經與總經",
-      "published": "2026-04-16T05:30:00+08:00",
-      "summary": "IC設計龍頭聯發科（2454）3月營收創下歷史新高，吸引外資進場回補，連兩天大漲，展開落後補漲行情，外資昨日大買4491張，帶動聯發科股價大漲4.07%、收在1790元，成交量逾2萬張。 聯發科3月合併營收632.19億元，月增62.29%、年增12.9%，創歷史單月新高紀錄，首季合併營收1491…",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "2454"
-      ],
-      "companies": [
-        "聯發科"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "聯發科 3 月營收單月歷史新高，回測半年線成功反彈大漲⋯但 TPU 的餅來了嗎？ - 玩股網",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5obTE2TXdCSDdIUHlUZmx2UFJqNGJBdEFCV0ZFMUVmS0tHUHBlVkd5a1ZRS3hjcHVqYm54WVZodFlGV29iVVRVOU9aTEJQSGV2eWtQRTBBZ0M?oc=5",
-      "source": "聯發科/MediaTek",
-      "category": "🏢 科技廠動態",
-      "published": "2026-04-14T15:37:12+08:00",
-      "summary": "聯發科 3 月營收單月歷史新高，回測半年線成功反彈大漲⋯但 TPU 的餅來了嗎？&nbsp;&nbsp;玩股網",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "2454"
-      ],
-      "companies": [
-        "聯發科"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "聯發科3月營收創高；AI ASIC今年貢獻增溫 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNMExBYXByTHUySkZJQ09INmRKQ250Q3pneFJLVWxOZVFxenZMTjZXWDM0Rl9RWEdvOXkzcW1LYVJTX0tET0JaakphSjkybG1vcE1xRXNiVDV3SEZFZmFuZGREM1Vjc1dGYnBOdVNBMHVyWl92bUJvWlVOZEg2czZVbVctVWNkMjN4MUhHT3NCajVrdTRGaUJXcXFHLXVteXZxZTRKbXFXM0pXN2dXMV80eU50Z0hveU14Vy03aUpvLXlsU3U5QTlkaVhNRllMR3UtUUxSYjIzbVc5THJSXzVPX2U4dkNzM3ZZNEZ5Ri0yYm5HeHRDSERLNGxCcXQ5eEJPVDNPYlVreUwwaFFXNTd3",
-      "source": "聯發科/MediaTek",
-      "category": "🏢 科技廠動態",
-      "published": "2026-04-13T13:53:38+08:00",
-      "summary": "聯發科3月營收創高；AI ASIC今年貢獻增溫&nbsp;&nbsp;Yahoo股市",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "2454"
-      ],
-      "companies": [
-        "聯發科"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "營收衝新高股價逆勢大漲！聯發科還有戲？市場盯3變數 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxPd2FIQzFOdWdFV2J0eWNMRGtmUGtJbENiZU94LVBNWDlTc0JfZXUxYWY1b2NWa051Tm51WWVjakVrcUtGSGpyNGxhN0VubG8wT3IxMzlIUmpRMjhHMlpIWGdvTERCeVd4SUpPRndKM0RhR3h1eUxFLVBQQlVsNl9HQUdEbnBYSU5CNXhmZ04wM1d4emJYQ1p5OFFZdkRhZnpmSG03U0g2VlN1MGpiVnZ5Ti1iOHFGSFB4N3lDRUx2UXlLWW0wc241UXVVckVjSkZ3MEhmRmpHZW41TzJ3VHM1WEFqdTdMcGJ4OURMc2JCQkJZUXVtTGR0TVozbkdGb1RoeGNZSTRoUzN3MnAzdE9FclVmV2xINmlIa3BzT1I0dGpnVmttQk5rNGhaM29pTDZ2UzZ2UjBCWGZQWGkyRGFWbjN5TzN1eUtwcTFRZ20xc1ljZ2pYay04NHl2OE0zSTI5cnhRQjZIMA?oc=5",
-      "source": "聯發科/MediaTek",
-      "category": "🏢 科技廠動態",
-      "published": "2026-04-13T11:23:25+08:00",
-      "summary": "營收衝新高股價逆勢大漲！聯發科還有戲？市場盯3變數&nbsp;&nbsp;Yahoo股市",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "2454"
-      ],
-      "companies": [
-        "聯發科"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "聯發科 3 月營收 632.19 億元創單月新高，首季年減 2.71% 仍達財測高標 - TechNews 科技新報",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaWFjSWJsc1N4a3BlRGJseWRYSGZnZWRKb2RjVkY3ZXhxUFN4cDhzUkdIRGJIMjRpaWpKQjRnb2kxT0loYU9rTmUyVzZTT2hiWmQ5N1lKNHFhcHlnR2FSTzZidzR4YklIaWdXVVFEN05CQURfb2NGbm15Q1pDU0ZPNHRTMnBYUlNRZU16RzVuTGxfSWRpdjB3MWFweHlKNEZMbmVVQmxfRjZrdWxaV3Z0djI5TXg3Skp2N2JRdg",
-      "source": "聯發科/MediaTek",
-      "category": "🏢 科技廠動態",
-      "published": "2026-04-11T18:05:41+08:00",
-      "summary": "聯發科 3 月營收 632.19 億元創單月新高，首季年減 2.71% 仍達財測高標&nbsp;&nbsp;TechNews 科技新報",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "2454"
-      ],
-      "companies": [
-        "聯發科"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "聯發科3月營收創新高！衝上632億元「月增62%」 智慧裝置平台業務成長受矚 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxNSFdzbk9sT2E2a2dTM3k2M0xVODQwREt2d0t6WXY3YlpqN2dRMjZTWlpYZ0R4TEpmX0t2c05rUTdPUkh4SEkxZVRldHczZmlEVWt5cUNjdExQVVFUR3R1eWNTRFJYc3JJQ3M0NWdhT21iWkdqSFJrSlRZNHIwRWFHbFBRR3lBbU1FZU02cnVzU2FaZFpDaS1NRDlZNUhRWFVNN0Q0VXVJVDJrbUo5VlJHcU1QbjJ5bDQ2X0t0N1dwM196cnpPYlptZ3VfdVA3bzhsSlg3SVRDZU9XRHRuTkVnMzRwVFozU010WHk0WFVlbkEtOS1KRENuX21xTFhBX3ZDOU41SmV0TVY5VDBVZngwNmxxNEo3a3ZweVhqbl96eXVRVU5GVVB4MC1hQ0FIYVpnQ0ZpbExoTlNDeWI2b01xZzRuUm0zSC05Mjc0U0k3ZTBIQXFHbXJlZXVYWkdWWTREYXowVEI0Y19xdlQwaUxCM2tKQlgwU2UxdEdXelhEZnhkdGJ5ZEFDM3luRjh5eXVvSHM4cVctV3JhS3ItektGemZSY0JqeklwLUFN",
-      "source": "聯發科/MediaTek",
-      "category": "🏢 科技廠動態",
-      "published": "2026-04-11T15:25:00+08:00",
-      "summary": "聯發科3月營收創新高！衝上632億元「月增62%」 智慧裝置平台業務成長受矚&nbsp;&nbsp;Yahoo股市",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "2454"
-      ],
-      "companies": [
-        "聯發科"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "聯發科3月營收創歷史新高632億元 群聯3月營收也驚呆了、衝上歷史單月新高183億元 | 信傳媒 - LINE TODAY",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xUERiOE44d3FpamdmVjRUbXhrdURaOHFYYnhTTHhHV25YLWNMNVZ1YXd6NF9NQ0dmbG1sdWt3dF9VNjF6VXE3U1IxOVBxLU9XdE5PaE93",
-      "source": "聯發科/MediaTek",
-      "category": "🏢 科技廠動態",
-      "published": "2026-04-11T08:37:24+08:00",
-      "summary": "聯發科3月營收創歷史新高632億元 群聯3月營收也驚呆了、衝上歷史單月新高183億元 | 信傳媒&nbsp;&nbsp;LINE TODAY",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "2454"
-      ],
-      "companies": [
-        "聯發科"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "聯發科3月營收 寫歷史新高 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPYkFpcFNkSVdQMmtHdnJrblcxaGlVZV9VLW95SjYxN2x0OFFUb1FlMlcwVW1MelAzQmVzQ0Rud1RkaG5PNHFUZGZNeUUxNUFBbzhFQjhGRG42TXlfMEE4QVZLU3pyV05NaEZ3MncwVVlNLWdpaldHdEkycFdRaUR4cG1xc1RCZTNvMHF3OHd5UTFNUzk3RUVBVVM5YUJCQXkxQ0JzdjJIZDBvRzgxcm1FU2VrSDZuLXZ0ZzRlVnBELXU3TnhyOVgxb21mbkhtMHFQMWJKdHF5bnZnRE5WZGdWYW1R",
-      "source": "聯發科/MediaTek",
-      "category": "🏢 科技廠動態",
-      "published": "2026-04-11T04:10:00+08:00",
-      "summary": "聯發科3月營收 寫歷史新高&nbsp;&nbsp;Yahoo股市",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "2454"
-      ],
-      "companies": [
-        "聯發科"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "聯發科3月營收跳增62% 攻頂 - 經濟日報",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HRzRlcldkOG5BYjduYk5ZempLeVQxSDFneEFoeWlrNTRRRXd3ekUyN21pQ0dUcHYzZjF1Nzlld2JUa0NfeWhtV3MzeTZSdmdQT2cta1JvcHVnUdIBX0FVX3lxTE9vVGZOSG1rRlU4WnBDbEM4T1dZcGxDZWxRY0xzbkc4Q0RySDZpWkhpbHJXUjFXckQ0Um90ajZQdUdPX1hmcjFSMDl6ek5jR0xnUG5BZmFnUS1UM1N1SHJr",
-      "source": "聯發科/MediaTek",
-      "category": "🏢 科技廠動態",
-      "published": "2026-04-11T00:30:47+08:00",
-      "summary": "聯發科3月營收跳增62% 攻頂&nbsp;&nbsp;經濟日報",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "2454"
-      ],
-      "companies": [
-        "聯發科"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "聯發科3月營收創高 營運是否受記憶體價格走高影響備受關注 - 芋傳媒 TaroNews",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9UcDlFS1FoUjFYRFI0Y2lqak9wSXNQMWQ1LUNOdjVaMkxidDVzVWhtUEc0ZUY2MjgyOGJ4ZkstSGQyY1lRb3pScDh2R2VON0hn?oc=5",
-      "source": "聯發科/MediaTek",
-      "category": "🏢 科技廠動態",
-      "published": "2026-04-10T22:14:09+08:00",
-      "summary": "聯發科3月營收創高 營運是否受記憶體價格走高影響備受關注&nbsp;&nbsp;芋傳媒 TaroNews",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "2454"
-      ],
-      "companies": [
-        "聯發科"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "聯發科3月營收632億元創新高 第1季符合預期 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNVGlDZUoyNVJoamxUVTkyRkFpVW01azdMbXBJbUFOYWprSkVPcGY5ZThRRkNRb2FsTHBxQWJEVVdYTGhnMVJOS2UwdlNxWWFEdk9faFNlYzd0MmZqUDhNN1RxYXhQQVV0WTVvb1AwU1luSWJVbFRuUjhPcFNLb2hHck1QRDB1NGd4bU5ONnZsSG9rcU4wWjdEVVdwbTJ5Q2VwLXBZY3VGMVd0UGJDNjJtS1VfUGRzRG85T0piLU5HUEFXSUttYkJTZkxfWEd6WFFEVVhKNHhJMTQySDNOZlpUZG5vZVU3X3VWZEhpejA1elo3Ni00QXZNWEdvNW16Tl9xLTU1NDJuSWpkM0xnV3lrV1BhMEU5aVlSbGZTaThla2w1WGRlS0VhWDhaOVJZTUE?oc=5",
-      "source": "聯發科/MediaTek",
-      "category": "🏢 科技廠動態",
-      "published": "2026-04-10T21:00:09+08:00",
-      "summary": "聯發科3月營收632億元創新高 第1季符合預期&nbsp;&nbsp;Yahoo股市",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "2454"
-      ],
-      "companies": [
-        "聯發科"
-      ],
-      "guidance_direction": "neutral"
-    },
-    {
-      "title": "聯發科3月營收632億元創新高　第1季符合預期",
-      "link": "https://www.cna.com.tw/news/afe/202604100344.aspx",
-      "source": "中央社 財經",
-      "category": "💰 財經與總經",
-      "published": "2026-04-10T20:58:47+08:00",
-      "summary": "（中央社記者張建中新竹10日電）手機晶片廠聯發科3月營收突破新台幣600億元關卡，達到632.19億元，創下歷史新高；累計第1季營收1491.51億元，表現符合預期，季減0.69%。",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "2454"
-      ],
-      "companies": [
-        "聯發科"
-      ],
-      "guidance_direction": "neutral"
-    },
-    {
-      "title": "【即時新聞】聯發科3月營收達632.19億元月增62.3%年增12.9%創歷史新高 - CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZmQ2QnRXZUNkeHoxVE1fQzU2bkp2WEtDelZ0WGs1MklHZFhVRjZjX1ROMUhTa1gxSHN1WlJSZWVLQ1ZLczQwM3pNVmtTUmJlWkkwZjlqMGFzSHFPT1NRLU5HaVlCdVFxTGozTF9HRW9MVHNMdUtXU0NNdDA4QkthSVREeG45cDhHU3ZSSW1SR3k?oc=5",
-      "source": "聯發科/MediaTek",
-      "category": "🏢 科技廠動態",
-      "published": "2026-04-10T20:37:53+08:00",
-      "summary": "【即時新聞】聯發科3月營收達632.19億元月增62.3%年增12.9%創歷史新高&nbsp;&nbsp;CMoney投資網誌",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "2454"
-      ],
-      "companies": [
-        "聯發科"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "【即時新聞】聯發科3月營收632.19億元月增62.3%年增12.9%創歷史新高 - CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdkNjOGJBLXVkVUJwenkxVTAtdjVYb1RiUXlyazNqSlJNaVNSUG1pVnZNYjJOUFlrWTdEZFJVeml3bFR4cTN3eEZoWDVjRTFOMkZrZDdEcVhsenZzWXB2MXh2anc5bF9JYlRwZDRGbUVKVVhzTjFBbGwyVnlvQm9EYlB0ak5xSTFFVDlFOWc5MjY?oc=5",
-      "source": "聯發科/MediaTek",
-      "category": "🏢 科技廠動態",
-      "published": "2026-04-10T20:36:58+08:00",
-      "summary": "【即時新聞】聯發科3月營收632.19億元月增62.3%年增12.9%創歷史新高&nbsp;&nbsp;CMoney投資網誌",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "2454"
-      ],
-      "companies": [
-        "聯發科"
-      ],
-      "guidance_direction": null
     }
   ],
   "general_news": [
     {
-      "title": "因應AI端至雲成長需求 聯發科技啟用銅鑼研發資料中心 - 電子工程專輯",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdGFLU1NRWEk0UkV5UWZfMXpTS1R5VEtJUk85N25kQkwzVTktaTdVejk4aml1VEEtVUVIT1BNMGg2VE1kajE2ZF9OUkNtWHEtdlk3TDQxSy1sM1NPOW9WY00zcWl5TUxjZmdfNmE5Z2p2djFmTFNVam9UN01uVDUwMG1HNC1VOE5VTnVob0c1eDNJWHRPeUVwb3dtalpGVFdBLVVB",
+      "title": "《科技聽IC》晶片荒2.0來了？聯發科也撐不住的漲價風暴 - DIGITIMES",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcVk0QXJhTl9tY24tY0l6SlJ2YVgwa0wxOTZRc1NlUzdubzNxUUFFcGJWdFJmN2M3Sjdlb0FsTV9SdUIzeHk1NmVFbFZjOVVlVjMwOVVxN0h3cmJrbkREYlJQMUppNHVMazZua1hvR2hkcU5pZjRPSHI0c1dzWF9VTEhFeWFBREwzOThZN1hNakRkVWQ4YzhobA",
       "source": "聯發科/MediaTek",
       "category": "🏢 科技廠動態",
-      "published": "2026-05-12T10:01:09+08:00",
-      "summary": "因應AI端至雲成長需求 聯發科技啟用銅鑼研發資料中心&nbsp;&nbsp;電子工程專輯",
+      "published": "2026-06-25T11:28:00+08:00",
+      "summary": "《科技聽IC》晶片荒2.0來了？聯發科也撐不住的漲價風暴&nbsp;&nbsp;DIGITIMES",
       "event_type": "news",
+      "publisher": "Google News",
       "tickers": [
         "2454"
+      ],
+      "companies": [
+        "聯發科"
       ]
     },
     {
-      "title": "聯發科親自找上她！綠電女將關婷怡靠「龜毛」打開科技業大門【Yahoo財經大人物】 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMihgRBVV95cUxQVzJVamdaaExvTTFRN1FrVENsUVhZX2xKYkVxbGdqcmJEMDdVSXhiQk9uZU5TaEJoLWF3d2pFTWhZUkk0czktUzFRb044cHl6Q2Zxam1NaE9OMEViYU9CZTducG9zU2lnOGo1NndxNk53YmFuQmJoVEJ4bkhydXAzMXNJNzVFWXBYdG9lV3laZUxIYnY3elE0TU1xVkducDJBeVF2eThJcTFvRk1pYnNja0pyWk1ZaWRhZ0hXUHRILWJTQWxzS1MtWHlBaWN3ajQ5SjN1Wm9lREx5LVhiZ0ExcGVGajdYMUlOd0JEOGJWQ3hOX2s4YzJUWE5nUWdRWWNWU2JmeGpfaGd4MjZEaTJ5TUMybl9KT1JKQzlGNWhRbEI4Y2JScm9jXzJhTVdkNFJBZUR5Nk9HVEkzb2IzcW1tRGZkVW1QMlE5N2Uwa0FsQVNMVGpfWjA3WWhXcXMtRDg0VkhDM001RXJYSE5kN2lPNnFZUEVJOW1JWW5lWllQSUFhQlg1Wmc5djNWNk5sTTFGaVV3MEQ4aXNOV19QUWp1cXVUM2VVbGtVdEw4ZUxJTXhjbmxKb1ItYmJuaHdibm91c0NvT0JaclN2dUNDWEVXaDBlNnR4bG0zSWU1d0lRcGlLMW5xTjJtbkZPeHNyX0RmaGk5VmM5YWx3d3ppZk44OWttR09Mdw",
+      "title": "【即時新聞】聯發科(2454)目標價飆6500元！這「7檔概念股」買盤爆棚接棒上攻？ - CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPX05IQWxzUmhVMVlZc1FGSlF2YWhMZFFaeEg3RzRfNlkxYzllTDBtaVVvaTRsSENLZlZpMmJuZjd6T0dwR05yYmxOdGpEdnYxdFNqcVRFNGw1VTR3QUVWcWVlUU14RlNvR3NYOXNoUG9pRFZPamo2Y2cydS10WU5aeXFMLXBYN0JjSU5LVVNGWlQ",
       "source": "聯發科/MediaTek",
       "category": "🏢 科技廠動態",
-      "published": "2026-05-12T09:33:52+08:00",
-      "summary": "聯發科親自找上她！綠電女將關婷怡靠「龜毛」打開科技業大門【Yahoo財經大人物】&nbsp;&nbsp;Yahoo股市",
+      "published": "2026-06-25T11:24:08+08:00",
+      "summary": "【即時新聞】聯發科(2454)目標價飆6500元！這「7檔概念股」買盤爆棚接棒上攻？&nbsp;&nbsp;CMoney投資網誌",
       "event_type": "news",
+      "publisher": "Google News",
       "tickers": [
         "2454"
+      ],
+      "companies": [
+        "聯發科"
       ]
     },
     {
-      "title": "台積電回神、聯發科開低走高 台股早盤漲逾200點創高 42K失而復得 - 聯合新聞網",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1jS25lcEIwRzdPVzlTanVSOXdEX1BPMlJoTE03aWNRNVBReUdWdk1LX0JhcnBVaXdGZGpMQ3hMWUhmQ1NoTGtRZ3F3cjdOajVn0gFWQVVfeXFMTUdIaElPOHdOV2hEWUcwTkVfQVRDZDdRRFBzMHpWWThqV3lfYm1lR2RZSVRMUVhta0dCejU4UEN3QmlUcUU0T1EyS2w2d0ZGR20zZTMydHc?oc=5",
+      "title": "聯發科AI晶片大爆發！內外資齊按讚　目標價飆上6500元 - ETtoday財經雲",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6akJWREpBMHdBVV9TUktVRXd1dTVNSXk4RExpWVd3VGhaNjJObUVrbTJndkJqay1pTS10MHpma0pWaXJhU3hfcW5ydW8ySjRqSVHSAW5BVV95cUxNWWJJelBnaktabEM1TnZWcExoeUl3VElvTEFWeFEtbk5NeGpVWS1henlqd092UnQ1cWRybGIzTDR0T3JFUXdtZ2pvZXgxYjdhTkt6Y0VjZmtBNENuc2k0THVoT3BiaDZZU3VzQ2RQUQ",
+      "source": "聯發科/MediaTek",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-25T10:31:00+08:00",
+      "summary": "聯發科AI晶片大爆發！內外資齊按讚 目標價飆上6500元&nbsp;&nbsp;ETtoday財經雲",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "2454"
+      ],
+      "companies": [
+        "聯發科"
+      ]
+    },
+    {
+      "title": "台股重挫日主動ETF愛買誰？聯電、旺矽、聯發科成寵兒| 財經 - Newtalk新聞",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lTExzcGFpelhPRGtpUnF0VkVzQkpwaFVTby1COThXVk1QSkZ4a1FNWkxoRnFVZ29ZdkdDb1l6N1QwRnFNSV9YdGh3dkFXTkROQXg4U0hLTkV6S3M",
+      "source": "聯發科/MediaTek",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-25T10:19:25+08:00",
+      "summary": "台股重挫日主動ETF愛買誰？聯電、旺矽、聯發科成寵兒| 財經&nbsp;&nbsp;Newtalk新聞",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "2454"
+      ],
+      "companies": [
+        "聯發科"
+      ]
+    },
+    {
+      "title": "【台股盤中】聯發科翻黑台股開高走低！記憶體、被動元件、塑化撐盤| 金融 - 非凡新聞台",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzdmtQeHFGMmJ6ZzBxY001QktZMmhobUt6UnBjYzNPa0NJYnlLV2trbnFVNnBzbndLZlpac3hObFJLWkZjSFJXdzN1YnlSWDE0N2V3M1JrX0FfMEVjNVBzTQ?oc=5",
+      "source": "聯發科/MediaTek",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-25T09:58:44+08:00",
+      "summary": "【台股盤中】聯發科翻黑台股開高走低！記憶體、被動元件、塑化撐盤| 金融&nbsp;&nbsp;非凡新聞台",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "2454"
+      ],
+      "companies": [
+        "聯發科"
+      ]
+    },
+    {
+      "title": "聯發科、日月光強噴3%！台積電漲30元至2420元 台股反攻勁揚741點衝上46700點大關 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMitwNBVV95cUxNNUc5bXlIV21VMVFMd1d0eUxlR0JWa2p4ckw2VFhwc0oyVVZmd2tnR0VPRzdxYmlnWkdQQUF5TUtZOGMzdnlOcXFfYXRUSE9yV0ZVTG0tN1FXZk15TnpQeU9Cc0hPbVIxdXJiaEJvV3ZmLW5JdTU2QnhKZEQ2aEJYZHhiVGZTaUROdTExUGk3MXdIMEFlbVpGTmFfaUJ3a1F5SUk0X1pDdzFQNUJ5M19HbkgxeEtRY0hlVTRpNWdudjVkMlZEWk5yWXFNLVNEZG5lUlBIVklJRDJnRWp1STkxZGRyRmxqMnlUenAtRzAxT3JkQzBuZWxfdjV5MXY1dEtmajkwbENaWGlpX1ZEODY2Tjd4X2NZYmlXbDlOVDZlMmVKa0VZWUtUdV96aGJMcUc5Wk5uRzloZjhDM2MwdHZwWmp1TFRoMVpDNk5DdTVvRXh3cXFCNms5dkxOUzljeXkxZk81WTJ4OHFFc3d4MThvdThwdVBPemtVYUpEeWN3SmVMYmFpZllZOF9mSHhfMDhvSTE4R25qQWdSSC1VZ25NWFA5ZGd5S1g2em1uSDJsT0xtUHd6ckR3?oc=5",
+      "source": "聯發科/MediaTek",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-25T09:20:01+08:00",
+      "summary": "聯發科、日月光強噴3%！台積電漲30元至2420元 台股反攻勁揚741點衝上46700點大關&nbsp;&nbsp;Yahoo股市",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "2454",
+        "2330"
+      ],
+      "companies": [
+        "聯發科",
+        "台積電"
+      ]
+    },
+    {
+      "title": "聯發科傳擬入股創意 外資曝戰略藍圖、有望建立AI ASIC完善生態系 - Yahoo新聞",
+      "link": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxPanZtRWYtT1JiZlREelk1MDVKUXVqNHZxcW5JaHVEVWZIRGd4blJnSmsydHU5dFZQMldkUlMtdkdNOFYzOE1iVXJaNkdHWklRNlpqSU1JMS1XYjlIdU1SN2NhODVlRnMyQlFjd0YwOEJYU01iSjBfbkY3blQ2eWMxblAybVVyRVV3RThlbTZZUE42NkhibXBXaGQwbkZJQnZabVp2Z2sxMFFxQ3hvVVZvdFR3dkViclVsOXZHX0hwd1VHaG9NOW9FMXdGaXlzdmtpcFItX1FNV1lkcFZ2UmRIZ3ZTYVhma1hJWG03QmNEY25ybEEyMWFyNVJNenNZOGw2RFhPN3FvSllkTmg1cXAtWGtNcGJQSzFNWHVBTXZFYzNPRjlWd3FkV04zWFVSN01kek50R2hSaFBnNk0yRlVfQW1rcmNRSWZUR1RUX3VnaUo5NFQzdDhWY1RhYXdJS0szY1NzcjRxRUlnaXprTXREVjV0TjhqVE1SVUM1MDYyRE0wZjV4a0puVmNzbw",
+      "source": "聯發科/MediaTek",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-25T08:25:11+08:00",
+      "summary": "聯發科傳擬入股創意 外資曝戰略藍圖、有望建立AI ASIC完善生態系&nbsp;&nbsp;Yahoo新聞",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "2454"
+      ],
+      "companies": [
+        "聯發科"
+      ]
+    },
+    {
+      "title": "聯發科傳擬入股創意外資曝戰略藍圖、有望建立AI ASIC完善生態系| 財經焦點 - 太報 TaiSounds",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CdzYwSXlPUVBHb1VZSDhqemxvcTBDamJ4ZjdzOXpIRzhveTk5M3VQN2NHSE5rbW9xLXE5b3h0clhuTUFCUWx6cDYySkt0T1JmQjZyQ2FKY0xVWXM5?oc=5",
+      "source": "聯發科/MediaTek",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-25T08:02:18+08:00",
+      "summary": "聯發科傳擬入股創意外資曝戰略藍圖、有望建立AI ASIC完善生態系| 財經焦點&nbsp;&nbsp;太報 TaiSounds",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "2454"
+      ],
+      "companies": [
+        "聯發科"
+      ]
+    },
+    {
+      "title": "電子時報：聯發科、Google深化合作關鍵就在SerDes，美台大廠皆加速推向448G - 富聯網",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRm15Z040Nkh6Yi1wOEViX1E4akcycU9xSFhVWE9MMjNhTkRKbjgyLVdoUE5mX0NXVVBEMkFpSUZwekpISjZZNmhOcGxZckdrU3pUMjJ1TVNNNFBIM3c4WUlXcDg3STUtUmo2MjhMYjVnSmg4V3NiYlRqdXRjR0loZEVjU3VsZktk",
+      "source": "聯發科/MediaTek",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-25T08:00:00+08:00",
+      "summary": "電子時報：聯發科、Google深化合作關鍵就在SerDes，美台大廠皆加速推向448G&nbsp;&nbsp;富聯網",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "2454",
+        "GOOGL"
+      ],
+      "companies": [
+        "聯發科",
+        "Google"
+      ]
+    },
+    {
+      "title": "個股：中環(2323)6/17-6/24取得聯發科股票72張，每股均價4,402.27元 - 富聯網",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcXRyeGZmV2VsMnh3WGtiMmJGZktSN2RSVURLSm5kRFF4ZFNXS1dQOXNMUjd2c25HQ3RyTU8xdXkzUngzeVZ4aG1FTVVtZFRDQXQ2OUlfbV9XTENWQk1vd21QQVRVNXZfby1rcjBXcFRSbGZIaFpSY3NiTnN2YTBQT29jN0I2OUtE",
+      "source": "聯發科/MediaTek",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-25T07:54:00+08:00",
+      "summary": "個股：中環(2323)6/17-6/24取得聯發科股票72張，每股均價4,402.27元&nbsp;&nbsp;富聯網",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "2323",
+        "2454"
+      ],
+      "companies": [
+        "聯發科"
+      ]
+    },
+    {
+      "title": "《投信賣超6-3》聯發科(1471)、南茂(1443)、和碩(1237) - 富聯網",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOem95cGstZlNGNm9YY1BDLW9PX1ZvLWhmUXFydlRLN2t3ZlVBR3FLSDYzVVk3emtweklJUURKYW15Qm1ONGZxeklrUVVFN0hkQ2hOTjVWSlozd0dfUzZYUmt0S0I5cmI1THdzVGN2cUVWYVI3bGIyY2RaV25EVG9ZTFNGc09NR05G",
+      "source": "聯發科/MediaTek",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-25T07:34:00+08:00",
+      "summary": "《投信賣超6-3》聯發科(1471)、南茂(1443)、和碩(1237)&nbsp;&nbsp;富聯網",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "1471",
+        "1443",
+        "1237",
+        "2454"
+      ],
+      "companies": [
+        "聯發科"
+      ]
+    },
+    {
+      "title": "聯發科秀AI、衛星與通訊技術！蔡明介揭晶片設計新方向：人類或迎2次史普尼克時刻 - FTNN 新聞網",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9kOEcyWXpFVmQ3ckZ1OGtYci13b0ptNFBUV2d1YllJaWRzVDJhRmJ2ZjFGR3lHX18xeF9malpmSmR5U0RpZElZVVM4QQ?oc=5",
+      "source": "聯發科/MediaTek",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-25T06:30:00+08:00",
+      "summary": "聯發科秀AI、衛星與通訊技術！蔡明介揭晶片設計新方向：人類或迎2次史普尼克時刻&nbsp;&nbsp;FTNN 新聞網",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "2454"
+      ],
+      "companies": [
+        "聯發科"
+      ]
+    },
+    {
+      "title": "聯發科、Google深化合作關鍵就在SerDes 美台大廠皆加速推向448G - DIGITIMES",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSLU9XSmtVSUI4TUxYSDYyWklNNUhZN2JGYUYtZjhoa3VGdXJMLUwxVDVacHBGSjk5YnMzSWU1VlpLeG92MGlwUk1xOE5iTm1LdTVVNUFHU19FbGt4QjhsSURhUi00M0Z0UnVOX0FRUzRBRG54Unc?oc=5",
+      "source": "聯發科/MediaTek",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-25T03:00:00+08:00",
+      "summary": "聯發科、Google深化合作關鍵就在SerDes 美台大廠皆加速推向448G&nbsp;&nbsp;DIGITIMES",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "2454",
+        "GOOGL"
+      ],
+      "companies": [
+        "聯發科",
+        "Google"
+      ]
+    },
+    {
+      "title": "台積電、聯發科股價落難外資逆風挺- 日報 - 工商時報",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfYXV4UnNxUWxfX2JUclpZZmluTTRLNWkzUTZnRGFyckZHTmNYRk9ES1E2UzRHalVZYVBKaWVpdzJEdjhGRHJXc1o5YTdvR3FrVkJsMmtFa0RXeUZOSkI0?oc=5",
       "source": "TSMC News",
       "category": "🏢 科技廠動態",
-      "published": "2026-05-12T09:19:20+08:00",
-      "summary": "台積電回神、聯發科開低走高 台股早盤漲逾200點創高 42K失而復得&nbsp;&nbsp;聯合新聞網",
+      "published": "2026-06-25T03:00:00+08:00",
+      "summary": "台積電、聯發科股價落難外資逆風挺- 日報&nbsp;&nbsp;工商時報",
       "event_type": "news",
+      "publisher": "",
       "tickers": [
         "2330",
         "2454"
+      ],
+      "companies": [
+        "台積電",
+        "聯發科"
       ]
     },
     {
-      "title": "聯發科摔45元、台達電走跌！台積電開平走高 台股開高漲367點站上42000關卡 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMisANBVV95cUxOOWN2Z0JvSS10eHRnSUlMU2NqeFF3V091cDZMNWpmeHZ0MzJmQVFDdlc3WjRLendYM2RYSmNJdUQ0MmJRVU4yRFlQTHR6b0xWQjFmWThYcjRxVGg4OFBGV3FLRlVLSEJvTHZiNVJOWWcyczlNN1JOaXJldmJhSjBBTGVra256UHluanI5MHh2cERDMlhSRUJObXd0OTdxRV9obVEwczZuLUJyV0otaW1KdHNJa3g1OHlaTVZidHI1QmlFOVliQ1dCWFI1WjcwRGJLRDlTNDk0Sm54aHJkUmg2ZzhQQlhLV1JNQVNNQ2RPSmJESHBsQWlUS3Azc1Y3UGtJbkVlUUFSbl9DTFpZeFA2VGxoWXBKT1NWTkNKQThrd01xOWdLbURIdTRiNUIyZldDeWl6SU52cnpCaU5MWFU0NGl3Y3dlLVV5MGl1M3VmZC1Odm54MlZqQVlheWxzXzhPY0RvSHM2SmZRMzJUaS1Sbmp2ZnVBNzh5czV6VUFtZ2thRDBLNkNQMnl0MFQ4bk9LdGV6VTJCUDdwZVJwWU5zV0FFMVUzQV8zOEJxVEtHdV8?oc=5",
-      "source": "TSMC News",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-12T09:18:05+08:00",
-      "summary": "聯發科摔45元、台達電走跌！台積電開平走高 台股開高漲367點站上42000關卡&nbsp;&nbsp;Yahoo股市",
-      "event_type": "news",
-      "tickers": [
-        "2454",
-        "2330"
-      ]
-    },
-    {
-      "title": "台股創高收漲百點！聯發科飆天價護盤-財經焦點情報站 - CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMFYtemxZd053OEpmLWlYSW5SLTRobDNxTUFRQ1c4Ymtrei1IZjZEMEFSQnhpSHZCTl9uYldyajNrcEQ1MnZwZldFQUc0LUxYT0ZqWng1UzRsaElqd3d5eXZMaVEtWTJzNUtfRjdlSFNZWkZBSWJ3YnRPZW43NFJEMHR3",
-      "source": "聯發科/MediaTek",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-12T07:33:46+08:00",
-      "summary": "台股創高收漲百點！聯發科飆天價護盤-財經焦點情報站&nbsp;&nbsp;CMoney投資網誌",
-      "event_type": "news",
-      "tickers": [
-        "2454"
-      ]
-    },
-    {
-      "title": "手機產業寒冬反成 AMD 養分？聯發科、高通撤出台積電 4/5nm，蘇姿丰低調接手台積電產能 - Yahoo新聞",
-      "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOTmNwejIxNFJfSVh1THZBWU92TlJEYW9FVVpTd3FtVzMxejVFQUV2ZmRGOGhNb1YtRGlvd3l4X3ExdWVBd29zOHUzcnpXR0N5TG1PY3pTZEtmSUctX1JBbTlyVGhaVExJeTMwSjVENHUya0stQ3JHRGFHY1ZpS0V4cjV4X295TkZqdTRvYldMYUFPQWdqZkhWYUxyWWp4TmhHQXhpM2NzR1dFdFQ3YkhHYTdCenZ6ZEdXMUs5XzhSWkZaMmpyc24xNUk2M0lGbXNwdEw2dEVhMW1qQnFodGsyT0VVck9TenBqb3hRdWlaT0c0ZGVjaE5vYW9TNXFCWFZ1dHF1dWVGNEctYWlZRDNrLVF2N1dWc3RSYzVVeFNqVi1HZ3djX09oTGhJWUJuOXdFcEoxd0xid2w1aDRtcXd6Y0tzS0I4MTctM0ZNSw?oc=5",
-      "source": "TSMC News",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-12T07:07:37+08:00",
-      "summary": "手機產業寒冬反成 AMD 養分？聯發科、高通撤出台積電 4/5nm，蘇姿丰低調接手台積電產能&nbsp;&nbsp;Yahoo新聞",
-      "event_type": "news",
-      "tickers": [
-        "2454",
-        "2330"
-      ]
-    },
-    {
-      "title": "【即時新聞】聯發科今日股價大漲6.8%收3880元，累計六日漲幅達41.3%引發注意股警訊 - CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSkxOOTZjVXV6LXZxeWtoZWExMUFHMTJTS1BYbE5pUEFJNnlaNDFMYmpnVTM4Y1RhNWUxVVE1d01ocnpmSjg2WlVvb19kWmc2R3V2TktWY1I4bE5ndy1ZeUdKVGNpT3RlZjJMZnl5bC1Dd2FvSi1BQm8wNkJ0QjI5bExIcmhzX0gzY1lhZXBIV2U",
-      "source": "聯發科/MediaTek",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-12T06:12:30+08:00",
-      "summary": "【即時新聞】聯發科今日股價大漲6.8%收3880元，累計六日漲幅達41.3%引發注意股警訊&nbsp;&nbsp;CMoney投資網誌",
-      "event_type": "news",
-      "tickers": [
-        "2454"
-      ]
-    },
-    {
-      "title": "台積休兵！台股聯發科帶頭衝中小型股百花齊放櫃買指數創新高| 股市要聞| 股市 - 聯合新聞網",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9aWlFwRjhmMGQ3T2ZhUGVsUEtTVlJaZEp3MHJDOVBiRUQ3bVlQQTBfT3hyYmZCOS1XWjI0SXlDYmRHMDdiMDYzbHB4OFVEc1Bh?oc=5",
-      "source": "聯發科/MediaTek",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-12T05:51:59+08:00",
-      "summary": "台積休兵！台股聯發科帶頭衝中小型股百花齊放櫃買指數創新高| 股市要聞| 股市&nbsp;&nbsp;聯合新聞網",
-      "event_type": "news",
-      "tickers": [
-        "2454"
-      ]
-    },
-    {
-      "title": "財經青紅燈》股票處置制度礙到誰?",
-      "link": "https://ec.ltn.com.tw/article/paper/1754463",
-      "source": "自由時報 財經",
-      "category": "💰 財經與總經",
-      "published": "2026-05-12T05:30:00+08:00",
-      "summary": "國內IC設計龍頭聯發科（2454）上週股票因被證交所列為處置股票而引發關注，多位立委關切為何市值這麼大的公司也會被列為處置股票，要求金管會檢討股票處置制度，金管會主委彭金隆當場允諾會在一個月內提出檢討報告，初步會有豁免條款、排除市值大的公司。 其實立委質詢此議題，可能要先搞清楚聯發科為何會被列入處…",
-      "event_type": "news",
-      "tickers": [
-        "2454"
-      ]
-    },
-    {
-      "title": "【即時新聞】聯發科股價昨收3880元大漲6.8%，連續列注意股恐觸發重度交易限制 - CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPY1lNdXZWNTVlTFRjR1NVejZjeFBEOWVNYzY4YWRtZGhpOGRFd1pmcjRJd1RaeUlZbDl1MDl2RWxXNUFFZFAxM054QUpmejBBMVRuZlBtMHJhelFrcFdlQVE0bG1heEZ2THRRZ3liSk9fUFk4N21jeFhUNENraHBoUG9rUnFsVkxabXpGajUwUWo?oc=5",
-      "source": "聯發科/MediaTek",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-12T05:25:36+08:00",
-      "summary": "【即時新聞】聯發科股價昨收3880元大漲6.8%，連續列注意股恐觸發重度交易限制&nbsp;&nbsp;CMoney投資網誌",
-      "event_type": "news",
-      "tickers": [
-        "2454"
-      ]
-    },
-    {
-      "title": "外資按讚 緯穎、聯發科權證香 - 中時新聞網",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45UkZhd0l1b25RdDgxWG5NRE5TSzJfZU9EeXRjc0tkUUxfWHNTWkFraTloVVJNSHlxR3ZXMFBqdEZLQndNSkNOY3lGNzFPYm5NcF8xVHl3VktEeDlYVDMwcndYbFBNblQ2OWw0?oc=5",
-      "source": "聯發科/MediaTek",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-12T04:10:00+08:00",
-      "summary": "外資按讚 緯穎、聯發科權證香&nbsp;&nbsp;中時新聞網",
-      "event_type": "news",
-      "tickers": [
-        "2454"
-      ]
-    },
-    {
-      "title": "加速AI ASIC布局聯發科EMIB、CoWoS封裝並進- 日報 - 工商時報",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9pVGoxcjJKcjJWalpjZkJPVkJWdEdtRHFGYXVBTWlsLTJGVEVUNktFbmxqMU1oaktrS215MXBweWsyQU1iN0REU1JnTXRDREswSUhXSkRHZWlsdWFiS2VR?oc=5",
-      "source": "工商時報 財經",
-      "category": "💰 財經與總經",
-      "published": "2026-05-12T03:00:00+08:00",
-      "summary": "加速AI ASIC布局聯發科EMIB、CoWoS封裝並進- 日報&nbsp;&nbsp;工商時報",
-      "event_type": "news",
-      "tickers": [
-        "2454"
-      ]
-    },
-    {
-      "title": "蘋果、高通與聯發科各有一條路　台積產能照樣搶破頭",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000754837_CUJ7C1ON4IBMRI6EA5ICX",
+      "title": "聯發科、Google深化合作關鍵就在SerDes　美台大廠皆加速推向448G",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000759747_92W6M42H595DNU6FL2KHY",
       "source": "DIGITIMES 半導體",
       "category": "🔬 半導體與硬體",
-      "published": "2026-05-12T02:27:11+08:00",
-      "summary": "在人工智慧（AI）帶來的大量高效運算（HPC）晶片需求下，台積電無論前段先進製程或後段先進封裝，當前均陷入客戶爭搶、產能供不應求的情況。有業者開始選擇提前向上升級至更高階的製程搶先卡位，另有業者則考慮進一步增加投片合作對象，或是如先前喊出自建晶圓產線雄心的科技大廠。但以現狀來看，各家大廠其實都未真......",
+      "published": "2026-06-25T03:00:00+08:00",
+      "summary": "近期市場傳出，聯發科在特用晶片（ASIC）業務上，進一步深化和Google合作的相關消息，包括聯發科將根據既有產品代號「Humufish」的基礎，為Google額外開發一款升級版的「Triggerfish」產品，這有望讓聯發科...",
       "event_type": "news",
+      "publisher": "DIGITIMES Inc.",
       "tickers": [
         "2454",
-        "2330"
+        "GOOGL"
+      ],
+      "companies": [
+        "聯發科",
+        "Google"
       ]
     },
     {
-      "title": "注意股：11日聯發科、穎崴、緯穎、健策、環球晶等51檔 - 上市櫃 - 旺得富理財網",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1kV29pNl9NSm05b3pwN2Mxa1lONVc3VHphZ1VwR2VpVVZQYUNKUzRCeE9IREhZeDJZUlZibFZBWWJ1MnRPRTRMV0hBZkhQNGx1bTRNTHYxbDZ6Q3pFcFpwTV9RaE5MM2t0bmc",
+      "title": "每股狂發24.5元股利！聯發科傳取得TPU V9晶片大單 昨股價光復4535關卡 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMikANBVV95cUxNYkIyQVBYMEtFVWRHTW8yNU43SlNtOXByY2IyM0FEODI4djBsTTRJOFQwY1dLZHNXdmZ0eDYyeTZ0X19xZ0EwaGFfRV90UTFrenMxbmEwVjFMTGR6c1VteDhFcDlTNFJONVdBaHF1Sk5WZkZNUzkzakFDZUNVdkhKXzZHanJlTHEwT2xYRVdqS19aQUdQM3cxVHRtd3VyaWVFSTZza2pTQU5EOGMxVkNMQ1dkTXA3S2dxZjVLNTVDcWlISWNta0d0YUUtYV9CY29TY0VMRTdhNjFKa3NRTHJvcF9LWWNtLTFsZGFvX3NjYnVJTS02d0tEaXJoNXlJMGRjYVZfNjNqa2pnbGU4MHdGY3JJdXN1WU90UG9rWTgtRU1ZT1R4WHVFVGUxd1c2WHRQUkt5aFRlT2o0MzBVcWtKcU9JeFN2Z294SW9CUEZ2anMyQ0V5WW85Smtvb0RNbE5mNmg2Z3l1Q2xkRGMxeC1jT25xYl9MSm8xcW9ta0thMDFqWHhuLXY3NTdJemdDZWRQ",
       "source": "聯發科/MediaTek",
       "category": "🏢 科技廠動態",
-      "published": "2026-05-11T08:16:28+08:00",
-      "summary": "注意股：11日聯發科、穎崴、緯穎、健策、環球晶等51檔 - 上市櫃&nbsp;&nbsp;旺得富理財網",
+      "published": "2026-06-24T08:38:12+08:00",
+      "summary": "每股狂發24.5元股利！聯發科傳取得TPU V9晶片大單 昨股價光復4535關卡&nbsp;&nbsp;Yahoo股市",
       "event_type": "news",
-      "tickers": [
-        "2454",
-        "6488"
-      ]
-    },
-    {
-      "title": "《半導體》注意股：聯發科 近5日漲39.08% - ww2.money-link.com.tw",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWEUxNFlTV3RDNW1iRXc2NVRKcVZicGUzNFVzUE8tUXdPUHlzQmpvczlCbWwyS2h2ZjdveEpsTDlGaV9oU2N6UjJ2dGlXRnNWVi1Cb2RieHR0TU9sNzZsaGJ5VGxLUFZDS09icDg5TXhYWjJDNUo5VDE2WFZweElsVzRGQ2Q2X25LU1d2NE9qZw",
-      "source": "聯發科/MediaTek",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-11T08:02:00+08:00",
-      "summary": "《半導體》注意股：聯發科 近5日漲39.08%&nbsp;&nbsp;ww2.money-link.com.tw",
-      "event_type": "news",
+      "publisher": "Google News",
       "tickers": [
         "2454"
+      ],
+      "companies": [
+        "聯發科"
       ]
     },
     {
-      "title": "手機寒風衝擊高通、聯發科下修在台積電產能，AMD 意外成最大受惠者 - finance.technews.tw",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQkZLNXlEdE5qTVNTSm8xcUJJUFRSZzRBckp6SUFJVVZBOTZNWmFfdWpPRWdLNkxIRGtfMlhCQmZsb0JCdElDcU5RT2RQM01UZDl2OEJNZVZHazdhSGFwaWg0VW02YTVMU28zQUZLLXprZjhlWkozMm5CSlNmU01ON2hza0V6R3BVSENHeXpSY3ptcy01QU1BY290Q3FzSURieWxkS1VLaDcyYTQtV1hNeVpaa1M?oc=5",
-      "source": "TSMC News",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-11T07:03:45+08:00",
-      "summary": "手機寒風衝擊高通、聯發科下修在台積電產能，AMD 意外成最大受惠者&nbsp;&nbsp;finance.technews.tw",
-      "event_type": "news",
-      "tickers": [
-        "2454",
-        "2330"
-      ]
-    },
-    {
-      "title": "聯發科高通傳釋台積電產能 AMD默默受惠 - Yahoo新聞",
-      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNQ1dzWVRvNFBWSUo3X2ZNYmo1TmcwYVdicUlaTTRHZGw0N0NsWDVLTUtiaXJIek5qcE5nRk01OUROejdRQkNKVlRGcE5aZ0Zod3dBRmUyT0NxSklBWjFuczVqaWhrblRpX2VBRzlvd1h5Wi1UV21mZkFwc1JKME5KLTBqNy1OZnMyeGtvODhaY0hBYXEwZVV2c21rMXN3S3loUkF0RmYxOVNaMFF4aTdTY0RaMFBLQTFpOGRwNmtQZmItaXZENl9GYlNZdzRVS2I3NWF0WHFWSzhhMjl2b2xSeXpXdTE5aTJVR19PUUxzZzR5Yk9acjFza3M3YW5iZHk3dHJScF9ZV2tBM0VEbWtrVUFlcWNQTzE4",
+      "title": "個股：中環(2323)6/23處分聯發科股票85張，處分利益約2229.09萬元 - 富聯網",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcnc1M3ZubHV2bTRnYzFxMHlZWkxqb1ppUHBKbWxOSVNseU9xTDRvQkJZd2ZYUVR1QkROUlFMd2hZRENwU201Sk85XzVlUHBLc2oxVDhMZ3JOMTVXSTI0UFlSRW9Sc1NWeFJWdGxJMzc0Nk5CYWdnRllpaG0xd0ZwckhaSGhDNTFs",
       "source": "聯發科/MediaTek",
       "category": "🏢 科技廠動態",
-      "published": "2026-05-10T23:20:26+08:00",
-      "summary": "聯發科高通傳釋台積電產能 AMD默默受惠&nbsp;&nbsp;Yahoo新聞",
+      "published": "2026-06-24T07:06:00+08:00",
+      "summary": "個股：中環(2323)6/23處分聯發科股票85張，處分利益約2229.09萬元&nbsp;&nbsp;富聯網",
       "event_type": "news",
+      "publisher": "Google News",
       "tickers": [
-        "2454",
-        "2330"
+        "2323",
+        "2454"
+      ],
+      "companies": [
+        "聯發科"
       ]
     },
     {
-      "title": "聯發科技銅鑼研發資料中心啟用 AI世代關鍵算力與永續創新 - Zeek玩家誌",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5UZ3ZRSlUtQzh6MFZJRnBoN1gxODdWOGpJOGROOWJZUW5xZ0pxR25IdGo3X1VVMjRub2pDck1wYlYwdmtWSUFram14VHgzei1SU1E?oc=5",
+      "title": "台達電、聯發科法人青睞- 日報 - 工商時報",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zRjFvcmVQejNLaVduTl9OX2E0TmRMUmNlVXNZMDVkUEFOTk1hcWkwa0puS2dOVk1iWkEyN1FXcElldVJ5SzZxd0o5Yk1BY1Z3ODBPU3RkMGlNUmdQOFJn",
       "source": "聯發科/MediaTek",
       "category": "🏢 科技廠動態",
-      "published": "2026-05-10T20:37:21+08:00",
-      "summary": "聯發科技銅鑼研發資料中心啟用 AI世代關鍵算力與永續創新&nbsp;&nbsp;Zeek玩家誌",
+      "published": "2026-06-24T03:00:00+08:00",
+      "summary": "台達電、聯發科法人青睞- 日報&nbsp;&nbsp;工商時報",
       "event_type": "news",
+      "publisher": "Google News",
       "tickers": [
         "2454"
+      ],
+      "companies": [
+        "聯發科"
       ]
     },
     {
-      "title": "手機需求大減！聯發科高通傳砍台積電產能 AMD蘇姿丰揭「這異狀」 - Yahoo新聞",
-      "link": "https://news.google.com/rss/articles/CBMihwNBVV95cUxOeTNsNlNMWm96OFh6SnhFQkdvalBxdU1Sb1lLak4xaWt2cGI2YjZwQUJZLU1hRFJpQWh3ZzhacWJLZWhhUlZfbzhNUEs0SHZFLVFNaWg0VGdNTlRkbkxuaU9TZlZCVkM5MmVxMC1oVk1USE14T1VTWjAzZkF3VjFuS2ktSEpCWHNpT0VCVDBYbk9fdkJwT3EzOUs2NUM3UmNta3htQ1RkNnBzN2tIS05IM25Semd2M3ZhSkN0bHBFQ2xkaE9JeUZNYXJiOGU4cllqeUFDZ3A1cEdLV3JrQ0NXbVhGSW1tdXNxQW55RXowcmF1ZFNQUGQzZ2ZsWHdtN3ZGM1RrQzhNWkF1X21jRnlvaEZicG1Pa1dlclhYT3JqU0JWOXozaExORDJ6Sml5ck01RTNrdXc2d0xSb1pNS0k1WlhkM0dpQTRiVzh5a3lMQURsN3JBRlhlR1NadkVnMl9RaGJWZndzZHY0TmJaMGRORERpYzNod1lZVFpWNGFJalFPTXdDRTRN?oc=5",
+      "title": "台積電資本布局策略受矚 傳聯發科擬結盟創意再拚ASIC - DIGITIMES",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JeHBtOFVjZFVZQXZnbFpMNUs5U3lWeEoxdHUyQWJsSjZzb2VkU25PeVlocGF3bGpCMzRVdFNIeFZaS1BncWZsZldjQWlaRE5nck81eGpqU2NndnVKbXNvb2ZJLVJzTnhTM2RybTBpaWdRd3lVcUE",
       "source": "聯發科/MediaTek",
       "category": "🏢 科技廠動態",
-      "published": "2026-05-10T19:20:34+08:00",
-      "summary": "手機需求大減！聯發科高通傳砍台積電產能 AMD蘇姿丰揭「這異狀」&nbsp;&nbsp;Yahoo新聞",
+      "published": "2026-06-24T03:00:00+08:00",
+      "summary": "台積電資本布局策略受矚 傳聯發科擬結盟創意再拚ASIC&nbsp;&nbsp;DIGITIMES",
       "event_type": "news",
-      "tickers": [
-        "2454",
-        "2330"
-      ]
-    },
-    {
-      "title": "高股息展開落後補漲！ 9檔同時高持有「聯電＋聯發科」近一周勝大盤 - Yahoo新聞",
-      "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNanpSd3hPZzFxTUFYNC0wa2szbmlzWE1hQWsycEZlcEF3RVdnM2tWejZ6cW1iZWIyaElKRW9YekQxVUI2Znp5enh5TnRZN25pejRXbDVWMkotUVowOUIwcE9ndFc0TmVhcUVJdzFxUDB6enZ2V0NMUUFkNGtxTWlxMlRjc2hpdll3SzVicWh0NEdhQm5jZFZROF9uMG5DUUlkMHY2amgtdjk2dkgzZXkzVm5ESG1ld3JZQW9zakFDRmlaZ3dDaGhJTjVrUTlhZVIxRzVyYWpvX1pKS0NyVjFPSFRhM0h4eG8wQ3R1QjhBWWV0eVpjM2dUT1ota19IX2F5cXhqdWxxZGs2NW1zUU5Fc1NLQng1MHpoNEdvT213QTE2N2tsVGJ6NVFTbjZ1UnhYakpnSHNxUzBPWF9SbFhkd21rTk9YNDNPS3FfZzIwVEozbVJCQXc?oc=5",
-      "source": "聯發科/MediaTek",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-10T18:37:01+08:00",
-      "summary": "高股息展開落後補漲！ 9檔同時高持有「聯電＋聯發科」近一周勝大盤&nbsp;&nbsp;Yahoo新聞",
-      "event_type": "news",
-      "tickers": [
-        "2454"
-      ]
-    },
-    {
-      "title": "郭哲榮：你得了股市懼高症？ 下一檔聯發科是誰 - 經濟日報",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDaGdTc2hVMjRKU3B3d05yRHd3SFh4ZjZ4Q1EtZGpuZS1FbFdfWS1yUWhmdlptOUxud0lEU05JRHJBUldKTXEzRnh0Q1JSUTE4aC1NZ2hJWjJKQdIBX0FVX3lxTE1CUEExZWlpWUdPZnBsbWxiaUp0QjA3dHNwdDRaSDIydmE0cXFHb2gteEpBSVRzY3oyWG8tSlRveFhIWlBuY0FKTEZDcmE2ZDFkZHd2VS1oNzU2V0pRUXRN",
-      "source": "聯發科/MediaTek",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-10T07:26:56+08:00",
-      "summary": "郭哲榮：你得了股市懼高症？ 下一檔聯發科是誰&nbsp;&nbsp;經濟日報",
-      "event_type": "news",
-      "tickers": [
-        "2454"
-      ]
-    },
-    {
-      "title": "台股闖關4萬2、玉山金法說、聯發科關禁閉 本周大事回顧 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPRE95VkliSVJlUHhST3NRdVdLdTdpTks0cVpMS3dJcng2UDhmejFpWVNMRjJha1BqbHFzZnh2cnlEYS1VSmJaZjVXLWNrYi1yTERGd041cFUxeVhiOU9hYnhBOXZpOHdGLW1lU3Z3UFJjZlFaektvb0VtakZIS2R1RHpxLTZNYjExNGxiT2lVQnVOM0lfYmh1M1lPelBBcVpzd2VUaXV1LTh2UW9EVnBxeHJnbXRDWUo2Y1RQaDlCTXk2dUkxU1Q3cVZuRWVXOHdZd2hpZ2xLNXhTUEZCVkFHX05hYnBkUF93X0FNN2JrYk5LSklDR0hYSnZ4OUhjM29mMnFvVU1aMnBBTktocWVLV0tQSE1tWWVxN1d5eFh2cm9ob21tNkxpdG9PYy0xekRIN2FWdlRPSktFbFU2Rmt5YXQ3SzRKMFJvNmNuWm1DVkdCbWtCd1Fkc3EyVE1LUnJIUWVDb2dNUkVLZw",
-      "source": "聯發科/MediaTek",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-09T11:42:16+08:00",
-      "summary": "台股闖關4萬2、玉山金法說、聯發科關禁閉 本周大事回顧&nbsp;&nbsp;Yahoo股市",
-      "event_type": "news",
-      "tickers": [
-        "2454"
-      ]
-    },
-    {
-      "title": "聯發科含量高ETF有哪些？配息型0056竟第一！持股比較 - 遠見雜誌",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5QRldCc0FJeG90M09sT1Mwbk51V2VtczN5ZEJ3bnZNWmlEcDc0bDRQdWZBUGFXV1JGMUMwZ09ZTldHeURIeVZBS3IzUzctZw",
-      "source": "聯發科/MediaTek",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-09T11:10:56+08:00",
-      "summary": "聯發科含量高ETF有哪些？配息型0056竟第一！持股比較&nbsp;&nbsp;遠見雜誌",
-      "event_type": "news",
-      "tickers": [
-        "2454"
-      ]
-    },
-    {
-      "title": "〈熱門股〉聯發科愈關愈大尾 飆天價奪市值第二大 攜手達發周漲逾36% - news.cnyes.com",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE54NlVxQU5iV09sNXNYSHUzZ0xhOTRKNVN6U2V3WVNRS2s0S3hhSlNaVmVDZTFsUE84V0xTUDdKMi0xbUhnbkxKVVpSSzN4UEE?oc=5",
-      "source": "聯發科/MediaTek",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-09T10:07:22+08:00",
-      "summary": "〈熱門股〉聯發科愈關愈大尾 飆天價奪市值第二大 攜手達發周漲逾36%&nbsp;&nbsp;news.cnyes.com",
-      "event_type": "news",
-      "tickers": [
-        "2454"
-      ]
-    },
-    {
-      "title": "聯發科狂飆又入列！證交所公布30檔注意股一次看 - 自由財經",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9PZktUMzBQUkhySXBTbThla0x0TC00YWhkdENySm9EbXpmMHNQSzNiR3ZfSnQ1alhwclNmMVo0cUhQeW5TVHZfdS1UeDVtUkF4OGwxNkRQWnlpUUtVWXpR0gFkQVVfeXFMTjdmMzhoMlR2S3c2anp6a2syeDVZWFNGOXdnaGZRcGhuNWFuTjVrRWM0SVpWY3NzNl9XbHl4M0c0bG1fMFpiUnRBM2Z5Mm1TNFpORFJKUVJORjRvWUs0U0VUbHVqRg",
-      "source": "聯發科/MediaTek",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-09T08:42:32+08:00",
-      "summary": "聯發科狂飆又入列！證交所公布30檔注意股一次看&nbsp;&nbsp;自由財經",
-      "event_type": "news",
-      "tickers": [
-        "2454"
-      ]
-    },
-    {
-      "title": "台股震盪跌329點，台積電熄火聯發科創高-財經焦點情報站 - CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNV3NnWDI2ZDlDODQ1S250aTBiZEdUU2dBbTFxdzJDWjRFd3dselBIdFp5b3hXSmVaOTVqeC1WWjFER0ZGVEpzaDVOZEpIcWJVNVZaNUI0XzJKRTFuVkRYMVpYUjRuWGlkYklkemlKVl9sSnBYNHprN09Ld2dIU2Znd2ZB?oc=5",
-      "source": "TSMC News",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-09T07:30:26+08:00",
-      "summary": "台股震盪跌329點，台積電熄火聯發科創高-財經焦點情報站&nbsp;&nbsp;CMoney投資網誌",
-      "event_type": "news",
+      "publisher": "Google News",
       "tickers": [
         "2330",
         "2454"
+      ],
+      "companies": [
+        "台積電",
+        "聯發科"
       ]
     },
     {
-      "title": "2330 台積電 - 台股震盪跌329點，台積電熄火聯發科創高-股市爆料同學會 - CMoney",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9MR1AwV2YwM3M5Tlp3bW9xRTE1NVpoaWFWbXRtZ3FIUTFvaHpZVFRjR2tEZnNGeHFTX0V0V3FLVWxhVzZ2cWhtbW1SczhUbnRVRldkclhFSnI?oc=5",
-      "source": "TSMC News",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-09T07:12:32+08:00",
-      "summary": "2330 台積電 - 台股震盪跌329點，台積電熄火聯發科創高-股市爆料同學會&nbsp;&nbsp;CMoney",
+      "title": "聯發科也撐不住？　台系IC設計業2026恐迎連續漲價潮",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000759652_W0J7FFPR4YLFFQ33OHC7N",
+      "source": "DIGITIMES 半導體",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-24T03:00:00+08:00",
+      "summary": "聯發科的一封漲價通知信，似乎為台系IC設計產業的漲價趨勢拍板定案。IC設計業者指出，雖然過去三個月來，已有不少中小型業者陸續向客戶反映價格調整需求，但聯發科出手仍具有高度指標意義。連具備較強定價能力的...",
       "event_type": "news",
+      "publisher": "DIGITIMES Inc.",
       "tickers": [
-        "2330",
         "2454"
+      ],
+      "companies": [
+        "聯發科"
       ]
     },
     {
-      "title": "這波4萬點反擊波在漲什麼？不只台積電、聯發科在瘋「高檔換手才是多頭火種延續」資金正從半導體溢出到這些族群- 上市櫃 - 旺得富理財網",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9HSUphLTB5SDNXTkVTV21mMVAwM3RERHJHRTlpWHVKN0I4VWV3VjJVYzB5c0lHYU5nM1ktMzhsYllWTVYyaWFCU05fRVBhbTZTS2RhTnpBbVBOLXJ6dWNFbXk0MlNOaHZzTWc?oc=5",
-      "source": "TSMC News",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-09T06:06:09+08:00",
-      "summary": "這波4萬點反擊波在漲什麼？不只台積電、聯發科在瘋「高檔換手才是多頭火種延續」資金正從半導體溢出到這些族群- 上市櫃&nbsp;&nbsp;旺得富理財網",
+      "title": "台積電資本布局策略受矚　傳聯發科擬結盟創意再拚ASIC",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000759662_1CU5MBZR7KGSYK151KSA8",
+      "source": "DIGITIMES 半導體",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-24T03:00:00+08:00",
+      "summary": "雲端服務供應商（CSP）加速投入自研晶片，特用晶片（ASIC）快速崛起，半導體產業鏈也出現新的合作想像。市場盛傳，聯發科正評估透過「投資入股」或「策略聯盟」等方式，與台積電旗下IC設計服務廠創意深化合作...",
       "event_type": "news",
+      "publisher": "DIGITIMES Inc.",
       "tickers": [
         "2330",
         "2454"
+      ],
+      "companies": [
+        "台積電",
+        "聯發科",
+        "Google"
+      ]
+    },
+    {
+      "title": "聯發科也撐不住？ 台系IC設計業2026恐迎連續漲價潮 - DIGITIMES",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN3NkRUlXQ19ycndubWpkNHB6S0U2T0xKYnJqZDBXSExuYUtLUmNNZTVETUVaWlpHLS1yRldfS04xaDlrY2VWRHhBUUZFN0ZlWW5TX0c1WnhrUDFfcGF3cXNIbGgzdnRtZEM2NXM3MEFlSjlCdTVRdndqUlFxenVWU09ISmU4dkpDOTMtcTNicUd5dU5vUTRXTQ?oc=5",
+      "source": "聯發科/MediaTek",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-24T02:56:15+08:00",
+      "summary": "聯發科也撐不住？ 台系IC設計業2026恐迎連續漲價潮&nbsp;&nbsp;DIGITIMES",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "2454"
+      ],
+      "companies": [
+        "聯發科"
+      ]
+    },
+    {
+      "title": "籌碼穩定股抗跌 中信金、聯發科等近日法人買超、融資減少 - UDN",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5fTGFlTkdrc08wSW5xQ3EzWm15UDY4dWxtczZmUmVIdDFTblZzSXd1di1CUFl0bUdpalJjUFJBM1RPWG56N25hT0FNWFJpY1VL0gFWQVVfeXFMUF9ZcjJSVmdnbjcyU0trQmk3YlBZRDVZUy04UnZ5bHBHeGxLQlk1TlViOFE4ZFV4VzJuc2dnSG0wMXFBNFk2c0VLd3dEVWNxdW83azhZUUE?oc=5",
+      "source": "聯發科/MediaTek",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-24T00:52:22+08:00",
+      "summary": "籌碼穩定股抗跌 中信金、聯發科等近日法人買超、融資減少&nbsp;&nbsp;UDN",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "2454"
+      ],
+      "companies": [
+        "聯發科"
+      ]
+    },
+    {
+      "title": "寶傑點兵-外資1.3兆淨空手無情砸盤 聯發科逆天撐大局 0623 - 美洲台灣日報",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5uN2Q2X1VVbzUwZ3BrdzBpQWRlanV6bmMyT3ZhM3hqeEltVElvSzg1QUxBR3hpdVhpRkN0aXY3UVNUeFMxUm1SNVJMSUVlMTZmcE5HV1FBSTMxTDRDazdYVmpPV3ZmbGQyYXdwZXYyMjcteVR0eF84?oc=5",
+      "source": "聯發科/MediaTek",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-23T23:57:38+08:00",
+      "summary": "寶傑點兵-外資1.3兆淨空手無情砸盤 聯發科逆天撐大局 0623&nbsp;&nbsp;美洲台灣日報",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "0623",
+        "2454"
+      ],
+      "companies": [
+        "聯發科"
+      ]
+    },
+    {
+      "title": "【00405A】06/23 操作日報｜急跌買國巨聯發科，緯穎砍9成 - CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1aaFQxMmlPdHU5aHdiZm5Db2ZFdFhBcXRwYU9qeTZlejZHckRDZ040V3M2Ni1MbjRUMkVtd3NhTjEtNWh6eGFlSmxHSHA4Nkc1VzhsRDlQenhGVHk2Ykl1UW9XZkd6b3VfektKb2ZxN0VVOWNWYm5uZGN2VGxwUQ?oc=5",
+      "source": "聯發科/MediaTek",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-23T19:02:13+08:00",
+      "summary": "【00405A】06/23 操作日報｜急跌買國巨聯發科，緯穎砍9成&nbsp;&nbsp;CMoney投資網誌",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "2454"
+      ],
+      "companies": [
+        "聯發科"
+      ]
+    },
+    {
+      "title": "AI排擠點火漲價新常態! 聯發科發函調漲、示警面臨前所未有短缺 - Yahoo新聞",
+      "link": "https://news.google.com/rss/articles/CBMikANBVV95cUxNU3h1YjZLYXIyS3RLV0JOY0pwcXpYNEE2NmkyUDdfblFuSlpuU2JIcVRtVmp4Y1lieG16Q3hKYm5HcW9BdlZ0ZHczMWtBN1k0dlFyUHlJQXZhUGRRLUlvUTdNX3h6MERWMnJKRWdaUUhPXzV1a1owbXpKMzYwZks4S0V4T0hWYWRRell3VTlnWXJsMml4bVF6ZmV3S2l0YVJOUkYwYmd6Y0R2NGVsblJ3RVV1UHhsd1NMT2JXVFQ2OU41YnVaMXdPcEtxWmQ0QlYyc1VsUVNFQ3Z0eFpwY2NQNTBVUGJCQk50X1ZRc2d0ZWV0LV9HeEVJYTJ1VEZtZjhLYTVUTUFadjhuZE1mdnBLRjZRMEJCVjRVRHZTekJvaDA2ZUxfSjZJYmF0NFpQTC1RdmxLMEtMbmliRTBleGp1aWJMX3FqTFVwMFZVd2ZnZ0pMTlg2V0RiMDRldmtZZkYxem9TUnZhOEZDRjdET3l0Q1hUamdmZnRQbExXMlJsQ0M2ak00THpzbXhsWG9zUUpP",
+      "source": "聯發科/MediaTek",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-23T08:46:27+08:00",
+      "summary": "AI排擠點火漲價新常態! 聯發科發函調漲、示警面臨前所未有短缺&nbsp;&nbsp;Yahoo新聞",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "2454"
+      ],
+      "companies": [
+        "聯發科"
+      ]
+    },
+    {
+      "title": "《盤前掃瞄-國內消息》聯發科力壓博通搶進TPU v9；鈊象美國市場發威 - 富聯網",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZG8ybmF0QXFEZ0tFN0lrWHNpRS1YMnpTcXhmM1Ytdm9iY29NZThZTC1NZVlCSDBYZUZnR1VRMGZwNXM0VVpzejZKUG81aExnLWU3LVZFQXRxLW54dzhWYVNuc3c1UTRyNE4wRkJoaFZDdlB5RVJabUhkVmh3Z1NnTW1HUVZaaWh1",
+      "source": "聯發科/MediaTek",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-23T08:19:00+08:00",
+      "summary": "《盤前掃瞄-國內消息》聯發科力壓博通搶進TPU v9；鈊象美國市場發威&nbsp;&nbsp;富聯網",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "2454"
+      ],
+      "companies": [
+        "聯發科"
+      ]
+    },
+    {
+      "title": "個股：聯發科正式發函漲價！簽署人為總經理陳冠州，傳部分產品喊漲兩成 - 富聯網",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQzBzamdkQkFRUDhHZzRtYjFyZF9SV3ZsTm84b2thUThmQklHTFhSREhYZkVhSkk1Snl0bkZkMTNVbDZRN1R5dnI1RmVKeFljYjhUb1BRMDk5UFo2bXBnS3NqNVByQUV2MWV5bGxPYWZhd0k5NlpEblJ1QTlwYV9VYzVnUUM3Q0RH",
+      "source": "聯發科/MediaTek",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-23T07:58:00+08:00",
+      "summary": "個股：聯發科正式發函漲價！簽署人為總經理陳冠州，傳部分產品喊漲兩成&nbsp;&nbsp;富聯網",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "2454"
+      ],
+      "companies": [
+        "聯發科"
+      ]
+    },
+    {
+      "title": "Ming‑Chi Kuo稱谷歌正與聯發科合作開發下一代AI芯片 - Moomoo",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORFh1Q3doT2R2LU9FUk1VTkxRQ1B2RE5VQVBTZFRuM3RoZmVjSThQYVFBdmVyZWkteXk3TS1mS1R5Q1RQYktZNS1LTWNZck5UeUhrR3pZeHZCbGRRT0dRRlFBOUU5U2I2WTk4NGh1S3I2My1Id0FjclRKRUl0MWREWTdQcTkzOEZSWDNYTDFPc0FxbW1lX0xDNTZXRHowb0h6TW9pb2dENHdUZ2VIcnJpXw",
+      "source": "聯發科/MediaTek",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-23T07:23:52+08:00",
+      "summary": "Ming‑Chi Kuo稱谷歌正與聯發科合作開發下一代AI芯片&nbsp;&nbsp;Moomoo",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "2454"
+      ],
+      "companies": [
+        "聯發科"
       ]
     }
   ],
   "history": [
+    {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026Q1",
+      "filed_at": "2026Q1",
+      "source_type": "tpex-finance-report",
+      "form_type": "TPEX-Q",
+      "revenue": 149150510.0,
+      "monthly_revenue": null,
+      "net_income": 24376384.0,
+      "operating_income": null,
+      "gross_profit": null,
+      "eps_diluted": 15.17,
+      "operating_cash_flow": -17656664.0,
+      "capex": null,
+      "free_cash_flow": null,
+      "guidance_summary": "會計師意見：標準式無保留核閱報告（2026Q1）"
+    },
     {
       "fiscal_year": 2025,
       "fiscal_period": "Q4",
@@ -1157,6 +1174,60 @@
       "capex": null,
       "free_cash_flow": null,
       "guidance_summary": "會計師意見：標準式無保留核閱報告（2025Q3）"
+    },
+    {
+      "fiscal_year": 115,
+      "fiscal_period": "Q1",
+      "period_end": "1150614",
+      "filed_at": "1150614",
+      "source_type": "twse-openapi-listed-ci",
+      "form_type": "TWSE-Q",
+      "revenue": 149150510.0,
+      "monthly_revenue": null,
+      "net_income": 24153980.0,
+      "operating_income": 22890845.0,
+      "gross_profit": 69055353.0,
+      "eps_diluted": 15.17,
+      "operating_cash_flow": null,
+      "capex": null,
+      "free_cash_flow": null,
+      "guidance_summary": ""
+    },
+    {
+      "fiscal_year": 115,
+      "fiscal_period": "Q1",
+      "period_end": "1150607",
+      "filed_at": "1150607",
+      "source_type": "twse-openapi-listed-ci",
+      "form_type": "TWSE-Q",
+      "revenue": 149150510.0,
+      "monthly_revenue": null,
+      "net_income": 24153980.0,
+      "operating_income": 22890845.0,
+      "gross_profit": 69055353.0,
+      "eps_diluted": 15.17,
+      "operating_cash_flow": null,
+      "capex": null,
+      "free_cash_flow": null,
+      "guidance_summary": ""
+    },
+    {
+      "fiscal_year": null,
+      "fiscal_period": "11505",
+      "period_end": "11505",
+      "filed_at": "1150613",
+      "source_type": "twse-openapi",
+      "form_type": "TWSE-MONTHLY",
+      "revenue": null,
+      "monthly_revenue": 47434191.0,
+      "net_income": null,
+      "operating_income": null,
+      "gross_profit": null,
+      "eps_diluted": null,
+      "operating_cash_flow": null,
+      "capex": null,
+      "free_cash_flow": null,
+      "guidance_summary": ""
     },
     {
       "fiscal_year": 114,
@@ -1207,6 +1278,24 @@
       "operating_income": 103469695.0,
       "gross_profit": 283079941.0,
       "eps_diluted": 66.16,
+      "operating_cash_flow": null,
+      "capex": null,
+      "free_cash_flow": null,
+      "guidance_summary": ""
+    },
+    {
+      "fiscal_year": null,
+      "fiscal_period": "11504",
+      "period_end": "11504",
+      "filed_at": "1150517",
+      "source_type": "twse-openapi",
+      "form_type": "TWSE-MONTHLY",
+      "revenue": null,
+      "monthly_revenue": 46736664.0,
+      "net_income": null,
+      "operating_income": null,
+      "gross_profit": null,
+      "eps_diluted": null,
       "operating_cash_flow": null,
       "capex": null,
       "free_cash_flow": null,
@@ -1326,29 +1415,42 @@
     "market": "tw",
     "company_name": "聯發科技股份有限公司",
     "latest": {
-      "fiscal_year": 2025,
-      "fiscal_period": "Q4",
-      "revenue": 595965682.0,
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "revenue": 149150510.0,
       "gross_profit": null,
       "operating_income": null,
-      "net_income": 106117575.0,
-      "eps": 66.16,
+      "net_income": 24376384.0,
+      "eps": 15.17,
       "fcf": null,
-      "ocf": 162792872.0,
+      "ocf": -17656664.0,
       "capex": null,
       "gross_margin": null,
       "op_margin": null,
-      "net_margin": 0.17805987526644193,
+      "net_margin": 0.16343480153034676,
       "fcf_margin": null,
       "capex_intensity": null,
       "rev_yoy": null,
       "eps_yoy": null,
       "op_income_yoy": null,
-      "rev_qoq": 33.69123655883779,
+      "rev_qoq": -74.97330559379424,
       "prior_rev_yoy": null,
       "rev_yoy_accel": null
     },
     "history": [
+      {
+        "fiscal_year": 2026,
+        "fiscal_period": "Q1",
+        "revenue": 149150510.0,
+        "gross_profit": null,
+        "operating_income": null,
+        "net_income": 24376384.0,
+        "eps_diluted": 15.17,
+        "fcf": null,
+        "ocf": -17656664.0,
+        "capex": null,
+        "company_name": "聯發科技股份有限公司"
+      },
       {
         "fiscal_year": 2025,
         "fiscal_period": "Q4",
@@ -1374,6 +1476,19 @@
         "ocf": 98272589.0,
         "capex": null,
         "company_name": "聯發科技股份有限公司"
+      },
+      {
+        "fiscal_year": 115,
+        "fiscal_period": "Q1",
+        "revenue": 149150510.0,
+        "gross_profit": 69055353.0,
+        "operating_income": 22890845.0,
+        "net_income": 24153980.0,
+        "eps_diluted": 15.17,
+        "fcf": null,
+        "ocf": null,
+        "capex": null,
+        "company_name": "聯發科"
       },
       {
         "fiscal_year": 114,
@@ -1404,12 +1519,16 @@
     },
     {
       "ticker": "GOOGL",
-      "count": 2
+      "count": 1
     },
     {
-      "ticker": "META",
+      "ticker": "NVDA",
+      "count": 1
+    },
+    {
+      "ticker": "2317",
       "count": 1
     }
   ],
-  "generated_at": "2026-05-12T03:24:36Z"
+  "generated_at": "2026-06-25T04:13:03Z"
 }

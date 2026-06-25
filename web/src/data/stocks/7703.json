@@ -1,0 +1,136 @@
+{
+  "ticker": "7703",
+  "market": "tw",
+  "bundle": {
+    "market": "tw",
+    "ticker": "7703",
+    "company_name": "銳澤實業股份有限公司",
+    "quarterly": {
+      "market": "tw",
+      "ticker": "7703",
+      "company_name": "銳澤實業股份有限公司",
+      "cik": "",
+      "source_type": "tpex-finance-report",
+      "source_confidence": "official-tpex",
+      "form_type": "TPEX-Q",
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026Q1",
+      "filed_at": "2026Q1",
+      "source_url": "https://dsp.tpex.org.tw/storage/finance_report/company_finance_report.php",
+      "report_kind": "quarterly",
+      "revenue": 539517.0,
+      "monthly_revenue": null,
+      "net_income": 35831.0,
+      "operating_income": null,
+      "gross_profit": null,
+      "gross_margin": null,
+      "operating_margin": null,
+      "eps_diluted": 1.08,
+      "operating_cash_flow": -166377.0,
+      "capex": null,
+      "free_cash_flow": null,
+      "guidance_summary": "會計師意見：標準式無保留核閱報告（2026Q1）",
+      "filing_excerpt": "投資活動現金流量 -310,664、籌資活動現金流量 267,731",
+      "payload_json": "{\"company\": {\"COMPANY_TEL\": \"(03)5500958\", \"PRESIDENT_NAME_E\": \"TSENG, CHIEN-CHENG\", \"INTERNET_ADDRESS\": \"https://www.rayzher.com.tw/\", \"LAWSUIT_EADR\": \"\", \"COMPANY_ADDRESS\": \"新竹縣竹北市嘉豐南路二段76號9樓之1\", \"CHAIRMAN_NAME_E\": \"LIANG, CHIN-LI\", \"ENGLISH_NAME\": \"RAYZHER INDUSTRIAL CO.,LTD.\", \"CHAIRMAN_NAME\": \"梁進利\", \"MAR_KIND\": \"otc\", \"LAWSUIT_CADR\": \"\", \"LAWSUIT_TEL\": \"\", \"CAPITAL_AMT\": \"347450000\", \"COMPANY_ID\": \"7703\", \"SPOKENMAN\": \"曾建程\", \"ENAME\": \"Other Electronic\", \"INVO_NO\": \"28881286\", \"ENGLISH_ABBR_NAME\": \"RAYZHER\", \"ESTABLISH_DATE\": \"20071120\", \"STK_ASSIGN_ORG\": \"凱基證券股份有限公司股務代理部\", \"LAWSUIT_CNAME\": \"\", \"PSB_RISK\": \"\", \"FIN_CODE\": \"\", \"SPOKENMAN_E\": \"TSENG, CHIEN-CHENG\", \"STK_ASSIGN_TEL\": \"(02)23892999\", \"NAME\": \"其他電子業\", \"GDR_NUM\": \"新台幣                 10.0000元\", \"PRESIDENT_NAME\": \"曾建程\", \"MAIN_BUSINESS3\": \"半導體設備所需之相關儀器及其材料、零配件等進出口銷售業務\", \"LAWSUIT_ENAME\": \"\", \"MAIN_BUSINESS2\": \"特殊氣體供應系統之代理、製造及安裝\", \"COMPANY_NAME\": \"銳澤實業股份有限公司\", \"CODE\": \"31\", \"PSB_FLAG\": \"\", \"COMPANY_ABBR_NAME\": \"銳澤\", \"MAIN_BUSINESS4\": \"The basic concept of Ruizer is customer service as the main orientation, providing the owner with high-quality, high-reliability and quick-response engineering services. Ruize has a technically advanced design team, rich and excellent management experience and skilled management cadres. And combined with new computerized management, database integration and other practices. It is expected to provide the owners with higher quality and more economical engineering solutions.\", \"CUR_ID\": \"NTD\", \"ENGLISH_ADDRESS_2\": \"Hsinchu County , Taiwan, R.O.C\", \"MAIN_BUSINESS1\": \"高科技廠房之設備及廠務系統相關配管設計規畫及工程管理\", \"GDR_NUM_2\": \"10.0000\", \"ENGLISH_ADDRESS_1\": \"Rm. 1, 9F., No. 76, Sec. 2, Jiafeng S. Rd., Zhubei City,\", \"LISTING_DATE\": \"20241113\"}, \"finance\": {\"AccOp\": [{\"accYear\": 2026, \"accRptKind\": 1, \"accType\": [{\"type27\": \"N\", \"type26\": \"N\", \"type25\": \"N\", \"type24\": \"N\", \"type23\": \"N\", \"type22\": \"N\", \"type21\": \"N\", \"type1\": \"3 \", \"type28\": \"N\"}], \"accSeason\": 1}], \"Bank_Code\": \"1\", \"Company_ID\": \"7703\", \"Data\": [{\"BookValue\": \"55.75\", \"ReportKind\": \"A\", \"year\": 2026, \"detail\": [{\"Account_ID_X\": \"11XX\", \"Amont\": 2423538, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"15XX\", \"Amont\": 672451, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"1XXX\", \"Amont\": 3095989, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"21XX\", \"Amont\": 1110540, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"25XX\", \"Amont\": 45710, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"2XXX\", \"Amont\": 1156250, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"36XX\", \"Amont\": 2562, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3998\", \"Amont\": 0, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3999\", \"Amont\": 0, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3XXX\", \"Amont\": 1939739, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3100\", \"Amont\": 347450, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3110\", \"Amont\": 347450, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"31XX\", \"Amont\": 1937177, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3200\", \"Amont\": 1158344, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3300\", \"Amont\": 427465, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3400\", \"Amont\": 3918, \"Date_Kind\": \"A\"}], \"Season\": 1}, {\"ReportKind\": \"B\", \"year\": 2026, \"detail\": [{\"Account_ID_X\": \"4000\", \"Amont\": 539517, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"5000\", \"Amont\": 428424, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"5950\", \"Amont\": 111093, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"6000\", \"Amont\": 68716, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"6900\", \"Amont\": 42377, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"7000\", \"Amont\": 2932, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"9750\", \"Amont\": 1.08, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"7900\", \"Amont\": 45309, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"7950\", \"Amont\": 9478, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"8000\", \"Amont\": 35831, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"8200\", \"Amont\": 35831, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"8300\", \"Amont\": 644, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"8500\", \"Amont\": 36475, \"Date_Kind\": \"A\"}], \"Season\": 1}, {\"ReportKind\": \"C\", \"year\": 2026, \"detail\": [{\"Account_ID_X\": \"AAAA\", \"Report_Kind\": \"C\", \"Report_Type\": \"C\", \"Amont\": -166377, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"BBBB\", \"Report_Kind\": \"C\", \"Report_Type\": \"C\", \"Amont\": -310664, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"CCCC\", \"Report_Kind\": \"C\", \"Report_Type\": \"C\", \"Amont\": 267731, \"Date_Kind\": \"F\"}], \"Season\": 1}, {\"BookValue\": \"61.65\", \"ReportKind\": \"A\", \"year\": 2025, \"detail\": [{\"Account_ID_X\": \"11XX\", \"Amont\": 2575883, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"15XX\", \"Amont\": 370164, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"1XXX\", \"Amont\": 2946047, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"21XX\", \"Amont\": 755593, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"25XX\", \"Amont\": 46975, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"2XXX\", \"Amont\": 802568, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"36XX\", \"Amont\": 1285, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3998\", \"Amont\": 0, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3999\", \"Amont\": 0, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3XXX\", \"Amont\": 2143479, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3100\", \"Amont\": 347450, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3110\", \"Amont\": 347450, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"31XX\", \"Amont\": 2142194, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3200\", \"Amont\": 1158344, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3300\", \"Amont\": 633123, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3400\", \"Amont\": 3277, \"Date_Kind\": \"A\"}], \"Season\": 4}, {\"ReportKind\": \"B\", \"year\": 2025, \"detail\": [{\"Account_ID_X\": \"4000\", \"Amont\": 2564418, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"5000\", \"Amont\": 1986274, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"5950\", \"Amont\": 578144, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"6000\", \"Amont\": 215241, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"6900\", \"Amont\": 362903, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"7000\", \"Amont\": 6390, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"9750\", \"Amont\": 8.72, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"7900\", \"Amont\": 369293, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"7950\", \"Amont\": 69422, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"8000\", \"Amont\": 299871, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"8200\", \"Amont\": 299871, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"8300\", \"Amont\": 3453, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"8500\", \"Amont\": 303324, \"Date_Kind\": \"F\"}], \"Season\": 4}, {\"ReportKind\": \"C\", \"year\": 2025, \"detail\": [{\"Account_ID_X\": \"AAAA\", \"Report_Kind\": \"C\", \"Report_Type\": \"C\", \"Amont\": 374410, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"BBBB\", \"Report_Kind\": \"C\", \"Report_Type\": \"C\", \"Amont\": -26919, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"CCCC\", \"Report_Kind\": \"C\", \"Report_Type\": \"C\", \"Amont\": -197546, \"Date_Kind\": \"F\"}], \"Season\": 4}, {\"BookValue\": \"59.63\", \"ReportKind\": \"A\", \"year\": 2025, \"detail\": [{\"Account_ID_X\": \"11XX\", \"Amont\": 2422208, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"15XX\", \"Amont\": 376316, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"1XXX\", \"Amont\": 2798524, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"21XX\", \"Amont\": 675763, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"25XX\", \"Amont\": 47679, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"2XXX\", \"Amont\": 723442, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"36XX\", \"Amont\": 3247, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3998\", \"Amont\": 0, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3999\", \"Amont\": 0, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3XXX\", \"Amont\": 2075082, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3100\", \"Amont\": 347450, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3110\", \"Amont\": 347450, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"31XX\", \"Amont\": 2071835, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3200\", \"Amont\": 1158344, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3300\", \"Amont\": 564571, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3400\", \"Amont\": 1470, \"Date_Kind\": \"A\"}], \"Season\": 3}, {\"ReportKind\": \"B\", \"year\": 2025, \"detail\": [{\"Account_ID_X\": \"4000\", \"Amont\": 1777674, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"5000\", \"Amont\": 1364288, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"5950\", \"Amont\": 413386, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"6000\", \"Amont\": 134508, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"6900\", \"Amont\": 278878, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"7000\", \"Amont\": 2514, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"9750\", \"Amont\": 6.74, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"7900\", \"Amont\": 281392, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"7950\", \"Amont\": 48105, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"8000\", \"Amont\": 233287, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"8200\", \"Amont\": 233287, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"8300\", \"Amont\": 1640, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"8500\", \"Amont\": 234927, \"Date_Kind\": \"F\"}], \"Season\": 3}, {\"ReportKind\": \"C\", \"year\": 2025, \"detail\": [{\"Account_ID_X\": \"AAAA\", \"Report_Kind\": \"C\", \"Report_Type\": \"C\", \"Amont\": 122061, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"BBBB\", \"Report_Kind\": \"C\", \"Report_Type\": \"C\", \"Amont\": -20764, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"CCCC\", \"Report_Kind\": \"C\", \"Report_Type\": \"C\", \"Amont\": -192515, \"Date_Kind\": \"F\"}], \"Season\": 3}, {\"BookValue\": \"57.50\", \"ReportKind\": \"A\", \"year\": 2025, \"detail\": [{\"Account_ID_X\": \"11XX\", \"Amont\": 2538124, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"15XX\", \"Amont\": 344992, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"1XXX\", \"Amont\": 2883116, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"21XX\", \"Amont\": 868190, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"25XX\", \"Amont\": 16940, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"2XXX\", \"Amont\": 885130, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3998\", \"Amont\": 0, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3999\", \"Amont\": 0, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3XXX\", \"Amont\": 1997986, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3100\", \"Amont\": 347450, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3110\", \"Amont\": 347450, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"31XX\", \"Amont\": 1997986, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3200\", \"Amont\": 1154404, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3300\", \"Amont\": 497009, \"Date_Kind\": \"A\"}, {\"Account_ID_X\": \"3400\", \"Amont\": -877, \"Date_Kind\": \"A\"}], \"Season\": 2}, {\"ReportKind\": \"B\", \"year\": 2025, \"detail\": [{\"Account_ID_X\": \"4000\", \"Amont\": 1177169, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"5000\", \"Amont\": 895406, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"5950\", \"Amont\": 281763, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"6000\", \"Amont\": 82028, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"6900\", \"Amont\": 199735, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"7000\", \"Amont\": -1776, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"9750\", \"Amont\": 4.8, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"7900\", \"Amont\": 197959, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"7950\", \"Amont\": 31214, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"8000\", \"Amont\": 166745, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"8200\", \"Amont\": 166745, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"8300\", \"Amont\": -742, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"8500\", \"Amont\": 166003, \"Date_Kind\": \"F\"}], \"Season\": 2}, {\"ReportKind\": \"C\", \"year\": 2025, \"detail\": [{\"Account_ID_X\": \"AAAA\", \"Report_Kind\": \"C\", \"Report_Type\": \"C\", \"Amont\": 90873, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"BBBB\", \"Report_Kind\": \"C\", \"Report_Type\": \"C\", \"Amont\": -15726, \"Date_Kind\": \"F\"}, {\"Account_ID_X\": \"CCCC\", \"Report_Kind\": \"C\", \"Report_Type\": \"C\", \"Amont\": -425, \"Date_Kind\": \"F\"}], \"Season\": 2}]}}"
+    },
+    "monthly_revenue": null,
+    "latest_transcript": null,
+    "recent_insider_summary": null,
+    "latest_13f": null,
+    "short_interest": null
+  },
+  "transcripts": [],
+  "insider": [],
+  "short_interest": [],
+  "holdings": [],
+  "recent_news": [],
+  "general_news": [
+    {
+      "title": "個股：銳澤(7703)及母公司朋億* 6/12受邀參加永豐金證券舉辦之法人說明會 - 富聯網",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZmlDOTFkcmRqd1BFNk01dVFienV6V2Q3NkZCMkQ1ZGdDYUtJZWU2ZGZObVFFRkNWQ1poOXVZRkdYd3VHS0ZpSEQySzNvNnBZUG1QRzhscUt0YWd6RGgtay1LQWM4QThuUUNmUDl2a2F3ZnlSYmJQN09TdGo3UTFBM19JeG43VkVy",
+      "source": "台股法說會 (Google News)",
+      "category": "🏛️ 法說與 IR 材料",
+      "published": "2026-06-09T07:08:00+08:00",
+      "summary": "個股：銳澤(7703)及母公司朋億* 6/12受邀參加永豐金證券舉辦之法人說明會&nbsp;&nbsp;富聯網",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "7703"
+      ],
+      "companies": []
+    }
+  ],
+  "history": [
+    {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026Q1",
+      "filed_at": "2026Q1",
+      "source_type": "tpex-finance-report",
+      "form_type": "TPEX-Q",
+      "revenue": 539517.0,
+      "monthly_revenue": null,
+      "net_income": 35831.0,
+      "operating_income": null,
+      "gross_profit": null,
+      "eps_diluted": 1.08,
+      "operating_cash_flow": -166377.0,
+      "capex": null,
+      "free_cash_flow": null,
+      "guidance_summary": "會計師意見：標準式無保留核閱報告（2026Q1）"
+    }
+  ],
+  "fundamentals": {
+    "ticker": "7703",
+    "market": "tw",
+    "company_name": "銳澤實業股份有限公司",
+    "latest": {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "revenue": 539517.0,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 35831.0,
+      "eps": 1.08,
+      "fcf": null,
+      "ocf": -166377.0,
+      "capex": null,
+      "gross_margin": null,
+      "op_margin": null,
+      "net_margin": 0.0664131065378848,
+      "fcf_margin": null,
+      "capex_intensity": null,
+      "rev_yoy": null,
+      "eps_yoy": null,
+      "op_income_yoy": null,
+      "rev_qoq": null,
+      "prior_rev_yoy": null,
+      "rev_yoy_accel": null
+    },
+    "history": [
+      {
+        "fiscal_year": 2026,
+        "fiscal_period": "Q1",
+        "revenue": 539517.0,
+        "gross_profit": null,
+        "operating_income": null,
+        "net_income": 35831.0,
+        "eps_diluted": 1.08,
+        "fcf": null,
+        "ocf": -166377.0,
+        "capex": null,
+        "company_name": "銳澤實業股份有限公司"
+      }
+    ],
+    "health": {
+      "tier": "watch",
+      "label": "觀望",
+      "summary": "資料不足",
+      "icon": "🟡",
+      "score": 0
+    }
+  },
+  "co_mentions": [],
+  "generated_at": "2026-06-25T04:13:09Z"
+}

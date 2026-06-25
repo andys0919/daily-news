@@ -46,114 +46,183 @@
   "holdings": [],
   "recent_news": [
     {
-      "title": "Microsoft was worried OpenAI would run off to Amazon and ‘shit-talk’ Azure",
-      "link": "https://www.theverge.com/report/926771/microsoft-openai-amazon-worries-shit-talk-azure",
-      "source": "The Verge AI",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-05-08T23:25:02+08:00",
-      "summary": "When OpenAI was busy experimenting with AI-powered gaming bots, Microsoft CEO Satya Nadella and OpenAI CEO Sam Altman were in the early days of forming an AI partnership. Court documents from the ongoing Musk v. Altman trial have provided a rare look at the communications between Microsoft's top executives about investing in OpenAI and fears [&#8230;]",
-      "body_text": "Posts from this topic will be added to your daily email digest and your homepage feed.\nSee All Report\nPosts from this topic will be added to your daily email digest and your homepage feed.\nSee All AI\nPosts from this topic will be added to your daily email digest and your homepage feed.\nSee All Gaming\nThe early days of Microsoft’s OpenAI partnership have been revealed in detail in court documents t",
+      "title": "Rethinking cloud operations with agentic observability",
+      "link": "https://blogs.microsoft.com/blog/2026/06/23/rethinking-cloud-operations-with-agentic-observability",
+      "source": "Microsoft Blog",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-23T23:45:05+08:00",
+      "summary": "Cloud operations are entering a new era as AI-driven and autonomous agents become a larger part of modern software systems. As software becomes increasingly agentic, the challenge is no longer just managing greater scale and complexity. Operators must also contend with systems that evolve faster, act more autonomously and interact across an expanding network of... The post Rethinking cloud operations with agentic observability appeared first on The Official Microsoft Blog.",
+      "body_text": "Jun 23, 2026 | Brendan Burns - Technical Fellow and CVP, Azure Cloud Native and Management Platform\nCloud operations are entering a new era as AI-driven and autonomous agents become a larger part of modern software systems. As software becomes increasingly agentic, the challenge is no longer just managing greater scale and complexity. Operators must also contend with systems that evolve faster, ac",
       "event_type": "earnings",
+      "publisher": "The Official Microsoft Blog",
       "tickers": [
+        "MSFT"
+      ],
+      "companies": [
+        "Microsoft"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Microsoft plans 2GW data center campus in Pecos, Texas",
+      "link": "https://www.datacenterdynamics.com/en/news/microsoft-plans-2gw-data-center-campus-in-pecos-texas",
+      "source": "Data Center Dynamics",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-23T00:34:06+08:00",
+      "summary": "Chevron signed on for energy supply deal",
+      "body_text": "Chevron signed on for energy supply deal\nMicrosoft has revealed plans for a 2GW data center campus.\nThe company has also inked an energy supply deal with US oil and gas major Chevron, under which the fossil fuel giant will supply up to 2.67GW of power behind the meter for the project.\nThe company has described the project as a “multibillion-dollar data center campus,” with investment planned to sp",
+      "event_type": "earnings",
+      "publisher": "",
+      "tickers": [
+        "MSFT"
+      ],
+      "companies": [
+        "Microsoft"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Microsoft proposes ratepayer-protection tariff in Nevada",
+      "link": "https://www.datacenterdynamics.com/en/news/microsoft-proposes-ratepayer-protection-tariff-in-nevada",
+      "source": "Data Center Dynamics",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-22T23:00:34+08:00",
+      "summary": "Part of its Community-First AI Infrastructure initiative, announced earlier in the year",
+      "body_text": "",
+      "event_type": "policy",
+      "publisher": "",
+      "tickers": [
+        "MSFT"
+      ],
+      "companies": [
+        "Microsoft"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "模型已商品化，算力不再是萬靈丹：a16z 前合夥人曝 AI 新創的真正護城河",
+      "link": "https://technews.tw/2026/06/20/enterprises-spend-400-billion-ai-most-rarely-use-former-a16z-partner-highlights-true-pmf-threshold-startups",
+      "source": "科技新報",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-20T11:00:12+08:00",
+      "summary": "Meta、Google、Microsoft、亞馬遜（Amazon），2025 年的 AI 基礎建設資本支出合計 [&#8230;]",
+      "body_text": "",
+      "event_type": "capex",
+      "publisher": "",
+      "tickers": [
+        "META",
+        "GOOGL",
         "MSFT",
         "AMZN"
       ],
       "companies": [
-        "Microsoft",
-        "Amazon",
-        "Google"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Microsoft Earnings, Apple Earnings",
-      "link": "https://stratechery.com/2026/microsoft-earnings-apple-earnings",
-      "source": "Stratechery",
-      "category": "🧭 深度觀點與分析",
-      "published": "2026-05-06T18:00:00+08:00",
-      "summary": "Microsoft unveils its new agentic business model, and Apple confronts shortages in memory and chips even as the Mac benefits from AI.",
-      "body_text": "Microsoft unveils its new agentic business model, and Apple confronts shortages in memory and chips even as the Mac benefits from AI.\nSubscribe to Stratechery Plus for full access.\nWith Stratechery Plus you get access to the subscriber-only Stratechery Update and Stratechery Interviews , and the Sharp Tech, Sharp China, Dithering, Greatest of All Talk, and Asianometry podcasts.\nStratechery Update ",
-      "event_type": "earnings",
-      "tickers": [
-        "MSFT",
-        "AAPL"
-      ],
-      "companies": [
-        "Microsoft",
-        "Apple"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "North American AI Data Center Expansion Drives 2026 CapEx of Top Nine CSPs to US$830 Billion, Says TrendForce",
-      "link": "https://www.trendforce.com/presscenter/news/20260506-13033.html",
-      "source": "TrendForce 半導體",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-05-06T17:02:29+08:00",
-      "summary": "TrendForce’s latest findings on the AI industry highlight that several major North American CSPs have recently raised their 2026 capital expenditure (CapEx) guidance in response to strong AI demand. As a result, TrendForce has revised its forecast for the combined CapEx of the world’s top nine CSPs—Google, AWS, Meta, Microsoft, Oracle, ByteDance, Tencent, Alibaba, and Baidu—up to approximately US$830 billion in 2026, with the annual growth rate raised from 61% to 79%.",
-      "body_text": "TrendForce’s latest findings on the AI industry highlight that several major North American CSPs have recently raised their 2026 capital expenditure (CapEx) guidance in response to strong AI demand. As a result, TrendForce has revised its forecast for the combined CapEx of the world’s top nine CSPs—Google, AWS, Meta, Microsoft, Oracle, ByteDance, Tencent, Alibaba, and Baidu—up to approximately US$",
-      "event_type": "earnings",
-      "tickers": [
-        "GOOGL",
-        "META",
-        "MSFT"
-      ],
-      "companies": [
-        "Google",
         "Meta",
-        "Microsoft"
+        "Google",
+        "Microsoft",
+        "Amazon"
       ],
       "guidance_direction": null
     },
     {
-      "title": "Netflix’s $25 Billion Buyback Looks Big. Microsoft’s $190 Billion AI Capex Bill Looks Bigger - TechStock²",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWTNnb3piWmI3dEx5emw1ME82TG9ZVjIwcVQzS24tVnVjY3NfdFNseVlVV1ZDa1ZNcUxteUdZTGlqUHRMSEkxM2RWWGxuUV9NQ0FBVDNwRmxreXpxSnBRUzJCWll0YTc1ZHRPbUdtOEphTVZmckljcExvM1VHeFMwM2lEYjFlQndvSmNDYS00ZnBsWV85VWg1WUN1aERFMEpIdFdDcDU1VGE0Z0Zf",
-      "source": "AI 產業化與投資信號",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-05-05T23:11:00+08:00",
-      "summary": "Netflix’s $25 Billion Buyback Looks Big. Microsoft’s $190 Billion AI Capex Bill Looks Bigger&nbsp;&nbsp;TechStock²",
-      "body_text": "",
-      "event_type": "capex",
-      "tickers": [
-        "MSFT"
-      ],
-      "companies": [
-        "Microsoft"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Weekend Round-Up: Apple's Record Quarter, Meta's Q1 Beat, Microsoft's AI Revenue Surge, Alphabet's Earnings Triumph And Spotify's Selloff. - x.com",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9mLXBHSTdGWXBCQXBMQTZ0YkZXTmRCdkRfNlZOaFFmcUVjUGkzNEVwa0xKNlYzcVZ4WTdfUDNEM3ZHQnJMT2lDUlpGMDVzb2lWWGNyTnFPcHhoYXE3eHc?oc=5",
+      "title": "Microsoft spent $20B on Xbox over 5 years. Revenue still fell. Now: spinoff talks, and layoffs after June 30. Microsoft's 2026 AI budget: ~$190B. Xbox's whole decade is a rounding error next to one year of AI. The money didn't disappear. It moved. - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1iUjEwdzZUSUpTSzB6czN0NVNYaWJwLURBQVpMaWhyUG5WX2FrQ3Fyd3l2aV9NcVhqN052Z1liWkJOVzJPU01waUg1NG00RFM4RkxmZ1hJZi1VdjYzU3c0X3pR",
       "source": "X @satyanadella",
       "category": "🔥 X 社群熱議",
-      "published": "2026-05-04T05:00:01+08:00",
-      "summary": "Weekend Round-Up: Apple's Record Quarter, Meta's Q1 Beat, Microsoft's AI Revenue Surge, Alphabet's Earnings Triumph And Spotify's Selloff.&nbsp;&nbsp;x.com",
+      "published": "2026-06-20T06:54:07+08:00",
+      "summary": "Microsoft spent $20B on Xbox over 5 years. Revenue still fell. Now: spinoff talks, and layoffs after June 30. Microsoft's 2026 AI budget: ~$190B. Xbox's whole decade is a rounding error next to one year of AI. The money didn't disappear. It moved.&nbsp;&nbsp;x.com",
       "body_text": "",
       "event_type": "earnings",
+      "publisher": "Google News",
       "tickers": [
-        "AAPL",
-        "META",
-        "MSFT",
-        "GOOGL"
+        "MSFT"
       ],
       "companies": [
-        "Apple",
-        "Meta",
-        "Microsoft",
-        "Alphabet"
+        "Microsoft"
       ],
       "guidance_direction": null
     },
     {
-      "title": "Amazon vs. Microsoft and the Great AI Capex Divergence - 24/7 Wall St.",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNc2g0RFNHRWVNeDBjZHRQX0oxaW84MHZJZVE2U05PNnpkc0pJZGF3Uks2VGFmRmdCUldleWpEeENQUXJfTHltT2U2MnFNUjNKR0I1RU82NFk3VHd6RjgzZVUxQjVmYUMwWUtoQ2RrdFd6RDA4X3pzdDJSODdicjR2OU5wbkxVM2pYRjBIckc0TjRuVHRQOTlNU0tOV3JCZw",
+      "title": "Key facts: Oracle AI Capex Risks Cash Flow; Microsoft Drops $3B Lease - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNd0lOeE55anVUbnpFN3B6RHl0NU1CbWtTRTdRa3JHVDh6aWlWSmFfbWZoRC1tVUhDMjVEMDRvV1g2cGNLVlVsQWc1cWxLQUlzazM0Z1BCV1NlZERsTmFrMWVCYjZ3TUlUTWNMdTFBVHBCVndEbFN4c0V6UFJ6UTlTYW1iLWs5Sk1OZ1lZYW0zY3VIdzBoZGVZWVN5LWg1M3J6Y0V0alFaUVNIc1VkS3BXNFFoSVZ5V2VJX25TeEN2Y2tqXzN4bUQw",
       "source": "AI 產業化與投資信號",
       "category": "🧠 AI 研究與突破",
-      "published": "2026-05-02T02:48:58+08:00",
-      "summary": "Amazon vs. Microsoft and the Great AI Capex Divergence&nbsp;&nbsp;24/7 Wall St.",
+      "published": "2026-06-18T15:13:34+08:00",
+      "summary": "Key facts: Oracle AI Capex Risks Cash Flow; Microsoft Drops $3B Lease&nbsp;&nbsp;TradingView",
       "body_text": "",
       "event_type": "capex",
+      "publisher": "Google News",
+      "tickers": [
+        "MSFT"
+      ],
+      "companies": [
+        "Microsoft"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Oracle denies $3bn Microsoft data center deal collapsed over security and compliance concerns",
+      "link": "https://www.datacenterdynamics.com/en/news/oracle-denies-3bn-microsoft-data-center-deal-collapsed-over-security-and-compliance-concerns",
+      "source": "Data Center Dynamics",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-18T02:51:56+08:00",
+      "summary": "The two were previously in discussion for a lease deal",
+      "body_text": "The two were previously in discussion for a lease deal\nOracle has denied reports that discussions for a $3 billion deal with Microsoft fell apart due to security and compliance concerns.\nOracle told Reuters that these claims - which were laid out in a Business Insider (BI) report - are \"innaccurate.\"\nThe BI article, published on June 16, said that people familiar with the matter had informed the p",
+      "event_type": "earnings",
+      "publisher": "",
+      "tickers": [
+        "MSFT"
+      ],
+      "companies": [
+        "Microsoft"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Tech stocks face mixed fortunes: Broadcom surges while Microsoft tumbles - investingLive",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSHlvX3NyVWgwdjVVSUpQWXU0WThoTWk5VGFvRUV4YVh0NV9KclNYeXJEeW9jcGF2TkZRdkF3UnFNMzd5d2JrekpyMV8yNXVQZHhYSkRBb2RXWC1kYkZ5UmVtd0ZvRVpqMGlIRFdjTGFJeEFkcFpVWnU5azFtU2tKb3M5NkktYXl0RHFQUXlmT2wwSV92ZlNoMllTTng3Ui1jN0Y1SXNHU0NxcHZhamoxczA3SG1HSTkwZzhaMTUwVDdUQVpTQVE?oc=5",
+      "source": "Broadcom News",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-17T22:46:15+08:00",
+      "summary": "Tech stocks face mixed fortunes: Broadcom surges while Microsoft tumbles&nbsp;&nbsp;investingLive",
+      "body_text": "",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "MSFT"
+      ],
+      "companies": [
+        "Microsoft"
+      ],
+      "guidance_direction": "down"
+    },
+    {
+      "title": "Microsoft Mulls China's DeepSeek for Copilot, Probably to Trump's Chagrin - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1jTWozRXJmQzJ0NTRGVlR0OVhMSjdJRlZiZ0JjRzc2cW1VaFNOLVdBSEp4S3NNUzJ5X1Z4SmQzVUlRTU5UbnNiSk9WTzdFb0NPOGFMM1E1QnBaQVVa?oc=5",
+      "source": "X @satyanadella",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-17T06:18:06+08:00",
+      "summary": "Microsoft Mulls China's DeepSeek for Copilot, Probably to Trump's Chagrin&nbsp;&nbsp;x.com",
+      "body_text": "",
+      "event_type": "earnings",
+      "publisher": "",
+      "tickers": [
+        "MSFT"
+      ],
+      "companies": [
+        "Microsoft"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "SpaceX rises 4% to leapfrog Amazon in market cap, closes short of Microsoft",
+      "link": "https://www.cnbc.com/2026/06/16/spacex-stock-rally-market-cap.html",
+      "source": "CNBC Top News",
+      "category": "💰 財經與總經",
+      "published": "2026-06-17T06:03:23+08:00",
+      "summary": "CEO Elon Musk said Sunday that the company \"might be able to reach approximately\" $1 trillion revenue in 2030.",
+      "body_text": "",
+      "event_type": "earnings",
+      "publisher": "",
       "tickers": [
         "AMZN",
         "MSFT"
@@ -165,40 +234,272 @@
       "guidance_direction": null
     },
     {
-      "title": "Skyrocketing component prices push Big Tech capex to record $725 billion — Microsoft alone attributes $25 billion of AI budget to increased memory and chip costs",
-      "link": "https://www.tomshardware.com/tech-industry/big-tech/microsoft-attributed-25-billion-of-its-record-ai-budget-to-memory-chip-costs",
-      "source": "Tom's Hardware",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-05-01T23:49:09+08:00",
-      "summary": "Google, Amazon, Microsoft, and Meta plan to spend a combined $725 billion on capital expenditure in 2026, a 77% increase over last year's record $410 billion.",
-      "body_text": "Meta cited the same pressure, raising its spending forecast by $10 billion. Google Cloud grew 63%.\nWhen you purchase through links on our site, we may earn an affiliate commission. Here’s how it works .\nGoogle , Amazon , Microsoft , and Meta plan to spend a combined $725 billion on capital expenditure in 2026, a 77% increase over last year's record $410 billion, according to first-quarter earnings",
+      "title": "To be clear, Microsoft is adding DeepSeek, not completely shedding OpenAI. It's like coach vs 1st class. - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1rb1pqeUJpeUpyNW50MmtYVl9OcUE2SUNacWI4cUM5b09jbFJjb0J0TUR1QjNwakhENmw1ek53NVRSX19QeWpvaWdrSUZyWFRNOVUtal9LTDdDUUo3SmNDUWVOdVM3QQ?oc=5",
+      "source": "X @ylecun",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-17T06:00:09+08:00",
+      "summary": "To be clear, Microsoft is adding DeepSeek, not completely shedding OpenAI. It's like coach vs 1st class.&nbsp;&nbsp;x.com",
+      "body_text": "",
       "event_type": "earnings",
+      "publisher": "",
       "tickers": [
-        "MSFT",
-        "META",
-        "GOOGL",
-        "AMZN"
+        "MSFT"
       ],
       "companies": [
-        "Microsoft",
-        "Meta",
-        "Google",
-        "Amazon",
-        "Alphabet",
-        "NVIDIA",
-        "TSMC"
+        "Microsoft"
       ],
       "guidance_direction": null
     },
     {
-      "title": "Bank of America resets Microsoft stock forecast after earnings",
-      "link": "https://www.thestreet.com/investing/stocks/bank-of-america-reiterates-buy-rating-microsoft-stock-after-earnings",
-      "source": "Yahoo Finance",
-      "category": "💰 財經與總經",
-      "published": "2026-05-01T09:03:00+08:00",
-      "summary": "",
-      "body_text": "Microsoft ( MSFT ) is a software giant, known for its Windows operating system and Office software suite. It is also a hyperscaler. The biggest driver for the stock is artificial intelligence.\nThe company's revenue comes from three different business segments. These include Productivity and Business Processes, Intelligent Cloud, and More Personal Computing. Microsoft’s cloud computing platform is ",
+      "title": "Microsoft eyes DeepSeek for enterprise AI Nothing to prevent Microsoft from allowing DeepSeek to train models on export controlled hardware. No a bug, a feature...wait who is winning? - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE94QUx0SGdXY2JaeTRiZmp4S0ZIbzFaS3RXMzlac1VPNTc5QlV4Y2MyWmhxZklhWjI0SkNMb1RwaWxsTG9FbDZtcXdxVi1OQ1ZKNEluYXVaaEZoQmVKUzk4OXhn?oc=5",
+      "source": "X @satyanadella",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-17T05:18:22+08:00",
+      "summary": "Microsoft eyes DeepSeek for enterprise AI Nothing to prevent Microsoft from allowing DeepSeek to train models on export controlled hardware. No a bug, a feature...wait who is winning?&nbsp;&nbsp;x.com",
+      "body_text": "",
       "event_type": "earnings",
+      "publisher": "",
+      "tickers": [
+        "MSFT"
+      ],
+      "companies": [
+        "Microsoft"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Microsoft Woes Hide Opportunity With This ETF",
+      "link": "https://etfdb.com/leveraged-inverse-content-hub/microsoft-woes-hide-opportunity-msfu",
+      "source": "ETF Trends",
+      "category": "📉 融券與資金流",
+      "published": "2026-06-17T04:47:02+08:00",
+      "summary": "Entering Monday, shares of Microsoft (MSFT) were off 17.44% year-to-date, a stark, discouraging performance relative to some other megacap technology and artificial intelligence (AI)-adjacent names. However, there may be a silver lining for opportunistic traders. Microsoft’s fundamentals are still widely viewed as compelling, and some experts argue the stock is now attractively value. Either or [...] The post Microsoft Woes Hide Opportunity With This ETF appeared first on ETF Trends.",
+      "body_text": "Entering Monday, shares of Microsoft (MSFT) were off 17.44% year-to-date, a stark, discouraging performance relative to some other megacap technology and artificial intelligence (AI)-adjacent names. However, there may be a silver lining for opportunistic traders.\nMicrosoft’s fundamentals are still widely viewed as compelling, and some experts argue the stock is now attractively value. Either or bo",
+      "event_type": "earnings",
+      "publisher": "ETF Trends",
+      "tickers": [
+        "MSFT"
+      ],
+      "companies": [
+        "Microsoft"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Microsoft (MSFT) Fell on Heavy AI Capex and Softer Azure Growth - Insider Monkey",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObDI2SERpSmYyMmFGNnppTlpHWVAzVkdrWlBuR3NvWW10UWhMUE93dHE3RGY3VW9uTmtqNjV3bFRjZUc5THExZ18wOHBoYjNzWFFhNjk1a2tzRzZYRUE2bnBCZm9LTlRCM1ppVFA3b0w0MkJ6cE1ROVdLUm5QZzJILU5wbjM4amlpM1RLNjQxXzNyOWdfcmdJN2xFMGx2TDg4dERZSEhlRW1zV3RxUjJoddIBsAFBVV95cUxObDI2SERpSmYyMmFGNnppTlpHWVAzVkdrWlBuR3NvWW10UWhMUE93dHE3RGY3VW9uTmtqNjV3bFRjZUc5THExZ18wOHBoYjNzWFFhNjk1a2tzRzZYRUE2bnBCZm9LTlRCM1ppVFA3b0w0MkJ6cE1ROVdLUm5QZzJILU5wbjM4amlpM1RLNjQxXzNyOWdfcmdJN2xFMGx2TDg4dERZSEhlRW1zV3RxUjJodQ",
+      "source": "AI 產業化與投資信號",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-06-16T23:29:42+08:00",
+      "summary": "Microsoft (MSFT) Fell on Heavy AI Capex and Softer Azure Growth&nbsp;&nbsp;Insider Monkey",
+      "body_text": "",
+      "event_type": "capex",
+      "publisher": "Google News",
+      "tickers": [
+        "MSFT"
+      ],
+      "companies": [
+        "Microsoft"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Microsoft Corporation (MSFT) Fell on Heavy AI Capex and Softer Azure Growth - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMV9RNlI0WFYzMmpIVDhMRWttUEtEMS1qWmJoNzhyeEVvdl9mMnBENXVzZGx6Y3duRkJ0azVJc0tpbGRpOFNnRGlQeTcxVXV2RUJ3TjQ3bC1rQmFrS3NoTTRKNUV0Rzgwbm5uZnF6NDZzX1diQVBJeU1KYnJfWnFYc3dWOGhtcG80NFVfZ09IN01ZT0pZbG5CMA?oc=5",
+      "source": "AI 產業化與投資信號",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-06-16T23:22:52+08:00",
+      "summary": "Microsoft Corporation (MSFT) Fell on Heavy AI Capex and Softer Azure Growth&nbsp;&nbsp;Yahoo Finance",
+      "body_text": "",
+      "event_type": "capex",
+      "publisher": "",
+      "tickers": [
+        "MSFT"
+      ],
+      "companies": [
+        "Microsoft"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Achieving success with AI",
+      "link": "https://blogs.microsoft.com/blog/2026/06/16/achieving-success-with-ai",
+      "source": "Microsoft Blog",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-16T23:00:02+08:00",
+      "summary": "The two most important elements in any AI solution are Intelligence + Trust. I first made this statement in November at our Ignite conference and my conviction is strengthened by every conversation I have with customers. Through my travels, three consistent topics are being raised when considering the adoption of AI solutions: Will AI amplify... The post Achieving success with AI appeared first on The Official Microsoft Blog.",
+      "body_text": "Jun 16, 2026 | Judson Althoff - CEO, Microsoft Commercial Business\nThe two most important elements in any AI solution are Intelligence + Trust. I first made this statement in November at our Ignite conference and my conviction is strengthened by every conversation I have with customers. Through my travels, three consistent topics are being raised when considering the adoption of AI solutions:\nI co",
+      "event_type": "earnings",
+      "publisher": "The Official Microsoft Blog",
+      "tickers": [
+        "MSFT"
+      ],
+      "companies": [
+        "Microsoft"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Microsoft turns to AWS as GitHub faces AI capacity crunch",
+      "link": "https://runtimewire.com/article/microsoft-github-aws-ai-capacity-crunch",
+      "source": "Hacker News AI",
+      "category": "🛠️ AI 工具與實戰",
+      "published": "2026-06-16T10:47:57+08:00",
+      "summary": "Article URL: https://runtimewire.com/article/microsoft-github-aws-ai-capacity-crunch Comments URL: https://news.ycombinator.com/item?id=48549918 Points: 154 # Comments: 70",
+      "body_text": "AI coding agents have turned GitHub reliability into an infrastructure problem Azure cannot absorb alone on Microsoft's timetable.\nBy Ryan Merket · Published Jun 15, 2026, 9:19pm CT\nMicrosoft's use of rival cloud capacity for GitHub shows how AI coding has turned developer tooling into a hyperscale infrastructure race, not just a software feature fight.\nSatya Nadella's Microsoft is adding Amazon W",
+      "event_type": "earnings",
+      "publisher": "RuntimeWire",
+      "tickers": [
+        "MSFT"
+      ],
+      "companies": [
+        "Microsoft",
+        "Meta",
+        "Amazon",
+        "Google"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Can Microsoft’s Copilot Lawsuit Reframe the AI Capex Narrative for MSFT Investors? - simplywall.st",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYk12NmhlUklMa243NXZVRjBTVTZYRENkZGhXQjF0SURqalVXN0JLSjk4b2hfV3AtYmNIYWllcE9Vd3pvZXJvVkNGcXdqcE41MWhLc3BoWXRpV2RWcHJ5NnF6bjIxRGZ0XzRia1MxV1o4ZVc4QXJzYVBZSERoRUxvVFp2NVBERFBNSDB5TElUR3NjOS1wZUdabTV4UWxvSGx5V1RwdWhPVEs5ZEdhUmp0RXJhYlhTNEVRX2hPdUxJZ1JHa1piQW5v0gHMAUFVX3lxTE9xSGlnSkdFZjdHUXJlcGZOWDY2S3hycFpGcUU3Tm5hSWd1LWViUGd0V0RwSGtndU1Bbl9pNzdwUHBDZ1R1SlYzUFVzemR4LV96bW1wUW1JWTVlaVBmSGtYcDRrRUVJbmQzZmlRRDVhcHRwUmhPQlh5UWdmRnRsTjViY3JGT3FNRTFCYVhsZXM1eDZ0ZEJLR0NDUWRwVGItUnJRNzVjWWVEMU9uTWhCNkhBVlc5bHVZbHo2YjJNU2QtSWY2a3dqeVNMQ1djcA",
+      "source": "AI 產業化與投資信號",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-06-14T01:36:21+08:00",
+      "summary": "Can Microsoft’s Copilot Lawsuit Reframe the AI Capex Narrative for MSFT Investors?&nbsp;&nbsp;simplywall.st",
+      "body_text": "",
+      "event_type": "capex",
+      "publisher": "Google News",
+      "tickers": [
+        "MSFT"
+      ],
+      "companies": [
+        "Microsoft"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Microsoft Faces AI CapEx Pressure, Palantir Competition Contained - Let's Data Science",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWVN0MUszcU90UVpNWG5lVmV6ZmZDWi02a2lUeGRXaTVrdWVJRVh1cl9oRVVndHBQZE1PSnJocVdPWFp1VTc3WDBXQUNSSWZXamhMQVprUUpqSW1aWHJWTXRqdF9aSkU0ODQ3cVEwRUVvNE9LU0pnNTg0Qy1uM1o3a0EzajFUZTFoeERvR0I4NGhUMnBCX3VkckFXbjA1WERVdUNWNg",
+      "source": "AI 產業化與投資信號",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-06-11T04:52:06+08:00",
+      "summary": "Microsoft Faces AI CapEx Pressure, Palantir Competition Contained&nbsp;&nbsp;Let's Data Science",
+      "body_text": "",
+      "event_type": "capex",
+      "publisher": "Google News",
+      "tickers": [
+        "MSFT"
+      ],
+      "companies": [
+        "Microsoft"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Bill Gates says Epstein wanted personal relationship, but he 'never reciprocated'",
+      "link": "https://www.bbc.com/news/articles/c0jy8v0ge66o?at_campaign=rss&at_medium=RSS",
+      "source": "BBC World",
+      "category": "🌏 地緣政治與科技政策",
+      "published": "2026-06-11T03:31:24+08:00",
+      "summary": "The Microsoft co-founder spent hours talking to lawmakers behind closed doors, where he also said Epstein used his marital infidelities to pressure him.",
+      "body_text": "",
+      "event_type": "earnings",
+      "publisher": "",
+      "tickers": [
+        "MSFT"
+      ],
+      "companies": [
+        "Microsoft"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Microsoft, like, totally gets why students are booing AI-pilled graduation speakers",
+      "link": "https://www.theverge.com/news/947831/college-speakers-booed-ai-microsoft",
+      "source": "The Verge AI",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-06-11T01:45:11+08:00",
+      "summary": "New college graduates around the country have been booing and heckling commencement speakers who hype up AI. Microsoft would like everyone to talk it out. In a blog post running more than 3,100 words, Microsoft vice chair and president Brad Smith addressed the recent spate of viral clips from graduation ceremonies, like former Google CEO [&#8230;]",
+      "body_text": "Posts from this topic will be added to your daily email digest and your homepage feed.\nSee All News\nPosts from this topic will be added to your daily email digest and your homepage feed.\nSee All AI\nPosts from this topic will be added to your daily email digest and your homepage feed.\nSee All Entertainment\nA slew of viral clips show college graduates booing commencement speakers who mention AI.﻿\nA ",
+      "event_type": "earnings",
+      "publisher": "The Verge",
+      "tickers": [
+        "MSFT",
+        "GOOGL"
+      ],
+      "companies": [
+        "Microsoft",
+        "Google"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "For the 2nd time in weeks, Microsoft packages laced with credential stealer",
+      "link": "https://arstechnica.com/security/2026/06/for-the-2nd-time-in-weeks-microsoft-packages-laced-with-credential-stealer",
+      "source": "Ars Technica AI",
+      "category": "🛠️ AI 工具與實戰",
+      "published": "2026-06-09T02:34:23+08:00",
+      "summary": "73 packages run self-replicating stealer as soon as they're opened by an AI agent.",
+      "body_text": "73 packages run self-replicating stealer as soon as they’re opened by an AI agent.\nDozens of cryptographically verified open source packages from Microsoft were compromised late last week to add advanced credential-stealing code that was triggered when developers opened them in AI coding agents.\nIn all, multiple researchers said , 73 packages were flagged as malicious when automated systems on Git",
+      "event_type": "earnings",
+      "publisher": "Ars Technica",
+      "tickers": [
+        "MSFT"
+      ],
+      "companies": [
+        "Microsoft"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Microsoft wraps up investigation into Israeli military's use of its cloud platform",
+      "link": "https://www.datacenterdynamics.com/en/news/microsoft-wraps-up-investigation-into-israeli-militarys-use-of-its-cloud-platform",
+      "source": "Data Center Dynamics",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-08T23:48:52+08:00",
+      "summary": "Posits some steps to improve effectiveness of its human rights governance",
+      "body_text": "",
+      "event_type": "earnings",
+      "publisher": "",
+      "tickers": [
+        "MSFT"
+      ],
+      "companies": [
+        "Microsoft"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Another bug hunter leaks Microsoft exploits in defiance of company’s handling of vulnerability disclosures",
+      "link": "https://www.theregister.com/security/2026/06/03/another-bug-hunter-leaks-microsoft-exploits-in-defiance-of-companys-handling-of-vulnerability-disclosures/5250590",
+      "source": "The Register",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-03T22:30:00+08:00",
+      "summary": "Researchers follow in Nightmare Eclipse’s footsteps, flipping off Redmond in favor of insta-leaks",
+      "body_text": "",
+      "event_type": "earnings",
+      "publisher": "",
+      "tickers": [
+        "MSFT"
+      ],
+      "companies": [
+        "Microsoft"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Microsoft and OpenAI broke up — now they’re ready to fight",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/942242/microsoft-build-ai-agents-openai-competition",
+      "source": "The Verge AI",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-06-03T22:04:00+08:00",
+      "summary": "At Microsoft's annual Build conference on Tuesday, the company announced a slew of new or expanded AI initiatives, including a super app, in-house reasoning models, a cybersecurity tool, and OpenClaw-esque AI agents. All this news added up to a clear message: Microsoft is positioned to be one of the biggest players in AI, and it's [&#8230;]",
+      "body_text": "Posts from this topic will be added to your daily email digest and your homepage feed.\nSee All AI\nPosts from this topic will be added to your daily email digest and your homepage feed.\nSee All Report\nPosts from this topic will be added to your daily email digest and your homepage feed.\nSee All Tech\n‘We have to prove that we can do everything that we need to from the ground up,’ said AI chief Musta",
+      "event_type": "earnings",
+      "publisher": "The Verge",
       "tickers": [
         "MSFT"
       ],
@@ -210,35 +511,34 @@
       "guidance_direction": null
     },
     {
-      "title": "Google cloud growth tops Microsoft and Amazon as all three beat estimates on AI demand",
-      "link": "https://www.cnbc.com/2026/04/30/google-microsoft-and-amazon-all-report-cloud-beats-in-earnings.html",
-      "source": "CNBC Business",
-      "category": "💰 財經與總經",
-      "published": "2026-05-01T04:00:59+08:00",
-      "summary": "Amazon, Google and Microsoft all reported better-than-expected first-quarter cloud results, signaling an acceleration of AI demand",
-      "body_text": "",
+      "title": "Microsoft Build 2026: The 7 biggest announcements",
+      "link": "https://www.theverge.com/tech/941738/microsoft-build-2026-biggest-announcements",
+      "source": "The Verge AI",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-06-03T03:23:52+08:00",
+      "summary": "Microsoft just kicked off Build 2026 with a keynote from CEO Satya Nadella and other company leaders. As expected, it was filled with announcements, ranging from new Surface hardware to an always-on personal assistant and updates across Microsoft's in-house AI models. If you didn't watch the event live, you can catch up on all the [&#8230;]",
+      "body_text": "Posts from this topic will be added to your daily email digest and your homepage feed.\nSee All Tech\nPosts from this topic will be added to your daily email digest and your homepage feed.\nSee All AI\nPosts from this topic will be added to your daily email digest and your homepage feed.\nSee All News\nThe Build 2026 keynote was almost all about AI.\nThe Build 2026 keynote was almost all about AI.\nPosts ",
       "event_type": "earnings",
+      "publisher": "The Verge",
       "tickers": [
-        "GOOGL",
-        "MSFT",
-        "AMZN"
+        "MSFT"
       ],
       "companies": [
-        "Google",
         "Microsoft",
-        "Amazon"
+        "NVIDIA"
       ],
-      "guidance_direction": "up"
+      "guidance_direction": null
     },
     {
-      "title": "Microsoft Reports Strong Results but Flags Massive AI Capex - Let's Data Science",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTjNiUjJycHNqYUxNa1YxX2JGVXp0ZGpyWjlJQjlOVjFaNWxoSUpPbFFMdG1iQnE5OUNEeXdPWlJEbENnTWFQeGZUckpVcmV0Y09YV0lBbG1zRFlrcGJhWUtrM0QwS0JDb0xmWWxuWlJDbll2Y2tJeFNGVWU3STdKTkZVM1hqNl9rWkIxSFhBSUNPbjBPQVpvU1JaZGVNWjFyYjNN",
-      "source": "AI 產業化與投資信號",
+      "title": "New Microsoft tool lets devs spin up AI behavior tests using text descriptions",
+      "link": "https://techcrunch.com/2026/06/02/new-microsoft-tool-lets-devs-spin-up-ai-behavior-tests-using-text-descriptions",
+      "source": "TechCrunch AI",
       "category": "🧠 AI 研究與突破",
-      "published": "2026-05-01T01:37:36+08:00",
-      "summary": "Microsoft Reports Strong Results but Flags Massive AI Capex&nbsp;&nbsp;Let's Data Science",
-      "body_text": "",
+      "published": "2026-06-03T03:02:21+08:00",
+      "summary": "Microsoft on Tuesday took the wraps off Adaptive Spec-driven Scoring for Evaluation and Regression Testing, an open source framework for spinning up AI evaluations.",
+      "body_text": "AI researchers and labs have advanced by leaps and bounds in evaluating AI models for everything from safety and compliance to sycophancy and alignment . But it appears companies and developers are faced with a new, specific need: making sure their AI system behaves as intended for their specific product or service.\nIn a bid to make that testing process simpler, Microsoft on Tuesday took the wraps",
       "event_type": "earnings",
+      "publisher": "TechCrunch",
       "tickers": [
         "MSFT"
       ],
@@ -248,178 +548,181 @@
       "guidance_direction": null
     },
     {
-      "title": "Microsoft brings 1GW of capacity online in latest quarter, again",
-      "link": "https://www.datacenterdynamics.com/en/news/microsoft-brings-1gw-of-capacity-online-in-latest-quarter-again",
-      "source": "Data Center Dynamics",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-05-01T00:30:35+08:00",
-      "summary": "On track to double footprint in two years",
-      "body_text": "On track to double footprint in two years\nMicrosoft is continuing its trend of standing up 1GW of capacity every three months, having managed the task for the second consecutive quarter.\nCEO Satya Nadella revealed that the company's capacity expansion plans remain \"on track to double our overall footprint in just two years\" during the company's Q3 FY2026 earnings call held on April 29.\nCapex for t",
+      "title": "AI alone won’t change your business. The system running it will.",
+      "link": "https://blogs.microsoft.com/blog/2026/06/02/ai-alone-wont-change-your-business-the-system-running-it-will",
+      "source": "Microsoft Blog",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-03T03:00:13+08:00",
+      "summary": "AI has arrived in the enterprise, and the shift is happening all at once. Every function, every role, every workflow is being reshaped. At the same time, a new class of organizations is emerging, one that will look fundamentally different from the companies that defined the last era of business. The winners won’t be those... The post AI alone won&#8217;t change your business. The system running it will. appeared first on The Official Microsoft Blog.",
+      "body_text": "Jun 2, 2026 | Jay Parikh - Executive Vice President, CoreAI\nAI has arrived in the enterprise, and the shift is happening all at once. Every function, every role, every workflow is being reshaped. At the same time, a new class of organizations is emerging, one that will look fundamentally different from the companies that defined the last era of business. The winners won’t be those with the most de",
       "event_type": "earnings",
+      "publisher": "The Official Microsoft Blog",
       "tickers": [
         "MSFT"
       ],
       "companies": [
-        "Microsoft",
-        "Amazon",
-        "Google"
+        "Microsoft"
       ],
       "guidance_direction": null
     },
     {
-      "title": "Google, Microsoft, Meta, and Amazon capex spending to hit $725 billion in 2026, up 77% from last year — analyst says bear thesis is 'garbage'",
-      "link": "https://www.tomshardware.com/tech-industry/big-tech/big-techs-ai-spending-plans-reach-725-billion",
-      "source": "Tom's Hardware",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-04-30T21:18:23+08:00",
-      "summary": "Google, Amazon, Microsoft, and Meta collectively plan to spend $725 billion on capex in 2026, up 77% from last year's record $410 billion.",
-      "body_text": "",
-      "event_type": "capex",
+      "title": "Nvidia chases $200B CPU market with AI agent PCs from Microsoft, Dell, and HP",
+      "link": "https://techcrunch.com/2026/06/01/nvidia-chases-200b-cpu-market-with-ai-agent-pcs-from-microsoft-dell-and-hp",
+      "source": "TechCrunch AI",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-06-02T05:35:00+08:00",
+      "summary": "If Nvidia has cracked a way to bring AI agents easily, safely, and usefully to the masses, it could — and should — be big.",
+      "body_text": "The first StrictlyVC of 2026 hits SF on April 30. Tickets are going fast. Register now.\nGet Disrupt Early Bird savings of up to $410 by May 29, 11:59 p.m. PT. Register now.\nNvidia opened Taipei’s enormous Computex trade show on Sunday with a spark, literally. The chipmaker unveiled a new PC CPU called the RTX Spark, which it dubbed a “superchip,” and named a who’s who list of PC makers that will s",
+      "event_type": "earnings",
+      "publisher": "TechCrunch",
       "tickers": [
-        "GOOGL",
-        "MSFT",
-        "META",
-        "AMZN"
+        "NVDA",
+        "MSFT"
       ],
       "companies": [
-        "Google",
-        "Microsoft",
-        "Meta",
-        "Amazon"
+        "NVIDIA",
+        "Microsoft"
       ],
       "guidance_direction": null
     },
     {
-      "title": "The 'Prove It' Quarter: How Meta, Microsoft, Amazon, And Alphabet Backed AI Capex With Real Run Rates - Benzinga",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNa2tsNkFRSGVnRnZWTlZtaWhheG5KWkF1SjRTTFlLWGpnUDhiaHB2VmhVLVNvWjlNYzhfbkdPbUFkOEUzYUFRZjJ5R0RGUWFNdHNLQWE0Z2VXbjhlcXQ1MDdTWkctNnAxTEdPc2Z6U24xNGp3dy1CTVFvRWFHRm1PS0dkc1lobXVXbDAwVlVOdDR2UllqTE16SkVyQ2JrM19kSzdEYlQxMGNQbXhjMnFTVnRsdHFrQWJrV2JKNWg5eDVsMnNMMlFmcG9MdVBYNDl0ZV9wS0wtVVVpVnBxWFhJbFM5Rzl5djg?oc=5",
-      "source": "AI 產業化與投資信號",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-04-30T21:05:09+08:00",
-      "summary": "The 'Prove It' Quarter: How Meta, Microsoft, Amazon, And Alphabet Backed AI Capex With Real Run Rates&nbsp;&nbsp;Benzinga",
+      "title": "Former Barclays CEO Jes Staley agrees to July 23 interview about Jeffrey Epstein by Oversight panel",
+      "link": "https://www.cnbc.com/2026/05/31/jes-staley-jeffrey-epstein-interview-house-jpmorgan-chase-barclays.html",
+      "source": "CNBC Top News",
+      "category": "💰 財經與總經",
+      "published": "2026-05-31T23:53:27+08:00",
+      "summary": "Microsoft co-founder Bill Gates is scheduled to be interviewed about his relationship to the sex offender Jeffrey Epstein in June.",
       "body_text": "",
       "event_type": "earnings",
+      "publisher": "",
       "tickers": [
-        "META",
+        "MSFT"
+      ],
+      "companies": [
+        "Microsoft"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "KeyBanc Reiterates Overweight Rating on Microsoft (MSFT) on Azure and Copilot Growth",
+      "link": "https://www.insidermonkey.com/blog/keybanc-reiterates-overweight-rating-on-microsoft-msft-on-azure-and-copilot-growth-1769529",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-05-27T18:27:55+08:00",
+      "summary": "Microsoft Corporation (NASDAQ:MSFT) ranks among the best stocks for a couch potato portfolio. Microsoft Corporation (NASDAQ:MSFT) was reiterated as Overweight by KeyBanc on May 5, with a $600 price target. The firm continues to focus on Azure capability and growth, Copilot usage through Microsoft 365 Commercial Cloud expansion, and capital expenditures at the company. KeyBanc’s [&#8230;]",
+      "body_text": "",
+      "event_type": "capex",
+      "publisher": "",
+      "tickers": [
+        "MSFT"
+      ],
+      "companies": [
+        "Microsoft"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Microsoft: The AI Capex Risk Looks Mostly Priced In (NASDAQ:MSFT) - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONnJxVm9wYjlMalUzbGZLVlV2QWl1RjNndTBnWFBrNXNuTFBQb1ZrcnVZX0pMNHl2akhOYjhzb3lLcjlsTkxSN2FGQnJPbVBtNUtGUGJycTRvRk9jTW9mRVZzeFdHUHpKYnpFc19NendjazZONGZ0ZjFhTU1VaEFOTno0bmpFakhvUldBYjhOZHFFYXpDb1E?oc=5",
+      "source": "AI 產業化與投資信號",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-05-24T22:40:00+08:00",
+      "summary": "Microsoft: The AI Capex Risk Looks Mostly Priced In (NASDAQ:MSFT)&nbsp;&nbsp;Seeking Alpha",
+      "body_text": "",
+      "event_type": "capex",
+      "publisher": "",
+      "tickers": [
+        "MSFT"
+      ],
+      "companies": [
+        "Microsoft"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "From AI pilots to enterprise impact: Why execution is the new differentiator",
+      "link": "https://blogs.microsoft.com/blog/2026/05/21/from-ai-pilots-to-enterprise-impact-why-execution-is-the-new-differentiator",
+      "source": "Microsoft Blog",
+      "category": "🏢 科技廠動態",
+      "published": "2026-05-21T19:02:33+08:00",
+      "summary": "As the pace of change accelerates, organizations are moving quickly from AI experimentation to enterprise-scale transformation. Leaders are prioritizing measurable outcomes, faster time to value and repeatability across the business. But many are encountering the same reality: the challenge is no longer deciding whether to invest in AI — it’s scaling adoption and delivering consistent,... The post From AI pilots to enterprise impact: Why execution is the new differentiator appeared first on The ",
+      "body_text": "May 21, 2026 | Deb Cupp - Executive Vice President and Chief Revenue Officer for Microsoft Global Enterprise\nAs the pace of change accelerates, organizations are moving quickly from AI experimentation to enterprise-scale transformation. Leaders are prioritizing measurable outcomes, faster time to value and repeatability across the business.\nBut many are encountering the same reality: the challenge",
+      "event_type": "earnings",
+      "publisher": "The Official Microsoft Blog",
+      "tickers": [
+        "MSFT"
+      ],
+      "companies": [
+        "Microsoft"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Looks like the AI coworker category is on fire. Accel just led a $75M Series A in Viktor. The first AI coworker native to Slack and Microsoft Teams. Viktor sits inside team channels, connects to 3,000+ tools, runs scheduled tasks, keeps memory through reusable - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBjR0pzZmVpamV0UjFSUk5MNnlVSTBkbkgtd0dselpNVFJwVzdPclBsU0JMOW9kNGh2aVNHcEpMNnZlWmhmTGtZdkJ4bllvTDVORzV5LW9wek5xOGlVZFkteDFHZw",
+      "source": "X @satyanadella",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-05-20T06:40:36+08:00",
+      "summary": "Looks like the AI coworker category is on fire. Accel just led a $75M Series A in Viktor. The first AI coworker native to Slack and Microsoft Teams. Viktor sits inside team channels, connects to 3,000+ tools, runs scheduled tasks, keeps memory through reusable&nbsp;&nbsp;x.com",
+      "body_text": "",
+      "event_type": "earnings",
+      "publisher": "Google News",
+      "tickers": [
+        "MSFT"
+      ],
+      "companies": [
+        "Microsoft"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Microsoft (MSFT) Shows Why AI Capex Does Not Automatically Break Free Cash Flow - AlphaStreet",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOG9PYmxJMDZvX285emtZLWFBeF8xY19yM1RTN25CQ1J5YUUzLV9heE81Vi16ODVNSUpfZ05JMTZvMlpCYVBvZ3NnWUxYSy1HUHJYWEdMaWFnSnB1SFg3WjRfV0NQVU9ZbVpsQ0NhMkZveFFUN192blZaX2ZDMlNGQVBCbFo1b3B2UjY2eWREV3E1eWh4cFRueGhNUWNjNGRwNVlyNHNCeXgtb2PSAasBQVVfeXFMTjhvT2JsSTA2b19vOXprWS1hQXhfMWNfcjNUUzduQkNSeWFFMy1fYXhPNVYtejg1TUlKX2dOSTE2bzJaQmFQb2dzZ1lMWEstR1ByWFhHTGlhZ0pwdUhYN1o0X1dDUFVPWW1abENDYTJGb3hRVDdfdm5WWl9mQzJTRkFQQmxaNW9wdlI2NnlkRFdxNXloeHBUbnhoTVFjYzRkcDVZcjRzQnl4LW9j",
+      "source": "AI 產業化與投資信號",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-05-19T04:24:53+08:00",
+      "summary": "Microsoft (MSFT) Shows Why AI Capex Does Not Automatically Break Free Cash Flow&nbsp;&nbsp;AlphaStreet",
+      "body_text": "",
+      "event_type": "capex",
+      "publisher": "Google News",
+      "tickers": [
+        "MSFT"
+      ],
+      "companies": [
+        "Microsoft"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Pershing Square Snapped Up Microsoft Shares, Exited Hilton, Slashed Alphabet Stake in First Quarter - Barron's",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZU1GMVR5RGtWT1dLRU5qWkFXZXVVRWptS2ZmZlZHTkJ1NGVUT2hyS1J6U3JmWFpCUXZwYS1jWldfZmhTRVNPYUJ2NTlyYjQ4U0NzZURCX2plVUZBazF0QUFnYXhZU2I2ZGw1dVY4UHVCVDBSX094TENIR1h3UWlfUEFPeWF1Wk9ydzY4bUtoUVhKekwxbnZpUzJ2UQ",
+      "source": "Pershing Square 13F (Google News)",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-05-16T06:18:00+08:00",
+      "summary": "Pershing Square Snapped Up Microsoft Shares, Exited Hilton, Slashed Alphabet Stake in First Quarter&nbsp;&nbsp;Barron's",
+      "body_text": "",
+      "event_type": "earnings",
+      "publisher": "Google News",
+      "tickers": [
         "MSFT",
-        "AMZN",
         "GOOGL"
       ],
       "companies": [
-        "Meta",
         "Microsoft",
-        "Amazon",
         "Alphabet"
       ],
       "guidance_direction": null
     },
     {
-      "title": "Tech Earnings Show AI Is Driving A Massive Spending Race",
-      "link": "https://www.bloomberg.com/news/videos/2026-04-30/tech-earnings-show-ai-is-driving-a-massive-spending-race-video",
-      "source": "Bloomberg Markets",
-      "category": "💰 財經與總經",
-      "published": "2026-04-30T08:38:14+08:00",
-      "summary": "Amazon, Meta, Microsoft and Google's quarterly earnings all tell the same story. AI demand is exploding, and it’s driving a massive spending race. Ed Ludlow reports. (Source: Bloomberg)",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "AMZN",
-        "META",
-        "MSFT",
-        "GOOGL"
-      ],
-      "companies": [
-        "Amazon",
-        "Meta",
-        "Microsoft",
-        "Google"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Microsoft delivers a promising quarter but can't shake the software fears",
-      "link": "https://www.cnbc.com/2026/04/29/microsoft-delivers-a-promising-quarter-but-cant-shake-software-fears.html",
-      "source": "CNBC Business",
-      "category": "💰 財經與總經",
-      "published": "2026-04-30T08:23:30+08:00",
-      "summary": "With plenty of puts and takes, it's not surprising to see the stock oscillating between modest gains and losses in after-hours trading.",
-      "body_text": "Got a confidential news tip? We want to hear from you.\nSign up for free newsletters and get more CNBC delivered to your inbox\nGet this delivered to your inbox, and more info about our products and services.\n© 2026 Versant Media, LLC. All Rights Reserved. A Versant Media Company.\nData is a real-time snapshot *Data is delayed at least 15 minutes. Global Business and Financial News, Stock Quotes, and",
-      "event_type": "earnings",
-      "tickers": [
-        "MSFT"
-      ],
-      "companies": [
-        "Microsoft"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Microsoft calls for $190 billion in 2026 capital spending on soaring memory prices",
-      "link": "https://www.cnbc.com/2026/04/29/microsoft-msft-q3-earnings-report-2026.html",
-      "source": "CNBC Top News",
-      "category": "💰 財經與總經",
-      "published": "2026-04-30T07:46:48+08:00",
-      "summary": "Microsoft's forecast on revenue and operating margin was light, but the company sees $190 billion in 2026 capital spending, well above Wall Street's estimate.",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "MSFT"
-      ],
-      "companies": [
-        "Microsoft"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Traders brace for $800 billion in earnings-related stock movement",
-      "link": "https://www.cnbc.com/2026/04/29/traders-brace-for-800-billion-in-earnings-related-stock-movement.html",
+      "title": "Bill Ackman built Microsoft stake in first quarter during sell-off, betting on AI and cloud growth",
+      "link": "https://www.cnbc.com/2026/05/15/bill-ackman-says-he-built-microsoft-position-in-first-quarter.html",
       "source": "CNBC Finance",
       "category": "💰 財經與總經",
-      "published": "2026-04-30T01:24:27+08:00",
-      "summary": "Wenesday night is the main event for earnings season, with Alphabet, Amazon, Meta and Microsoft – four of the \"Magnificent Seven\" — set to report.",
+      "published": "2026-05-15T21:28:11+08:00",
+      "summary": "Bill Ackman's Pershing Square Capital Management has built a position in Microsoft, the billionaire hedge fund manager said Friday in a post on X.",
       "body_text": "",
       "event_type": "earnings",
-      "tickers": [
-        "GOOGL",
-        "AMZN",
-        "META",
-        "MSFT"
-      ],
-      "companies": [
-        "Alphabet",
-        "Amazon",
-        "Meta",
-        "Microsoft"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "微軟不再獨家代理後 亞馬遜也將銷售OpenAI技術",
-      "link": "https://money.udn.com/money/story/5599/9470748",
-      "source": "經濟日報 產經",
-      "category": "💰 財經與總經",
-      "published": "2026-04-29T08:49:46+08:00",
-      "summary": "雲端服務巨人亞馬遜（Amazon）在人工智慧（AI）熱潮的前三年裡，看著追求OpenAI最新技術的客戶，將業務訂單轉向微軟（Microsoft），原因是微軟靠著搶先對OpenAI投資，掌握了OpenA",
-      "body_text": "本文共947字\n雲端服務巨人亞馬遜（Amazon）在人工智慧（AI）熱潮的前三年裡，看著追求OpenAI最新技術的客戶，將業務訂單轉向微軟（Microsoft），原因是微軟靠著搶先對OpenAI投資，掌握了OpenAI產品的獨家權利。\n如今，就在微軟同意放棄代售OpenAI產品獨家權利的隔天，亞馬遜就表示，終於能將ChatGPT開發商OpenAI的AI模型提供給自家雲端客戶。微軟是亞馬遜最大雲端市場競爭對手。\n亞馬遜雲端事業AWS執行長賈曼（Matt Garman）在彭博電視的訪談中說：「這是我們的客戶長期以來一直在要求的事。」他提及AWS從周二起就提供OpenAI部分最新模型的預覽，而最強大的GPT模型則會在「接下來幾周內」推出。\n微軟由於早期即對OpenAI進行大規模投資，因此微軟在AI的大型語言模型（LLM）時代搶得先機，旗下雲端事業 Azure取得銷售OpenAI最強模型的獨家權利",
-      "event_type": "earnings",
-      "tickers": [
-        "AMZN",
-        "MSFT"
-      ],
-      "companies": [
-        "Amazon",
-        "Microsoft"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Unlocking human ambition to drive business growth with AI",
-      "link": "https://blogs.microsoft.com/blog/2026/04/28/unlocking-human-ambition-to-drive-business-growth-with-ai",
-      "source": "Microsoft Blog",
-      "category": "🏢 科技廠動態",
-      "published": "2026-04-29T01:34:47+08:00",
-      "summary": "As our customers progress toward becoming Frontier Firms, they are using AI not only to optimize how work gets done, but to reinvent their business on the promise of growth. Organizations can now unlock creativity, accelerate innovation and democratize intelligence by bringing Copilots and agents directly into the tools people love and use every day.... The post Unlocking human ambition to drive business growth with AI appeared first on The Official Microsoft Blog.",
-      "body_text": "Apr 28, 2026 | Judson Althoff - CEO, Microsoft Commercial Business\nAs our customers progress toward becoming Frontier Firms, they are using AI not only to optimize how work gets done, but to reinvent their business on the promise of growth. Organizations can now unlock creativity, accelerate innovation and democratize intelligence by bringing Copilots and agents directly into the tools people love",
-      "event_type": "earnings",
+      "publisher": "",
       "tickers": [
         "MSFT"
       ],
@@ -429,377 +732,15 @@
       "guidance_direction": null
     },
     {
-      "title": "An Interview with OpenAI CEO Sam Altman and AWS CEO Matt Garman About Bedrock Managed Agents",
-      "link": "https://stratechery.com/2026/an-interview-with-openai-ceo-sam-altman-and-aws-ceo-matt-garman-about-bedrock-managed-agents",
-      "source": "Stratechery",
-      "category": "🧭 深度觀點與分析",
-      "published": "2026-04-29T01:00:00+08:00",
-      "summary": "An interview with OpenAI CEO Sam Altman and AWS CEO Matt Garman about their new partnership, plus my thoughts on OpenAI and Microsoft's new deal.",
-      "body_text": "As I noted yesterday, today’s Stratechery Interview is early in terms of my timing — Tuesday instead of Thursday — and late in terms of delivery — 1pm Eastern instead of 6am — because the topic was embargoed. That embargo created a bit of a weird situation for me over the last several days:\nI think the Microsoft-OpenAI deal makes a lot of sense for both sides. Here are the bullet points of the new",
-      "event_type": "earnings",
-      "tickers": [
-        "MSFT"
-      ],
-      "companies": [
-        "Microsoft",
-        "Amazon",
-        "Google"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "OpenAI and Microsoft's alliance fractures as cloud exclusivity deal ends — Azure's single-provider monopoly for ChatGPT is officially over",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-and-microsofts-alliance-fractures-as-cloud-exclusivity-deal-ends-azures-single-provider-monopoly-for-chatgpt-is-officially-over",
-      "source": "Tom's Hardware",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-04-28T21:56:50+08:00",
-      "summary": "Microsoft and OpenAI have announced a restructuring of their relationship. No longer will Microsoft pay OpenAI a revenue share, but it will continue to flow the other way. Microsoft will also retain model access and a first-refusal for its Azure server services, but OpenAI will be able to work with other CSPs.",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "MSFT"
-      ],
-      "companies": [
-        "Microsoft"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "OpenAI shakes up partnership with Microsoft, capping revenue share payments",
-      "link": "https://www.cnbc.com/2026/04/27/openai-microsoft-partnership-revenue-cap.html",
-      "source": "CNBC Top News",
-      "category": "💰 財經與總經",
-      "published": "2026-04-28T07:09:30+08:00",
-      "summary": "Things have changed since Microsoft and OpenAI announced a broad agreement following OpenAI's restructuring in October.",
-      "body_text": "OpenAI and Microsoft on Monday announced a revamped partnership agreement that will allow the artificial intelligence company to cap revenue share payments and serve customers across any cloud provider.\nAs part of the new agreement, the companies said revenue share payments from OpenAI to Microsoft will be \"subject to a total cap,\" but they will continue through 2030, \"independent of OpenAI's tech",
-      "event_type": "earnings",
-      "tickers": [
-        "MSFT"
-      ],
-      "companies": [
-        "Microsoft",
-        "Amazon",
-        "Google",
-        "Meta"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "OpenAI ends its exclusive partnership with Microsoft",
-      "link": "https://arstechnica.com/ai/2026/04/no-longer-exclusive-microsoft-agrees-to-let-openai-see-other-cloud-providers",
-      "source": "Ars Technica AI",
-      "category": "🛠️ AI 工具與實戰",
-      "published": "2026-04-28T04:10:11+08:00",
-      "summary": "Amended agreement clears the way for OpenAI models to run on Amazon Bedrock.",
-      "body_text": "Amended agreement clears the way for OpenAI models to run on Amazon Bedrock.\nSince Microsoft invested $1 billion in OpenAI in 2019 , the exclusive partnership between the two firms has been one of the strongest and most consequential in the AI industry. Today, though, OpenAI and Microsoft jointly announced an amended agreement that will allow the company to go beyond Microsoft’s Azure and “serve a",
-      "event_type": "earnings",
-      "tickers": [
-        "MSFT",
-        "AMZN"
-      ],
-      "companies": [
-        "Microsoft",
-        "Amazon"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Microsoft earnings: What Wall Street is watching around AI, capex - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMlBMSVcyWGtHVENkRnRXbF9oNzFPUWRqdkltakkxUDRPUksxdHVCT2xoZE80TG5YSVJrMnhGTjJkTDI0UVhEYk9uQm5DbDlITmxYWTRkVTRSWHVmdWlRczd1MXdoQ1dKRGNjWkh3czdRWXJaT0dNOHJYdV82OGd0WFZXWUhUNHU5VWEzbmpKSzc3N0pEUFNUX0Y5NG5jVWo0ZlZaYUFFNWZUcVFrbmU0",
-      "source": "AI 產業化與投資信號",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-04-28T03:53:08+08:00",
-      "summary": "Microsoft earnings: What Wall Street is watching around AI, capex&nbsp;&nbsp;Yahoo Finance",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "MSFT"
-      ],
-      "companies": [
-        "Microsoft"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Bernstein sees IREN pivoting from Bitcoin mining to $3.7B AI cloud business",
-      "link": "https://cointelegraph.com/news/bernstein-sees-iren-pivoting-from-bitcoin-mining-to-37b-ai-cloud-business",
-      "source": "Cointelegraph",
-      "category": "💰 財經與總經",
-      "published": "2026-04-28T01:15:28+08:00",
-      "summary": "As Bitcoin miner IREN shifts toward AI cloud infrastructure, leveraging a Microsoft deal and GPU expansion, analysts expect mining revenue to decline over time.",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "MSFT"
-      ],
-      "companies": [
-        "Microsoft"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Microsoft and OpenAI’s famed AGI agreement is dead",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/918981/openai-microsoft-renegotiate-contract",
-      "source": "The Verge AI",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-04-28T00:15:47+08:00",
-      "summary": "OpenAI and Microsoft's partnership-turned-situationship just got even less committed. And a clause about artificial general intelligence, which has for years dictated the future of their deal, has officially been dropped. On Monday morning, Microsoft announced a handful of big changes to its long-standing OpenAI deal. Microsoft will remain OpenAI's \"primary cloud partner, and&#8239;OpenAI&#8239;products&#8239;will ship first [&#8230;]",
-      "body_text": "Posts from this topic will be added to your daily email digest and your homepage feed.\nSee All AI\nPosts from this topic will be added to your daily email digest and your homepage feed.\nSee All News\nPosts from this topic will be added to your daily email digest and your homepage feed.\nSee All Tech\nThe two companies’ oft-renegotiated deal has become even less exclusive.\nThe two companies’ oft-renego",
-      "event_type": "earnings",
-      "tickers": [
-        "MSFT"
-      ],
-      "companies": [
-        "Microsoft",
-        "Amazon",
-        "Google"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Microsoft and OpenAI end exclusivity agreement, opening up potential partnerships with Amazon and Google — Microsoft will continue to receive revenue share through 2030",
-      "link": "https://www.tomshardware.com/tech-industry/microsoft-and-openai-end-exclusivity-agreement-opening-up-potential-partnerships-with-amazon-and-google-microsoft-will-continue-to-receive-revenue-share-through-2030",
-      "source": "Tom's Hardware",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-04-28T00:13:56+08:00",
-      "summary": "Microsoft and OpenAI are ending their long-standing exclusivity agreement, allowing OpenAI to leverage cloud providers like Amazon and Google.",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "MSFT",
-        "AMZN",
-        "GOOGL"
-      ],
-      "companies": [
-        "Microsoft",
-        "Amazon",
-        "Google"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Microsoft loses IP exclusivity rights and sees revenue payments capped in updated OpenAI deal",
-      "link": "https://www.datacenterdynamics.com/en/news/microsoft-loses-ip-exclusivity-rights-and-sees-revenue-payments-capped-in-updated-openai-deal",
-      "source": "Data Center Dynamics",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-04-27T23:40:22+08:00",
-      "summary": "Revenue share payments will also no longer be contingent on OpenAI achieving AGI",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "MSFT"
-      ],
-      "companies": [
-        "Microsoft"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Microsoft’s A$25b Australia Plan Puts AI CapEx And Cloud Usage In Focus - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORUVzSHBQNzY2V21YbDZiUFNMLUNkbnZZVE4yVi1sX09XaXlDamQtazAtNGN3M2lZSVdDMmdIYUxQVmNyUnIzbEw4SnhES3R3Ym9PUjdxbmJ3UTJUWV9YaDR3NmdBZ3hMNWIxZXZ2Z3Z6T3l2Yk0xeU1XWF9nelRlcWxMVWF3UXZvX0VGdGpsQU9Wbkg3TFFSb2lRSFpXNGM",
-      "source": "AI 產業化與投資信號",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-04-24T09:10:00+08:00",
-      "summary": "Microsoft’s A$25b Australia Plan Puts AI CapEx And Cloud Usage In Focus&nbsp;&nbsp;Yahoo Finance",
-      "body_text": "",
-      "event_type": "capex",
-      "tickers": [
-        "MSFT"
-      ],
-      "companies": [
-        "Microsoft"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Claude is connecting directly to your personal apps like Spotify, Uber Eats, and TurboTax",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/917871/anthropic-claude-personal-app-connectors",
-      "source": "The Verge AI",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-04-24T06:27:11+08:00",
-      "summary": "Claude users can access more apps with Anthropic's AI now thanks to new connectors for everything from hiking to grocery shopping. Anthropic already supported connecting numerous work-related apps to Claude, like Microsoft apps, but this expansion focuses on personal apps like Audible, Spotify, Uber, AllTrails, TripAdvisor, Instacart, TurboTax, and others. Some of these apps, such [&#8230;]",
-      "body_text": "Posts from this topic will be added to your daily email digest and your homepage feed.\nSee All AI\nPosts from this topic will be added to your daily email digest and your homepage feed.\nSee All News\nPosts from this topic will be added to your daily email digest and your homepage feed.\nSee All Tech\n﻿Anthropic says the new app connectors are available to all Claude users, “with mobile in beta.”\n﻿Anth",
-      "event_type": "earnings",
-      "tickers": [
-        "MSFT"
-      ],
-      "companies": [
-        "Microsoft"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Greenhouse gases from data center boom could outpace entire nations",
-      "link": "https://www.wired.com/story/new-gas-powered-data-centers-could-emit-more-greenhouse-gases-than-entire-nations",
-      "source": "Ars Technica AI",
-      "category": "🛠️ AI 工具與實戰",
-      "published": "2026-04-23T22:51:16+08:00",
-      "summary": "Plants from OpenAI, Meta, xAI, and Microsoft could emit more than 129M tons annually.",
-      "body_text": "Plants from OpenAI, Meta, xAI, and Microsoft could emit more than 129M tons annually.\nNew gas projects linked to just 11 data center campuses around the US have the potential to create more greenhouse gases than the country of Morocco emitted in 2024. Emissions estimates from air permit documents examined by WIRED show that these natural gas projects—which are being built to power data centers to ",
-      "event_type": "earnings",
-      "tickers": [
-        "META",
-        "MSFT"
-      ],
-      "companies": [
-        "Meta",
-        "Microsoft"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "微軟AI投資縮手代價浮現　算力告急追不上Google",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000752882_3SX7D2139B8M3C1CWWBGT",
-      "source": "DIGITIMES AI應用",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-04-23T02:32:45+08:00",
-      "summary": "微軟（Microsoft）2025年初為控制資本支出，將原本領先業界的電網資源拱手讓給Google、甲骨文（Oracle）等競爭對手，如今透過天然氣離網發電模式加速補齊，確保資料中心穩定供電。綜合The Information、彭博（Bloomberg）報導，人工智慧（AI）熱潮初期，微軟原先取得約9...",
-      "body_text": "微軟（Microsoft）2025年初為控制資本支出，將原本領先業界的電網資源拱手讓給Google、甲骨文（Oracle）等競爭對手，如今透過天然氣離網發電模式加速補齊，確保資料中心穩定供電。綜合The Information、彭博（Blo... 會員登入 【範例：user@company.com】 忘記密碼 | 重寄啟用信 記住帳號密碼 登入 ★ 若您是第一次使用會員資料庫，請先點選 【帳號啟用】 會員服務申請/試用 試用申請 產業研究諮詢 會員服務介紹 常見問題 申請專線： +886-02-87125398。 (週一至週五工作日9:00~18:00) 會員信箱： member@digitimes.com (一個工作日內將回覆您的來信) 訂閱DIGITIMES 行動版 會員服務申請/試用 申請專線： +886-02-87125398。 (週一至週五工作日9:00~18:00) 會員信箱：",
-      "event_type": "capex",
-      "tickers": [
-        "GOOGL",
-        "MSFT"
-      ],
-      "companies": [
-        "Google",
-        "Microsoft"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Accelerating Frontier Transformation with Microsoft partners",
-      "link": "https://blogs.microsoft.com/blog/2026/04/21/accelerating-frontier-transformation-with-microsoft-partners",
-      "source": "Microsoft Blog",
-      "category": "🏢 科技廠動態",
-      "published": "2026-04-22T01:00:03+08:00",
-      "summary": "AI has moved quickly from experimentation to production. Customers want measurable business outcomes, along with security, governance and responsible AI built in from day one. Microsoft partners are a meaningful differentiator to deliver these objectives. They turn ideas into deployable solutions by prioritizing the highest value use cases, building the right data and security foundations... The post Accelerating Frontier Transformation with Microsoft partners appeared first on The Official Micr",
-      "body_text": "Apr 21, 2026 | Nicole Dezen - Chief Partner Officer and CVP, Global Channel Partner Sales\nAI has moved quickly from experimentation to production. Customers want measurable business outcomes, along with security, governance and responsible AI built in from day one. Microsoft partners are a meaningful differentiator to deliver these objectives. They turn ideas into deployable solutions by prioritiz",
-      "event_type": "earnings",
-      "tickers": [
-        "MSFT"
-      ],
-      "companies": [
-        "Microsoft"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Microsoft offers $2 million sweepstake for Edge users, but no one noticed for a month — $1 million cash, Mercedes-Benz cars among prizes in desperate push for users",
-      "link": "https://www.tomshardware.com/software/microsoft-edge/microsoft-offers-usd2-million-sweepstake-for-edge-users-but-no-one-noticed-for-a-month-usd1-million-cash-mercedes-benz-cars-among-prizes-in-desperate-push-for-users",
-      "source": "Tom's Hardware",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-04-18T18:40:00+08:00",
-      "summary": "Microsoft has readied a new $2M prize pot to tempt users to adopt its Edge browser.",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "MSFT"
-      ],
-      "companies": [
-        "Microsoft"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Data center lobby secured EU provision to keep environmental impact data confidential - report",
-      "link": "https://www.datacenterdynamics.com/en/news/data-center-lobby-secured-eu-provision-to-keep-environmental-impact-data-confidential-report",
-      "source": "Data Center Dynamics",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-04-18T16:00:28+08:00",
-      "summary": "Includes the likes of Microsoft, Amazon, Google, and Meta",
-      "body_text": "Includes the likes of Microsoft, Amazon, Google, and Meta\nSeveral of the largest data center operators have been accused of using a secrecy provision in EU law to block public access to crucial information about the environmental impact of their data centers.\nAccording to reporting from Investigate Europe , Microsoft and DigitalEurope, a lobbying group that includes the likes of Amazon, Google, an",
-      "event_type": "earnings",
-      "tickers": [
-        "MSFT",
-        "AMZN",
-        "GOOGL",
-        "META"
-      ],
-      "companies": [
-        "Microsoft",
-        "Amazon",
-        "Google",
-        "Meta"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Mozilla throws Thunderbolt at enterprise AI providers",
-      "link": "https://www.theregister.com/2026/04/16/mozilla_thunderbolt_enterprise_ai_client",
+      "title": "Mystery Microsoft bug leaker keeps the zero-days coming",
+      "link": "https://www.theregister.com/security/2026/05/13/disgruntled-researcher-releases-two-more-microsoft-zero-days/5239758",
       "source": "The Register",
       "category": "🔬 半導體與硬體",
-      "published": "2026-04-17T05:35:09+08:00",
-      "summary": "Client connects to deepset's Haystack platform Mozilla has declared war on OpenAI, Microsoft, and other firms flogging enterprise AI platforms with an open-source alternative it says provides data privacy guarantees proprietary products never could. …",
-      "body_text": "Mozilla has declared war on OpenAI, Microsoft, and other firms flogging enterprise AI platforms with an open-source alternative it says provides data privacy guarantees proprietary products never could.\nMozilla Foundation subsidiary MZLA, mostly known for maintaining the Thunderbird email client, on Thursday announced the launch of the Thunderbolt AI client, which can tie into German company deeps",
-      "event_type": "earnings",
-      "tickers": [
-        "MSFT"
-      ],
-      "companies": [
-        "Microsoft"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Microsoft preps OLED Surface Laptop amid chip shortage - The Tech Buzz",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcXlhT29fQ3M4Z0g5RGxNazBIRU1GSmpKOFd4QmltQXNVaVBQSnBlM0lIdjFDckpiVUhCVlZEa3prT1laOXE1amhMZE1jT2Fjd2RSNTA5ckkwZlYyWF8zMlFLR01OT2hBTjJGYVk3RXhOT2dhZ25JSlMwSFlXTFNhTmFRYWdVenBaSGhYeGFGQWU",
-      "source": "Qualcomm/Arm",
-      "category": "🏢 科技廠動態",
-      "published": "2026-04-17T01:53:00+08:00",
-      "summary": "Microsoft preps OLED Surface Laptop amid chip shortage&nbsp;&nbsp;The Tech Buzz",
+      "published": "2026-05-14T00:16:02+08:00",
+      "summary": "Security pros warn YellowKey claim could make stolen laptops a much bigger problem",
       "body_text": "",
       "event_type": "earnings",
-      "tickers": [
-        "MSFT"
-      ],
-      "companies": [
-        "Microsoft"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Microsoft (MSFT): AI CapEx Growth And The 2026 Software Outlook | 2-Minute Analysis - Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSEdxRENkMi15eDJzaHNUSVlRUmM4VFBPMkhSb1lMZFJQUWlYbE1CRmlCMDVJLUJCVzJJcUJ5Z3pQRjJ4Q2V6UUxEaTNqeE14WW16R1Vtb0k1aWRwWlpISldHRmtYakhRMmRzaW5jQWVGZDJiR2MtRHJMZ1RpM1NQYlVobndTLTMtempFRmJvYWlsNXoyUEFYcGViek5uZFVMUGRxRjZuaHEwcDFpeldPV19nS2hNcWMtWWVv",
-      "source": "AI 產業化與投資信號",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-04-15T22:40:00+08:00",
-      "summary": "Microsoft (MSFT): AI CapEx Growth And The 2026 Software Outlook | 2-Minute Analysis&nbsp;&nbsp;Seeking Alpha",
-      "body_text": "",
-      "event_type": "capex",
-      "tickers": [
-        "MSFT"
-      ],
-      "companies": [
-        "Microsoft"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Microsoft is working on yet another OpenClaw-like agent",
-      "link": "https://techcrunch.com/2026/04/13/microsoft-is-working-on-yet-another-openclaw-like-agent",
-      "source": "TechCrunch AI",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-04-14T03:05:19+08:00",
-      "summary": "The new features would be geared toward enterprise customers, with better security controls than the famously risky open source OpenClaw agent.",
-      "body_text": "The first StrictlyVC of 2026 hits San Francisco. Tickets are going fast. Register now.\nSave up to $680 on your Disrupt 2026 pass. Ends 11:59 p.m. PT tonight. REGISTER NOW .\nMicrosoft is testing ways to integrate OpenClaw-like features into its existing Microsoft 365 Copilot tool. The new features, which the company confirmed to The Information , would be geared toward enterprise customers, with be",
-      "event_type": "earnings",
-      "tickers": [
-        "MSFT"
-      ],
-      "companies": [
-        "Microsoft"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Microsoft Stock (MSFT) Opinions on AI Capex-Driven Drawdown - Quiver Quantitative",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZFE4OXN6ZzNFaDk5anR3M29PTDBpSi1GMDQwbHFwV0RIYTZ4UE5QRl91MUtlcXc5alpNV0pfdmF1MFA0VktxckZwM2NDMlVodnhKRWM4WlJqR0xvQmJDekpGN2JxQVc2MkhtRm1nVjRxQjg5Y1p5OUh0Z1JreElnWHdQRHJmbGZ6Zm5wajBIbDBhNE82VXE4c29sb20",
-      "source": "AI 產業化與投資信號",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-04-13T22:06:00+08:00",
-      "summary": "Microsoft Stock (MSFT) Opinions on AI Capex-Driven Drawdown&nbsp;&nbsp;Quiver Quantitative",
-      "body_text": "",
-      "event_type": "capex",
+      "publisher": "",
       "tickers": [
         "MSFT"
       ],
@@ -811,322 +752,475 @@
   ],
   "general_news": [
     {
-      "title": "OpenAI trial: Nadella says Musk never raised concerns to him about Microsoft investment",
-      "link": "https://www.cnbc.com/2026/05/11/microsoft-ceo-satya-nadella-musk-altman-trial.html",
-      "source": "CNBC Top News",
-      "category": "💰 財經與總經",
-      "published": "2026-05-12T07:30:35+08:00",
-      "summary": "Elon Musk named Microsoft as a defendant in his lawsuit against OpenAI",
-      "event_type": "news",
-      "tickers": [
-        "MSFT"
-      ]
-    },
-    {
-      "title": "Microsoft researchers find AI models and agents can't handle long-running tasks",
-      "link": "https://www.theregister.com/ai-ml/2026/05/11/microsoft-researchers-find-ai-models-and-agents-cant-handle-long-running-tasks/5238263",
-      "source": "The Register",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-05-12T04:50:00+08:00",
-      "summary": "An intern who failed this much would be shown the door",
-      "event_type": "news",
-      "tickers": [
-        "MSFT"
-      ]
-    },
-    {
-      "title": "OpenAI攜五大科技廠開發MRC協議　化解AI訓練效率瓶頸",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000754591_VO54Y2L1LFA2CP0EGHMPG",
-      "source": "DIGITIMES AI應用",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-05-11T02:40:03+08:00",
-      "summary": "OpenAI攜手超微（AMD）、博通（Broadcom）、英特爾（Intel）、微軟（Microsoft）及NVIDIA，歷時2年共同開發超級電腦網路「多路徑可靠連線」（Multipath Reliable Connection；MRC）協議，透過開放運...",
-      "event_type": "news",
-      "tickers": [
-        "MSFT",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Microsoft’s AI Safety Role Grows As Infrastructure Hiring And Security Risks Mount - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTFYyVkJPVDJWR3RDZjhDWGxMSFJlQ09DdnNXVGdacUpQY1htZ09sTUg0Ql9MUVhnZmhYajdLRTc0bzBNOEtlRENwLWJNYmZoZHZLRnFFZERjM2xlQjdxNGN4V3V6YkVXNDVrRHhacmxPMGxURFdNY2R6V0lVTGcyWl9TM2VKZEhJdTNfaHhfUzc1S3Q4UnM3bklPLVBfQ0lp?oc=5",
-      "source": "AI 安全與治理",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-05-10T00:18:43+08:00",
-      "summary": "Microsoft’s AI Safety Role Grows As Infrastructure Hiring And Security Risks Mount&nbsp;&nbsp;Yahoo Finance",
-      "event_type": "news",
-      "tickers": [
-        "MSFT"
-      ]
-    },
-    {
-      "title": "America’s Most Infamous Nuclear Site Returns to Fuel the AI Boom",
-      "link": "https://www.bloomberg.com/news/videos/2026-05-08/america-s-most-infamous-nuclear-site-returns-to-fuel-ai-video",
-      "source": "Bloomberg Markets",
-      "category": "💰 財經與總經",
-      "published": "2026-05-09T04:03:47+08:00",
-      "summary": "The infamous Three Mile Island nuclear plant is poised for a comeback, driven by AI’s massive energy needs. Thanks to a long-term agreement signed by Microsoft Corp. and Constellation Energy Corp. in September 2024, the energy from the plant will power chatbots and other artificial intelligence applications. All this under a new and baggage-free name: the Crane Clean Energy Center. The agreement commits Microsoft to buying all the electricity produced by the site’s remaining functional 835-megaw",
-      "event_type": "news",
-      "tickers": [
-        "MSFT"
-      ]
-    },
-    {
-      "title": "Microsoft CTO confesses that 30-year-old code from the mid-90s still forms the bedrock of Windows 11 — ancient Win32 API still the backbone, but CTO says it's 'more relevant than ever in 2026'",
-      "link": "https://www.tomshardware.com/software/windows/microsoft-cto-confesses-that-30-year-old-code-from-the-mid-90s-still-forms-the-bedrock-of-windows-11-ancient-win32-api-still-the-backbone-but-cto-says-its-more-relevant-than-ever-in-2026",
-      "source": "Tom's Hardware",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-05-08T20:54:14+08:00",
-      "summary": "A top Microsoft exec has admitted that Windows 11 still relies on a bunch of old code from the 1990s.",
-      "event_type": "news",
-      "tickers": [
-        "MSFT"
-      ]
-    },
-    {
-      "title": "Musk v. Altman Evidence Shows What Microsoft Executives Thought of OpenAI",
-      "link": "https://www.wired.com/story/microsoft-executives-discuss-openai-sam-altman-2018",
-      "source": "Wired AI",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-05-08T09:42:14+08:00",
-      "summary": "Leaders at the tech giant were skeptical of OpenAI—but wary of pushing it into the arms of Amazon, according to emails dating back to 2018.",
-      "event_type": "news",
-      "tickers": [
-        "MSFT",
-        "AMZN"
-      ]
-    },
-    {
-      "title": "Microsoft AI Governance And Teams Integrations Meet Undervalued Stock Story - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLUY2WWhaMl90bWktTDNFSWZFcE85MS1lNVFod0d5cXRZdjF2YkkxN2NNdFY1ZjI1T00xOElTSXRrQnFHVl9pSHVFclJEeHJvaWRJbWRQTEpOTjQxcDViZjl2Uk9HNlc5elp0cWl3M1VEUnJDS1hqbTlVc0NwRUxINDl4aXlPRDN6c0cyOGljNEF5Z1lEWDZvUDFJclk4Q3YwSnZ1OTZocXVLMjQ?oc=5",
-      "source": "AI 安全與治理",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-05-08T06:18:25+08:00",
-      "summary": "Microsoft AI Governance And Teams Integrations Meet Undervalued Stock Story&nbsp;&nbsp;Yahoo Finance",
-      "event_type": "news",
-      "tickers": [
-        "MSFT"
-      ]
-    },
-    {
-      "title": "Microsoft and G42 data center in Kenya stalled due to lack of power capacity",
-      "link": "https://www.datacenterdynamics.com/en/news/microsoft-and-g42-data-center-in-kenya-stalled-due-to-lack-of-power-capacity",
-      "source": "Data Center Dynamics",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-05-07T22:50:33+08:00",
-      "summary": "Data center was first announced in May 2024",
-      "event_type": "news",
-      "tickers": [
-        "MSFT"
-      ]
-    },
-    {
-      "title": "Why OpenAI, AMD, NVIDIA, Intel, Broadcom, and Microsoft all agreed on one networking protocol - digit.in",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOWVFOXJpcS16aG5RdC12U0F0R3kzTVM4QXBSRnBmSDMwNE9PdDJlV1pZZ1JlOWo0TkFJQlNqd3lkTndHTGxQYXdkclBOek9sZHdXUHpzaDlWc283ZjlfMXhRbWJfU2JHdGVZeVVHejBLTVozYWxQYWZmZE8wdVllakhDOGR6Q25IVFpJQ1B1ci13OHZJWHRnMWVfdWd3Z0JSSkZvY1h6M1JhbjlnNXZ0RW9QSlRFRGdTd3B0b2gtVktDVW1pM3A0RjdGRdIB0gFBVV95cUxPRlNqZlFNWDg3ck5kaHlEN0tFallhck5FRkNubUh5dGtxckJLeEpOaHEzZjRpOEZJXzM5Z2F3LVQ1Q2pFQzhFSjdmQVhhR1I3ZFNIdUc4Xy1xNVJ0VG9YZDMyU21jcU96RXAyWmlWZFBSQ1U5OFJGbGxGWWk1LUgwZC0xeWFkelNZNl9sM3RGTkVyazZkOF9QMVZVNjd1MjFKajc2MXY2X1FIYmJzd29WODY1VDVoMTBtSnlnRVRTWXM2U2licXVrdUlrN19SdHVuWUE",
-      "source": "Broadcom News",
+      "title": "Qualcomm targets AI data centers, wins Meta and Microsoft with low-power chips - CHOSUNBIZ - Chosunbiz",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9fY2I1RmZzUU92b291LUxkVHFMdFZicXlqbmdQN1BzU25UQi12UUdMZVR3WEE3UXFQYWRobVpnRGFuWHpJdlpBSjZhVC0zdzBYdlZCX2RfblNuaU84RWZ6N3RaVjBIQWFiU1h3OXJzYVJhdDMxZ0RLUExB0gGOAUFVX3lxTE9nRzdyZ3gzZDRzNXRvZVdoY0lXTE5YVTdUbmdFZTcyU3JMM3FvUmpHLW5Bay0xdFVGdFJSLXpqRktfZDFwNXQwZmR1eThkNWFxVEoxOTl5WUpxcG8xbXhGY3liaFl4WTZPRlJYeXZkS01TSXRsczRSTDRBYkdsdXFyR2RuRzAtRUlQb2NRNEE?oc=5",
+      "source": "Qualcomm/Arm",
       "category": "🏢 科技廠動態",
-      "published": "2026-05-07T15:54:00+08:00",
-      "summary": "Why OpenAI, AMD, NVIDIA, Intel, Broadcom, and Microsoft all agreed on one networking protocol&nbsp;&nbsp;digit.in",
+      "published": "2026-06-25T11:20:00+08:00",
+      "summary": "Qualcomm targets AI data centers, wins Meta and Microsoft with low-power chips - CHOSUNBIZ&nbsp;&nbsp;Chosunbiz",
       "event_type": "news",
+      "publisher": "",
       "tickers": [
-        "NVDA",
+        "META",
         "MSFT"
+      ],
+      "companies": [
+        "Meta",
+        "Microsoft"
       ]
     },
     {
-      "title": "Most of Fortune 500 Firms Lack Agentic AI Governance: Microsoft - Mexico Business News",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbEU0UXBGNldZWWpJSnJJX2YxRWlydlFrWWVzZ1JfQkYxbDVsck9kYWZTaHY5VXJlb3NCUkh2cGFIMXdpWXh6d0F6bXRBbl9YTnBJeUpvdWswNW1tYml3U3hCbGxDZzBDdFEwVk51bFk5bjhLVlJBcFRLT1c1RjNJZ2YtQnF5ekl1N19QZi1VM3JrYTctWjdHWlU5SXQwVHNhOXlnNjJ6MDlPQQ?oc=5",
-      "source": "LLM 應用與商用化",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-05-07T06:30:00+08:00",
-      "summary": "Most of Fortune 500 Firms Lack Agentic AI Governance: Microsoft&nbsp;&nbsp;Mexico Business News",
-      "event_type": "news",
-      "tickers": [
-        "MSFT"
-      ]
-    },
-    {
-      "title": "Anthropic raises Claude Code usage limits, credits new deal with SpaceX",
-      "link": "https://arstechnica.com/ai/2026/05/anthropic-raises-claude-code-usage-limits-credits-new-deal-with-spacex",
-      "source": "Ars Technica AI",
-      "category": "🛠️ AI 工具與實戰",
-      "published": "2026-05-07T06:09:14+08:00",
-      "summary": "Deal follows others with Microsoft, Amazon, and more.",
-      "event_type": "news",
-      "tickers": [
-        "MSFT",
-        "AMZN"
-      ]
-    },
-    {
-      "title": "OpenAI built a networking protocol with AMD, Broadcom, Intel, Microsoft, and NVIDIA to fix AI supercomputer bottlenecks - the-decoder.com",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRllINlM4LWNhbjZCdURrMUZRcVUwbXRVYW00UUdLTFp5LXNLZlFCQ3ZmT1RtZ1E1aU9lNHlLQ2U4X0d6eFNXWlYyWUszVVFuNUhsSGVVR0I1NUp2bzl1WXdseklDcV9TY0xIT1ZxZ2lHSkxjRjV3c2lNZ0hTendwOEtoYmxGVWdKYk9YeFhlaHpKYTFucVJ4eS0wSG1ESTFwLWw1SjE3WC0tTVpGSHJuVElteWQ5QmdwVFEwZHM0WVZjWEloRWVwdjF4S0wyWjZMNmN3MUJGcw",
-      "source": "Broadcom News",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-07T03:16:51+08:00",
-      "summary": "OpenAI built a networking protocol with AMD, Broadcom, Intel, Microsoft, and NVIDIA to fix AI supercomputer bottlenecks&nbsp;&nbsp;the-decoder.com",
-      "event_type": "news",
-      "tickers": [
-        "MSFT",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Xbox啟動高層大換血　力求扭轉硬體銷售頹勢",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000754347_XZF2NVH25D0I1R6AF385B",
-      "source": "DIGITIMES AI應用",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-05-07T02:34:38+08:00",
-      "summary": "微軟（Microsoft）遊戲部門Xbox執行長Asha Sharma於週二發布內部備忘錄，宣布啟動大規模領導層重組。這項行動正值微軟軟體業務尋求重振其影像遊戲單位成長，並試圖扭轉硬體銷量持續下滑的關鍵時刻。據CNBC報導，Asha...",
-      "event_type": "news",
-      "tickers": [
-        "MSFT"
-      ]
-    },
-    {
-      "title": "科技1分鐘：Xbox高層大換血，象徵一個舊時代的結束",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000754440_UHY5GFHX3J4OVN1DKMG26",
-      "source": "DIGITIMES AI應用",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-05-07T02:11:34+08:00",
-      "summary": "2026年，微軟遊戲部門（Microsoft Gaming）迎來了近十年最大規模的人事震盪。隨著多位長期主導硬體開發與傳統零售通路的高層相繼離職，取而代之的是一群具備強烈「訂閱服務」與「多平台發行」背景的新銳主管。這場高層大換血，不僅是內部權力的更迭，更標誌著 Xbox...",
-      "event_type": "news",
-      "tickers": [
-        "MSFT"
-      ]
-    },
-    {
-      "title": "Xbox CEO Asha Sharma kills Copilot for Gaming — overhauls leadership with CoreAI veterans",
-      "link": "https://www.tomshardware.com/video-games/xbox/xbox-ceo-asha-sharma-kills-copilot-for-gaming",
-      "source": "Tom's Hardware",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-05-07T01:51:36+08:00",
-      "summary": "Sharma took over as Xbox CEO in February after Phil Spencer retired following 38 years at Microsoft.",
-      "event_type": "news",
-      "tickers": [
-        "MSFT"
-      ]
-    },
-    {
-      "title": "At AI scale, raw bandwidth breaks down. What matters is resilience, recovery, and consistency under load. AMD in collaboration with Microsoft and @Ope...",
-      "link": "https://x.com/AMD/status/2052028386562736466",
-      "source": "X @AMD",
-      "category": "🔥 X 社群熱議",
-      "published": "2026-05-06T22:11:06+08:00",
-      "summary": "At AI scale, raw bandwidth breaks down. What matters is resilience, recovery, and consistency under load. AMD in collaboration with Microsoft and @OpenAI defines a proven solution approach to AI networking with MRC. Learn more now: https://bit.ly/3QRaPro",
-      "event_type": "news",
-      "tickers": [
-        "MSFT"
-      ]
-    },
-    {
-      "title": "Microsoft’s Office and LinkedIn chief now runs Teams in latest reshuffle",
-      "link": "https://www.theverge.com/tech/924931/microsoft-office-copilot-windows-reorg-shuffle",
-      "source": "The Verge AI",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-05-06T19:45:41+08:00",
-      "summary": "Microsoft's LinkedIn chief, Ryan Roslansky, took on an expanded role at the company as head of Office last year, and he's now getting more responsibilities as part of the latest leadership reshuffle inside Microsoft. Sources tell me that the Microsoft Teams organization is moving to report to Roslansky, who will now lead a new Work [&#8230;]",
-      "event_type": "news",
-      "tickers": [
-        "MSFT"
-      ]
-    },
-    {
-      "title": "Microsoft gives up on Xbox Copilot AI",
-      "link": "https://www.theverge.com/games/924551/microsoft-xbox-ceo-copilot-ai-asha-sharma",
-      "source": "The Verge AI",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-05-06T03:54:37+08:00",
-      "summary": "Xbox is \"winding down Copilot on mobile\" and \"will stop development of Copilot on console,\" new Xbox CEO Asha Sharma announced on Tuesday. The move follows Sharma's reorganization of the Xbox platform team earlier on Tuesday, which added executives from Microsoft's CoreAI team - where Sharma worked before taking over Xbox - to the Xbox [&#8230;]",
-      "event_type": "news",
-      "tickers": [
-        "MSFT"
-      ]
-    },
-    {
-      "title": "AI吃掉雲端毛利　微軟訂閱產品將改混合計費方式",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000754172_5P209H9T8W5Y2P1E7DO05",
-      "source": "DIGITIMES AI應用",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-05-06T02:52:02+08:00",
-      "summary": "微軟（Microsoft）Copilot使用量劇增，反拖累雲端業務毛利率，執行長Satya Nadella宣布，旗下所有人頭計費業務，未來都將改採「用戶訂閱+用量」雙軌計價。據The Information報導，微軟智慧雲端（Intelligent...",
-      "event_type": "news",
-      "tickers": [
-        "MSFT"
-      ]
-    },
-    {
-      "title": "Anthropic Adds Claude Finance Agents to Microsoft 365 - Let's Data Science",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYzhhS2ZDbnlpdjMzTFBmdVBMN2N6SHVDWXQ4ZXItZEtrSzRoRjRmZzdiYW1mQ29NbjdGN0ZLcmEzUHZ1aE9vbTdzZGVqRXZ3VGxKUUVhdDJkeDVmeUZHNUdxVk9rdFN0d1A4RzdBQ1gxZG1XMXA4eFY1eEVvNXJkRTN5SEIzN1hEUHpXcXBtX1ZoemJqSHlJYXF1NA?oc=5",
-      "source": "Anthropic News",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-05-06T00:46:13+08:00",
-      "summary": "Anthropic Adds Claude Finance Agents to Microsoft 365&nbsp;&nbsp;Let's Data Science",
-      "event_type": "news",
-      "tickers": [
-        "MSFT"
-      ]
-    },
-    {
-      "title": "Google, Microsoft, and xAI will allow the US government to review their new AI models",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/924017/google-microsoft-xai-government-review",
-      "source": "The Verge AI",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-05-05T22:26:59+08:00",
-      "summary": "Google DeepMind, Microsoft, and Elon Musk's xAI have agreed to allow the US government to review new AI models before they're released to the public. In an announcement on Tuesday, the Commerce Department's Center for AI Standards and Innovation (CAISI) says it will work with the AI companies to perform \"pre-deployment evaluations and targeted research [&#8230;]",
-      "event_type": "news",
-      "tickers": [
-        "GOOGL",
-        "MSFT"
-      ]
-    },
-    {
-      "title": "Google, Microsoft, and xAI agree to let US government test AI models before public release — OpenAI and Anthropic also on board after renegotiating deals with Washington",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/google-microsoft-and-xai-agree-to-let-us-govenment-test-ai-models-before-public-release",
-      "source": "Tom's Hardware",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-05-05T22:11:12+08:00",
-      "summary": "OpenAI and Anthropic, which had existing evaluation partnerships with the center dating to 2024, renegotiated their deals to align with priorities in Trump's AI Action Plan.",
-      "event_type": "news",
-      "tickers": [
-        "GOOGL",
-        "MSFT"
-      ]
-    },
-    {
-      "title": "How Frontier Firms are rebuilding the operating model for the age of AI",
-      "link": "https://blogs.microsoft.com/blog/2026/05/05/how-frontier-firms-are-rebuilding-the-operating-model-for-the-age-of-ai",
-      "source": "Microsoft Blog",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-05T18:00:01+08:00",
-      "summary": "Spend time with any software engineering team right now and you’ll see something worth paying attention to. Over the last few years, the way software gets built has moved through four distinct patterns of human-agent collaboration — and the same patterns are beginning to show up across other functions of the firm. Author: You’re producing... The post How Frontier Firms are rebuilding the operating model for the age of AI appeared first on The Official Microsoft Blog.",
-      "event_type": "news",
-      "tickers": [
-        "MSFT"
-      ]
-    },
-    {
-      "title": "Microsoft fixes VS Code after app gives Copilot credit for human's work",
-      "link": "https://go.theregister.com/feed/www.theregister.com/2026/05/04/microsoft_reverses_ai_credit_grab",
-      "source": "The Register",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-05-05T05:13:34+08:00",
-      "summary": "Devs not thrilled that Git extension added the bot as co-author by default Imagine working your butt off on a project, only to have VS Code put an attribution into your commit that says Copilot helped you, even if it did not. Microsoft has reversed a change that added a default AI attribution notice after user complaints that the bot was claiming credit for human-authored code.…",
-      "event_type": "news",
-      "tickers": [
-        "MSFT"
-      ]
-    },
-    {
-      "title": "$MSFT Microsoft Corporation is buzzing on the wire today. Here's our LEAF breakdown and AI-powered prediction for swing traders. More tickers? Get our app. #MSFT - x.com",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1USVh2MVNpTzRZY2F3VzlUd2xZdTZocDlNQ1hMZDE1T2daSHBYNnEzVXh2NzE2UzN2dDJPUnBqRm5SS1UwV1g1NjAzMVVXeFVrMGdQMm1SMHYtV3FmVW0zUC1yVWNwOHpQcXRTRHZ3",
+      "title": "AI Data Centers: Power Has Become the Biggest External Bottleneck Hyperscale cloud providers have dramatically expanded their data center leasing commitments, with companies such as Meta and Microsoft continuing to increase their investments in AI dat - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rd3dtQXZqSDQ3TWpfTFYxZkZMcGJ6Q2NwSHNWY29SOU9UWGhjc3RHYlk2LVoxN19SRGtKTnY3c0ZPSmlDYkwxTTd5X1lNZzVxYmt6dXhCcTFZVmZxV1RLZTM2Y2M",
       "source": "X @satyanadella",
       "category": "🔥 X 社群熱議",
-      "published": "2026-05-04T07:48:06+08:00",
-      "summary": "$MSFT Microsoft Corporation is buzzing on the wire today. Here's our LEAF breakdown and AI-powered prediction for swing traders. More tickers? Get our app. #MSFT&nbsp;&nbsp;x.com",
+      "published": "2026-06-25T08:04:53+08:00",
+      "summary": "AI Data Centers: Power Has Become the Biggest External Bottleneck Hyperscale cloud providers have dramatically expanded their data center leasing commitments, with companies such as Meta and Microsoft continuing to increase their investments in AI dat&nbsp;&nbsp;x.com",
       "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "META",
+        "MSFT"
+      ],
+      "companies": [
+        "Meta",
+        "Microsoft"
+      ]
+    },
+    {
+      "title": "U.S. Stocks Move | Qualcomm surges over 13% after hours, set to supply latest AI chips to Microsoft and Meta - 富途牛牛",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOGJsRTJ1Wl93RXd2NUxINUNxWFJTYVNZdURta1pzelViVVJ2MHdOLU9obzBBVWVVZ2JoRnFuZFlGSDhOcGFsbnh2TXFqVl9uOGx6R1lOZEVGZUw2NXJqWl8xUlZIV2d5RlZCZHRZRGY0YXBaTkZQMjV6MVM1WjFRM1dvVnVsXzM4M1BkXzFvWkxEUnB3TzgzX0hVaw?oc=5",
+      "source": "Qualcomm/Arm",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-25T08:04:49+08:00",
+      "summary": "U.S. Stocks Move | Qualcomm surges over 13% after hours, set to supply latest AI chips to Microsoft and Meta&nbsp;&nbsp;富途牛牛",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "MSFT",
+        "META"
+      ],
+      "companies": [
+        "Microsoft",
+        "Meta"
+      ]
+    },
+    {
+      "title": "Qualcomm says Microsoft, Meta will use its new AI chips - The Star",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRnRTWWxDUzQ3UnBIWWR3THdiVHhOQUxyajVra2JVTG10U0hFVV96T0pjVXRTMEJhMUM3aFVrM0Q0cHRHbzl5MUZxOXd3cUtxa3NId2dFdDIxelpwa2twcm9jWlZfTjZRQWhPN090cEtYMFJlZUtuZ0x6SlBoYzZkWi1CVFRKTS1JRkFPSkNpWFlHUnpxTFR5MmkzaHE5VXI3eURaaDlrMDBUOUU?oc=5",
+      "source": "Qualcomm/Arm",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-25T07:55:00+08:00",
+      "summary": "Qualcomm says Microsoft, Meta will use its new AI chips&nbsp;&nbsp;The Star",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "MSFT",
+        "META"
+      ],
+      "companies": [
+        "Microsoft",
+        "Meta"
+      ]
+    },
+    {
+      "title": "In a new interview with @MorningBrew's IT Brew, Microsoft Security EVP Hayete Gallot shares lessons from the cloud era, what AI means for security, and how leaders can focus on long-term value amid rapid change: - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5yWVJTY0ZlXzdaWW1YbV9HYjZ6Qkttb29Cc1hhdDJQUTZVMC1LWTBOU0ppSzdfTnhLaXdHUlVjNk9xY0k4ODNKRzllNmFfdXAzOUVxNmNzQzRzOUdXV19IaDNnTQ",
+      "source": "X @satyanadella",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-25T07:10:00+08:00",
+      "summary": "In a new interview with @MorningBrew's IT Brew, Microsoft Security EVP Hayete Gallot shares lessons from the cloud era, what AI means for security, and how leaders can focus on long-term value amid rapid change:&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "Google News",
       "tickers": [
         "MSFT"
+      ],
+      "companies": [
+        "Microsoft"
+      ]
+    },
+    {
+      "title": "Right sure but would you describe Amazon google meta or Microsoft as “young growth companies”? - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE51NFlRXzY3UU9jUXc4WW9neWJJaVJwRWRpWE50Ymd2d2ZaOHdndUdEUEx5X1dHcnU5aFdUa2MxVkhYRldKYWVaYTB2YjVHc0ZINVlyWHlSN1ZsT1cwdnc",
+      "source": "X @satyanadella",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-25T06:46:25+08:00",
+      "summary": "Right sure but would you describe Amazon google meta or Microsoft as “young growth companies”?&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "AMZN",
+        "GOOGL",
+        "META",
+        "MSFT"
+      ],
+      "companies": [
+        "Amazon",
+        "Google",
+        "Meta",
+        "Microsoft"
+      ]
+    },
+    {
+      "title": "National technological power comes from diffusion—from SPREADING our technology, not hoarding it. @profLind of @dartmouth explains how to think about American tech leadership. \"You could think of GPS, you could think of Microsoft Windows... the intern - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Kb1Y1Q2dILXJzeDU5bUh1MHpFOXhqSDNpMXdFams2RW96U2lCbFluMHFWRDR5ZEtmdUx3RkhIemF4SGFqNlpZNVRsLTI3UW13MHNrR1RGeU5iS0FEWU1kc0VNLTI?oc=5",
+      "source": "X @satyanadella",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-25T06:31:04+08:00",
+      "summary": "National technological power comes from diffusion—from SPREADING our technology, not hoarding it. @profLind of @dartmouth explains how to think about American tech leadership. \"You could think of GPS, you could think of Microsoft Windows... the intern&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "MSFT"
+      ],
+      "companies": [
+        "Microsoft"
+      ]
+    },
+    {
+      "title": "Publishers that collectively own and operate nearly 400 newspapers are suing OpenAI Inc. and Microsoft Corp. for scraping their content to build products like ChatGPT and Microsoft Copilot without permission or compensation. - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvZF93dWVfcUxMbERzLVhDX2ctLVRvZmFFZGRZSXVheGNFQ1ZhNlhzVzlrY0VzYU5RZ0VTS1BYUXgtYndMeDctQjVkTTVaNHc0T1dNMUcyY0Q?oc=5",
+      "source": "X @satyanadella",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-25T05:26:07+08:00",
+      "summary": "Publishers that collectively own and operate nearly 400 newspapers are suing OpenAI Inc. and Microsoft Corp. for scraping their content to build products like ChatGPT and Microsoft Copilot without permission or compensation.&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "MSFT"
+      ],
+      "companies": [
+        "Microsoft"
+      ]
+    },
+    {
+      "title": "Researcher Throws Cold Water on Microsoft Quantum Claims",
+      "link": "https://decrypt.co/371998/microsoft-topological-qubit-quantum-claims-challenge",
+      "source": "Decrypt",
+      "category": "💰 財經與總經",
+      "published": "2026-06-25T03:07:12+08:00",
+      "summary": "A physicist's formal critique argues Microsoft has not demonstrated the topological qubit behind its Majorana 2 quantum chip.",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "MSFT"
+      ],
+      "companies": [
+        "Microsoft"
+      ]
+    },
+    {
+      "title": "AI搜尋逆襲　Google霸主地位鬆動？",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000759763_6546ZKBT7L0EJP28LUEDM",
+      "source": "DIGITIMES AI應用",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-25T02:42:38+08:00",
+      "summary": "生成式AI熱潮延燒逾3年，Google的對手如每週安裝量暴增40%的DuckDuckGo、首度突破10億用戶的微軟（Microsoft）Bing，以及流量略有上升的ChatGPT，讓Google核心業務面臨巨大挑戰。據CNBC報導...",
+      "event_type": "news",
+      "publisher": "DIGITIMES Inc.",
+      "tickers": [
+        "GOOGL",
+        "MSFT"
+      ],
+      "companies": [
+        "Google",
+        "Microsoft"
+      ]
+    },
+    {
+      "title": "Microsoft uses AI to link two malware operations in racketeering suit",
+      "link": "https://www.theregister.com/security/2026/06/24/microsoft-uses-ai-to-link-two-malware-operations-in-racketeering-suit/5261656",
+      "source": "The Register",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-25T01:42:22+08:00",
+      "summary": "200+ C2 servers linked to StealC and Amadey shut down",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "MSFT"
+      ],
+      "companies": [
+        "Microsoft"
+      ]
+    },
+    {
+      "title": "Windows 11 turns five, leaving some important lessons for Microsoft",
+      "link": "https://www.theregister.com/os-platforms/2026/06/24/windows-11-turns-five-leaving-some-important-lessons-for-microsoft/5261603",
+      "source": "The Register",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-25T00:32:50+08:00",
+      "summary": "Maybe sometimes users know best",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "MSFT"
+      ],
+      "companies": [
+        "Microsoft"
+      ]
+    },
+    {
+      "title": "Boffin claims Microsoft's supposed quantum leap does not compute due to 'basic Python errors'",
+      "link": "https://www.theregister.com/research/2026/06/24/boffin-claims-microsofts-supposed-quantum-leap-does-not-compute-due-to-basic-python-errors/5260489",
+      "source": "The Register",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-24T23:02:00+08:00",
+      "summary": "Nature paper argues researchers cherry-picked data. Redmond insists its work is sound",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "MSFT"
+      ],
+      "companies": [
+        "Microsoft"
+      ]
+    },
+    {
+      "title": "Inside Microsoft’s two-decade push to cut water intensity while scaling for growth",
+      "link": "https://blogs.microsoft.com/blog/2026/06/24/inside-microsofts-two-decade-push-to-cut-water-intensity-while-scaling-for-growth",
+      "source": "Microsoft Blog",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-24T20:01:13+08:00",
+      "summary": "As demand for cloud and AI services continues to grow, datacenters are becoming more essential than ever. Communities also want to better understand how this infrastructure affects local resources, particularly water. At Microsoft, water stewardship has been a priority since our first datacenter builds in the early 2000s and remains a core part of our... The post Inside Microsoft’s two-decade push to cut water intensity while scaling for growth appeared first on The Official Microsoft Blog.",
+      "event_type": "news",
+      "publisher": "The Official Microsoft Blog",
+      "tickers": [
+        "MSFT"
+      ],
+      "companies": [
+        "Microsoft"
+      ]
+    },
+    {
+      "title": "🎤 Missed the @code sessions from Microsoft Build? We've rounded up some of the talks covering agentic development, GitHub Copilot, model infrastructure, multi-agent workflows, and how the VS Code team ships at scale. A few highlights 🧵👇 - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9OWmhBX3FLOXFPNExWTDJGZk9QMGlIMHphaklXRjREUk9TNHVHN2hfWXBMUHNUa09NMTFCaGlMbldMQzhVYnNsRFFfSWdUcGJSRWQwRkFRQTQ",
+      "source": "X @satyanadella",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-24T05:11:21+08:00",
+      "summary": "🎤 Missed the @code sessions from Microsoft Build? We've rounded up some of the talks covering agentic development, GitHub Copilot, model infrastructure, multi-agent workflows, and how the VS Code team ships at scale. A few highlights 🧵👇&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "MSFT"
+      ],
+      "companies": [
+        "Microsoft"
+      ]
+    },
+    {
+      "title": "Microsoft's first data center at Mount Pleasant, Wisconsin, campus now operational",
+      "link": "https://www.datacenterdynamics.com/en/news/microsofts-first-data-center-at-mount-pleasant-wisconsin-campus-now-operational",
+      "source": "Data Center Dynamics",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-23T23:30:32+08:00",
+      "summary": "Two years after project was announced",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "MSFT"
+      ],
+      "companies": [
+        "Microsoft"
+      ]
+    },
+    {
+      "title": "Microsoft Access finally breaks free of its 22-inch form limit",
+      "link": "https://www.theregister.com/databases/2026/06/23/microsoft-access-finally-breaks-free-of-its-22-inch-form-limit/5260005",
+      "source": "The Register",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-23T20:36:00+08:00",
+      "summary": "CRT-era restriction dragged into the widescreen age after 34 years",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "MSFT"
+      ],
+      "companies": [
+        "Microsoft"
+      ]
+    },
+    {
+      "title": "Memory Chips and China, Microsoft and Chinese Models",
+      "link": "https://stratechery.com/2026/memory-chips-and-china-microsoft-and-chinese-models",
+      "source": "Stratechery",
+      "category": "🧭 深度觀點與分析",
+      "published": "2026-06-23T18:00:00+08:00",
+      "summary": "The big three memory makers may come to regret opening up the door to Chinese memory makers; Microsoft, meanwhile, is very incentivized to use Chinese models.",
+      "event_type": "news",
+      "publisher": "Stratechery by Ben Thompson",
+      "tickers": [
+        "MSFT"
+      ],
+      "companies": [
+        "Microsoft"
+      ]
+    },
+    {
+      "title": "Microsoft's CEO Takes Aim At AI Companies: 'We Have To Walk The Walk' To Convince The Public. $MSFT - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9oYXlKVU52ZXp3U1dMSnUzNjZSWkpGZ0NmN3dMRWdnOFNzTGdtbE9LcUdZb1RWMTRCMlBhUzNKcmVjTUczZlpkbHd5R0JzREp1QncxRFhVUk83V3RYVWc",
+      "source": "X @satyanadella",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-23T08:30:00+08:00",
+      "summary": "Microsoft's CEO Takes Aim At AI Companies: 'We Have To Walk The Walk' To Convince The Public. $MSFT&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "MSFT"
+      ],
+      "companies": [
+        "Microsoft"
+      ]
+    },
+    {
+      "title": "🇺🇸 Markets overnight #DowJones +0.29%, led by a nearly 4% gain in Caterpillar #Nasdaq -1.3% S&P500 -0.37% Rotation out of the Mag 7 continues: • Alphabet -5% amid concerns over AI talent departures • Amazon -4.8% • Microsoft -3% • Meta -2.3% Temp - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1lVF9LcFdYVmtRYjJfTEIwT2w4VkJTOHp2aWcyWUcyb3F3WUh3NXpOMFlaWXRKdHJVS1psRmJxVTBaZHdEdWJnb3lrQ2IwV0YyV2EtUjN3dFJocWltMjdFeDY4bzM",
+      "source": "X @satyanadella",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-23T08:18:00+08:00",
+      "summary": "🇺🇸 Markets overnight #DowJones +0.29%, led by a nearly 4% gain in Caterpillar #Nasdaq -1.3% S&amp;P500 -0.37% Rotation out of the Mag 7 continues: • Alphabet -5% amid concerns over AI talent departures • Amazon -4.8% • Microsoft -3% • Meta -2.3% Temp&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "GOOGL",
+        "AMZN",
+        "MSFT",
+        "META"
+      ],
+      "companies": [
+        "Alphabet",
+        "Amazon",
+        "Microsoft",
+        "Meta"
+      ]
+    },
+    {
+      "title": "Raporo zinyuranye ziherutse gusohoka muri uku kwezi, zigaragaza ko ikigo cya Microsoft cyunguka akayabo mu ikoranabuhanga rya Artificial Intelligence [AI] mu Bushinwa. Ibi byagezweho ahanini binyuze mu kugurisha uburenganzira bwo gukoresha porog - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jY0VJOWh2YXFDMTdiVTVvTUxSSC1XSkFYLUJxbmpxUTZ0Y0RBZGc0N2huMmZOekl2czJZS3VUdTBDZVdScUtqRTBnZWdKeE01YVRERlQ4a3JPdw?oc=5",
+      "source": "X @satyanadella",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-23T07:03:46+08:00",
+      "summary": "Raporo zinyuranye ziherutse gusohoka muri uku kwezi, zigaragaza ko ikigo cya Microsoft cyunguka akayabo mu ikoranabuhanga rya Artificial Intelligence [AI] mu Bushinwa. Ibi byagezweho ahanini binyuze mu kugurisha uburenganzira bwo gukoresha porog&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "MSFT"
+      ],
+      "companies": [
+        "Microsoft"
+      ]
+    },
+    {
+      "title": "MICROSOFT $MSFT CEO SATYA NADELLA JUST PUSHED BACK ON THE BIGGEST NARRATIVE IN AI He did not mince words. Nadella took direct aim at the AI executives who have been predicting mass job losses from artificial intelligence, including Anthr - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ZaUltOXlzbWY4N1JvTFh2TDBMUFhETVNqdW84cS1KdkR0OTNldElhRWFWdTFNUU5MRldYVVNKWk4xbThtSFAyTmtQaW1ieGUteVphaUJYeGt3V0hXMWpsYXJLaW8ydw?oc=5",
+      "source": "X @togethercompute",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-23T06:48:36+08:00",
+      "summary": "MICROSOFT $MSFT CEO SATYA NADELLA JUST PUSHED BACK ON THE BIGGEST NARRATIVE IN AI He did not mince words. Nadella took direct aim at the AI executives who have been predicting mass job losses from artificial intelligence, including Anthr&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "MSFT"
+      ],
+      "companies": [
+        "Microsoft"
+      ]
+    },
+    {
+      "title": "Texas lassoes massive Microsoft datacenter - and 20 years of gas turbine emissions",
+      "link": "https://www.theregister.com/on-prem/2026/06/22/texas-lassoes-massive-microsoft-datacenter-and-20-years-of-gas-turbine-emissions/5259764",
+      "source": "The Register",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-23T04:31:10+08:00",
+      "summary": "The air turns brown when bit barns come to town … deep in the heart of Texas",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "MSFT"
+      ],
+      "companies": [
+        "Microsoft"
+      ]
+    },
+    {
+      "title": "Powering the next wave of AI: Expanding capacity with our new datacenter in Pecos - The Official Microsoft Blog",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSGVvNHhKaERSTHJncmh3dklWT3hRYlA2Zjh3UFdFd0h6VnZUX2Q1YUxVb0dpaEFMOGhwcUgzcXQ1cmlsZi10UVpoV3pzOWs0WE54c0swN29WbFVuZkZHMDNDLWRvVXpSSU9IOFEzcEZRVzNKbU54dVh4aDZzeE5hMk9WdWlFbkVvZkhERDJpQ2ZYNW1oSTZOdDEwcnlCSUFGdjR2UGJYNzVUYUM1LXNJT0xpSnIyMmZwWUdVY3lmUGVva1E",
+      "source": "Microsoft Earnings Press (Google News)",
+      "category": "🏛️ 法說與 IR 材料",
+      "published": "2026-06-22T21:57:48+08:00",
+      "summary": "Powering the next wave of AI: Expanding capacity with our new datacenter in Pecos&nbsp;&nbsp;The Official Microsoft Blog",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "MSFT"
+      ],
+      "companies": [
+        "Microsoft"
+      ]
+    },
+    {
+      "title": "POV: You told her you're a part owner of Apple, Microsoft, Nvidia, Amazon, and Google (You own $12 of SPY) - x.com",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90WmdlQlRoQk5pYWNOX0RGWWxmcHFwc01FSlgtdWtVTXJnaEtsLTBubWZYNThPeHFyeHNNZUFjRmE1OW9aa0NyLXBCWGhQUGZnUEZFTUdWTEJpN3Z1RnRqc3B1V0JJTjdZd1Br",
+      "source": "X @NVIDIA",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-22T05:36:34+08:00",
+      "summary": "POV: You told her you're a part owner of Apple, Microsoft, Nvidia, Amazon, and Google (You own $12 of SPY)&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "AAPL",
+        "MSFT",
+        "NVDA",
+        "AMZN",
+        "GOOGL"
+      ],
+      "companies": [
+        "Apple",
+        "Microsoft",
+        "NVIDIA",
+        "Amazon",
+        "Google"
+      ]
+    },
+    {
+      "title": "🤖 💰 Largest AI companies by market capitalization (As of June 17, 2026) 1. 🇺🇸 NVIDIA — $5.014 T 2. 🇺🇸 Alphabet — $4.422 T 3. 🇺🇸 Apple — $4.385 T 4. 🇺🇸 Microsoft — $2.859 T 5. 🇺🇸 SpaceX — $2.546 T 6. 🇺🇸 Tesla — $1.500 T 7. 🇺🇸 Meta — $1.477 T 8. - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ENTVtRnJ1Z1pITXBCcHd6NWo0NW5aZ2NhRHVBYkhGUVNndUxSd3czUldlS29obi01cHpraFlJb2ZtLVZXbHVlejh3OW41alNBTUtrd2w2WVhPbWIyUjdz",
+      "source": "X @satyanadella",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-22T04:01:44+08:00",
+      "summary": "🤖 💰 Largest AI companies by market capitalization (As of June 17, 2026) 1. 🇺🇸 NVIDIA — $5.014 T 2. 🇺🇸 Alphabet — $4.422 T 3. 🇺🇸 Apple — $4.385 T 4. 🇺🇸 Microsoft — $2.859 T 5. 🇺🇸 SpaceX — $2.546 T 6. 🇺🇸 Tesla — $1.500 T 7. 🇺🇸 Meta — $1.477 T 8.&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "NVDA",
+        "GOOGL",
+        "AAPL",
+        "MSFT",
+        "TSLA",
+        "META"
+      ],
+      "companies": [
+        "NVIDIA",
+        "Alphabet",
+        "Apple",
+        "Microsoft",
+        "Tesla",
+        "Meta"
+      ]
+    },
+    {
+      "title": "#Microsoft’s Patrice Amann speaks at #Temenos2026 #banking on #AI evolution: ✅ Real-time fraud detection and resilience ✅ Hyper-personalized customer experiences ✅ Automation beyond tasks into process transformation 👉 msft.it/6012vWnw6 - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9QRHV4YVVjR0FTMGVsa0NOc1dyWW5NR05QQmItREd3TlN4QkstZzhIN2ZwYm95NkpBc1pTQ1VTQ3FFc3BUTko4dFFvWk9zbHF3SW91OGdGSHZRQlI4cmc",
+      "source": "X @satyanadella",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-22T03:17:01+08:00",
+      "summary": "#Microsoft’s Patrice Amann speaks at #Temenos2026 #banking on #AI evolution: ✅ Real-time fraud detection and resilience ✅ Hyper-personalized customer experiences ✅ Automation beyond tasks into process transformation 👉 msft.it/6012vWnw6&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "MSFT"
+      ],
+      "companies": [
+        "Microsoft"
       ]
     }
   ],
@@ -1233,21 +1327,21 @@
   },
   "co_mentions": [
     {
-      "ticker": "AMZN",
-      "count": 12
+      "ticker": "GOOGL",
+      "count": 3
     },
     {
-      "ticker": "GOOGL",
-      "count": 11
+      "ticker": "AMZN",
+      "count": 2
     },
     {
       "ticker": "META",
-      "count": 9
+      "count": 1
     },
     {
-      "ticker": "AAPL",
-      "count": 2
+      "ticker": "NVDA",
+      "count": 1
     }
   ],
-  "generated_at": "2026-05-12T03:24:36Z"
+  "generated_at": "2026-06-25T04:13:05Z"
 }

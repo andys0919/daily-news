@@ -9,6 +9,20 @@
   "recent_news": [],
   "general_news": [
     {
+      "title": "HBM (NYSE: HBM) Rule 144 notice: 20,000-share sale disclosed - Stock Titan",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRnlwNU0xaU5qZW14Uk1ibTVCWjVFV0tYMUpmM3pUaGhraHRzNENiNjVqcFdXLTlIVXQ1ZVh0bHJiem1xT05aODgySUZObGU0OFd1NUdUQTRLRkg4cFZWTGhHcS0yX0JGS2E1c2tlREFuVTdMbkRrcFVOSFZhQmRvUFd5bDNscDcycnZuZXFmRWtkVnV0bVZEV1JUaw",
+      "source": "HBM/先進封裝",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-17T04:34:28+08:00",
+      "summary": "HBM (NYSE: HBM) Rule 144 notice: 20,000-share sale disclosed&nbsp;&nbsp;Stock Titan",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "HBM"
+      ],
+      "companies": []
+    },
+    {
       "title": "Hudbay Minerals: Building A North American Copper Giant (NYSE:HBM) - Seeking Alpha",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPS2xEM0hsWjJNSG9TTEg0bUp3aHRlb0pNdlBmYVU5d1VndXYwUHQwWXdxdGpyd3g2MW5mZkdQSWY4T2VIb3NoWG41MzZZNENmZTlfVFlTTGM1c0VGdUc3NFAyN2UtZkV6NXdUcURsT201OV9ORl9QdlMydjZxbEFvb2RabzNwQ2d6UmVDSU5GcXBZRGYyY1Y4enFTVFZBdm9Nd283Q1RxYXJUWF9VSWFR?oc=5",
       "source": "HBM/先進封裝",
@@ -16,9 +30,11 @@
       "published": "2026-05-11T20:43:27+08:00",
       "summary": "Hudbay Minerals: Building A North American Copper Giant (NYSE:HBM)&nbsp;&nbsp;Seeking Alpha",
       "event_type": "news",
+      "publisher": "",
       "tickers": [
         "HBM"
-      ]
+      ],
+      "companies": []
     },
     {
       "title": "Hudbay Minerals Inc (NYSE:HBM) Hits Key CAN SLIM Growth Criteria - ChartMill",
@@ -28,9 +44,11 @@
       "published": "2026-05-02T16:00:46+08:00",
       "summary": "Hudbay Minerals Inc (NYSE:HBM) Hits Key CAN SLIM Growth Criteria&nbsp;&nbsp;ChartMill",
       "event_type": "news",
+      "publisher": "Google News",
       "tickers": [
         "HBM"
-      ]
+      ],
+      "companies": []
     },
     {
       "title": "Hudbay Minerals May Have Overpaid For Arizona Sonoran (NYSE:HBM) - Seeking Alpha",
@@ -40,9 +58,11 @@
       "published": "2026-05-01T21:16:57+08:00",
       "summary": "Hudbay Minerals May Have Overpaid For Arizona Sonoran (NYSE:HBM)&nbsp;&nbsp;Seeking Alpha",
       "event_type": "news",
+      "publisher": "",
       "tickers": [
         "HBM"
-      ]
+      ],
+      "companies": []
     },
     {
       "title": "Hudbay (NYSE: HBM) details 2026 virtual AGM and record 2025 cash flow - Stock Titan",
@@ -52,9 +72,11 @@
       "published": "2026-04-15T00:07:30+08:00",
       "summary": "Hudbay (NYSE: HBM) details 2026 virtual AGM and record 2025 cash flow&nbsp;&nbsp;Stock Titan",
       "event_type": "news",
+      "publisher": "",
       "tickers": [
         "HBM"
-      ]
+      ],
+      "companies": []
     },
     {
       "title": "HudBay Minerals (NYSE:HBM) Downgraded to Hold Rating by Wall Street Zen - MarketBeat",
@@ -64,9 +86,11 @@
       "published": "2026-04-12T13:10:13+08:00",
       "summary": "HudBay Minerals (NYSE:HBM) Downgraded to Hold Rating by Wall Street Zen&nbsp;&nbsp;MarketBeat",
       "event_type": "news",
+      "publisher": "Google News",
       "tickers": [
         "HBM"
-      ]
+      ],
+      "companies": []
     },
     {
       "title": "Hudbay Minerals Inc (NYSE:HBM) Passes Key CAN SLIM Growth Investing Filters - ChartMill",
@@ -76,9 +100,11 @@
       "published": "2026-04-10T20:31:07+08:00",
       "summary": "Hudbay Minerals Inc (NYSE:HBM) Passes Key CAN SLIM Growth Investing Filters&nbsp;&nbsp;ChartMill",
       "event_type": "news",
+      "publisher": "",
       "tickers": [
         "HBM"
-      ]
+      ],
+      "companies": []
     },
     {
       "title": "Affinity Wealth Management LLC Takes Position in HudBay Minerals Inc $HBM - MarketBeat",
@@ -88,13 +114,15 @@
       "published": "2026-04-01T15:11:00+08:00",
       "summary": "Affinity Wealth Management LLC Takes Position in HudBay Minerals Inc $HBM&nbsp;&nbsp;MarketBeat",
       "event_type": "news",
+      "publisher": "",
       "tickers": [
         "HBM"
-      ]
+      ],
+      "companies": []
     }
   ],
   "history": [],
   "fundamentals": null,
   "co_mentions": [],
-  "generated_at": "2026-05-12T03:24:37Z"
+  "generated_at": "2026-06-25T04:13:12Z"
 }

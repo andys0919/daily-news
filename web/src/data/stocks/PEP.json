@@ -1,0 +1,140 @@
+{
+  "ticker": "PEP",
+  "market": "us",
+  "bundle": {
+    "market": "us",
+    "ticker": "PEP",
+    "company_name": "PEPSICO INC",
+    "quarterly": {
+      "market": "us",
+      "ticker": "PEP",
+      "company_name": "PEPSICO INC",
+      "cik": "0000077476",
+      "source_type": "sec-companyfacts",
+      "source_confidence": "official",
+      "form_type": "10-Q",
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-03-21",
+      "filed_at": "2026-04-16",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000017/pep-20260321.htm",
+      "report_kind": "quarterly",
+      "revenue": 19443000000.0,
+      "monthly_revenue": null,
+      "net_income": 2327000000.0,
+      "operating_income": 3213000000.0,
+      "gross_profit": 10731000000.0,
+      "gross_margin": 0.5519209998457029,
+      "operating_margin": 0.16525227588335134,
+      "eps_diluted": 1.7,
+      "operating_cash_flow": 41000000.0,
+      "capex": null,
+      "free_cash_flow": null,
+      "guidance_summary": "",
+      "filing_excerpt": "",
+      "payload_json": "{\"submissions\": {\"form_type\": \"10-Q\", \"filed_at\": \"2026-04-16\", \"period_end\": \"2026-03-21\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/77476/000007747626000017/pep-20260321.htm\"}, \"anchor_fact\": {\"start\": \"2025-12-28\", \"end\": \"2026-03-21\", \"val\": 19443000000, \"accn\": \"0000077476-26-000017\", \"fy\": 2026, \"fp\": \"Q1\", \"form\": \"10-Q\", \"filed\": \"2026-04-16\", \"frame\": \"CY2026Q1\"}}"
+    },
+    "monthly_revenue": null,
+    "latest_transcript": null,
+    "recent_insider_summary": null,
+    "latest_13f": null,
+    "short_interest": null
+  },
+  "transcripts": [],
+  "insider": [],
+  "short_interest": [],
+  "holdings": [],
+  "recent_news": [
+    {
+      "title": "5 Best S&P 500 Dividend Stocks to Buy Right Now",
+      "link": "https://www.insidermonkey.com/blog/5-best-sp-500-dividend-stocks-to-buy-right-now-1781402",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-06-14T06:06:15+08:00",
+      "summary": "In this article, we will take a look at the 5 Best S&#38;P 500 Dividend Stocks to Buy Right Now. For deeper discussion and analysis, read 10 Best S&#38;P 500 Dividend Stocks to Buy Right Now. 5. PepsiCo, Inc. (NASDAQ:PEP) Number of Hedge Fund Holders: 72 On June 12, TD Cowen lowered its price recommendation [&#8230;]",
+      "body_text": "In this article, we will take a look at the 5 Best S&P 500 Dividend Stocks to Buy Right Now. For deeper discussion and analysis, read 10 Best S&P 500 Dividend Stocks to Buy Right Now.\nPhoto by Sharon McCutcheon on Unsplash\nNumber of Hedge Fund Holders: 72\nOn June 12, TD Cowen lowered its price recommendation on PepsiCo, Inc. (NASDAQ:PEP) to $150 from $165. It reiterated a Hold rating on the shares",
+      "event_type": "earnings",
+      "publisher": "Insider Monkey",
+      "tickers": [
+        "PEP"
+      ],
+      "companies": [
+        "Berkshire"
+      ],
+      "guidance_direction": null
+    }
+  ],
+  "general_news": [],
+  "history": [
+    {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-03-21",
+      "filed_at": "2026-04-16",
+      "source_type": "sec-companyfacts",
+      "form_type": "10-Q",
+      "revenue": 19443000000.0,
+      "monthly_revenue": null,
+      "net_income": 2327000000.0,
+      "operating_income": 3213000000.0,
+      "gross_profit": 10731000000.0,
+      "eps_diluted": 1.7,
+      "operating_cash_flow": 41000000.0,
+      "capex": null,
+      "free_cash_flow": null,
+      "guidance_summary": ""
+    }
+  ],
+  "fundamentals": {
+    "ticker": "PEP",
+    "market": "us",
+    "company_name": "PEPSICO INC",
+    "latest": {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "revenue": 19443000000.0,
+      "gross_profit": 10731000000.0,
+      "operating_income": 3213000000.0,
+      "net_income": 2327000000.0,
+      "eps": 1.7,
+      "fcf": null,
+      "ocf": 41000000.0,
+      "capex": null,
+      "gross_margin": 0.5519209998457029,
+      "op_margin": 0.16525227588335134,
+      "net_margin": 0.11968317646453737,
+      "fcf_margin": null,
+      "capex_intensity": null,
+      "rev_yoy": null,
+      "eps_yoy": null,
+      "op_income_yoy": null,
+      "rev_qoq": null,
+      "prior_rev_yoy": null,
+      "rev_yoy_accel": null
+    },
+    "history": [
+      {
+        "fiscal_year": 2026,
+        "fiscal_period": "Q1",
+        "revenue": 19443000000.0,
+        "gross_profit": 10731000000.0,
+        "operating_income": 3213000000.0,
+        "net_income": 2327000000.0,
+        "eps_diluted": 1.7,
+        "fcf": null,
+        "ocf": 41000000.0,
+        "capex": null,
+        "company_name": "PEPSICO INC"
+      }
+    ],
+    "health": {
+      "tier": "watch",
+      "label": "觀望",
+      "summary": "營益率 17% 健康",
+      "icon": "🟡",
+      "score": 1
+    }
+  },
+  "co_mentions": [],
+  "generated_at": "2026-06-25T04:13:11Z"
+}

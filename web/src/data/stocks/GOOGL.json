@@ -46,48 +46,37 @@
   "holdings": [],
   "recent_news": [
     {
-      "title": "Our new initiative to apply quantum science and AI to the life sciences",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/repliqa-quantum-computing-life-sciences",
-      "source": "Google Blog",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-12T01:30:00+08:00",
-      "summary": "Wavy gold wires connecting tiered gold plates through circular cutouts.",
-      "body_text": "May 11, 2026\nGoogle is launching the Research Program at the Intersection of Life Sciences & Quantum AI (REPLIQA), an initiative committing $10 million to five universities to apply advanced quantum science and AI to the life sciences, to improve human outcomes.\nWe are launching the Research Program at the Intersection of the Life Sciences and Quantum AI (REPLIQA) to solve complex biological chall",
+      "title": "Tech interviews with NeetCode",
+      "link": "https://newsletter.pragmaticengineer.com/p/tech-interviews-with-neetcode",
+      "source": "The Pragmatic Engineer",
+      "category": "🧭 深度觀點與分析",
+      "published": "2026-06-25T01:32:34+08:00",
+      "summary": "NeetCode shares his journey from Amazon and Google to building a startup, and why deep expertise still matters in the age of AI.",
+      "body_text": "Listen and watch now on YouTube , Spotify , and Apple . See the episode transcript at the top of this page, and timestamps for the episode at the bottom.\n• Antithesis – If you’re using agents to code, the problem isn’t writing the code but making sure it didn’t break anything. Antithesis runs your whole system in a hostile environment and identifies hard-to-find bugs before users hit them in produ",
       "event_type": "earnings",
+      "publisher": "The Pragmatic Engineer",
       "tickers": [
-        "GOOGL"
+        "1706",
+        "GOOGL",
+        "AMZN"
       ],
       "companies": [
-        "Google"
+        "Apple",
+        "Google",
+        "Amazon"
       ],
       "guidance_direction": null
     },
     {
-      "title": "Alphabet Seeks Yen Bonds to Fund AI Capex - Let's Data Science",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLVB0dG5tcW40MnNNRGl2OVZFU1Nzc01Kel95MEJ6Mi1hR2Z5QUI1bkRDZUV1cWhzdGtIN1l0RXdxZThvUjJHU0FQaGhPaWtRM29QdVQyZGhCRWFYSVVaNkk5Q3FFdmVpbzFlWW1pbTNaVFltOUx5MkpLLVMwZ2xlT0YzZWVuQklCdkcw",
-      "source": "AI 產業化與投資信號",
+      "title": "Thinking to recall: How reasoning unlocks parametric knowledge in LLMs",
+      "link": "https://research.google/blog/thinking-to-recall-how-reasoning-unlocks-parametric-knowledge-in-llms",
+      "source": "Google Research",
       "category": "🧠 AI 研究與突破",
-      "published": "2026-05-11T22:27:23+08:00",
-      "summary": "Alphabet Seeks Yen Bonds to Fund AI Capex&nbsp;&nbsp;Let's Data Science",
-      "body_text": "",
-      "event_type": "capex",
-      "tickers": [
-        "GOOGL"
-      ],
-      "companies": [
-        "Alphabet"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Could Anthropic actually surpass Google in revenue by 2026? Secondary markets are valuing Anthropic at nearly $1.2 trillion, and Claude's ARR has reportedly hit a $30 billion run rate. The numbers are moving quickly, and enterprise AI demand is a major re - LinkedIn",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOUh0bHhYTUtFSWlWVVZHSUUyWElkd0FLVnd2ZnozQjZ4YVhLejRTdDdSRWZXVFB2UjRpTV9Ka3hITllET2hueEpBdFlqYVVKc3M3dEN6THp0YkI0ZTRKanFSNkc0MnlGakZLVTBqVXVzeUY5YzZZMUFEQU1HSXE4MnhzbXBTWXNPcGtrN1R0c2VWVzZzeGFUWmhqbG1CdVg1c3U5SV9hcUw2ZS1FUzBWZXFjRDBQZlhIbUVv?oc=5",
-      "source": "Anthropic News",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-05-11T13:30:13+08:00",
-      "summary": "Could Anthropic actually surpass Google in revenue by 2026? Secondary markets are valuing Anthropic at nearly $1.2 trillion, and Claude's ARR has reportedly hit a $30 billion run rate. The numbers are moving quickly, and enterprise AI demand is a major re&nbsp;&nbsp;LinkedIn",
-      "body_text": "",
+      "published": "2026-06-25T00:51:52+08:00",
+      "summary": "Generative AI",
+      "body_text": "Zorik Gekhman and Jonathan Herzig, Research Scientists, Google Research\nWe study the counterintuitive phenomenon where reasoning helps language models recall simple facts, even when no complex step-by-step solutions are required. We show that this phenomenon is driven by two mechanisms: (1) using generated reasoning tokens to perform latent computation, and (2) generating related facts to prime co",
       "event_type": "earnings",
+      "publisher": "",
       "tickers": [
         "GOOGL"
       ],
@@ -97,87 +86,15 @@
       "guidance_direction": null
     },
     {
-      "title": "Agentic commerce will run on crypto rails, PayPal and Google reps tell Consensus Miami",
-      "link": "https://www.coindesk.com/business/2026/05/10/agentic-commerce-will-run-on-crypto-rails-paypal-and-google-reps-tell-consensus-miami",
-      "source": "CoinDesk",
-      "category": "💰 財經與總經",
-      "published": "2026-05-10T22:00:00+08:00",
-      "summary": "",
-      "body_text": "MIAMI BEACH, Fla. — Senior figures from Google Cloud and PayPal told CoinDesk's Consensus Miami conference on Thursday that the next wave of internet commerce will run on crypto rails because AI agents structurally cannot use traditional financial accounts.\nRichard Widmann, global head of Web3 strategy at Google Cloud, said the existing internet user experience does not extend to autonomous agents",
-      "event_type": "earnings",
-      "tickers": [
-        "GOOGL"
-      ],
-      "companies": [
-        "Google"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Course correction: Google to link more sources in AI Overviews",
-      "link": "https://arstechnica.com/google/2026/05/google-will-put-more-links-to-websites-in-ai-overviews",
-      "source": "Ars Technica AI",
-      "category": "🛠️ AI 工具與實戰",
-      "published": "2026-05-09T03:43:47+08:00",
-      "summary": "Google's AI search will start citing its sources in several new ways.",
-      "body_text": "Google’s AI search will start citing its sources in several new ways.\nThe top of a Google search page is prime real estate, but it has primarily been the domain of AI Overviews for the past two years. Websites that spent years optimizing for Google search haven’t exactly loved being pushed down the page by a chatbot and may blame AI Overviews for recent traffic drops. Google is not admitting fault",
-      "event_type": "earnings",
-      "tickers": [
-        "GOOGL"
-      ],
-      "companies": [
-        "Google"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Find out how AlphaEvolve has gone from research to solving real-life problems.",
-      "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/alphaevolve-updates",
-      "source": "Google Blog",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-07T23:00:00+08:00",
-      "summary": "AlphaEvolve has become a powerful engine for scientific and societal progress.",
-      "body_text": "A year ago, we introduced AlphaEvolve , a Gemini-powered evolutionary algorithm agent that iteratively discovers optimized algorithms for complex problems. It’s advanced decades-old math problems, and now it’s helping tackle major global challenges, too.\nOver the past year, AlphaEvolve has become a powerful engine for scientific and societal progress. It helped improve DNA sequencing error correct",
-      "event_type": "earnings",
-      "tickers": [
-        "GOOGL"
-      ],
-      "companies": [
-        "Google"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "How David Sacks crashed and burned in the White House",
-      "link": "https://www.theverge.com/column/925487/david-sacks-trump-administration-ai-model-review",
+      "title": "Google Home will soon get better at recognizing you",
+      "link": "https://www.theverge.com/tech/955385/google-home-familiar-faces-clothing",
       "source": "The Verge AI",
       "category": "🧠 AI 研究與突破",
-      "published": "2026-05-07T04:18:00+08:00",
-      "summary": "Hello and welcome to Regulator, a newsletter exclusively for Verge subscribers about tech, politics, and Washington intrigue. (It's basically House of Cards, but for nerds.) Not a subscriber yet? You really should become one, and to save you a Google search, here is the direct link to do so! And do you think I should [&#8230;]",
-      "body_text": "Posts from this topic will be added to your daily email digest and your homepage feed.\nSee All Column\nPosts from this topic will be added to your daily email digest and your homepage feed.\nSee All AI\nPosts from this topic will be added to your daily email digest and your homepage feed.\nSee All Policy\nThe Trump administration pulled a 180 on AI oversight, inducing Sacks’ worst nightmare: more gover",
-      "event_type": "policy",
-      "tickers": [
-        "GOOGL"
-      ],
-      "companies": [
-        "Google",
-        "Microsoft",
-        "Meta",
-        "NVIDIA",
-        "Amazon",
-        "Alphabet"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Google DeepMind partners with EVE Online for AI model testing",
-      "link": "https://arstechnica.com/gaming/2026/05/google-deepmind-partners-with-eve-online-for-ai-model-testing",
-      "source": "Ars Technica AI",
-      "category": "🛠️ AI 工具與實戰",
-      "published": "2026-05-07T00:56:49+08:00",
-      "summary": "Move comes as CCP Games spends $120M to go independent, rebrands as Fenris Creations.",
-      "body_text": "Move comes as CCP Games spends $120M to go independent, rebrands as Fenris Creations.\nGoogle’s AI-focused DeepMind division has taken a minority stake in the developer of popular sci-fi simulation EVE Online , saying it will use the game to study “intelligence in complex, dynamic, player-driven systems.”\nThe research partnership comes as the management behind EVE Onlin e developer CCP Games announ",
+      "published": "2026-06-24T06:28:19+08:00",
+      "summary": "A new update for Google Home could make it less likely your smart home cameras mistake you for someone else, just because you're facing away from the camera. Starting June 23rd, Google's expanding its facial recognition feature so that people you've tagged in your Familiar Faces library can continue to be identified when their faces [&#8230;]",
+      "body_text": "Posts from this topic will be added to your daily email digest and your homepage feed.\nSee All Tech\nPosts from this topic will be added to your daily email digest and your homepage feed.\nSee All AI\nPosts from this topic will be added to your daily email digest and your homepage feed.\nSee All News\n﻿Google’s smart home AI will be able to use clothing to identify people and recognize specific sounds ",
       "event_type": "earnings",
+      "publisher": "The Verge",
       "tickers": [
         "GOOGL"
       ],
@@ -187,89 +104,35 @@
       "guidance_direction": null
     },
     {
-      "title": "5 new ways to explore the web with generative AI in Search",
-      "link": "https://blog.google/products-and-platforms/products/search/explore-web-generative-ai-search",
-      "source": "Google Blog",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-06T21:00:00+08:00",
-      "summary": "An illustration of a woman using a laptop to search the web, with search result snippets and a search bar icon floating around her desk.",
-      "body_text": "May 06, 2026\nWe’re rolling out new updates to AI Mode and AI Overviews to help you easily find relevant websites, deep insights and original content from across the web.\nGoogle is updating its AI search features to help you find original content and trusted sources more easily. You will now see relevant article suggestions, direct links within responses, and previews of websites and personal persp",
-      "event_type": "earnings",
-      "tickers": [
-        "GOOGL"
-      ],
-      "companies": [
-        "Google"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "North American AI Data Center Expansion Drives 2026 CapEx of Top Nine CSPs to US$830 Billion, Says TrendForce",
-      "link": "https://www.trendforce.com/presscenter/news/20260506-13033.html",
-      "source": "TrendForce 半導體",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-05-06T17:02:29+08:00",
-      "summary": "TrendForce’s latest findings on the AI industry highlight that several major North American CSPs have recently raised their 2026 capital expenditure (CapEx) guidance in response to strong AI demand. As a result, TrendForce has revised its forecast for the combined CapEx of the world’s top nine CSPs—Google, AWS, Meta, Microsoft, Oracle, ByteDance, Tencent, Alibaba, and Baidu—up to approximately US$830 billion in 2026, with the annual growth rate raised from 61% to 79%.",
-      "body_text": "TrendForce’s latest findings on the AI industry highlight that several major North American CSPs have recently raised their 2026 capital expenditure (CapEx) guidance in response to strong AI demand. As a result, TrendForce has revised its forecast for the combined CapEx of the world’s top nine CSPs—Google, AWS, Meta, Microsoft, Oracle, ByteDance, Tencent, Alibaba, and Baidu—up to approximately US$",
-      "event_type": "earnings",
-      "tickers": [
-        "GOOGL",
-        "META",
-        "MSFT"
-      ],
-      "companies": [
-        "Google",
-        "Meta",
-        "Microsoft"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Big Tech AI Capex Frenzy: Meta, Alphabet Lead 2026 Spend - Gotrade",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaGZrRlRpN3R5Z0g3bHFZYjEtYWRLcmYxU0t0emF4Wmo3eThHaTRsMkp6LTN1NFNYclY5cmxEV0hzaUZib191M2twc2YwWlpKM253dVpsWHRoVjkyQ01sV2tmaG5yLVNjLVFnbE4zZ1FHRy1INVk0YmNzc0haaEZjYWtQSQ?oc=5",
+      "title": "Amazon, Google face scrutiny over AI capex amid tech selloff - Crypto Briefing",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81azRlaFFaZGFoOFRRZFVwZE5va3FJVW5fVF9tR0JRRXcyWUh4LUZONVZuY1c4cHF4bDFxVmI5NzVSOGNMZ0ZvSl9SZGVPd3FrUjJQWUF4YXN5Z2VGRG91Q2pEb0JIaXNaNHNoVEdoeGJMdlpOWnc",
       "source": "AI 產業化與投資信號",
       "category": "🧠 AI 研究與突破",
-      "published": "2026-05-05T17:35:31+08:00",
-      "summary": "Big Tech AI Capex Frenzy: Meta, Alphabet Lead 2026 Spend&nbsp;&nbsp;Gotrade",
+      "published": "2026-06-24T06:23:15+08:00",
+      "summary": "Amazon, Google face scrutiny over AI capex amid tech selloff&nbsp;&nbsp;Crypto Briefing",
       "body_text": "",
       "event_type": "capex",
+      "publisher": "Google News",
       "tickers": [
-        "META",
+        "AMZN",
         "GOOGL"
       ],
       "companies": [
-        "Meta",
-        "Alphabet"
+        "Amazon",
+        "Google"
       ],
       "guidance_direction": null
     },
     {
-      "title": "Putting educators at the center of AI learning",
-      "link": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/putting-educators-at-the-center-of-ai-learning",
-      "source": "Google Blog",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-05T09:00:00+08:00",
-      "summary": "A collage of photos showcasing community engagement and professional events, including a workshop presentation, a woman outdoors near a bridge, a large group meeting, and a professional group photo in front of a Google sign.",
-      "body_text": "May 05, 2026\nGoogle is expanding the AI Opportunity Fund throughout the Asia-Pacific region with $10 million to equip 4.7 million students, teachers and workers with AI skills.\nI recently met with two educators in Singapore who had undergone training as part of the Google.org AI Opportunity Fund in Asia Pacific. They shared how AI is changing their classroom experience — from giving students tools",
+      "title": "Noam Shazeer, co-author of \"Attention Is All You Need,\" departed Google to join OpenAI, while his startup, Character.AI, achieved a $1 billion valuation in March 2023. Despite the company’s difficulties in establishing sustainable subscription revenues, Shaze - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9NelU2RUNBbXBBMXdMUF9lTDZqaVU3c1VGbW4wMXdFT0hwaThkbXlYUzY1eS05VjJidGp2djVIRlljcE5odUdFNThzd2ZMdFg3LVh3LXZLUEhDQ1l1RG03cXpn?oc=5",
+      "source": "X @satyanadella",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-24T03:26:27+08:00",
+      "summary": "Noam Shazeer, co-author of \"Attention Is All You Need,\" departed Google to join OpenAI, while his startup, Character.AI, achieved a $1 billion valuation in March 2023. Despite the company’s difficulties in establishing sustainable subscription revenues, Shaze&nbsp;&nbsp;x.com",
+      "body_text": "",
       "event_type": "earnings",
-      "tickers": [
-        "GOOGL"
-      ],
-      "companies": [
-        "Google",
-        "Apple"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "The latest AI news we announced in April 2026",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-april-2026",
-      "source": "Google Blog",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-05T01:00:00+08:00",
-      "summary": "mp4 featuring an underwater video and a mobile AI video mockup.",
-      "body_text": "May 04, 2026\nHere’s a recap of our biggest AI updates from April, including Gemma 4, Deep Research Max and all the big announcements from Cloud Next ‘26.\nGoogle’s April updates focused on the \"agentic era,\" introducing the Gemini Enterprise Agent Platform, eighth-generation chips, and the powerful Gemma 4 open model. You can now access new tools like Google Vids for free video creation, Deep Resea",
-      "event_type": "earnings",
+      "publisher": "",
       "tickers": [
         "GOOGL"
       ],
@@ -279,17 +142,223 @@
       "guidance_direction": null
     },
     {
-      "title": "Google Earnings, Meta Earnings",
-      "link": "https://stratechery.com/2026/google-earnings-meta-earnings",
-      "source": "Stratechery",
-      "category": "🧭 深度觀點與分析",
-      "published": "2026-05-04T18:00:00+08:00",
-      "summary": "Wall Street loved Google's earnings, and hated Meta's, even though the latter's core business was more impressive. The difference is that Google is monetizing its investments now (and it might be all Anthropic).",
-      "body_text": "Wall Street loved Google’s earnings, and hated Meta’s, even though the latter’s core business was more impressive. The difference is that Google is monetizing its investments now (and it might be all Anthropic).\nSubscribe to Stratechery Plus for full access.\nWith Stratechery Plus you get access to the subscriber-only Stratechery Update and Stratechery Interviews , and the Sharp Tech, Sharp China, ",
+      "title": "Chrome is bringing advanced autofill capabilities to your phone with Google Wallet",
+      "link": "https://blog.google/products-and-platforms/products/chrome/autofill-ios-android-wallet",
+      "source": "Google Blog",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-24T01:00:00+08:00",
+      "summary": "Image of various forms using autofill",
+      "body_text": "Jun 23, 2026\nWe’re extending new autofill capabilities to iOS and Android users and deepening our integration with Google Wallet. Get passport details, payment info and more, at your fingertips.\nChrome now lets you autofill complex information like flight details and license plates on both iOS and Android. You can also pull sensitive data, such as passport numbers and driver’s license details, dir",
       "event_type": "earnings",
+      "publisher": "Google",
+      "tickers": [
+        "GOOGL"
+      ],
+      "companies": [
+        "Google"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Alphabet Drops 10% on AI Capex Fears: Memory Chip Rally Reveals a Split Market - Tech Times",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOU3RlREt0bUw0ekVSamR2YWV2eTZfbFRjMGJWQ1lXTjJ2WS1GYmFDSzVjWGRGWlpIQmZaVDBkUndQZDdzT2wtemRvdkl1Y1d6TXRmZXVOY19DdUd6a0JzWHN2dE12UTNiX0dOZWwzQVV1bjRvRnFvTGZCc19NQmtmRkF3bkE2emZ6b0xGREZyMVR2VUJPeTNRNGhWcGhtTnVpYjZMd0VRakhuR0V4WnJtdXltY3AxTnNQS1RJaF9lM0lTVlEw",
+      "source": "AI 產業化與投資信號",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-06-23T17:28:43+08:00",
+      "summary": "Alphabet Drops 10% on AI Capex Fears: Memory Chip Rally Reveals a Split Market&nbsp;&nbsp;Tech Times",
+      "body_text": "",
+      "event_type": "capex",
+      "publisher": "Google News",
+      "tickers": [
+        "GOOGL"
+      ],
+      "companies": [
+        "Alphabet"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "\"谷歌优化seo☛❰𝖌𝖌𝖕𝖒𝖘𝖊𝖔.𝖈𝖔𝖒❱☚google seo外推.lnk\" - Results on X | Live Posts & Updates - x.com",
+      "link": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxOdUluN0hWRHJ6SVoyYVJ1M0VRODBrdDVuYkRmdUxSNXoxbEFoMkZ0Ylc5dUg0QXcwb2o2R2Z3MXFfUWVVZzlqWjJmR2p4cERNSG53SWY2R1hLbHFScjF4TUFBOW1Md0VyZ01EcEMybktUS2p4d0tOYTI2eGtDN09MbDFtYzZURms4NHl5M05TamdEVzMwREk1ZGpRQzJOa00xUVAyV25kMmo0VERySnU3eW5PeTNwX2RYb2VVd2xyRml5VHl5SFkxRXMwVmdlUkZLeVA2ODRGWlhtRlpSbE5wUEI3dFhJaWhxekYwNmVySnkyVUpnWVB2c0NJanFJQm5PX3RmalhRSVVCbUNrdkVTQ1B1Y0dhWHU4VVJnRzhoNk1wQmZrSGtzZTNpNlVTNVNpSk9XYUhRTEVTTTgzdlFfQXpSVm0yNlZSVHFtZ3NueHI4Mk8tdHRzeXFyQlN6QWRtdl8xTWY1WjZxYng5MmhaWHhYdU45Skw0",
+      "source": "X @perplexity_ai",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-23T05:55:05+08:00",
+      "summary": "\"谷歌优化seo☛❰𝖌𝖌𝖕𝖒𝖘𝖊𝖔.𝖈𝖔𝖒❱☚google seo外推.lnk\" - Results on X | Live Posts & Updates&nbsp;&nbsp;x.com",
+      "body_text": "",
+      "event_type": "earnings",
+      "publisher": "Google News",
+      "tickers": [
+        "GOOGL"
+      ],
+      "companies": [
+        "Google"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Alphabet Sinks 6%, Amazon Slides 4% Amid AI Capex Anxiety Across the Hyperscalers - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV3FUVWxhb2RObDhKeW5FYVY3NDZwSUxmemhDaFZOWm5KdkZMZ05BQy04VmNiZTN2eVZiWFpOeGdhaDdEZVVMZ0dYdkpDWXZnOE1GQ1poRzZDVTVHbVlYc2hFdkpOaGhxTFJDbmNrQVZRam9lbThfN3M0cUtrVEdtUVJnV1NhcUNaTDNtM19TOVBjenc2LUltSVFTVQ",
+      "source": "AI 產業化與投資信號",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-06-23T00:00:05+08:00",
+      "summary": "Alphabet Sinks 6%, Amazon Slides 4% Amid AI Capex Anxiety Across the Hyperscalers&nbsp;&nbsp;Yahoo Finance",
+      "body_text": "",
+      "event_type": "capex",
+      "publisher": "Google News",
       "tickers": [
         "GOOGL",
-        "META"
+        "AMZN"
+      ],
+      "companies": [
+        "Alphabet",
+        "Amazon"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "NotebookLM is transforming student success at FSU",
+      "link": "https://blog.google/products-and-platforms/products/education/florida-state-university-notebooklm",
+      "source": "Google Blog",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-23T00:00:00+08:00",
+      "summary": "Google NotebookLM at Florida State University: Transforming Student Success with AI YouTube video",
+      "body_text": "Jun 22, 2026\nSee how Florida State University is putting NotebookLM into the hands of students to help them take an active role in how they learn.\nFlorida State University is using Google NotebookLM to help students master complex material through personalized, 24/7 study support like quizzes and audio summaries. This tool levels the playing field for all learners by providing an intuitive interfa",
+      "event_type": "earnings",
+      "publisher": "Google",
+      "tickers": [
+        "GOOGL"
+      ],
+      "companies": [
+        "Google"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Alphabet shares retreat as AI capex surge and talent exits offset strong Q1 earnings - eciks.org",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBjXzlPS1ZteWdHTWFxMXJSdUMzTHRZYkhXZmZvaXc4MHRfS0hxbUtzT2pld3lYcVpsbnlYZTZ0U1NZX2dKS3VvdUdKcTBLZnM0MUZKeENGNjZsXzZpU3ktNzBsNUNtTlM1R0haVGhMVXplQQ",
+      "source": "AI 產業化與投資信號",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-06-22T23:12:15+08:00",
+      "summary": "Alphabet shares retreat as AI capex surge and talent exits offset strong Q1 earnings&nbsp;&nbsp;eciks.org",
+      "body_text": "",
+      "event_type": "earnings",
+      "publisher": "Google News",
+      "tickers": [
+        "GOOGL"
+      ],
+      "companies": [
+        "Alphabet"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Alphabet shares trade around $367 following record first-quarter results and expanded AI infrastructure spending plans - eciks.org",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBZTzA5SmgxZmM4WVhabE9UNkdUNkpnT0dSZ1BEYlROeXgzMVB1eVZ2SmF3dnotRmp2MUJmNzhmcVlsdlZfdGFvZFJzdGZQaG5zR0swR0FEajlibmFleWo3dVI5a1luTU5WVFN1UlVkdEVscWxkREFkYg?oc=5",
+      "source": "AI 產業化與投資信號",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-06-22T22:30:04+08:00",
+      "summary": "Alphabet shares trade around $367 following record first-quarter results and expanded AI infrastructure spending plans&nbsp;&nbsp;eciks.org",
+      "body_text": "",
+      "event_type": "earnings",
+      "publisher": "",
+      "tickers": [
+        "GOOGL"
+      ],
+      "companies": [
+        "Alphabet"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Google DeepMind and A24 announce first-of-its-kind research partnership",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/deepmind-a24-research-partnership",
+      "source": "Google Blog",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-22T22:30:00+08:00",
+      "summary": "Today, Google DeepMind and A24 are announcing a first-of-its-kind partnership focused on research. The collaboration pairs a world-leading research lab with the industry…",
+      "body_text": "Today, Google DeepMind and A24 are announcing a first-of-its-kind partnership focused on research. The collaboration pairs a world-leading research lab with the industry’s most filmmaker-forward studio to help artists develop new workflows and techniques. This ensures the tools of the future are shaped by the creators who use them.\nThis partnership creates a deep research and development collabora",
+      "event_type": "earnings",
+      "publisher": "Google",
+      "tickers": [
+        "GOOGL"
+      ],
+      "companies": [
+        "Google"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "the most overlooked SEO move of 2026: reading Google's own documentation they sell their AI search algorithm as enterprise software and the docs are public. we've used them to help drive $30M+ in client revenue. full breakdown inside: - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5EcFVfdlVIeXp0dVUwWVNKNmVlelVvWEoxZmE1cW9jTkZGajRDeC13X2FxUjJnSUZIOXVDQ1VIRHQ5WHY5d2VtRVV4QjNxZFhRUERMOF9VbnNmdHZXMXllMQ",
+      "source": "X @perplexity_ai",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-21T05:15:00+08:00",
+      "summary": "the most overlooked SEO move of 2026: reading Google's own documentation they sell their AI search algorithm as enterprise software and the docs are public. we've used them to help drive $30M+ in client revenue. full breakdown inside:&nbsp;&nbsp;x.com",
+      "body_text": "",
+      "event_type": "earnings",
+      "publisher": "Google News",
+      "tickers": [
+        "GOOGL"
+      ],
+      "companies": [
+        "Google"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "模型已商品化，算力不再是萬靈丹：a16z 前合夥人曝 AI 新創的真正護城河",
+      "link": "https://technews.tw/2026/06/20/enterprises-spend-400-billion-ai-most-rarely-use-former-a16z-partner-highlights-true-pmf-threshold-startups",
+      "source": "科技新報",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-20T11:00:12+08:00",
+      "summary": "Meta、Google、Microsoft、亞馬遜（Amazon），2025 年的 AI 基礎建設資本支出合計 [&#8230;]",
+      "body_text": "",
+      "event_type": "capex",
+      "publisher": "",
+      "tickers": [
+        "META",
+        "GOOGL",
+        "MSFT",
+        "AMZN"
+      ],
+      "companies": [
+        "Meta",
+        "Google",
+        "Microsoft",
+        "Amazon"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "This is a perfect example of how AI has made Google borderline useless. Very simple question, and the first four results are all different. Are we sure AI is taking over the world? - x.com",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xQkhLbUN4cmpqMDY4enYxUTZGblBkUUhGdEN2T1ktZ2ZUWkNQeTJjZ0JlaVhLMnVzY2JfSERGTUVveW1tbDE2NUxJckFKdFRtWmYtRTI1VDJzdWJqdENQZ2VNNUVIc0dVZ3ZtOQ?oc=5",
+      "source": "X @sundarpichai",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-19T04:24:18+08:00",
+      "summary": "This is a perfect example of how AI has made Google borderline useless. Very simple question, and the first four results are all different. Are we sure AI is taking over the world?&nbsp;&nbsp;x.com",
+      "body_text": "",
+      "event_type": "earnings",
+      "publisher": "",
+      "tickers": [
+        "GOOGL"
+      ],
+      "companies": [
+        "Google"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "OpenAI is bringing on some big guns in the lead-up to its IPO",
+      "link": "https://techcrunch.com/2026/06/18/openai-is-bringing-on-some-big-guns-in-the-lead-up-to-its-ipo",
+      "source": "TechCrunch AI",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-06-19T03:59:22+08:00",
+      "summary": "OpenAI is bulking up before its IPO, landing Transformer co-inventor Noam Shazeer from Google DeepMind and former Trump AI policy official Dean Ball in the same week.",
+      "body_text": "OpenAI is bringing on some big names to the team in the lead-up to its public debut: Google DeepMind AI legend Noam Shazeer and former Trump White House AI policy official Dean Ball.\nShazeer, a co-lead at Gemini and the founder of AI role-playing startup Character AI, announced his departure from Google on Wednesday . He had been at the company since 2000, leaving only for a three-year period when",
+      "event_type": "policy",
+      "publisher": "TechCrunch",
+      "tickers": [
+        "GOOGL"
       ],
       "companies": [
         "Google",
@@ -298,14 +367,15 @@
       "guidance_direction": null
     },
     {
-      "title": "\"Google ranking optimization(TG:e10838).oky\" - Results on X | Live Posts & Updates - x.com",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQclR0cVpMdUh1dmpWeExwM3RuTWY3c2VVOGhjeVA0RmtXbUtfT2xTSWgtdVFjbXVXV0RIbDRaZnVLdXk0eTJfdHlQRVFFakRTQWZjU2ZrbTYyeERDWkxtQmljdmZuSzl2OFhOazhYeG1kYW5fN200TFRSMGtqaG5zaHVqZlQxOE01XzUzUlhXRjRVZDFUX0xPZ1FLT1hYUQ",
-      "source": "X @ollama",
-      "category": "🔥 X 社群熱議",
-      "published": "2026-05-04T07:07:40+08:00",
-      "summary": "\"Google ranking optimization(TG:e10838).oky\" - Results on X | Live Posts & Updates&nbsp;&nbsp;x.com",
-      "body_text": "",
+      "title": "Introducing Ask Ad Manager, the AI agent that will help you get more done",
+      "link": "https://blog.google/products/admanager/ask-ad-manager",
+      "source": "Google Blog",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-18T21:00:00+08:00",
+      "summary": "An animated sequence on a white background introducing \"Agentic AI in Google Ad Manager\". The animation transitions to show a blue magnifying glass paired with a spark icon, accompanied by the black text \"Ask Ad Manager.”",
+      "body_text": "Google Ad Manager\nJun 18, 2026\nAsk Ad Manager, built with Gemini, helps publishers get deeper insights, understand their performance and make better decisions faster.\nGoogle is launching Ask Ad Manager, an artificial intelligence agent designed to help you troubleshoot issues, generate custom performance reports, and navigate the platform more efficiently. This tool uses your specific data to prov",
       "event_type": "earnings",
+      "publisher": "Google",
       "tickers": [
         "GOOGL"
       ],
@@ -315,14 +385,35 @@
       "guidance_direction": null
     },
     {
-      "title": "\"Google Ranking für SEO(TG:e10838).kfb\" - Results on X | Live Posts & Updates - x.com",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5aWTZmS2pvUEFFaEluLV9hRGRXM0JLTjRHSXg2MncwZDY5MWZVMFB5VXAtNTZDQlVFQkNsYTVMcEdWbFB5TkFMRDdRWWk2WGJ6Q3NGZnB6OEpjb09mMGZVOTl2azVmRHVlTi1MQlFXSXZvaFVKaHIzVmVLRQ",
-      "source": "X @perplexity_ai",
-      "category": "🔥 X 社群熱議",
-      "published": "2026-05-04T06:13:02+08:00",
-      "summary": "\"Google Ranking für SEO(TG:e10838).kfb\" - Results on X | Live Posts & Updates&nbsp;&nbsp;x.com",
+      "title": "每日椽真：無人機認證與在地化要求升溫 | 中油估卡達LNG最快9月抵台 | 中國矽光子布局分野",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000759142_HA82NGTJ3IVT583EK9ZXK",
+      "source": "DIGITIMES 半導體",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-18T05:26:55+08:00",
+      "summary": "美國總統川普（Donald Trump）出席七大工業國集團（G7）峰會期間揚言，若晶片製造商未將產能遷回美國，將課徵最高200%關稅，並宣稱在他2029年卸任時，美國將掌握全球晶片業50%市佔率。AI眼鏡經由Meta、Rokid、RayNeo、XREAL、VITURE、宏達電等多家業者力拱，加上Google、三星電子(...",
+      "body_text": "美國總統川普（Donald Trump）出席七大工業國集團（G7）峰會期間揚言，若晶片製造商未將產能遷回美國，將課徵最高200%關稅，並宣稱在他2029年卸任時， 美國將掌握全球晶片業50%市佔率 。\nAI眼鏡經由Meta、Rokid、RayNeo、XREAL、VITURE、宏達電等多家業者力拱，加上Google、三星電子(Samsung Electronics)計畫下半年加入戰局，已讓AI眼鏡需求看漲，且其可望繼手機之後，成為消費者必備的行動裝置產品之一。市場也多預期，今年全球AI眼鏡出貨量可達近2,000萬副左右，且伴隨光波導技術逐漸成熟，2027年起包括Google等業者推出搭載顯示器使用的AI眼鏡搶市，預期可替AI眼鏡銷售增添動能， 同時開啟AI眼鏡多樣創新應用 。\n南韓業界消息指出，三星電子（Samsung Electronics）正在檢視投資現代汽車集團（Hyundai Mot",
+      "event_type": "policy",
+      "publisher": "DIGITIMES Inc.",
+      "tickers": [
+        "META",
+        "GOOGL"
+      ],
+      "companies": [
+        "Meta",
+        "Google"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Claude首度超越Gemini　躍居南韓AI應用營收第二",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000758756_TA88U99Q49I8QP734LY4P",
+      "source": "DIGITIMES AI應用",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-17T02:12:26+08:00",
+      "summary": "Anthropic的Claude首度超越Google的Gemini，在南韓生成式AI（Generative AI）應用程式市場營收中排名第二，顯示出其快速成長。據韓媒Chosun Biz、ZDNet Korea援引市調機構Sensor...",
       "body_text": "",
       "event_type": "earnings",
+      "publisher": "",
       "tickers": [
         "GOOGL"
       ],
@@ -332,14 +423,15 @@
       "guidance_direction": null
     },
     {
-      "title": "\"Google External Ranking(TG:e10838).hps\" - Results on X | Live Posts & Updates - x.com",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaG5DUGFnMDhZdU1OaWd2SkM1SHdUTDJtSXNDQ0hpYUtkVnJBQnhka1I3RElWb3Z6YmRDaFk1bi1hUm0xeEdtQmxsd2xkcUJsRHljclZLdU1BeVB5SFhPX3hqRnk2eGVycXVPMXppTG54QzJsTjJVZHdpb0Nvek9KUA",
-      "source": "X @perplexity_ai",
-      "category": "🔥 X 社群熱議",
-      "published": "2026-05-04T05:57:21+08:00",
-      "summary": "\"Google External Ranking(TG:e10838).hps\" - Results on X | Live Posts & Updates&nbsp;&nbsp;x.com",
-      "body_text": "",
+      "title": "Check out what's new in Android 17",
+      "link": "https://blog.google/products-and-platforms/platforms/android/android-17-features",
+      "source": "Google Blog",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-17T02:00:00+08:00",
+      "summary": "Android 17 hero image",
+      "body_text": "Jun 16, 2026\nExplore the latest features in Android 17, including faster multitasking, improved creator tools and security enhancements.\nAndroid 17 is rolling out now to Pixel devices, bringing new multitasking tools like floating Bubbles, improved screen recording, and optimized gaming modes for foldables. You also get better privacy controls, including temporary location access and enhanced secu",
       "event_type": "earnings",
+      "publisher": "Google",
       "tickers": [
         "GOOGL"
       ],
@@ -349,37 +441,126 @@
       "guidance_direction": null
     },
     {
-      "title": "Weekend Round-Up: Apple's Record Quarter, Meta's Q1 Beat, Microsoft's AI Revenue Surge, Alphabet's Earnings Triumph And Spotify's Selloff. - x.com",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9mLXBHSTdGWXBCQXBMQTZ0YkZXTmRCdkRfNlZOaFFmcUVjUGkzNEVwa0xKNlYzcVZ4WTdfUDNEM3ZHQnJMT2lDUlpGMDVzb2lWWGNyTnFPcHhoYXE3eHc?oc=5",
-      "source": "X @satyanadella",
+      "title": "From pixels to planning: Earth AI for nature restoration",
+      "link": "https://research.google/blog/from-pixels-to-planning-earth-ai-for-nature-restoration",
+      "source": "Google Research",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-06-17T01:30:00+08:00",
+      "summary": "Climate & Sustainability",
+      "body_text": "Michelangelo Conserva, Research Scientist, and Charlotte Stanton, Senior Program Manager, Google Research\nWe developed a high-resolution deep learning framework to reveal fine-scale ecological features, like hedgerows and copses, that are typically invisible to standard satellite detection. This precise vector data offers a new pathway to address the climate and biodiversity crises on working land",
+      "event_type": "earnings",
+      "publisher": "",
+      "tickers": [
+        "GOOGL"
+      ],
+      "companies": [
+        "Google"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "\"They screwed us\": Personality clashes sent Anthropic's models offline",
+      "link": "https://simonwillison.net/2026/Jun/15/axios-clashes-anthropics",
+      "source": "Simon Willison",
+      "category": "🛠️ AI 工具與實戰",
+      "published": "2026-06-15T22:57:33+08:00",
+      "summary": "&quot;They screwed us&quot;: Personality clashes sent Anthropic&#x27;s models offline Lots of \"source familiar with the administration's thinking\" and \"source close to Anthropic\" in this Axios piece, which is the best collection of behind-the-scenes gossip I've seen about the US government export control Mythos/Fable story so far. Logan Graham (I lead the Frontier Red Team at Anthropic), Dave Orr (Head of Safeguards, previously a Director of Engineering at Google DeepMind), and blog favorite Nic",
+      "body_text": "\"They screwed us\": Personality clashes sent Anthropic's models offline . Lots of \"source familiar with the administration's thinking\" and \"source close to Anthropic\" in this Axios piece, which is the best collection of behind-the-scenes gossip I've seen about the US government export control Mythos/Fable story so far.\nLogan Graham ( I lead the Frontier Red Team at Anthropic ), Dave Orr (Head of Sa",
+      "event_type": "policy",
+      "publisher": "Simon Willison’s Weblog",
+      "tickers": [
+        "GOOGL"
+      ],
+      "companies": [
+        "Google"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Discoverability is broken because Google keeps 70%+ of its traffic from going on to open web (unlike - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VWlVLN0hzaFVzS1FJbjBJZlk4WlRhUk50Q29nNV9GLWZkVVNTLVM5NGdNSWJOeUdjSm9FNnhUS1NTXzEyU0V2dXl1aG5nekxKVkFtak9MMXBiTGE5Mnc2bA",
+      "source": "X @sundarpichai",
       "category": "🔥 X 社群熱議",
-      "published": "2026-05-04T05:00:01+08:00",
-      "summary": "Weekend Round-Up: Apple's Record Quarter, Meta's Q1 Beat, Microsoft's AI Revenue Surge, Alphabet's Earnings Triumph And Spotify's Selloff.&nbsp;&nbsp;x.com",
+      "published": "2026-06-15T06:32:00+08:00",
+      "summary": "Discoverability is broken because Google keeps 70%+ of its traffic from going on to open web (unlike&nbsp;&nbsp;x.com",
       "body_text": "",
       "event_type": "earnings",
+      "publisher": "Google News",
+      "tickers": [
+        "GOOGL"
+      ],
+      "companies": [
+        "Google"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "每日椽真：SpaceX世紀IPO重新定義科技估值邏輯 | 中國大灣區12吋晶圓廠拚擴產 | 華新科揭被動元件缺口看至2028",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000758723_TN86NMYD35B99C2PPLPQK",
+      "source": "DIGITIMES 半導體",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-15T05:54:36+08:00",
+      "summary": "近期Google在TPU產品要求擴大供應鏈多元性的消息持續傳出，除了幾乎已確定下一代產品將採用英特爾（Intel）EMIB封裝技術，近日最新消息則指出，Google在前段的晶圓製程也已打算找上三星電子（Samsung Electronics）支援，以此儘量擴大產能來源。三星電子（Samsung...",
+      "body_text": "近期Google在TPU產品要求擴大供應鏈多元性的消息持續傳出，除了幾乎已確定下一代產品將採用英特爾（Intel）EMIB封裝技術，近日最新消息則指出，Google在前段的晶圓製程也已打算找上三星電子（Samsung Electronics）支援，以此儘量 擴大產能來源 。\n三星電子（Samsung Electronics）、SK海力士（SK Hynix）加速擴大先進DRAM與高頻寬記憶體（HBM）產能，前段製程、先進封裝與檢測設備需求同步升溫，如TES、韓美半導體（Hanmi Semiconductor）、Techwing等南韓設備廠，陸續受惠於新一波 記憶體資本支出榮景 。\nAI算力基建浪潮崛起，被動元件市況供不應求，華新科總經理曾明燦表示，接單出貨比（B/B Ratio）持續看增，相較數週前法說會公布的1.2~1.3，已進一步提升至1.3~1.4，預期2026全年AI相關營收佔比可衝",
+      "event_type": "earnings",
+      "publisher": "DIGITIMES Inc.",
+      "tickers": [
+        "GOOGL"
+      ],
+      "companies": [
+        "Google"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Read Sundar Pichai’s 2026 Commencement Address at Stanford University",
+      "link": "https://blog.google/company-news/inside-google/message-ceo/stanford-commencement-speech-2026",
+      "source": "Google Blog",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-15T01:30:00+08:00",
+      "summary": "a gradient G",
+      "body_text": "Jun 14, 2026\nEditor’s note: Sundar Pichai gave the 2026 commencement speech at Stanford University on Sunday. Read a transcript of his remarks to graduates below.\nYour browser does not support the audio element.\nPresident Levin, Provost Martinez, Trustees, Senior Class Presidents – thank you for the invitation to address you today. And to the distinguished Class of 2026, congratulations!\nI must wa",
+      "event_type": "earnings",
+      "publisher": "Google",
+      "tickers": [
+        "GOOGL"
+      ],
+      "companies": [
+        "Google",
+        "Microsoft"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Apple’s new AI photo editing tools mostly work, for better and worse",
+      "link": "https://www.theverge.com/tech/949360/apple-ai-photo-edit-reframe-extend-clean-up-hands-on",
+      "source": "The Verge AI",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-06-13T20:00:00+08:00",
+      "summary": "The most popular camera in the world just got its first set of serious AI photo editing features, and I don't think any of us are ready. As far as AI photo editing goes, the new features in iOS 27 are pretty tame compared to what you can do on, say, Google's Pixel phones. But [&#8230;]",
+      "body_text": "Posts from this topic will be added to your daily email digest and your homepage feed.\nSee All Tech\nPosts from this topic will be added to your daily email digest and your homepage feed.\nSee All AI\nPosts from this topic will be added to your daily email digest and your homepage feed.\nSee All Apple\n﻿What is a photo, iOS 27 edition.\nPosts from this author will be added to your daily email digest and",
+      "event_type": "earnings",
+      "publisher": "The Verge",
       "tickers": [
         "AAPL",
-        "META",
-        "MSFT",
         "GOOGL"
       ],
       "companies": [
         "Apple",
-        "Meta",
-        "Microsoft",
-        "Alphabet"
+        "Google"
       ],
       "guidance_direction": null
     },
     {
-      "title": "Some websites have figured out how to outsmart Google's AI overview system, planting spam in the site's code to stealthily poison the AI summary. To get reliable information, people have to click on the actual search results instead. - x.com",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xOVlfVE1WYzBmVVg0RVA1RGlJc0RWaVBBZlZrYmhzWUtPNmh3N09fUmVFRXl4S1dwVkVKR2FKbHdrZ2pZaGVVMlFPNlFVT1VETjNKR2dTWVVIUEE",
-      "source": "X @sundarpichai",
-      "category": "🔥 X 社群熱議",
-      "published": "2026-05-04T05:00:01+08:00",
-      "summary": "Some websites have figured out how to outsmart Google's AI overview system, planting spam in the site's code to stealthily poison the AI summary. To get reliable information, people have to click on the actual search results instead.&nbsp;&nbsp;x.com",
-      "body_text": "",
+      "title": "Research into how AI can help users understand skin conditions",
+      "link": "https://research.google/blog/research-into-how-ai-can-help-users-understand-skin-conditions",
+      "source": "Google Research",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-06-13T01:52:00+08:00",
+      "summary": "Health & Bioscience",
+      "body_text": "Rory Sayres and Yun Liu, Research Scientists, Google Research\nWe present recent published findings on how dermatology AI tools may help laypeople with their own skin-related questions.\nMore than half of adults use the Internet for health information, and one-third turn to artificial intelligence (AI). However, access to information does not mean that it is easy to understand or correctly interpret",
       "event_type": "earnings",
+      "publisher": "",
       "tickers": [
         "GOOGL"
       ],
@@ -389,400 +570,35 @@
       "guidance_direction": null
     },
     {
-      "title": "🔎 Broadcom's latest moves in AI chip deals are making waves across the market. The stock surged from $314 to over $350, driven by expanded partnerships with Google, Meta, and Anthropic. Their AI revenue leaped 106% year-over-year, underlining the skyr - x.com",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85SjV6aXBnbWVDMS1rWS1ibkZkaC1Fd0g1LUFpM01paEJvdDA0YUxjR0lEVGRZV2NicGEya1oteXZaT3NnVjJ6RU1lNVlZSDk1OVNKNTByeDVXQi1hR0FfX2hqM3JiLW8?oc=5",
-      "source": "X @sundarpichai",
-      "category": "🔥 X 社群熱議",
-      "published": "2026-05-04T04:53:33+08:00",
-      "summary": "🔎 Broadcom's latest moves in AI chip deals are making waves across the market. The stock surged from $314 to over $350, driven by expanded partnerships with Google, Meta, and Anthropic. Their AI revenue leaped 106% year-over-year, underlining the skyr&nbsp;&nbsp;x.com",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "GOOGL",
-        "META"
-      ],
-      "companies": [
-        "Google",
-        "Meta"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "\"Google optimization promotion(TG:e10838).tjz\" - Results on X | Live Posts & Updates - x.com",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdmR2REpEeFhnZ0ZPZi1ELTNMbExDNGNiYjlwVUNQVnJMazJTdS01c2ZIbC11OHNnRExrRUVOemduMk1EMjhqdHZVTnBOakc1aEIyaXBsQVVWZVRZcUpWQll5UC1mTDdtb2lVZWMwei14eW0wR0Z2dTFTd0JjdEZSQ1daUjNGU2NlaGc?oc=5",
-      "source": "X @perplexity_ai",
-      "category": "🔥 X 社群熱議",
-      "published": "2026-05-04T04:43:39+08:00",
-      "summary": "\"Google optimization promotion(TG:e10838).tjz\" - Results on X | Live Posts & Updates&nbsp;&nbsp;x.com",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "GOOGL"
-      ],
-      "companies": [
-        "Google"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "\"Google optimiert SEO(TG:e10838).zsm\" - Results on X | Live Posts & Updates - x.com",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaXc2aHIwMG5faW1yLVlLaG0tNHpYcWU0bVlHTHNZMTIzbWJRdUFSRVQzVl9nQ0dVQWFjd2tFTS1Yc3ZnUHp0VlQ4ZExLVkh5TGUtQnRNcDhKQ25VTmhkeThOVWpobHQ4TlVsNjhpdXdBUjNBUmdQTHJDeXFuLXRjdG5n?oc=5",
-      "source": "X @lmstudio",
-      "category": "🔥 X 社群熱議",
-      "published": "2026-05-03T10:13:38+08:00",
-      "summary": "\"Google optimiert SEO(TG:e10838).zsm\" - Results on X | Live Posts & Updates&nbsp;&nbsp;x.com",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "GOOGL"
-      ],
-      "companies": [
-        "Google"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Skyrocketing component prices push Big Tech capex to record $725 billion — Microsoft alone attributes $25 billion of AI budget to increased memory and chip costs",
-      "link": "https://www.tomshardware.com/tech-industry/big-tech/microsoft-attributed-25-billion-of-its-record-ai-budget-to-memory-chip-costs",
-      "source": "Tom's Hardware",
+      "title": "Google TPU訂單大搬風　聯發科、Marvell、博通三分天下",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000758531_OGY4TIZG46VTKF0OXU3DV",
+      "source": "DIGITIMES 半導體",
       "category": "🔬 半導體與硬體",
-      "published": "2026-05-01T23:49:09+08:00",
-      "summary": "Google, Amazon, Microsoft, and Meta plan to spend a combined $725 billion on capital expenditure in 2026, a 77% increase over last year's record $410 billion.",
-      "body_text": "Meta cited the same pressure, raising its spending forecast by $10 billion. Google Cloud grew 63%.\nWhen you purchase through links on our site, we may earn an affiliate commission. Here’s how it works .\nGoogle , Amazon , Microsoft , and Meta plan to spend a combined $725 billion on capital expenditure in 2026, a 77% increase over last year's record $410 billion, according to first-quarter earnings",
+      "published": "2026-06-12T03:00:00+08:00",
+      "summary": "晶片設計大廠博通（Broadcom）在先前的財報會議上，公開承認博通不會接到所有Google的TPU訂單，這更另類證實，TPU現在已是多家廠商彼此競爭的重點項目。隨後博通執行長陳福陽在接受外媒專訪時直言，博通認...",
+      "body_text": "晶片設計大廠博通（Broadcom）在先前的財報會議上，公開承認博通不會接到所有Google的TPU訂單，這更另類證實，TPU現在已是多家廠商彼此競爭的重點項目。隨後博通執行長陳福陽在接受外媒專訪時直言，博通認定的主要競爭對手是N... 會員登入 【範例：user@company.com】 忘記密碼 | 重寄啟用信 記住帳號密碼 登入 ★ 若您是第一次使用會員資料庫，請先點選 【帳號啟用】 會員服務申請/試用 試用申請 產業研究諮詢 會員服務介紹 常見問題 申請專線： +886-02-87125398。 (週一至週五工作日9:00~18:00) 會員信箱： member@digitimes.com (一個工作日內將回覆您的來信) 訂閱DIGITIMES 行動版 會員服務申請/試用 申請專線： +886-02-87125398。 (週一至週五工作日9:00~18:00) 會員信箱： memb",
       "event_type": "earnings",
-      "tickers": [
-        "MSFT",
-        "META",
-        "GOOGL",
-        "AMZN"
-      ],
-      "companies": [
-        "Microsoft",
-        "Meta",
-        "Google",
-        "Amazon",
-        "Alphabet",
-        "NVIDIA",
-        "TSMC"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Meta sinks, Alphabet jumps as AI capex gap widens - MSN",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZjVuTUJTdjlfMmJuLURqUGNBcjRPUlBkeEZvNHZWMG93Z040YXgtYXNCYnpWbG5NNG96aG5uSmVHWDd0S0NhQ0ZaZDFELTk3UUpiUnNpMmxCMDZfXzZ5SUgzUE1qQkotZkpuSlFpaEFlaXM3MzJTcTMwSWV0VThCQzlYM01ZMjlCSkFxMTZtRHZHVVQ1MWQxYVJneUVQOEFyUkRPVlRGRnpfYzJESkhSazU4S2l4VDcyMWpGQTBvOHltNkYtWGc4T0s4Tnlia1NoNVNTQ25iQ3pXQUdvcFlZZHV3YXQ",
-      "source": "AI 產業化與投資信號",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-05-01T18:49:34+08:00",
-      "summary": "Meta sinks, Alphabet jumps as AI capex gap widens&nbsp;&nbsp;MSN",
-      "body_text": "",
-      "event_type": "capex",
-      "tickers": [
-        "META",
-        "GOOGL"
-      ],
-      "companies": [
-        "Meta",
-        "Alphabet"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Google cloud growth tops Microsoft and Amazon as all three beat estimates on AI demand",
-      "link": "https://www.cnbc.com/2026/04/30/google-microsoft-and-amazon-all-report-cloud-beats-in-earnings.html",
-      "source": "CNBC Business",
-      "category": "💰 財經與總經",
-      "published": "2026-05-01T04:00:59+08:00",
-      "summary": "Amazon, Google and Microsoft all reported better-than-expected first-quarter cloud results, signaling an acceleration of AI demand",
-      "body_text": "",
-      "event_type": "earnings",
+      "publisher": "DIGITIMES Inc.",
       "tickers": [
         "GOOGL",
-        "MSFT",
-        "AMZN"
+        "2454"
       ],
       "companies": [
         "Google",
-        "Microsoft",
-        "Amazon"
-      ],
-      "guidance_direction": "up"
-    },
-    {
-      "title": "Google, Microsoft, Meta, and Amazon capex spending to hit $725 billion in 2026, up 77% from last year — analyst says bear thesis is 'garbage'",
-      "link": "https://www.tomshardware.com/tech-industry/big-tech/big-techs-ai-spending-plans-reach-725-billion",
-      "source": "Tom's Hardware",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-04-30T21:18:23+08:00",
-      "summary": "Google, Amazon, Microsoft, and Meta collectively plan to spend $725 billion on capex in 2026, up 77% from last year's record $410 billion.",
-      "body_text": "",
-      "event_type": "capex",
-      "tickers": [
-        "GOOGL",
-        "MSFT",
-        "META",
-        "AMZN"
-      ],
-      "companies": [
-        "Google",
-        "Microsoft",
-        "Meta",
-        "Amazon"
+        "聯發科"
       ],
       "guidance_direction": null
     },
     {
-      "title": "The 'Prove It' Quarter: How Meta, Microsoft, Amazon, And Alphabet Backed AI Capex With Real Run Rates - Benzinga",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNa2tsNkFRSGVnRnZWTlZtaWhheG5KWkF1SjRTTFlLWGpnUDhiaHB2VmhVLVNvWjlNYzhfbkdPbUFkOEUzYUFRZjJ5R0RGUWFNdHNLQWE0Z2VXbjhlcXQ1MDdTWkctNnAxTEdPc2Z6U24xNGp3dy1CTVFvRWFHRm1PS0dkc1lobXVXbDAwVlVOdDR2UllqTE16SkVyQ2JrM19kSzdEYlQxMGNQbXhjMnFTVnRsdHFrQWJrV2JKNWg5eDVsMnNMMlFmcG9MdVBYNDl0ZV9wS0wtVVVpVnBxWFhJbFM5Rzl5djg?oc=5",
-      "source": "AI 產業化與投資信號",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-04-30T21:05:09+08:00",
-      "summary": "The 'Prove It' Quarter: How Meta, Microsoft, Amazon, And Alphabet Backed AI Capex With Real Run Rates&nbsp;&nbsp;Benzinga",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "META",
-        "MSFT",
-        "AMZN",
-        "GOOGL"
-      ],
-      "companies": [
-        "Meta",
-        "Microsoft",
-        "Amazon",
-        "Alphabet"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Tech Earnings Show AI Is Driving A Massive Spending Race",
-      "link": "https://www.bloomberg.com/news/videos/2026-04-30/tech-earnings-show-ai-is-driving-a-massive-spending-race-video",
-      "source": "Bloomberg Markets",
-      "category": "💰 財經與總經",
-      "published": "2026-04-30T08:38:14+08:00",
-      "summary": "Amazon, Meta, Microsoft and Google's quarterly earnings all tell the same story. AI demand is exploding, and it’s driving a massive spending race. Ed Ludlow reports. (Source: Bloomberg)",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "AMZN",
-        "META",
-        "MSFT",
-        "GOOGL"
-      ],
-      "companies": [
-        "Amazon",
-        "Meta",
-        "Microsoft",
-        "Google"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Why Alphabet won the Big Tech earnings night",
-      "link": "https://www.cnbc.com/2026/04/29/why-alphabet-won-the-big-tech-earnings-night.html",
-      "source": "CNBC Top News",
-      "category": "💰 財經與總經",
-      "published": "2026-04-30T07:23:54+08:00",
-      "summary": "Alphabet's cloud business is accelerating relative to competitors, analysts say",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "GOOGL"
-      ],
-      "companies": [
-        "Alphabet"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Alphabet revenue tops expectations on record quarter for cloud unit - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVGtaR1g4ZGZaM1lyUzIxZDJlQU0tWDlHaC1SLU1fYmZnNC1ndEVKdWdLXzZDTzRGMDVVM25FTE0yd1ZOZHR5Q3NCcTNaSTN1TDhVVDVTNVpxeUhKaV93MzJ2WmlONk1fTnM5OVc3b0t1YjNWZklCQUZ5X29mZnkwYWNxYTMyM2todk9QVnh6dTBmYS12bFNKS21uRkhUOWZ2eEtobFpQSHJzLUJYYW8wc0dwQVA2LTQ",
-      "source": "Reuters (Google News)",
-      "category": "🌏 地緣政治與科技政策",
-      "published": "2026-04-30T07:13:24+08:00",
-      "summary": "Alphabet revenue tops expectations on record quarter for cloud unit&nbsp;&nbsp;Reuters",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "GOOGL"
-      ],
-      "companies": [
-        "Alphabet"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Alphabet ups 2026 capex to as much as $190 billion, expects to 'significantly increase' in 2027",
-      "link": "https://www.cnbc.com/2026/04/29/alphabet-googl-q1-2026-earnings.html",
-      "source": "CNBC Top News",
-      "category": "💰 財經與總經",
-      "published": "2026-04-30T06:32:26+08:00",
-      "summary": "Alphabet reported first-quarter earnings, posting booming cloud revenue and upping its full-year capex spend to as much as $190 billion.",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "GOOGL"
-      ],
-      "companies": [
-        "Alphabet"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Google Cloud surpasses $20B, but says growth was capacity-constrained",
-      "link": "https://techcrunch.com/2026/04/29/google-cloud-surpasses-20b-but-says-growth-was-capacity-constrained",
-      "source": "TechCrunch AI",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-04-30T06:20:48+08:00",
-      "summary": "Google Cloud topped $20B in quarterly revenue for the first time, fueled by surging demand for AI. But capacity constraints mean it could have grown even faster.",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "GOOGL"
-      ],
-      "companies": [
-        "Google"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Alphabet Stock Jumps on Strong Earnings Report. It’s All About the Google Cloud. - Barron's",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONDhnVVFVZ0lqRHJIUEhieUxrbGRjd2dsMThtT3FXYTZCVEtHcllXQmlkZDJhTmpxcGU4Q0dVMTAzOExiUVh1YWhNekhJdWJLSkNacU9Md1NLTWpmSVcwZWdPRUtWdEdzTmVVR0xtcm5TUmJkLWRET0U5M0t5TWEtalVUM2M?oc=5",
-      "source": "Barron's (Google News)",
-      "category": "💰 財經與總經",
-      "published": "2026-04-30T06:12:00+08:00",
-      "summary": "Alphabet Stock Jumps on Strong Earnings Report. It’s All About the Google Cloud.&nbsp;&nbsp;Barron's",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "GOOGL"
-      ],
-      "companies": [
-        "Alphabet",
-        "Google"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Q1 2026 earnings call: Remarks from our CEO",
-      "link": "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q1-2026",
+      "title": "We’re bringing Walmart Connect to Display & Video 360.",
+      "link": "https://blog.google/products/marketingplatform/360/walmart-connect",
       "source": "Google Blog",
       "category": "🏢 科技廠動態",
-      "published": "2026-04-30T04:45:00+08:00",
-      "summary": "Read Sundar Pichai’s remarks during the Alphabet earnings call for Q1 2026.",
-      "body_text": "Apr 29, 2026\nYour browser does not support the audio element.\nEditor’s note: On today’s Q1 2026 earnings call, Google and Alphabet CEO Sundar Pichai recapped a terrific start to the year, with our AI investments and full-stack approach lighting up every part of the business. Below is an edited transcript of his remarks.\nIt was a terrific quarter for Alphabet. Our momentum was on full display at Cl",
+      "published": "2026-06-11T20:00:00+08:00",
+      "summary": "The new partnership will help brands reach high-intent shoppers through YouTube campaigns and measure their results.",
+      "body_text": "A new partnership between Google’s Display & Video 360 and Walmart Connect, announced today, will help advertisers reach high-intent shoppers through YouTube campaigns and measure their results with closed-loop measurement.\nBrands can now use audience insights from Walmart, the No. 1 U.S. omnichannel retailer 1 , and reach its 150 million weekly U.S. customers 2 through YouTube campaigns. They’ll ",
       "event_type": "earnings",
-      "tickers": [
-        "GOOGL"
-      ],
-      "companies": [
-        "Google",
-        "Alphabet"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Google Search queries hit an ‘all time high’ last quarter",
-      "link": "https://www.theverge.com/tech/920815/google-alphabet-q1-2026-earnings-sundar-pichai",
-      "source": "The Verge AI",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-04-30T04:28:11+08:00",
-      "summary": "Google Search queries hit an \"all time high\" in the first quarter of 2026, according to a statement from CEO Sundar Pichai published as part of Alphabet's earnings on Wednesday. \"Our AI investments and full stack approach are lighting up every part of the business,\" Pichai says. \"Search had a strong quarter with AI experiences [&#8230;]",
-      "body_text": "Posts from this topic will be added to your daily email digest and your homepage feed.\nSee All Tech\nPosts from this topic will be added to your daily email digest and your homepage feed.\nSee All AI\nPosts from this topic will be added to your daily email digest and your homepage feed.\nSee All Business\n﻿CEO Sundar Pichai also says that Google had its ‘strongest quarter ever’ for its consumer AI subs",
-      "event_type": "earnings",
-      "tickers": [
-        "GOOGL"
-      ],
-      "companies": [
-        "Google",
-        "Alphabet"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Traders brace for $800 billion in earnings-related stock movement",
-      "link": "https://www.cnbc.com/2026/04/29/traders-brace-for-800-billion-in-earnings-related-stock-movement.html",
-      "source": "CNBC Finance",
-      "category": "💰 財經與總經",
-      "published": "2026-04-30T01:24:27+08:00",
-      "summary": "Wenesday night is the main event for earnings season, with Alphabet, Amazon, Meta and Microsoft – four of the \"Magnificent Seven\" — set to report.",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "GOOGL",
-        "AMZN",
-        "META",
-        "MSFT"
-      ],
-      "companies": [
-        "Alphabet",
-        "Amazon",
-        "Meta",
-        "Microsoft"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Enjoy new ways to create, search and stream on Google TV",
-      "link": "https://blog.google/products-and-platforms/platforms/google-tv/enjoy-new-ways-to-create-search-and-stream-on-google-tv",
-      "source": "Google Blog",
-      "category": "🏢 科技廠動態",
-      "published": "2026-04-29T23:00:00+08:00",
-      "summary": "Image of a Google TV device displaying dynamic slideshows in a bright living room.",
-      "body_text": "Apr 29, 2026\nGoogle TV is rolling out new features to make your big screen feel more personalized and interactive. Discover AI tools to create playful images and videos, fun ways to style and showcase your Google Photos — and soon a brand-new home to watch short videos.\nOur latest Google TV updates bring new features that add a spark of creativity to your living room — and soon a new way to watch ",
-      "event_type": "earnings",
-      "tickers": [
-        "GOOGL"
-      ],
-      "companies": [
-        "Google"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Google is testing AI chatbot search for YouTube",
-      "link": "https://www.theverge.com/streaming/919441/google-ask-youtube-ai-chatbot-search",
-      "source": "The Verge AI",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-04-28T08:01:54+08:00",
-      "summary": "Google is trying out an AI Mode-like search experience for YouTube. The company is now testing \"a new way to search on YouTube that feels more like a conversation,\" with results pulling in things like longform videos, YouTube Shorts, and text about what you're searching for. The \"experiment\" is now available if you're a YouTube [&#8230;]",
-      "body_text": "Posts from this topic will be added to your daily email digest and your homepage feed.\nSee All Streaming\nPosts from this topic will be added to your daily email digest and your homepage feed.\nSee All AI\nPosts from this topic will be added to your daily email digest and your homepage feed.\nSee All News\n‘Ask YouTube’ is a new way to search that generates an AI Mode-like page of information.\n‘Ask You",
-      "event_type": "earnings",
-      "tickers": [
-        "GOOGL"
-      ],
-      "companies": [
-        "Google"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "【即時新聞】聯發科股價觸及2575元新高，Google TPU需求帶動ASIC營收比重躍升 - CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOemNMOC14UFkyZnNuSWhZVkRxLU1rbFJlclItRFNZR3pUR3MtZGFVNk5zZGxnU0FORkhVSElfU2M2UTZadnVlSWZrTVRsc2ZidVoyby0wR3hmcWJhTGNjTlZPenRYbU9fSm5WLXNuWWs5bXRwZVl3Y3gtR3B6N2ttdUY0WTl3bHhkeTZLazVCLXI?oc=5",
-      "source": "聯發科/MediaTek",
-      "category": "🏢 科技廠動態",
-      "published": "2026-04-28T06:10:03+08:00",
-      "summary": "【即時新聞】聯發科股價觸及2575元新高，Google TPU需求帶動ASIC營收比重躍升&nbsp;&nbsp;CMoney投資網誌",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "2454",
-        "GOOGL"
-      ],
-      "companies": [
-        "聯發科",
-        "Google"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "EU tells Google to open up AI on Android; Google says that's \"unwarranted intervention\"",
-      "link": "https://arstechnica.com/ai/2026/04/europe-could-force-google-to-open-android-to-other-ai-assistants",
-      "source": "Ars Technica AI",
-      "category": "🛠️ AI 工具與實戰",
-      "published": "2026-04-28T04:03:49+08:00",
-      "summary": "Gemini gets preferential treatment on Android, but maybe not for long (in Europe).",
-      "body_text": "Gemini gets preferential treatment on Android, but maybe not for long (in Europe).\nIn January, the European Commission began an initial investigation, known as a specification proceeding, into how Google has implemented AI in the Android operating system. The results are in, and the EU says Android needs to be more open, which is not surprising. Meanwhile, Google says this amounts to “unwarranted ",
-      "event_type": "earnings",
+      "publisher": "Google",
       "tickers": [
         "GOOGL"
       ],
@@ -794,294 +610,435 @@
   ],
   "general_news": [
     {
-      "title": "Android與iPhone用戶注意！RCS「端對端加密」訊息今起正式推出",
-      "link": "https://ec.ltn.com.tw/article/breakingnews/5433787",
-      "source": "自由時報 財經",
-      "category": "💰 財經與總經",
-      "published": "2026-05-12T09:56:58+08:00",
-      "summary": "Google宣布，Android與iPhone之間的RCS（RichCommunicationServices）訊息，已開始正式支援「端對端加密」（End-to-EndE...…",
+      "title": "#StockInNews | HCLTech partners with ServiceNow and Google Cloud to accelerate enterprise AI adoption and scale AI-powered business solutions #HCLTech #ServiceNow #GoogleCloud #AI #EnterpriseAI - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yU0lrNXdlMy1lMXRSbjQ1WmVWc04xQm9DVVl6S1R6dU0tU0xrWS05ZlFDdWVJeUVGMmQyNXdJUm5EVVM2Vk1iWVhDSnBFTWFUeVRyaDNhZkRJUjQwVlBF",
+      "source": "X @sundarpichai",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-25T11:26:55+08:00",
+      "summary": "#StockInNews | HCLTech partners with ServiceNow and Google Cloud to accelerate enterprise AI adoption and scale AI-powered business solutions #HCLTech #ServiceNow #GoogleCloud #AI #EnterpriseAI&nbsp;&nbsp;x.com",
       "event_type": "news",
+      "publisher": "Google News",
       "tickers": [
         "GOOGL"
+      ],
+      "companies": [
+        "Google"
       ]
     },
     {
-      "title": "Google says it likely thwarted effort by hacker group to use AI for 'mass exploitation event'",
-      "link": "https://www.cnbc.com/2026/05/11/google-thwarts-effort-hacker-group-use-ai-mass-exploitation-event.html",
-      "source": "CNBC Top News",
-      "category": "💰 財經與總經",
-      "published": "2026-05-12T05:13:21+08:00",
-      "summary": "Hackers are rapidly adopting AI to find previously unknown software flaws even without the help of Anthropic's powerful Mythos model.",
+      "title": "HCL TECHNOLOGIES: CO. EXPANDS COLLABORATION WITH GOOGLE CLOUD AND SERVICENOW TO SCALE ENTERPRISE AI; INTRODUCES AI SOLUTIONS ON GEMINI ENTERPRISE PLATFORM; FOCUSES ON REAL-WORLD ADOPTION AND INTE - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5fRHVscVRzTEdoMGluRTd6NTJCd2NVbTFpa1A3Y0lCVy0xdVV3MHR3OXFSMjd0SlhhMWFaaU50bjl4VHplczk5eF9Ea2ZNUzYxVUFuU3Zka2NIY1BrYkNVUVpR",
+      "source": "X @sundarpichai",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-25T11:22:28+08:00",
+      "summary": "HCL TECHNOLOGIES: CO. EXPANDS COLLABORATION WITH GOOGLE CLOUD AND SERVICENOW TO SCALE ENTERPRISE AI; INTRODUCES AI SOLUTIONS ON GEMINI ENTERPRISE PLATFORM; FOCUSES ON REAL-WORLD ADOPTION AND INTE&nbsp;&nbsp;x.com",
       "event_type": "news",
+      "publisher": "Google News",
       "tickers": [
         "GOOGL"
+      ],
+      "companies": [
+        "Google"
       ]
     },
     {
-      "title": "Hackers Used AI to Build a Zero-Day Exploit That Bypasses Two-Factor Authentication: Google",
-      "link": "https://decrypt.co/367477/hackers-ai-zero-day-exploit-google",
-      "source": "Decrypt",
-      "category": "💰 財經與總經",
-      "published": "2026-05-12T03:49:10+08:00",
-      "summary": "Cybercriminals used an AI model to find and weaponize a previously unknown software flaw, Google's threat team confirmed Monday.",
+      "title": "#JustIn | #HCLTech & #ServiceNow join forces to scale enterprise AI with Google Cloud - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9zVWNONXliQ1c4YW1aMkEzVVNIUUlhLUZOQVRmSjFscUE5SVNSbDRLTjA4eGp5b3lhS2pncXpmZzhVVjlybTlQR0FFVDdVY2l2Ny04M3Y5S0xQdDQ4RzA5RmZuRQ",
+      "source": "X @sundarpichai",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-25T11:16:39+08:00",
+      "summary": "#JustIn | #HCLTech & #ServiceNow join forces to scale enterprise AI with Google Cloud&nbsp;&nbsp;x.com",
       "event_type": "news",
+      "publisher": "Google News",
       "tickers": [
         "GOOGL"
+      ],
+      "companies": [
+        "Google"
       ]
     },
     {
-      "title": "生態系策略奏效　Alphabet市值距NVIDIA僅差4千億美元",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000754929_YSBL1P4S1HW6VQLUF6S80",
-      "source": "DIGITIMES AI應用",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-05-12T02:52:06+08:00",
-      "summary": "Alphabet憑藉生態系優勢，成功縮小與NVIDIA的市值差距，在短暫超越後雖有回落，目前差距已收窄至4,000億美元。綜合彭博、CNBC報導，Alphabet過去1年來累計漲幅達160%，截至上週5收盤，Alphabet市值為4.8兆美元，NVIDIA則為5....",
+      "title": "More on AI talent wars: Two more senior researchers are leaving Google for Anthropic, and Google shifted compute shortly before Noam Shazeer announced his move to OpenAI. Details from me, @nmasc_ and @rachelmetz, with help from @daveyalba and - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMMng2T2dfM2hSM1VXMi1QUzIyZU5zWmx3Tk5kNDM1VXFvb2h3R1pYUFlNQlY5RGx3YlI4eVVSOGhBTDgtd3VyT2w1Y2NvMjIyMlRHRk9Dd09qMHV0TVRCYmRB?oc=5",
+      "source": "X @sundarpichai",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-25T09:57:59+08:00",
+      "summary": "More on AI talent wars: Two more senior researchers are leaving Google for Anthropic, and Google shifted compute shortly before Noam Shazeer announced his move to OpenAI. Details from me, @nmasc_ and @rachelmetz, with help from @daveyalba and&nbsp;&nbsp;x.com",
       "event_type": "news",
+      "publisher": "",
       "tickers": [
+        "GOOGL"
+      ],
+      "companies": [
+        "Google"
+      ]
+    },
+    {
+      "title": "🌀 Because we are just under a week away now, I need to highlight the Atlantic coast to watch closely in the days to come. With the Google AI model in the spotlight this year, it has started showing some activity off the GA/FL/SC coast line for the middle to end of - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xa1B0a1F4ZkVLLTVDRHlZX0ZpVm90Y0N6NmxFYUgyYmpkeExreUE5X08waHU4TTV4WUw2NldscU5mUG9fRjlRMlh4eHVJeThhUEFQdG1qc0pjUTR2T3dN?oc=5",
+      "source": "X @sundarpichai",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-25T09:07:42+08:00",
+      "summary": "🌀 Because we are just under a week away now, I need to highlight the Atlantic coast to watch closely in the days to come. With the Google AI model in the spotlight this year, it has started showing some activity off the GA/FL/SC coast line for the middle to end of&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "GOOGL"
+      ],
+      "companies": [
+        "Google"
+      ]
+    },
+    {
+      "title": "I have to say, the days of me doing a \"Google Search\" are now long gone. For search, when I want anything related to current events, news, or super up-to-the-minute information, I use Grok. For research, when I want to really go deep into a subject, when I'm in - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB0V3BFUzBHM0drM3FUcFEtMkRwMENOMmtPdWpPQVc2LWo2aXVIV1IzeExpS0hMMzZpZlY5a1VTRjBjTW1DTWhoakJYcl9tY1hpczc5WjU3T0FsemVmclZZSDF5OA?oc=5",
+      "source": "X @xai",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-25T09:04:04+08:00",
+      "summary": "I have to say, the days of me doing a \"Google Search\" are now long gone. For search, when I want anything related to current events, news, or super up-to-the-minute information, I use Grok. For research, when I want to really go deep into a subject, when I'm in&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "GOOGL"
+      ],
+      "companies": [
+        "Google"
+      ]
+    },
+    {
+      "title": "電子時報：聯發科、Google深化合作關鍵就在SerDes，美台大廠皆加速推向448G - 富聯網",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRm15Z040Nkh6Yi1wOEViX1E4akcycU9xSFhVWE9MMjNhTkRKbjgyLVdoUE5mX0NXVVBEMkFpSUZwekpISjZZNmhOcGxZckdrU3pUMjJ1TVNNNFBIM3c4WUlXcDg3STUtUmo2MjhMYjVnSmg4V3NiYlRqdXRjR0loZEVjU3VsZktk",
+      "source": "聯發科/MediaTek",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-25T08:00:00+08:00",
+      "summary": "電子時報：聯發科、Google深化合作關鍵就在SerDes，美台大廠皆加速推向448G&nbsp;&nbsp;富聯網",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "2454",
+        "GOOGL"
+      ],
+      "companies": [
+        "聯發科",
+        "Google"
+      ]
+    },
+    {
+      "title": "HOLY SH*T… Google just dropped 5 new AI tools 🤯 Real-time voice translation. AI that builds reports for you. 3D worlds from one prompt. This feels like the future showed up early. Link in the comments. - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nclpMUkNpN2dRTWR3RVZRN1VSZS1fd193eEZGUGVYd3dDenQzTWVlZjE1ZlhCMmhkWDNFYjhsOGZNRmRZWFhwREF1UF9tR3dwaEFjYkk4R0NWaVpieDdGWFU4UzBoTHM?oc=5",
+      "source": "X @sundarpichai",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-25T07:20:57+08:00",
+      "summary": "HOLY SH*T… Google just dropped 5 new AI tools 🤯 Real-time voice translation. AI that builds reports for you. 3D worlds from one prompt. This feels like the future showed up early. Link in the comments.&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "GOOGL"
+      ],
+      "companies": [
+        "Google"
+      ]
+    },
+    {
+      "title": "Right sure but would you describe Amazon google meta or Microsoft as “young growth companies”? - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE51NFlRXzY3UU9jUXc4WW9neWJJaVJwRWRpWE50Ymd2d2ZaOHdndUdEUEx5X1dHcnU5aFdUa2MxVkhYRldKYWVaYTB2YjVHc0ZINVlyWHlSN1ZsT1cwdnc",
+      "source": "X @satyanadella",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-25T06:46:25+08:00",
+      "summary": "Right sure but would you describe Amazon google meta or Microsoft as “young growth companies”?&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "AMZN",
         "GOOGL",
-        "NVDA"
+        "META",
+        "MSFT"
+      ],
+      "companies": [
+        "Amazon",
+        "Google",
+        "Meta",
+        "Microsoft"
       ]
     },
     {
-      "title": "End-to-end encrypted RCS messaging begins rolling out today in beta",
-      "link": "https://www.apple.com/newsroom/2026/05/end-to-end-encrypted-rcs-messaging-begins-rolling-out-today-in-beta",
-      "source": "Apple Newsroom",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-12T01:10:35+08:00",
-      "summary": "Apple and Google collaborate with the GSMA to roll out end-to-end encrypted RCS messaging in beta, enhancing cross-platform communication security.",
-      "event_type": "news",
-      "tickers": [
-        "AAPL",
-        "GOOGL"
-      ]
-    },
-    {
-      "title": "End-to-end encrypted RCS messaging begins rolling out today for Android and iPhone users",
-      "link": "https://blog.google/products-and-platforms/platforms/android/android-ios-end-to-end-encrypted-rcs-messaging",
-      "source": "Google Blog",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-12T01:00:00+08:00",
-      "summary": "A woman texting on an Android phone with end-to-end encryption enabled",
-      "event_type": "news",
-      "tickers": [
-        "GOOGL"
-      ]
-    },
-    {
-      "title": "Google stopped a zero-day hack that it says was developed with AI",
-      "link": "https://www.theverge.com/tech/928007/google-ai-zero-day-exploit-stopped",
-      "source": "The Verge AI",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-05-12T00:09:42+08:00",
-      "summary": "For the first time, Google says it has spotted and stopped a zero-day exploit developed with AI. According to a report from Google Threat Intelligence Group (GTIG), \"prominent cyber crime threat actors\" were planning to use the vulnerability for a \"mass exploitation event\" that would have allowed them to bypass two-factor authentication on an unnamed [&#8230;]",
-      "event_type": "news",
-      "tickers": [
-        "GOOGL"
-      ]
-    },
-    {
-      "title": "Digitize your paper notes with Gemini.",
-      "link": "https://blog.google/innovation-and-ai/products/gemini-app/digitize-notes-gemini-study-guide",
-      "source": "Google Blog",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-12T00:00:00+08:00",
-      "summary": "Gemini can turn hundreds of pages of notes into study guides or flashcards — or organize a semester’s worth of learning.",
-      "event_type": "news",
-      "tickers": [
-        "GOOGL"
-      ]
-    },
-    {
-      "title": "Read our new report on AI-powered threats and our latest defenses.",
-      "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-threat-intelligence-group-report",
-      "source": "Google Blog",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-11T23:00:00+08:00",
-      "summary": "Learn more about how outside attackers are misusing AI, and what Google is doing to stop it.",
-      "event_type": "news",
-      "tickers": [
-        "GOOGL"
-      ]
-    },
-    {
-      "title": "The new AI-powered Google Finance is expanding to Europe.",
-      "link": "https://blog.google/products-and-platforms/products/search/ai-powered-google-finance-in-europe",
-      "source": "Google Blog",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-11T14:00:00+08:00",
-      "summary": "A screenshot of the AI-powered experience on Google Finance.",
-      "event_type": "news",
-      "tickers": [
-        "GOOGL"
-      ]
-    },
-    {
-      "title": "Google推出新Health應用程式　無螢幕健康手環同步登場",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000754891_KJY942RF8OOG692UHO5BY",
-      "source": "DIGITIMES AI應用",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-05-11T11:56:04+08:00",
-      "summary": "Google近日宣布，為提供用戶更好的體驗性，Fitbit應用程式將升級為Google Health應用程式，同時推出由Gemini驅動的個人健康教練Google Health Coach，Fitbit Premium訂閱服務則將更名為Google Health...",
-      "event_type": "news",
-      "tickers": [
-        "GOOGL"
-      ]
-    },
-    {
-      "title": "Google tweaks Chrome AI privacy wording, insists processing stays on-device",
-      "link": "https://www.theregister.com/ai-and-ml/2026/05/09/google-tweaks-chrome-ai-privacy-wording-insists-processing-stays-on-device/5237580",
-      "source": "The Register",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-05-10T01:57:11+08:00",
-      "summary": "Deletion of a longstanding privacy assurance sparks concerns",
-      "event_type": "news",
-      "tickers": [
-        "GOOGL"
-      ]
-    },
-    {
-      "title": "Broadcom shares jump after securing long-term AI chip and networking agreements with Google - MSN",
-      "link": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxOT3dOZ2g2bTE0SFQ2OFBLclljUjlLNUx4V05JMTFOZXRDYnZzcDZkTGo2MDlwSnNsYksxQU1abGNEaTVmaFZVV0ltWkUzYkRDNFhldk9idmxlejNHQmZ4aEh3LXl1aE02dTZwd0plekxlRlgwc3M4NkxUem96VmJ4WEhVMnFTT3RneGdMTmdLSEJQWFU1d0o5b2RoQnpMZHIzcDIzNVRucFJPLWY0TXp4MVdhV1lvenBGV1hydEx4RjJkZjlnTDZEYzBjbFlabWJROVpQd2k1VW04ZVBXXzl3YVJCOWZ1cHk2d2J0U21KcDZ4Xy1aSERjajZlaUxCWXRuZDdyUF84Zkh5Nmt6bnREYm1zRzFhWTFXa0VtT2w4WlVFWmFXSXlZQlItOWxXWXBQS2c5azVtYVEzbTZubnJYR2xBMThNTnNkZE85N19MVjFGUEdzZmxhNDhtakJoUEl2V2FFeUtNdjV5MEV5VGhkT1RNdGk3Vm5zeG1jYzVRbkRqNWJnd2dlVWtMMkFUTHI2d0JoUUpRTG0xaDg5LW9TR2NBc3F6MlpzSkp3LU9VU0dHdUNoc3NRUkVUaw",
-      "source": "Broadcom News",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-09T21:13:35+08:00",
-      "summary": "Broadcom shares jump after securing long-term AI chip and networking agreements with Google&nbsp;&nbsp;MSN",
-      "event_type": "news",
-      "tickers": [
-        "GOOGL"
-      ]
-    },
-    {
-      "title": "See what happens when creative legends use AI to make ads for small businesses.",
-      "link": "https://blog.google/company-news/inside-google/company-announcements/the-small-brief",
-      "source": "Google Blog",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-08T23:00:00+08:00",
-      "summary": "black and white card with headshots of susan credle, jayonta jenkins and tiffany rolfe",
-      "event_type": "news",
-      "tickers": [
-        "GOOGL"
-      ]
-    },
-    {
-      "title": "Google is testing an AI agent called Remy - Phandroid",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPT3FEc3pPWVR0TTh1d3RoUVczUDh4ZGI2eXl6SmRMWnFwOU0tUkNBYk1MNGN4RlEwbWRuUU81c2ZWRkVNVkxUYlJwaVd5eUp0VHpVNzIxQkRVNXZRLTYwaEdEREJINDBLa2xrWXNRX0k0UlNlMlZadzNpR3pYSXNRR9IBhgFBVV95cUxORlpQQmdFOUxxYmZuRER0aUdrVVFiUVJSaTNrenFIRmQtWUZvZTRmTzRVZE16dnI4Q1gzRElkTUppaTdWeEVOWGdUdnZJRHpzaVZzc1RCSVNycDM3QmdyUG9SZ2ZXUWVVX1B0bmE4RDFCT1JZcWZvOVdidjRKaUMtcFRkMl9ndw?oc=5",
-      "source": "AI 實戰落地（工具/流程）",
-      "category": "🛠️ AI 工具與實戰",
-      "published": "2026-05-08T09:21:06+08:00",
-      "summary": "Google is testing an AI agent called Remy&nbsp;&nbsp;Phandroid",
-      "event_type": "news",
-      "tickers": [
-        "GOOGL"
-      ]
-    },
-    {
-      "title": "Chrome Deleted Its Own Privacy Promise for Sneaky On-Device AI",
-      "link": "https://decrypt.co/367193/chrome-removes-privacy-claim-gemini-nano-google",
-      "source": "Decrypt",
-      "category": "💰 財經與總經",
-      "published": "2026-05-08T04:52:05+08:00",
-      "summary": "Chrome is quietly installing a 4GB AI on your devices. And now, its latest version has removed the disclosure that promised to keep your data off Google’s servers.",
-      "event_type": "news",
-      "tickers": [
-        "GOOGL"
-      ]
-    },
-    {
-      "title": "How to Disable Google's Gemini in Chrome",
-      "link": "https://www.wired.com/story/you-can-disable-gemini-in-chrome-if-its-freaking-you-out",
+      "title": "How to Opt Out of Google Search’s New AI Data Training Feature",
+      "link": "https://www.wired.com/story/how-to-opt-out-of-google-search-new-ai-data-training",
       "source": "Wired AI",
       "category": "🧠 AI 研究與突破",
-      "published": "2026-05-08T04:31:57+08:00",
-      "summary": "Chrome users were caught off guard by a 4-GB Google AI model baked into Chrome, sparking privacy concerns. The good news: You can easily uninstall it. The bad? You might not want to.",
+      "published": "2026-06-25T06:36:16+08:00",
+      "summary": "Google’s Search history update stores media uploads from your interactions, like images used in reverse image searches, for training its AI models.",
       "event_type": "news",
+      "publisher": "",
       "tickers": [
         "GOOGL"
+      ],
+      "companies": [
+        "Google"
       ]
     },
     {
-      "title": "Your AI Chatbot May Be Leaking Your Chats to Meta, TikTok and Google",
-      "link": "https://decrypt.co/367164/your-ai-chatbot-leaking-chats-meta-tiktok-google",
-      "source": "Decrypt",
-      "category": "💰 財經與總經",
-      "published": "2026-05-08T03:06:46+08:00",
-      "summary": "A new study finds ChatGPT, Claude, Grok, and Perplexity all share user data with third-party ad trackers—sometimes even when you say no to cookies.",
+      "title": "Google's distribution advantage is showing. Gemini has passed Perplexity as the second-largest AI referral source behind ChatGPT. As AI assistants become discovery channels, brands need visibility strategies that go beyond traditional search. #AI #SEO - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42M1BBckFWRUhvSmFXbGt5RTkxOU1uTHlDZFM4ZjhVenJCNTZwRVYxc2NhbGJrWURBLW1GOG5IOFY5ZkZVNUw3QjFQRDcwUk5KVklnb1MxMDJUSzJwY05r?oc=5",
+      "source": "X @perplexity_ai",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-25T06:06:16+08:00",
+      "summary": "Google's distribution advantage is showing. Gemini has passed Perplexity as the second-largest AI referral source behind ChatGPT. As AI assistants become discovery channels, brands need visibility strategies that go beyond traditional search. #AI #SEO&nbsp;&nbsp;x.com",
       "event_type": "news",
+      "publisher": "",
       "tickers": [
-        "META",
         "GOOGL"
+      ],
+      "companies": [
+        "Google"
       ]
     },
     {
-      "title": "This Teacher Appreciation Week, we’re celebrating educators who made a difference in our lives.",
-      "link": "https://blog.google/products-and-platforms/products/education/teacher-appreciation-week-videos",
-      "source": "Google Blog",
+      "title": "AI researchers continue to leave Google for its rivals",
+      "link": "https://techcrunch.com/2026/06/24/ai-researchers-continue-to-leave-google-for-its-rivals",
+      "source": "TechCrunch AI",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-06-25T05:42:07+08:00",
+      "summary": "Top AI researchers Jonas Adler and Alexander Pritzel are leaving Google for Anthropic, following departures from top scientists Noam Shazeer and John Jumper.",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "GOOGL"
+      ],
+      "companies": [
+        "Google"
+      ]
+    },
+    {
+      "title": "A24 Knows You’re Mad About the Google AI Collab",
+      "link": "https://www.wired.com/story/a24-knows-youre-mad-about-the-google-ai-collab",
+      "source": "Wired AI",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-06-25T05:05:51+08:00",
+      "summary": "Indie movie fans are upset about Google DeepMind’s $75 million investment in the studio, which comes as AI companies are deepening their influence in Hollywood.",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "GOOGL"
+      ],
+      "companies": [
+        "Google"
+      ]
+    },
+    {
+      "title": "聯發科、Google深化合作關鍵就在SerDes 美台大廠皆加速推向448G - DIGITIMES",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSLU9XSmtVSUI4TUxYSDYyWklNNUhZN2JGYUYtZjhoa3VGdXJMLUwxVDVacHBGSjk5YnMzSWU1VlpLeG92MGlwUk1xOE5iTm1LdTVVNUFHU19FbGt4QjhsSURhUi00M0Z0UnVOX0FRUzRBRG54Unc?oc=5",
+      "source": "聯發科/MediaTek",
       "category": "🏢 科技廠動態",
-      "published": "2026-05-08T00:00:00+08:00",
-      "summary": "To celebrate Teacher Appreciation Week, Googlers thanked the educators who inspired them to try new things.",
+      "published": "2026-06-25T03:00:00+08:00",
+      "summary": "聯發科、Google深化合作關鍵就在SerDes 美台大廠皆加速推向448G&nbsp;&nbsp;DIGITIMES",
       "event_type": "news",
+      "publisher": "",
       "tickers": [
+        "2454",
         "GOOGL"
+      ],
+      "companies": [
+        "聯發科",
+        "Google"
       ]
     },
     {
-      "title": "5 helpful tools from Google to keep your accounts safe",
-      "link": "https://blog.google/innovation-and-ai/technology/safety-security/world-password-day-2026",
-      "source": "Google Blog",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-08T00:00:00+08:00",
-      "summary": "A laptop sits against a blue background surrounded by safety and security-related icons. On the laptop screen is the letter G inside a blue shield.",
+      "title": "聯發科、Google深化合作關鍵就在SerDes　美台大廠皆加速推向448G",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000759747_92W6M42H595DNU6FL2KHY",
+      "source": "DIGITIMES 半導體",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-25T03:00:00+08:00",
+      "summary": "近期市場傳出，聯發科在特用晶片（ASIC）業務上，進一步深化和Google合作的相關消息，包括聯發科將根據既有產品代號「Humufish」的基礎，為Google額外開發一款升級版的「Triggerfish」產品，這有望讓聯發科...",
       "event_type": "news",
+      "publisher": "DIGITIMES Inc.",
       "tickers": [
+        "2454",
         "GOOGL"
+      ],
+      "companies": [
+        "聯發科",
+        "Google"
       ]
     },
     {
-      "title": "New AI-powered bidding and budgeting innovations in Search and Shopping",
-      "link": "https://blog.google/products/ads-commerce/bidding-budgeting-google-marketing-live-2026",
-      "source": "Google Blog",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-07T23:00:00+08:00",
-      "summary": "The Road To Google Marketing Live",
+      "title": "AI搜尋逆襲　Google霸主地位鬆動？",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000759763_6546ZKBT7L0EJP28LUEDM",
+      "source": "DIGITIMES AI應用",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-25T02:42:38+08:00",
+      "summary": "生成式AI熱潮延燒逾3年，Google的對手如每週安裝量暴增40%的DuckDuckGo、首度突破10億用戶的微軟（Microsoft）Bing，以及流量略有上升的ChatGPT，讓Google核心業務面臨巨大挑戰。據CNBC報導...",
       "event_type": "news",
+      "publisher": "DIGITIMES Inc.",
       "tickers": [
-        "GOOGL"
+        "GOOGL",
+        "MSFT"
+      ],
+      "companies": [
+        "Google",
+        "Microsoft"
       ]
     },
     {
-      "title": "Google unveils screenless Fitbit Air and Google Health app to replace Fitbit",
-      "link": "https://arstechnica.com/gadgets/2026/05/google-unveils-screenless-fitbit-air-and-google-health-app-to-replace-fitbit",
-      "source": "Ars Technica AI",
-      "category": "🛠️ AI 工具與實戰",
-      "published": "2026-05-07T22:00:50+08:00",
-      "summary": "The $100 Fitbit Air is available for preorder today.",
+      "title": "兩大頂尖AI研究員出走　DeepMind CEO：仍具人才優勢",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000759840_5PP7G5TA5H6MJXLG6XR6P",
+      "source": "DIGITIMES AI應用",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-25T02:37:17+08:00",
+      "summary": "近期頂尖人工智慧（AI）研究員接連出走，Google DeepMind執行長Demis Hassabis回應外界擔憂，強調人才流動很正常，DeepMind擁有業界規模最大的研究團隊，有自信Google在人才爭奪佔上風。據Semafor報導...",
       "event_type": "news",
+      "publisher": "",
       "tickers": [
         "GOOGL"
+      ],
+      "companies": [
+        "Google"
       ]
     },
     {
-      "title": "Google’s taking a big swing at AI health with the Fitbit Air",
-      "link": "https://www.theverge.com/gadgets/925458/google-health-fitbit-air-ai-coaching-wearables-fitness-trackers",
+      "title": "蘋果、Google評估導入中國記憶體　然三大現實障礙仍待突破",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000759722_BNP8SD5H1XXV9T3TNS1X6",
+      "source": "DIGITIMES 半導體",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-25T02:36:20+08:00",
+      "summary": "隨著AI需求暴增導致記憶體晶片供應短缺長期化，全球科技大廠正將目光轉向中國製半導體。然而，業界分析認為，科技大廠即便有意採用中國製晶片，要真正落實為供貨合約，仍面臨多項難以克服的現實限制。據韓媒首爾...",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "GOOGL"
+      ],
+      "companies": [
+        "Google"
+      ]
+    },
+    {
+      "title": "The Google Home Speaker sounds good and looks great — but it’s finicky",
+      "link": "https://www.theverge.com/gadgets/955537/google-home-smart-speaker-hands-on",
       "source": "The Verge AI",
       "category": "🧠 AI 研究與突破",
-      "published": "2026-05-07T22:00:00+08:00",
-      "summary": "It's a Whoop dupe. That was my first thought when I saw the new $99 Google Fitbit Air. You can hardly blame me. The band is screenless with a metallic fabric clasp. My eyes flickered between the Fitbit Air and my wrist, where I'm wearing a Whoop MG. Was I not seeing double? But as [&#8230;]",
+      "published": "2026-06-24T21:00:00+08:00",
+      "summary": "Right out of the box, the new Google Home Speaker passed a couple of important tests. Even with the volume at 100 percent and music blaring out of the speaker, it quickly ducked the audio and listened every time I said \"Hey, Google.\" In fact, in two days of testing, the speaker's three microphones haven't [&#8230;]",
       "event_type": "news",
+      "publisher": "",
       "tickers": [
         "GOOGL"
+      ],
+      "companies": [
+        "Google"
       ]
     },
     {
-      "title": "A new era for your wellness: Introducing the Google Health app",
-      "link": "https://blog.google/products-and-platforms/products/google-health/google-health-app",
+      "title": "Google Wallet makes TSA PreCheck Touchless ID available for more travelers",
+      "link": "https://blog.google/products-and-platforms/platforms/google-pay/google-wallet-tsa",
       "source": "Google Blog",
       "category": "🏢 科技廠動態",
-      "published": "2026-05-07T22:00:00+08:00",
-      "summary": "Google Health logo",
+      "published": "2026-06-24T21:00:00+08:00",
+      "summary": "Illustration of a woman walking through an airport with a suitcase",
       "event_type": "news",
+      "publisher": "Google",
       "tickers": [
         "GOOGL"
+      ],
+      "companies": [
+        "Google"
+      ]
+    },
+    {
+      "title": "AI需求兩年暴增逾330倍　智百特提優質算力新標準",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000759812_C077KAM52GMVZG19961DK",
+      "source": "DIGITIMES AI應用",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-24T15:46:50+08:00",
+      "summary": "AI需求在兩年內暴增逾330倍。根據Google公布的數據，每月AIToken生成量從約9.7兆，增至逾3.2千兆（quadrillion）。在全球AI算力需求以前所未見的速度攀升之際，AI基礎設施公司Zettabyte（智百特）主張，算...",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "GOOGL"
+      ],
+      "companies": [
+        "Google"
+      ]
+    },
+    {
+      "title": "Opportunity In Amazon Today Feels Similar To Google Last Year",
+      "link": "https://seekingalpha.com/article/4917168-opportunity-in-amazon-today-feels-similar-to-google-last-year?source=feed_all_articles",
+      "source": "Seeking Alpha Top Ideas",
+      "category": "📊 券商與分析師研究",
+      "published": "2026-06-24T09:00:00+08:00",
+      "summary": "",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "AMZN",
+        "GOOGL"
+      ],
+      "companies": [
+        "Amazon",
+        "Google"
+      ]
+    },
+    {
+      "title": "Through our partnership with @anyscalecompute, Ray Serve LLM on Google Kubernetes Engine now offers 5x higher throughput and 8x lower latency for distributed inference! Read more about scaling inference without the bottlenecks → goo.gle/4w50CXB - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iZThwVVNINVRvakFUUWNTTnlacUFySlRza281UUw3Y0JjeUdnUkpPZUZjUG5zbXpqaWtRTXJNZ0MyVE00Vkk1S1RQeGw4ZTJXWnk3OGxkNVpFVTF0YUdxNi1DWjlNbWM",
+      "source": "X @simonw",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-24T07:29:40+08:00",
+      "summary": "Through our partnership with @anyscalecompute, Ray Serve LLM on Google Kubernetes Engine now offers 5x higher throughput and 8x lower latency for distributed inference! Read more about scaling inference without the bottlenecks → goo.gle/4w50CXB&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "GOOGL"
+      ],
+      "companies": [
+        "Google"
+      ]
+    },
+    {
+      "title": "And we haven't even told you about: • Brain MAX app on every device • Infinite tools via MCP (Google Drive, GitHub, Salesforce, 100+) • Super Agents that work 24/7 • Real-time data crunching across your entire workspace - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wNkx5TGJPdlFjXzlwMGZtTF93ZnM5WW12a0p5bmpoX1c0RmdDT2gxX1M2Snl5V0dFQ1l3QTYxV1dZS0JCMjVUWVVWdnFSdk55Z2N3Qm4wakhPemZK",
+      "source": "X @swyx",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-24T07:08:27+08:00",
+      "summary": "And we haven't even told you about: • Brain MAX app on every device • Infinite tools via MCP (Google Drive, GitHub, Salesforce, 100+) • Super Agents that work 24/7 • Real-time data crunching across your entire workspace&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "GOOGL"
+      ],
+      "companies": [
+        "Google"
+      ]
+    },
+    {
+      "title": "Alphabet added to Dow Jones Industrial Average, replacing Verizon",
+      "link": "https://www.cnbc.com/2026/06/23/alphabet-verizon-dow-djia.html",
+      "source": "CNBC Top News",
+      "category": "💰 財經與總經",
+      "published": "2026-06-24T06:44:45+08:00",
+      "summary": "Alphabet will replace Verizon in the Dow Jones Industrial Average.",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "GOOGL"
+      ],
+      "companies": [
+        "Alphabet"
+      ]
+    },
+    {
+      "title": "street view grounding now available for google’s offline video models. can’t wait till you can do “spatial RAG” to load in the right panoramas to reference - suddenly large scale real world locations become movie sets! - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9oTnVEaGNuRkVZX2h5b0lYUlR6U3FGd3dCcUdTR19wNG1iNDNpWDcxM1F5M0VYWXRSenJFOFVvTnVfbFJNMWVGd1VnUGFXTHcyUXhBNmFWbkFQLTQ1MUEtX3JoVQ",
+      "source": "X @swyx",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-24T06:35:19+08:00",
+      "summary": "street view grounding now available for google’s offline video models. can’t wait till you can do “spatial RAG” to load in the right panoramas to reference - suddenly large scale real world locations become movie sets!&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "GOOGL"
+      ],
+      "companies": [
+        "Google"
       ]
     }
   ],
@@ -1219,16 +1176,20 @@
   },
   "co_mentions": [
     {
+      "ticker": "AMZN",
+      "count": 4
+    },
+    {
       "ticker": "META",
-      "count": 11
+      "count": 2
+    },
+    {
+      "ticker": "1706",
+      "count": 1
     },
     {
       "ticker": "MSFT",
-      "count": 8
-    },
-    {
-      "ticker": "AMZN",
-      "count": 6
+      "count": 1
     },
     {
       "ticker": "AAPL",
@@ -1239,5 +1200,5 @@
       "count": 1
     }
   ],
-  "generated_at": "2026-05-12T03:24:36Z"
+  "generated_at": "2026-06-25T04:13:04Z"
 }

@@ -1,0 +1,136 @@
+{
+  "ticker": "ONDS",
+  "market": "us",
+  "bundle": {
+    "market": "us",
+    "ticker": "ONDS",
+    "company_name": "Ondas Inc.",
+    "quarterly": {
+      "market": "us",
+      "ticker": "ONDS",
+      "company_name": "Ondas Inc.",
+      "cik": "0001646188",
+      "source_type": "sec-companyfacts",
+      "source_confidence": "official",
+      "form_type": "10-Q",
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-03-31",
+      "filed_at": "2026-05-15",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1646188/000121390026057859/ea0290102-10q_ondas.htm",
+      "report_kind": "quarterly",
+      "revenue": 50122000.0,
+      "monthly_revenue": null,
+      "net_income": 362796000.0,
+      "operating_income": -42671000.0,
+      "gross_profit": 24658000.0,
+      "gross_margin": 0.4919596185307849,
+      "operating_margin": -0.8513427237540402,
+      "eps_diluted": 0.56,
+      "operating_cash_flow": -51298000.0,
+      "capex": 1332000.0,
+      "free_cash_flow": -52630000.0,
+      "guidance_summary": "",
+      "filing_excerpt": "",
+      "payload_json": "{\"submissions\": {\"form_type\": \"10-Q\", \"filed_at\": \"2026-05-15\", \"period_end\": \"2026-03-31\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1646188/000121390026057859/ea0290102-10q_ondas.htm\"}, \"anchor_fact\": {\"start\": \"2026-01-01\", \"end\": \"2026-03-31\", \"val\": 50122000, \"accn\": \"0001213900-26-057859\", \"fy\": 2026, \"fp\": \"Q1\", \"form\": \"10-Q\", \"filed\": \"2026-05-15\", \"frame\": \"CY2026Q1\"}}"
+    },
+    "monthly_revenue": null,
+    "latest_transcript": null,
+    "recent_insider_summary": null,
+    "latest_13f": null,
+    "short_interest": null
+  },
+  "transcripts": [],
+  "insider": [],
+  "short_interest": [],
+  "holdings": [],
+  "recent_news": [],
+  "general_news": [
+    {
+      "title": "5 Best Robinhood Stocks Under $20 to Buy Now",
+      "link": "https://www.insidermonkey.com/blog/5-best-robinhood-stocks-under-20-to-buy-now-1776037",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-06-07T06:36:58+08:00",
+      "summary": "In this article, we will list the 5 Best Robinhood Stocks Under $20 to Buy Now. Please visit 10 Best Robinhood Stocks Under $20 to Buy Now if you would like to see the extended list and the methodology behind it. 5. Ondas Inc (NASDAQ:ONDS) Stock Price: $$13.22 Number of Hedge Fund Holders: 34 Stock [&#8230;]",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "ONDS"
+      ],
+      "companies": []
+    }
+  ],
+  "history": [
+    {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-03-31",
+      "filed_at": "2026-05-15",
+      "source_type": "sec-companyfacts",
+      "form_type": "10-Q",
+      "revenue": 50122000.0,
+      "monthly_revenue": null,
+      "net_income": 362796000.0,
+      "operating_income": -42671000.0,
+      "gross_profit": 24658000.0,
+      "eps_diluted": 0.56,
+      "operating_cash_flow": -51298000.0,
+      "capex": 1332000.0,
+      "free_cash_flow": -52630000.0,
+      "guidance_summary": ""
+    }
+  ],
+  "fundamentals": {
+    "ticker": "ONDS",
+    "market": "us",
+    "company_name": "Ondas Inc.",
+    "latest": {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "revenue": 50122000.0,
+      "gross_profit": 24658000.0,
+      "operating_income": -42671000.0,
+      "net_income": 362796000.0,
+      "eps": 0.56,
+      "fcf": -52630000.0,
+      "ocf": -51298000.0,
+      "capex": 1332000.0,
+      "gross_margin": 0.4919596185307849,
+      "op_margin": -0.8513427237540402,
+      "net_margin": 7.238258648896692,
+      "fcf_margin": -1.050037907505686,
+      "capex_intensity": 0.02657515661785244,
+      "rev_yoy": null,
+      "eps_yoy": null,
+      "op_income_yoy": null,
+      "rev_qoq": null,
+      "prior_rev_yoy": null,
+      "rev_yoy_accel": null
+    },
+    "history": [
+      {
+        "fiscal_year": 2026,
+        "fiscal_period": "Q1",
+        "revenue": 50122000.0,
+        "gross_profit": 24658000.0,
+        "operating_income": -42671000.0,
+        "net_income": 362796000.0,
+        "eps_diluted": 0.56,
+        "fcf": -52630000.0,
+        "ocf": -51298000.0,
+        "capex": 1332000.0,
+        "company_name": "Ondas Inc."
+      }
+    ],
+    "health": {
+      "tier": "warn",
+      "label": "警示",
+      "summary": "營益率 -85% 偏弱・FCF margin -105% 燒錢中",
+      "icon": "🔴",
+      "score": -2
+    }
+  },
+  "co_mentions": [],
+  "generated_at": "2026-06-25T04:13:11Z"
+}

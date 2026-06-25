@@ -1,0 +1,136 @@
+{
+  "ticker": "INGR",
+  "market": "us",
+  "bundle": {
+    "market": "us",
+    "ticker": "INGR",
+    "company_name": "Ingredion Inc",
+    "quarterly": {
+      "market": "us",
+      "ticker": "INGR",
+      "company_name": "Ingredion Inc",
+      "cik": "0001046257",
+      "source_type": "sec-companyfacts",
+      "source_confidence": "official",
+      "form_type": "10-Q",
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-03-31",
+      "filed_at": "2026-05-08",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1046257/000162828026032703/ingr-20260331.htm",
+      "report_kind": "quarterly",
+      "revenue": 1792000000.0,
+      "monthly_revenue": null,
+      "net_income": 142000000.0,
+      "operating_income": 203000000.0,
+      "gross_profit": 401000000.0,
+      "gross_margin": 0.22377232142857142,
+      "operating_margin": 0.11328125,
+      "eps_diluted": 2.22,
+      "operating_cash_flow": 33000000.0,
+      "capex": 110000000.0,
+      "free_cash_flow": -77000000.0,
+      "guidance_summary": "",
+      "filing_excerpt": "",
+      "payload_json": "{\"submissions\": {\"form_type\": \"10-Q\", \"filed_at\": \"2026-05-08\", \"period_end\": \"2026-03-31\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1046257/000162828026032703/ingr-20260331.htm\"}, \"anchor_fact\": {\"start\": \"2026-01-01\", \"end\": \"2026-03-31\", \"val\": 1792000000, \"accn\": \"0001628280-26-032703\", \"fy\": 2026, \"fp\": \"Q1\", \"form\": \"10-Q\", \"filed\": \"2026-05-08\", \"frame\": \"CY2026Q1\"}}"
+    },
+    "monthly_revenue": null,
+    "latest_transcript": null,
+    "recent_insider_summary": null,
+    "latest_13f": null,
+    "short_interest": null
+  },
+  "transcripts": [],
+  "insider": [],
+  "short_interest": [],
+  "holdings": [],
+  "recent_news": [],
+  "general_news": [
+    {
+      "title": "Jim Cramer Says Ingredion (INGR) Will Become an Ingredient Powerhouse After Tate & Lyle Deal",
+      "link": "https://www.insidermonkey.com/blog/jim-cramer-says-ingredion-will-become-an-ingredient-powerhouse-after-tate-lyle-deal-1785563",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-06-22T01:49:12+08:00",
+      "summary": "Ingredion Incorporated (NYSE:INGR) was among the stocks on Jim Cramer’s radar on Mad Money, as he advised investors to care about where a stock is going, not where it has been. Cramer noted the company’s latest acquisition announcement, as he commented: I want to talk to you about a consolidator that might not be getting [&#8230;]",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "INGR"
+      ],
+      "companies": []
+    }
+  ],
+  "history": [
+    {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-03-31",
+      "filed_at": "2026-05-08",
+      "source_type": "sec-companyfacts",
+      "form_type": "10-Q",
+      "revenue": 1792000000.0,
+      "monthly_revenue": null,
+      "net_income": 142000000.0,
+      "operating_income": 203000000.0,
+      "gross_profit": 401000000.0,
+      "eps_diluted": 2.22,
+      "operating_cash_flow": 33000000.0,
+      "capex": 110000000.0,
+      "free_cash_flow": -77000000.0,
+      "guidance_summary": ""
+    }
+  ],
+  "fundamentals": {
+    "ticker": "INGR",
+    "market": "us",
+    "company_name": "Ingredion Inc",
+    "latest": {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "revenue": 1792000000.0,
+      "gross_profit": 401000000.0,
+      "operating_income": 203000000.0,
+      "net_income": 142000000.0,
+      "eps": 2.22,
+      "fcf": -77000000.0,
+      "ocf": 33000000.0,
+      "capex": 110000000.0,
+      "gross_margin": 0.22377232142857142,
+      "op_margin": 0.11328125,
+      "net_margin": 0.07924107142857142,
+      "fcf_margin": -0.04296875,
+      "capex_intensity": 0.06138392857142857,
+      "rev_yoy": null,
+      "eps_yoy": null,
+      "op_income_yoy": null,
+      "rev_qoq": null,
+      "prior_rev_yoy": null,
+      "rev_yoy_accel": null
+    },
+    "history": [
+      {
+        "fiscal_year": 2026,
+        "fiscal_period": "Q1",
+        "revenue": 1792000000.0,
+        "gross_profit": 401000000.0,
+        "operating_income": 203000000.0,
+        "net_income": 142000000.0,
+        "eps_diluted": 2.22,
+        "fcf": -77000000.0,
+        "ocf": 33000000.0,
+        "capex": 110000000.0,
+        "company_name": "Ingredion Inc"
+      }
+    ],
+    "health": {
+      "tier": "watch",
+      "label": "觀望",
+      "summary": "營益率 11% 偏低・FCF margin -4% 燒錢中",
+      "icon": "🟡",
+      "score": -1
+    }
+  },
+  "co_mentions": [],
+  "generated_at": "2026-06-25T04:13:10Z"
+}

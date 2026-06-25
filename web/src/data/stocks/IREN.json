@@ -54,11 +54,10 @@
       "summary": "NVIDIA (NASDAQ: NVDA) and IREN Limited (NASDAQ: IREN) (“IREN”) today announced a strategic partnership to accelerate deployment of next-generation AI infrastructure.",
       "body_text": "NVIDIA (NASDAQ: NVDA) and IREN Limited (NASDAQ: IREN) (“IREN”) today announced a strategic partnership to accelerate deployment of next-generation AI infrastructure.\nThe partnership is intended to accelerate deployment of large-scale AI factories by combining NVIDIA’s DSX AI factory architecture with IREN’s expertise across power, land, data centers, GPU deployment and infrastructure operations.\nF",
       "event_type": "earnings",
+      "publisher": "NVIDIA Newsroom",
       "tickers": [
         "NVDA",
-        "IREN",
-        "1933",
-        "1934"
+        "IREN"
       ],
       "companies": [
         "NVIDIA"
@@ -66,7 +65,22 @@
       "guidance_direction": null
     }
   ],
-  "general_news": [],
+  "general_news": [
+    {
+      "title": "Leopold Aschenbrenne Latest AI Portfolio: IREN (IREN)",
+      "link": "https://www.insidermonkey.com/blog/leopold-aschenbrenne-latest-ai-portfolio-iren-iren-1787239",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-06-25T05:14:55+08:00",
+      "summary": "We just covered Leopold Aschenbrenner’s Situational Awareness Reveals Its 10 Under-The-Radar AI Stock Picks. IREN (NASDAQ:IREN) ranks #1 (see Situational Awareness Top 5 Under-The-Radar AI Stock Picks). Situational Awareness Stake Value: $401,036,064 IREN (NASDAQ:IREN) is one of the top holdings in Leopold Aschenbrenner’s Situational Awareness portfolio as of Q1 2026. The company is in the middle [&#8230;]",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "IREN"
+      ],
+      "companies": []
+    }
+  ],
   "history": [
     {
       "fiscal_year": 2026,
@@ -141,15 +155,7 @@
     {
       "ticker": "NVDA",
       "count": 1
-    },
-    {
-      "ticker": "1933",
-      "count": 1
-    },
-    {
-      "ticker": "1934",
-      "count": 1
     }
   ],
-  "generated_at": "2026-05-12T03:24:37Z"
+  "generated_at": "2026-06-25T04:13:06Z"
 }

@@ -54,6 +54,7 @@
       "summary": "Bitcoin canceled out the week's earlier losses to tease the highest BTC price weekly candle close since the end of January near $79,000.",
       "body_text": "Bitcoin canceled out the week's earlier losses to tease the highest BTC price weekly candle close since the end of January near $79,000.\nBitcoin (BTC) eyed $79,000 into Sunday’s weekly close as crypto markets continued to be guided by the US-Iran war.\nData from TradingView showed BTC/USD attempting to hold higher after cancelling out losses from earlier in the week.\nFinishing the week above $78,67",
       "event_type": "earnings",
+      "publisher": "Cointelegraph",
       "tickers": [
         "BTC"
       ],
@@ -70,10 +71,12 @@
       "published": "2026-04-06T08:43:48+08:00",
       "summary": "Current price of #Bitcoin, measured in United States #Dollars $BTC / $USD: 💵 $69,223.16&nbsp;&nbsp;x.com",
       "event_type": "news",
+      "publisher": "Google News",
       "tickers": [
         "BTC",
         "USD"
-      ]
+      ],
+      "companies": []
     },
     {
       "title": "Current price of #Bitcoin, measured in #Silver $BTC / $XAG: 🥈 920.558 oz - x.com",
@@ -83,10 +86,12 @@
       "published": "2026-04-05T08:43:54+08:00",
       "summary": "Current price of #Bitcoin, measured in #Silver $BTC / $XAG: 🥈 920.558 oz&nbsp;&nbsp;x.com",
       "event_type": "news",
+      "publisher": "Google News",
       "tickers": [
         "BTC",
         "XAG"
-      ]
+      ],
+      "companies": []
     },
     {
       "title": "🟠 Charles Schwab expands into direct #Bitcoin trading. The firm is launching 'Schwab Crypto,' allowing clients to buy and sell $BTC directly. 💸 This move brings them into direct competition with Robinhood and Coinbase for retail investors. - x.com",
@@ -96,9 +101,11 @@
       "published": "2026-04-04T05:02:40+08:00",
       "summary": "🟠 Charles Schwab expands into direct #Bitcoin trading. The firm is launching 'Schwab Crypto,' allowing clients to buy and sell $BTC directly. 💸 This move brings them into direct competition with Robinhood and Coinbase for retail investors.&nbsp;&nbsp;x.com",
       "event_type": "news",
+      "publisher": "Google News",
       "tickers": [
         "BTC"
-      ]
+      ],
+      "companies": []
     },
     {
       "title": "🚨 UPDATE: Bitcoin buying is failing to offset a wave of selling by large holders, with $BTC trading at $68,217 and down 22% year to date, per Bloomberg. - x.com",
@@ -108,9 +115,11 @@
       "published": "2026-04-02T07:40:50+08:00",
       "summary": "🚨 UPDATE: Bitcoin buying is failing to offset a wave of selling by large holders, with $BTC trading at $68,217 and down 22% year to date, per Bloomberg.&nbsp;&nbsp;x.com",
       "event_type": "news",
+      "publisher": "Google News",
       "tickers": [
         "BTC"
-      ]
+      ],
+      "companies": []
     },
     {
       "title": "Quantum risk resurfaces for $BTC just as Iran war macro pressure sends it below $67K. Crypto Daybook Americas, presented by @Nexo. - x.com",
@@ -120,9 +129,11 @@
       "published": "2026-04-01T05:00:24+08:00",
       "summary": "Quantum risk resurfaces for $BTC just as Iran war macro pressure sends it below $67K. Crypto Daybook Americas, presented by @Nexo.&nbsp;&nbsp;x.com",
       "event_type": "news",
+      "publisher": "",
       "tickers": [
         "BTC"
-      ]
+      ],
+      "companies": []
     }
   ],
   "history": [
@@ -196,5 +207,5 @@
     }
   },
   "co_mentions": [],
-  "generated_at": "2026-05-12T03:24:37Z"
+  "generated_at": "2026-06-25T04:13:07Z"
 }

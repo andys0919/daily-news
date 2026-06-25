@@ -1,0 +1,136 @@
+{
+  "ticker": "QURE",
+  "market": "us",
+  "bundle": {
+    "market": "us",
+    "ticker": "QURE",
+    "company_name": "uniQure N.V.",
+    "quarterly": {
+      "market": "us",
+      "ticker": "QURE",
+      "company_name": "uniQure N.V.",
+      "cik": "0001590560",
+      "source_type": "sec-companyfacts",
+      "source_confidence": "official",
+      "form_type": "10-Q",
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-03-31",
+      "filed_at": "2026-05-05",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1590560/000110465926055250/qure-20260331x10q.htm",
+      "report_kind": "quarterly",
+      "revenue": 3562000.0,
+      "monthly_revenue": null,
+      "net_income": -53535000.0,
+      "operating_income": -45720000.0,
+      "gross_profit": null,
+      "gross_margin": null,
+      "operating_margin": -12.83548568220101,
+      "eps_diluted": -0.85,
+      "operating_cash_flow": -38243000.0,
+      "capex": 140000.0,
+      "free_cash_flow": -38383000.0,
+      "guidance_summary": "The Company is committed to conducting the confirmatory study without delay and expects to further align with the FDA on the details of such a study prior to BLA submission.",
+      "filing_excerpt": "The Company is committed to conducting the confirmatory study without delay and expects to further align with the FDA on the details of such a study prior to BLA submission.",
+      "payload_json": "{\"submissions\": {\"form_type\": \"10-Q\", \"filed_at\": \"2026-05-05\", \"period_end\": \"2026-03-31\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1590560/000110465926055250/qure-20260331x10q.htm\"}, \"anchor_fact\": {\"start\": \"2026-01-01\", \"end\": \"2026-03-31\", \"val\": 3562000, \"accn\": \"0001104659-26-055250\", \"fy\": 2026, \"fp\": \"Q1\", \"form\": \"10-Q\", \"filed\": \"2026-05-05\", \"frame\": \"CY2026Q1\"}}"
+    },
+    "monthly_revenue": null,
+    "latest_transcript": null,
+    "recent_insider_summary": null,
+    "latest_13f": null,
+    "short_interest": null
+  },
+  "transcripts": [],
+  "insider": [],
+  "short_interest": [],
+  "holdings": [],
+  "recent_news": [],
+  "general_news": [
+    {
+      "title": "UniQure (QURE) Soars 78% on AMT-130 Progress",
+      "link": "https://www.insidermonkey.com/blog/uniqure-soars-78-on-amt-130-progress-1784058",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-06-18T08:08:48+08:00",
+      "summary": "UniQure NV (NASDAQ:QURE) is one of the 10 Stocks Making Investors Richer. UniQure skyrocketed by 78.44 percent on Wednesday to finish at $48.16 apiece as investors gobbled up shares after the Food and Drug Administration (FDA) approved the analyses from its AMT-130 clinical study, paving the way for the submission of a biologics license application [&#8230;]",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "QURE"
+      ],
+      "companies": []
+    }
+  ],
+  "history": [
+    {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-03-31",
+      "filed_at": "2026-05-05",
+      "source_type": "sec-companyfacts",
+      "form_type": "10-Q",
+      "revenue": 3562000.0,
+      "monthly_revenue": null,
+      "net_income": -53535000.0,
+      "operating_income": -45720000.0,
+      "gross_profit": null,
+      "eps_diluted": -0.85,
+      "operating_cash_flow": -38243000.0,
+      "capex": 140000.0,
+      "free_cash_flow": -38383000.0,
+      "guidance_summary": "The Company is committed to conducting the confirmatory study without delay and expects to further align with the FDA on the details of such a study prior to BLA submission."
+    }
+  ],
+  "fundamentals": {
+    "ticker": "QURE",
+    "market": "us",
+    "company_name": "uniQure N.V.",
+    "latest": {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "revenue": 3562000.0,
+      "gross_profit": null,
+      "operating_income": -45720000.0,
+      "net_income": -53535000.0,
+      "eps": -0.85,
+      "fcf": -38383000.0,
+      "ocf": -38243000.0,
+      "capex": 140000.0,
+      "gross_margin": null,
+      "op_margin": -12.83548568220101,
+      "net_margin": -15.029477821448625,
+      "fcf_margin": -10.775687815833802,
+      "capex_intensity": 0.039303761931499155,
+      "rev_yoy": null,
+      "eps_yoy": null,
+      "op_income_yoy": null,
+      "rev_qoq": null,
+      "prior_rev_yoy": null,
+      "rev_yoy_accel": null
+    },
+    "history": [
+      {
+        "fiscal_year": 2026,
+        "fiscal_period": "Q1",
+        "revenue": 3562000.0,
+        "gross_profit": null,
+        "operating_income": -45720000.0,
+        "net_income": -53535000.0,
+        "eps_diluted": -0.85,
+        "fcf": -38383000.0,
+        "ocf": -38243000.0,
+        "capex": 140000.0,
+        "company_name": "uniQure N.V."
+      }
+    ],
+    "health": {
+      "tier": "warn",
+      "label": "警示",
+      "summary": "營益率 -1284% 偏弱・FCF margin -1078% 燒錢中",
+      "icon": "🔴",
+      "score": -2
+    }
+  },
+  "co_mentions": [],
+  "generated_at": "2026-06-25T04:13:11Z"
+}

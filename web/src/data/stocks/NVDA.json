@@ -13,26 +13,26 @@
       "source_type": "sec-companyfacts",
       "source_confidence": "official",
       "form_type": "10-Q",
-      "fiscal_year": 2026,
-      "fiscal_period": "Q3",
-      "period_end": "2025-10-26",
-      "filed_at": "2025-11-19",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/nvda-20251026.htm",
+      "fiscal_year": 2027,
+      "fiscal_period": "Q1",
+      "period_end": "2026-04-26",
+      "filed_at": "2026-05-20",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm",
       "report_kind": "quarterly",
-      "revenue": 147811000000.0,
+      "revenue": 81615000000.0,
       "monthly_revenue": null,
-      "net_income": 77107000000.0,
-      "operating_income": 86088000000.0,
-      "gross_profit": 102370000000.0,
-      "gross_margin": 0.692573624425787,
-      "operating_margin": 0.5824194410429535,
-      "eps_diluted": 3.14,
-      "operating_cash_flow": 66530000000.0,
-      "capex": 790000000.0,
-      "free_cash_flow": 65740000000.0,
+      "net_income": 58321000000.0,
+      "operating_income": 53536000000.0,
+      "gross_profit": 61157000000.0,
+      "gross_margin": 0.749335293757275,
+      "operating_margin": 0.6559578508852539,
+      "eps_diluted": 2.39,
+      "operating_cash_flow": 50344000000.0,
+      "capex": 1100000000.0,
+      "free_cash_flow": 49244000000.0,
       "guidance_summary": "",
       "filing_excerpt": "",
-      "payload_json": "{\"submissions\": {\"form_type\": \"10-Q\", \"filed_at\": \"2025-11-19\", \"period_end\": \"2025-10-26\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/nvda-20251026.htm\"}, \"anchor_fact\": {\"start\": \"2025-01-27\", \"end\": \"2025-10-26\", \"val\": 147811000000, \"accn\": \"0001045810-25-000230\", \"fy\": 2026, \"fp\": \"Q3\", \"form\": \"10-Q\", \"filed\": \"2025-11-19\"}}"
+      "payload_json": "{\"submissions\": {\"form_type\": \"10-Q\", \"filed_at\": \"2026-05-20\", \"period_end\": \"2026-04-26\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm\"}, \"anchor_fact\": {\"start\": \"2026-01-26\", \"end\": \"2026-04-26\", \"val\": 81615000000, \"accn\": \"0001045810-26-000052\", \"fy\": 2027, \"fp\": \"Q1\", \"form\": \"10-Q\", \"filed\": \"2026-05-20\", \"frame\": \"CY2026Q1\"}}"
     },
     "monthly_revenue": null,
     "latest_transcript": null,
@@ -46,15 +46,17 @@
   "holdings": [],
   "recent_news": [
     {
-      "title": "【漫圖秒懂】受中美雙重夾擊　黃仁勳：放棄中國市場缺乏戰略意義",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000754276_71Z3EYMY6KJ7KT7UAF0X6",
-      "source": "DIGITIMES AI應用",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-05-12T02:12:37+08:00",
-      "summary": "NVIDIA執行長黃仁勳近日透露，受美國出口管制與中國本土供應商崛起的雙重打擊，NVIDIA在中國AI加速器市場的市佔率已由過往的絕對領先慘跌至0%。黃仁勳警告，放棄中國如此規模的市場在戰略上並無意義。為因應地緣政治挑戰並維持長期競爭力，他呼籲美國政府應採取更開放的人才政策，並宣布NVIDIA已承諾投入5...",
+      "title": "Everyone talks about Nvidia but Micron just revealed the next phase of the AI trade. Phase 3. $MU reported $41.46B in revenue. One year ago, it did $9.3B. That's more than 4x growth in 12 months. Micron also projected about $50B in revenue next quarter. Th - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ENkpNM3R6aDVUWV8xeWJ5M180TFlIajBKWTVVMjhLQVk4TFlrNTkzdml6ZkZTVWVObzI1WGd3MmNjMVB1Mnc5YjdkOHhQX1dXbFdxUlNqSGhBZ3drMk9oQXFrYkR2eDA",
+      "source": "X @NVIDIA",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-25T06:57:01+08:00",
+      "summary": "Everyone talks about Nvidia but Micron just revealed the next phase of the AI trade. Phase 3. $MU reported $41.46B in revenue. One year ago, it did $9.3B. That's more than 4x growth in 12 months. Micron also projected about $50B in revenue next quarter. Th&nbsp;&nbsp;x.com",
       "body_text": "",
-      "event_type": "policy",
+      "event_type": "earnings",
+      "publisher": "Google News",
       "tickers": [
+        "MU",
         "NVDA"
       ],
       "companies": [
@@ -63,36 +65,39 @@
       "guidance_direction": null
     },
     {
-      "title": "NVIDIA and IREN Announce Strategic Partnership to Accelerate Deployment of up to 5 Gigawatts of AI Infrastructure",
-      "link": "https://nvidianews.nvidia.com/news/nvidia-and-iren-announce-strategic-partnership-to-accelerate-deployment-of-up-to-5-gigawatts-of-ai-infrastructure",
+      "title": "NVIDIA and AWS Collaborate to Bring AI to Production at Scale",
+      "link": "https://blogs.nvidia.com/blog/nvidia-aws-ai-production-scale",
       "source": "NVIDIA Newsroom",
       "category": "🏢 科技廠動態",
-      "published": "2026-05-08T04:34:00+08:00",
-      "summary": "NVIDIA (NASDAQ: NVDA) and IREN Limited (NASDAQ: IREN) (“IREN”) today announced a strategic partnership to accelerate deployment of next-generation AI infrastructure.",
-      "body_text": "NVIDIA (NASDAQ: NVDA) and IREN Limited (NASDAQ: IREN) (“IREN”) today announced a strategic partnership to accelerate deployment of next-generation AI infrastructure.\nThe partnership is intended to accelerate deployment of large-scale AI factories by combining NVIDIA’s DSX AI factory architecture with IREN’s expertise across power, land, data centers, GPU deployment and infrastructure operations.\nF",
+      "published": "2026-06-24T08:05:37+08:00",
+      "summary": "Building AI systems at scale is demanding, requiring low-latency inference, fast vector search, strong GPU price-performance and infrastructure that can grow without multiplying operational complexity. NVIDIA’s latest work with Amazon Web Services (AWS) addresses each of those constraints. Across Amazon OpenSearch and Amazon EC2, NVIDIA AI infrastructure is giving enterprises more practical paths to deploy […]",
+      "body_text": "Share This Article\nX\nFacebook\nLinkedIn\nCopy link\nBuilding AI systems at scale is demanding, requiring low-latency inference, fast vector search, strong GPU price-performance and infrastructure that can grow without multiplying operational complexity.\nNVIDIA’s latest work with Amazon Web Services (AWS) addresses each of those constraints. Across Amazon OpenSearch and Amazon EC2, NVIDIA AI infrastru",
       "event_type": "earnings",
+      "publisher": "NVIDIA Blog",
       "tickers": [
+        "4500",
         "NVDA",
-        "IREN",
-        "1933",
-        "1934"
+        "AMZN"
       ],
       "companies": [
-        "NVIDIA"
+        "NVIDIA",
+        "Amazon",
+        "Meta"
       ],
       "guidance_direction": null
     },
     {
-      "title": "Linked and Loaded: Gaijin Single Sign-On Now Available on GeForce NOW",
-      "link": "https://blogs.nvidia.com/blog/geforce-now-thursday-gaijin-sso",
-      "source": "NVIDIA Newsroom",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-07T21:00:27+08:00",
-      "summary": "Less typing, more tanking. Faster logins mean more time in the gaming action — and this week provides GeForce NOW members with a smoother path straight into the battlefield. Cloud gaming is all about instant access to titles across devices, and the latest GeForce NOW update removes another layer for members jumping into their Gaijin […]",
-      "body_text": "Share This Article\nX\nFacebook\nLinkedIn\nCopy link\nLess typing, more tanking.\nFaster logins mean more time in the gaming action — and this week provides GeForce NOW members with a smoother path straight into the battlefield.\nCloud gaming is all about instant access to titles across devices, and the latest GeForce NOW update removes another layer for members jumping into their Gaijin libraries from a",
+      "title": "$CBRS had a good print but calling it an “Nvidia challenger” still feels aggressive with FY26 growth guided at 69%. $NVDA is ~425x larger on revenue, growing faster and doing it with 64% operating margins. Remind me why Nvidia should trade below the ma - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10Yk9NZjQtaHp3aFNMRk9PVVRxWndKZG1HRC1SMWNXRFRJcml3Rkg1RzZGREpRUUdoMVlYWThST1BDdkVoejBfSHZGZ2NFM2g1ODRKSUxDWkoyNF9yeHRCMmRYVlZBUQ",
+      "source": "X @NVIDIA",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-24T05:17:36+08:00",
+      "summary": "$CBRS had a good print but calling it an “Nvidia challenger” still feels aggressive with FY26 growth guided at 69%. $NVDA is ~425x larger on revenue, growing faster and doing it with 64% operating margins. Remind me why Nvidia should trade below the ma&nbsp;&nbsp;x.com",
+      "body_text": "",
       "event_type": "earnings",
+      "publisher": "Google News",
       "tickers": [
-        "5080",
+        "CBRS",
         "NVDA"
       ],
       "companies": [
@@ -101,52 +106,90 @@
       "guidance_direction": null
     },
     {
-      "title": "NVIDIA Spectrum-X — the Open, AI-Native Ethernet Fabric — Sets the Standard for Gigascale AI, Now With MRC",
-      "link": "https://blogs.nvidia.com/blog/spectrum-x-ethernet-mrc",
+      "title": "NVIDIA Announces BioNeMo Agent Toolkit — Tools for Agents to Accelerate Scientific Discovery",
+      "link": "https://nvidianews.nvidia.com/news/nvidia-launches-bionemo-agent-toolkit-giving-ai-agents-the-tools-to-accelerate-scientific-discovery",
       "source": "NVIDIA Newsroom",
       "category": "🏢 科技廠動態",
-      "published": "2026-05-06T19:30:20+08:00",
-      "summary": "The race to build the world’s most powerful AI factories demands networking that keeps pace with the ambitions of AI itself. NVIDIA Spectrum-X Ethernet scale-out infrastructure stands at the forefront of that race as the most advanced AI networking technology available today, deployed by industry leaders who can’t afford to compromise on performance, resilience or […]",
-      "body_text": "Share This Article\nX\nFacebook\nLinkedIn\nCopy link\nThe race to build the world’s most powerful AI factories demands networking that keeps pace with the ambitions of AI itself.\nNVIDIA Spectrum-X Ethernet scale-out infrastructure stands at the forefront of that race as the most advanced AI networking technology available today, deployed by industry leaders who can’t afford to compromise on performance",
+      "published": "2026-06-23T21:00:00+08:00",
+      "summary": "NVIDIA today announced NVIDIA BioNeMo Agent Toolkit, which provides domain-specific tools and skills for the agentic life sciences era.",
+      "body_text": "BIO —NVIDIA today announced NVIDIA BioNeMo Agent Toolkit, which provides domain-specific tools and skills for the agentic life sciences era.\nIncluding more than a decade’s worth of NVIDIA life sciences libraries, tools and open models, the toolkit enables AI agents, scientists and labs to work together by gathering evidence, reasoning across findings, running computational experiments and recommen",
       "event_type": "earnings",
+      "publisher": "NVIDIA Newsroom",
+      "tickers": [
+        "NVDA"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "NVIDIA Powers Over 400 of the World’s 500 Fastest Supercomputers",
+      "link": "https://blogs.nvidia.com/blog/top500-green500-supercomputers-isc-2026",
+      "source": "NVIDIA Newsroom",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-23T17:00:38+08:00",
+      "summary": "News Highlights: NVIDIA technology runs 81% of the TOP500 and 90% of the systems new to the list. 26 systems on the TOP500 adopted the NVIDIA Grace CPU, up eight from the previous list. The top eight systems on the Green500 run on NVIDIA GPUs and nine of the top 10 use NVIDIA technologies. No. […]",
+      "body_text": "Share This Article\nX\nFacebook\nLinkedIn\nCopy link\nNews Highlights:\nNVIDIA technologies power more than 400 of the world’s 500 fastest supercomputers — 81% of the TOP500 — according to the latest rankings released this week at the ISC High Performance conference in Hamburg, Germany.\nThat’s a gain of 17 systems from the previous list, with the momentum in new deployments: nearly nine of every 10 syst",
+      "event_type": "earnings",
+      "publisher": "NVIDIA Blog",
+      "tickers": [
+        "NVDA"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "NVIDIA Brings Trusted, 24/7 AI Agents to Telecom Operations",
+      "link": "https://blogs.nvidia.com/blog/telecom-ai-agents-dtw-ignite-2026",
+      "source": "NVIDIA Newsroom",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-23T14:00:09+08:00",
+      "summary": "Telecom operators have seen remarkable returns from using generative AI to automate network management, customer care and back-office operations. Most of that impact has been task‑based: automation that speeds up predetermined steps while people manually correlate insights and direct next steps. Automation is no longer the finish line — it’s the launchpad to autonomy. The […]",
+      "body_text": "",
+      "event_type": "earnings",
+      "publisher": "",
+      "tickers": [
+        "NVDA"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "AI chipmaker Groq confirms $650M raise, re-staffs after Nvidia’s $20B not-acqui-hire deal",
+      "link": "https://techcrunch.com/2026/06/22/ai-chipmaker-groq-confirms-650m-raise-re-staffs-after-nvidias-20b-not-acqui-hire-deal",
+      "source": "TechCrunch AI",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-06-23T04:13:58+08:00",
+      "summary": "What does an AI company do after one of those not-acqui-hire deals? Groq raised money, is leaning into its neocloud business, and is hiring new execs.",
+      "body_text": "What does an AI company do after one of those not-acqui-hire deals, where a rival pays investors a hefty IP “licensing” fee while poaching its critical talent? For AI chipmaker Groq, the answer appears to be raise more money from investors — who were said to have profited handsomely after a deal with Nvidia in December — hire more talent, and pivot.\nOn Monday, Groq announced a new $650 million fun",
+      "event_type": "earnings",
+      "publisher": "TechCrunch",
       "tickers": [
         "NVDA"
       ],
       "companies": [
         "NVIDIA",
+        "Google",
+        "Meta",
         "Microsoft"
       ],
       "guidance_direction": null
     },
     {
-      "title": "NVIDIA and Corning Announce Long-Term Partnership to Strengthen US Manufacturing for AI Infrastructure",
-      "link": "https://nvidianews.nvidia.com/news/nvidia-and-emerald-ai-join-leading-energy-companies-to-pioneer-flexible-ai-factories-as-grid-assets",
-      "source": "NVIDIA Newsroom",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-06T19:30:00+08:00",
-      "summary": "NVIDIA (NASDAQ: NVDA) and Corning Incorporated (NYSE: GLW) today announced a multiyear commercial and technology partnership to dramatically expand U.S.-based manufacturing of the advanced optical connectivity solutions needed to power next-generation AI infrastructure.",
-      "body_text": "NVIDIA's Endeavor building in Santa Clara, Calif.\nNVIDIA (NASDAQ: NVDA) and Corning Incorporated (NYSE: GLW) today announced a multiyear commercial and technology partnership to dramatically expand U.S.-based manufacturing of the advanced optical connectivity solutions needed to power next-generation AI infrastructure.\nCorning will increase its U.S.-based optical connectivity manufacturing capacit",
+      "title": "Nvidia wants to cut data center water use, but that’s not the same as fixing AI’s water problem",
+      "link": "https://techcrunch.com/2026/06/22/nvidia-wants-to-cut-data-center-water-use-but-thats-not-the-same-as-fixing-ais-water-problem",
+      "source": "TechCrunch AI",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-06-23T04:08:15+08:00",
+      "summary": "Nvidia announced a new cooling system that cuts water use inside the data center. But it does nothing to address AI's biggest water use — fossil fuel power plants.",
+      "body_text": "Nvidia just announced a warm-water cooling system that it says can dramatically reduce the amount of water a data center uses — eliminating “pretty much all water usage” inside the data center, according to an Nvidia executive in a press release .\n“The water consumption challenge for data centers is largely solved,” Josh Parker, chief sustainability officer at Nvidia, recently told Axios.\nBut that",
       "event_type": "earnings",
-      "tickers": [
-        "NVDA",
-        "GLW",
-        "1933",
-        "1934"
-      ],
-      "companies": [
-        "NVIDIA"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Besi：三星混合鍵合估年中拍板　HBM三雄瞄準2027出貨NVIDIA",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000754214_6TT3N9090IDTLH5TOIAW2",
-      "source": "DIGITIMES 半導體",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-05-06T02:54:28+08:00",
-      "summary": "三星電子（Samsung Electronics）預計於2026年中導入混合鍵合（hybrid bonding）技術，隨著荷蘭後段製程設備商貝思半導體（Besi）在2026年第1季財報電話會議釋出相關資訊，使消息更為明朗。據韓媒Theelec...",
-      "body_text": "三星電子（Samsung Electronics）預計於2026年中導入混合鍵合（hybrid bonding）技術，隨著荷蘭後段製程設備商貝思半導體（Besi）在2026年第1季財報電話會議釋出相關資訊，使消息更為明朗。據韓媒Theelec... 會員登入 【範例：user@company.com】 忘記密碼 | 重寄啟用信 記住帳號密碼 登入 ★ 若您是第一次使用會員資料庫，請先點選 【帳號啟用】 會員服務申請/試用 試用申請 產業研究諮詢 會員服務介紹 常見問題 申請專線： +886-02-87125398。 (週一至週五工作日9:00~18:00) 會員信箱： member@digitimes.com (一個工作日內將回覆您的來信) 訂閱DIGITIMES 行動版 會員服務申請/試用 申請專線： +886-02-87125398。 (週一至週五工作日9:00~18:00) 會員信箱",
-      "event_type": "earnings",
+      "publisher": "TechCrunch",
       "tickers": [
         "NVDA"
       ],
@@ -156,151 +199,106 @@
       "guidance_direction": null
     },
     {
-      "title": "Huawei braces for $12 billion in AI chip revenue driven by homegrown AI model demand — Chinese fabs can barely keep up as Nvidia's market share craters within the region",
-      "link": "https://www.tomshardware.com/tech-industry/huawei-expects-12-billion-in-ai-chip-revenue-this-year-as-nvidias-china-market-share-hits-zero",
-      "source": "Tom's Hardware",
+      "title": "OpenAI、DeepSeek成戰略資產？　美中政府掀起主權AI資本戰",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000759386_K1Z4GU8L79OA6S7PIOSA7",
+      "source": "DIGITIMES AI應用",
       "category": "🔬 半導體與硬體",
-      "published": "2026-05-05T21:29:27+08:00",
-      "summary": "The projection, based on orders already received from major Chinese technology firms including Alibaba, ByteDance, and Tencent, would represent growth of at least 60% year-over-year.",
-      "body_text": "Export controls, DeepSeek V4, and SMIC's production have reshaped China's AI hardware market in less than a year.\nWhen you purchase through links on our site, we may earn an affiliate commission. Here’s how it works .\nHuawei expects revenue from its AI processors to reach roughly $12 billion in 2026 , up from $7.5 billion last year. The projection, based on orders already received from major Chine",
+      "published": "2026-06-23T02:29:09+08:00",
+      "summary": "全球人工智慧（AI）技術競爭正進入新階段，美中兩國政府正從過去以政策監管為主，逐步轉向直接出資投資前瞻AI企業。NVIDIA執行長黃仁勳曾將AI描述為由能源、晶片、雲端、模型與應用組成的五層基礎設施堆疊，並提出各國應建立自身智慧生產力的「主權AI」概念。如今，這項理念已逐漸成為美中兩國的重要政策方向。金融......",
+      "body_text": "全球人工智慧（AI）技術競爭正進入新階段，美中兩國政府正從過去以政策監管為主，逐步轉向直接出資投資前瞻AI企業。NVIDIA執行長黃仁勳曾將AI描述為由能... 會員登入 【範例：user@company.com】 忘記密碼 | 重寄啟用信 記住帳號密碼 登入 ★ 若您是第一次使用會員資料庫，請先點選 【帳號啟用】 會員服務申請/試用 試用申請 產業研究諮詢 會員服務介紹 常見問題 申請專線： +886-02-87125398。 (週一至週五工作日9:00~18:00) 會員信箱： member@digitimes.com (一個工作日內將回覆您的來信) 訂閱DIGITIMES 行動版 會員服務申請/試用 申請專線： +886-02-87125398。 (週一至週五工作日9:00~18:00) 會員信箱： member@digitimes.com (一個工作日內將回覆您的來信) 訂閱DIG",
       "event_type": "earnings",
+      "publisher": "DIGITIMES Inc.",
+      "tickers": [
+        "NVDA"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "NVIDIA Vera CPU Opens the Way for Agentic Scientific AI at Los Alamos National Laboratory",
+      "link": "https://blogs.nvidia.com/blog/nvidia-vera-cpu-los-alamos-national-laboratory",
+      "source": "NVIDIA Newsroom",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-22T21:00:20+08:00",
+      "summary": "Mission, Vision and Veritas — new Los Alamos National Laboratory (LANL) supercomputers to be built with HPE and NVIDIA — are tapping NVIDIA Vera CPUs to accelerate scientific discovery, unlocking agentic AI for science. The supercomputers will use the HPE Cray Supercomputing GX5000 architecture with the NVIDIA Vera Rubin platform, combining NVIDIA Vera CPUs, NVIDIA […]",
+      "body_text": "Share This Article\nX\nFacebook\nLinkedIn\nCopy link\nMission, Vision and Veritas — new Los Alamos National Laboratory (LANL) supercomputers to be built with HPE and NVIDIA — are tapping NVIDIA Vera CPUs to accelerate scientific discovery, unlocking agentic AI for science.\nThe supercomputers will use the HPE Cray Supercomputing GX5000 architecture with the NVIDIA Vera Rubin platform, combining NVIDIA V",
+      "event_type": "earnings",
+      "publisher": "NVIDIA Blog",
+      "tickers": [
+        "NVDA"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "From Materials Simulation to Experimental Astronomy, New NVIDIA AI Software Unlocks Scientific Discoveries",
+      "link": "https://blogs.nvidia.com/blog/ai-for-science-software-cuda",
+      "source": "NVIDIA Newsroom",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-22T21:00:20+08:00",
+      "summary": "At the ISC conference running in Hamburg this week, NVIDIA is introducing new software that speeds AI for science, from chemistry and materials discovery to the search for dark matter. The NVIDIA DAQIRI library and new NVIDIA ALCHEMI NIM microservices — as well as the NVIDIA cuPhoton reference code, coming soon — turn work that […]",
+      "body_text": "Share This Article\nX\nFacebook\nLinkedIn\nCopy link\nAt the ISC conference running in Hamburg this week, NVIDIA is introducing new software that speeds AI for science, from chemistry and materials discovery to the search for dark matter.\nThe NVIDIA DAQIRI library and new NVIDIA ALCHEMI NIM microservices — as well as the NVIDIA cuPhoton reference code, coming soon — turn work that once took hours or da",
+      "event_type": "earnings",
+      "publisher": "NVIDIA Blog",
+      "tickers": [
+        "NVDA"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "When Jensen Huang founded @NVIDIA in 1993, it was an incredibly risky bet on a novel approach to computing. How did he do it? Could he have built this innovative company anywhere else? He hosted @CondoleezzaRice at the NVIDIA headquarters in Sili - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ySGx4WGtRZ0pBdFZPRmxQbHhOczBqc1A5VnY5SXpaekx3bDBsR21iaUc1UVhxeV94UzNPOUs1ek01aFphSVJPQ0doeWdBOWNKTF9FRGRsa1dWSldvUzRXSQ",
+      "source": "X @NVIDIA",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-19T08:23:02+08:00",
+      "summary": "When Jensen Huang founded @NVIDIA in 1993, it was an incredibly risky bet on a novel approach to computing. How did he do it? Could he have built this innovative company anywhere else? He hosted @CondoleezzaRice at the NVIDIA headquarters in Sili&nbsp;&nbsp;x.com",
+      "body_text": "",
+      "event_type": "earnings",
+      "publisher": "Google News",
+      "tickers": [
+        "NVDA"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "At Cannes Lions, NVIDIA Partners Reshape Advertising and Marketing With AI",
+      "link": "https://blogs.nvidia.com/blog/nvidia-ai-marketing-advertising-cannes-lions",
+      "source": "NVIDIA Newsroom",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-18T21:00:43+08:00",
+      "summary": "The digital era gave the advertising and marketing industry speed; the AI era is giving it autonomous operations. For companies building next-generation technologies for advertising and marketing, the question is no longer whether to adopt AI but whether their infrastructure can support it at the speed and scale the industry demands. At Cannes Lions, running […]",
+      "body_text": "Share This Article\nX\nFacebook\nLinkedIn\nCopy link\nYour browser doesn't support HTML5 video. Here is a link to the video instead.\nThe digital era gave the advertising and marketing industry speed; the AI era is giving it autonomous operations.\nFor companies building next-generation technologies for advertising and marketing, the question is no longer whether to adopt AI but whether their infrastruct",
+      "event_type": "earnings",
+      "publisher": "NVIDIA Blog",
       "tickers": [
         "NVDA"
       ],
       "companies": [
         "NVIDIA",
-        "TSMC"
+        "Amazon"
       ],
       "guidance_direction": null
     },
     {
-      "title": "黃仁勳示警放棄中國市場缺乏戰略意義　NVIDIA投資強化美國供應鏈",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000754080_QL31RZM57KTK4H1ZKQ0IX",
-      "source": "DIGITIMES AI應用",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-05-04T11:34:40+08:00",
-      "summary": "NVIDIA執行長黃仁勳近日於《Memos to the President》節目中指出，受美國政府出口管制及中國本土供應商崛起影響，NVIDIA在中國人工智慧（AI）加速器市場的市佔率，已由過往的絕對領先降至0%。黃仁勳警告...",
-      "body_text": "",
-      "event_type": "policy",
-      "tickers": [
-        "NVDA"
-      ],
-      "companies": [
-        "NVIDIA"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Nvidia’s AI market share in China drops amid US export controls - Crypto Briefing",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSmZBXzY4NHRvS3JWazgzMWhBS2Q0b3M4VjZ4M0V5WVp6aHVDNWFCdDJrcjJRNU02U2dOOHNwLU1xTmhCakEtb21idGRzWmtsOHFzdGlndW1fX2Yta0hVV21WQkhhU3o4cG5lb3pQbEdqX1I4bEszZVBXMXBVU1hTSTVXMnVWTkhUdVY3X05lWkhrdUVw",
-      "source": "中美科技戰",
-      "category": "🌏 地緣政治與科技政策",
-      "published": "2026-05-04T07:43:56+08:00",
-      "summary": "Nvidia’s AI market share in China drops amid US export controls&nbsp;&nbsp;Crypto Briefing",
-      "body_text": "",
-      "event_type": "policy",
-      "tickers": [
-        "NVDA"
-      ],
-      "companies": [
-        "NVIDIA"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "輝達中國市占率降至零！黃仁勳：出口管制適得其反",
-      "link": "https://ec.ltn.com.tw/article/breakingnews/5424272",
-      "source": "自由時報 財經",
-      "category": "💰 財經與總經",
-      "published": "2026-05-04T07:07:17+08:00",
-      "summary": "初次上稿05-03 22:42 更新時間05-04 07：07 科技新聞網站《Tom's Hardware》報導，輝達（Nvidia） 執行長黃仁勳表示，該公司在中國...…",
-      "body_text": "",
-      "event_type": "policy",
-      "tickers": [
-        "NVDA"
-      ],
-      "companies": [
-        "NVIDIA"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "INSIGHT: @nvidia CEO Jensen Huang says the company's market share of AI accelerators in China has dropped to 0%, calling U.S. export controls \"strategically counterproductive\". - x.com",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PMjV2ZGFSUEY4T0poQTY5SGpOVENGMFpBRHBGVWFsOFdSNXk5RHBRbzVHRUJYNVpocGM4RDJLZF9wc3dBa3hfcW02bHZSRzBEYXRUSTkzZC1HUWhabGp0b1QzeU9qdFJK",
-      "source": "X @NVIDIA",
-      "category": "🔥 X 社群熱議",
-      "published": "2026-05-04T06:59:54+08:00",
-      "summary": "INSIGHT: @nvidia CEO Jensen Huang says the company's market share of AI accelerators in China has dropped to 0%, calling U.S. export controls \"strategically counterproductive\".&nbsp;&nbsp;x.com",
-      "body_text": "",
-      "event_type": "policy",
-      "tickers": [
-        "NVDA"
-      ],
-      "companies": [
-        "NVIDIA"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Jensen says Nvidia now has 'zero percent' market share in China — says US export policy 'has already largely backfired'",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/jensen-says-nvidia-now-has-zero-percent-market-share-in-china-says-us-export-policy-has-already-largely-backfired",
-      "source": "Tom's Hardware",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-05-03T20:08:47+08:00",
-      "summary": "Jensen Huang says China has become a lost market for Nvidia due to U.S. sanctions, but warns that America could lose out in a broader AI competition.",
-      "body_text": "",
-      "event_type": "policy",
-      "tickers": [
-        "NVDA"
-      ],
-      "companies": [
-        "NVIDIA"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Nemotron Labs: What OpenClaw Agents Mean for Every Organization",
-      "link": "https://blogs.nvidia.com/blog/what-openclaw-agents-mean-for-every-organization",
-      "source": "NVIDIA Newsroom",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-01T04:00:39+08:00",
-      "summary": "By early 2026, the open source project OpenClaw had become a phenomenon. In January, its GitHub star count crossed 100,000 as developer interest surged.",
-      "body_text": "Share This Article\nX\nFacebook\nLinkedIn\nCopy link\nEditor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production — from transparent research copi",
-      "event_type": "earnings",
-      "tickers": [
-        "NVDA"
-      ],
-      "companies": [
-        "NVIDIA"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "NVIDIA Sets Conference Call for First-Quarter Financial Results",
-      "link": "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-first-quarter-financial-results-6919947",
-      "source": "NVIDIA Newsroom",
-      "category": "🏢 科技廠動態",
-      "published": "2026-04-30T05:00:00+08:00",
-      "summary": "NVIDIA will host a conference call on Wednesday, May 20, at 2 p.m. PT (5 p.m. ET) to discuss its financial results for the first quarter of fiscal year 2027, which ended April 26, 2026.",
-      "body_text": "NVIDIA will host a conference call on Wednesday, May 20, at 2 p.m. PT (5 p.m. ET) to discuss its financial results for the first quarter of fiscal year 2027, which ended April 26, 2026.\nThe call will be webcast live (in listen-only mode) on investor.nvidia.com . The company’s prepared remarks will be followed by a Q&A session, which will be limited to questions from financial analysts and institut",
-      "event_type": "earnings",
-      "tickers": [
-        "NVDA"
-      ],
-      "companies": [
-        "NVIDIA"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "評析： DeepSeek V4偕昇騰突圍　中國「芯模」合力終讓黃仁勳「心魔」預言成真？",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000753622_IQX58EOQ38EXIJ1SZW2HF",
+      "title": "【漫圖秒懂】主權AI遍地開花、競爭者未成氣候　NVIDIA 2030年前利潤穩定",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000758561_1VL41GWR76LAHK0ZN17AE",
       "source": "DIGITIMES 半導體",
       "category": "🔬 半導體與硬體",
-      "published": "2026-04-29T02:54:22+08:00",
-      "summary": "2026 年全球 AI 產業進入推理成本決戰期，由 DeepSeek V4 掀起的開源大模型浪潮，正以前所未有的速度帶動中國本土半導體供應鏈格局。隨著 DeepSeek 官方首度將華為昇騰（Ascend）AI晶片列為足以與NVIDIA GPU...",
+      "published": "2026-06-18T02:24:48+08:00",
+      "summary": "NVIDIA雖有營收過度集中少數巨頭的隱憂，但預計2030年前其70%以上的超高毛利率仍將穩如泰山，主要得益於主權AI化解依賴焦慮及競爭對手仍處早期階段兩大核心防禦線。主權AI需求方面，全球各國正掀起AI基礎設施軍備競賽，這類客戶不追求短期資金回報且傾向成批採購，目前已佔NVIDIA業務約14%...",
       "body_text": "",
       "event_type": "earnings",
+      "publisher": "",
       "tickers": [
         "NVDA"
       ],
@@ -310,14 +308,71 @@
       "guidance_direction": null
     },
     {
-      "title": "Market slumps as OpenAI reportedly misses internal targets for active users and revenue — Nvidia, Oracle, AMD, and CoreWeave shares all tremble on the news",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/market-slumps-as-openai-reportedly-misses-internal-targets-for-active-users-and-revenue-nvidia-oracle-amd-and-coreweave-shares-all-tremble-on-the-news",
-      "source": "Tom's Hardware",
+      "title": "Built-In Memory. Built-In Confidence.",
+      "link": "https://www.eetimes.com/built-in-memory-built-in-confidence",
+      "source": "EE Times",
       "category": "🔬 半導體與硬體",
-      "published": "2026-04-28T23:50:26+08:00",
-      "summary": "Nvidia, Oracle, SoftBank, and CoreWeave saw their stock prices go down because of news that OpenAI has been missing its internal targets. SoftBank stock lost 9.9% of its value on the Tokyo Stock Exchange. Nvidia, AMD, Oracle, and CoreWeave also dropped during pre-market trading and remain down after the market opened.",
-      "body_text": "OpenAI's apparent missed targets shake up investor confidence.\nWhen you purchase through links on our site, we may earn an affiliate commission. Here’s how it works .\nOpenAI has reportedly missed its internal targets for the number of active ChatGPT users, as well as multiple revenue goals. Because of this, The Wall Street Journal reports that CFO Sarah Friar has expressed worries about whether th",
+      "published": "2026-06-17T21:00:00+08:00",
+      "summary": "Memory shortages put edge AI at risk. NVIDIA Jetson™ integrates validated LPDDR5 DRAM on-module—giving teams a faster, confident path to production. The post Built-In Memory. Built-In Confidence. appeared first on EE Times.",
+      "body_text": "Memory supply volatility is creating real risk for edge AI innovators. Shortages and rising prices are expected to persist through 2026 and beyond. NVIDIA Jetson ™ integrates validated LPDDR5 DRAM directly on-module, giving design teams a faster, more confident path from prototype to production.\nIf your team is designing AI-capable hardware for deployment at the edge, you already know the performa",
       "event_type": "earnings",
+      "publisher": "EE Times",
+      "tickers": [
+        "NVDA"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Hands Free, AIs Forward: NVIDIA XR AI Brings Agents to AR Glasses",
+      "link": "https://blogs.nvidia.com/blog/nvidia-xr-ai",
+      "source": "NVIDIA Newsroom",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-17T06:30:41+08:00",
+      "summary": "NVIDIA XR AI is now available in public beta, giving developers a framework for building multimodal AI agents for AR glasses and XR devices.",
+      "body_text": "AI is moving beyond chatbots and copilots into the physical world. Across laboratories, factories and hospitals, a new generation of AI agents is beginning to work alongside people, helping them understand their environment, access knowledge and take action in real time.\nHowever, building agentic systems that combine models, skills, harnesses, tools and an agentic runtime to help people perform ha",
+      "event_type": "earnings",
+      "publisher": "NVIDIA Blog",
+      "tickers": [
+        "NVDA"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "HPE AI Factory With NVIDIA Expands for the Era of Agents",
+      "link": "https://blogs.nvidia.com/blog/hpe-ai-factory-agentic-enterprise",
+      "source": "NVIDIA Newsroom",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-17T00:30:27+08:00",
+      "summary": "Enterprises are moving agentic AI from proof of concept to production — and the next generation of AI factories are built for the era of agents. At HPE Discover Las Vegas, running through Thursday, June 18, NVIDIA and HPE are expanding the HPE AI Factory with NVIDIA, including NVIDIA Vera CPU and NVIDIA Agent Toolkit […]",
+      "body_text": "Share This Article\nX\nFacebook\nLinkedIn\nCopy link\nEnterprises are moving agentic AI from proof of concept to production — and the next generation of AI factories are built for the era of agents.\nAt HPE Discover Las Vegas, running through Thursday, June 18, NVIDIA and HPE are expanding the HPE AI Factory with NVIDIA , including NVIDIA Vera CPU and NVIDIA Agent Toolkit for HPE Private Cloud AI.\nPlus,",
+      "event_type": "earnings",
+      "publisher": "NVIDIA Blog",
+      "tickers": [
+        "6000",
+        "NVDA"
+      ],
+      "companies": [
+        "NVIDIA",
+        "Meta"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Fastest, Largest, Strongest: NVIDIA Blackwell Sweeps MLPerf Training 6.0",
+      "link": "https://blogs.nvidia.com/blog/blackwell-mlperf-training-6-0",
+      "source": "NVIDIA Newsroom",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-16T23:00:36+08:00",
+      "summary": "Every breakthrough AI model starts the same way: with a training run. The infrastructure running those training jobs shapes everything: how fast teams can iterate, what scale of model they can build and whether those jobs complete reliably. As models grow in size, complexity and intelligence, the demands on training infrastructure are also rising. In […]",
+      "body_text": "Share This Article\nX\nFacebook\nLinkedIn\nCopy link\nEvery breakthrough AI model starts the same way: with a training run. The infrastructure running those training jobs shapes everything: how fast teams can iterate, what scale of model they can build and whether those jobs complete reliably.\nAs models grow in size, complexity and intelligence, the demands on training infrastructure are also rising.\nI",
+      "event_type": "earnings",
+      "publisher": "NVIDIA Blog",
       "tickers": [
         "NVDA"
       ],
@@ -329,32 +384,35 @@
       "guidance_direction": null
     },
     {
-      "title": "Into the Omniverse: Manufacturing’s Simulation-First Era Has Arrived",
-      "link": "https://blogs.nvidia.com/blog/manufacturing-simulation-first",
-      "source": "NVIDIA Newsroom",
-      "category": "🏢 科技廠動態",
-      "published": "2026-04-28T21:00:33+08:00",
-      "summary": "Manufacturing’s traditional design-build-test cycle rested on a single assumption: Real-world testing was the only reliable test environment.",
-      "body_text": "Share This Article\nX\nFacebook\nLinkedIn\nCopy link\nEditor’s note: This post is part of Into the Omniverse , a series focused on how developers, 3D practitioners, and enterprises can transform their workflows using the latest advances in OpenUSD and NVIDIA Omniverse .\nManufacturing’s traditional design-build-test cycle rested on a single assumption: Real-world testing was the only reliable test envir",
-      "event_type": "earnings",
+      "title": "輝達發債250億美元　睽違5年重返投資級債市",
+      "link": "https://money.udn.com/money/story/5599/9568725",
+      "source": "經濟日報 產經",
+      "category": "💰 財經與總經",
+      "published": "2026-06-16T08:45:28+08:00",
+      "summary": "輝達今天宣布將在美國發行公司債籌資250億美元，以提高資金流動性。這家人工智慧（AI）晶片龍頭上一次涉足投資級債券市場是...",
+      "body_text": "本文共779字\n輝達今天宣布將在美國發行公司債籌資250億美元，以提高資金流動性。這家人工智慧（AI）晶片龍頭上一次涉足投資級債券市場是在2021年，當時募資規模爲50億美元。\n路透社稍早引述消息人士報導，輝達（Nvidia）此次發債規模高於原先計畫，投資人認購需求高達850億美元，遠高於最初預計募資的200億美元。\n根據路透社取得的條款文件，輝達計劃發行7種不同期限債券，最晚將於2056年到期。\n消息人士指出，認購需求主要來自美國國內投資人，而輝達先前幾乎沒有透露相關計畫，故此次發債消息令市場感到意外。\n輝達發言人表示，此次籌得資金將用於一般企業用途，包括償還及再融資既有債務。不過消息人士表示，此次發債的主要目的並非為資本支出籌措資金，而是建立具流動性的信用成本基準。\n一名消息人士指出，輝達將發債規模控制在250億美元，以維持較低的信用利差，與大型雲端服務業者透過大量舉債投資AI基礎建設",
+      "event_type": "capex",
+      "publisher": "經濟日報",
       "tickers": [
         "NVDA"
       ],
       "companies": [
         "NVIDIA",
-        "Meta"
+        "Meta",
+        "Alphabet"
       ],
       "guidance_direction": null
     },
     {
-      "title": "台灣大AI算力服務上線　NVIDIA設施助攻、AIDC今年營收拚倍增",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000753549_L1M6L9KX3HMP1MLU9QPF9",
-      "source": "DIGITIMES AI應用",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-04-27T17:45:45+08:00",
-      "summary": "隨著AI基礎建設競賽進入白熱化階段，企業對高效能、法遵、低延遲算力的需求也同步升溫。台灣大哥大今（27）日宣布正式推出AI算力服務，攜手國際算力策略合作夥伴GMI Cloud，引進NVIDIA的算力基礎設施。GMI...",
+      "title": "NVIDIA just posted the first agentic AI benchmark results where GB300 NVL72 runs up to 20x more coding agents per megawatt than H200. Older inference benchmarks mostly ask how fast a system can produce tokens after one prompt. AgentPerf from Artifici - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE01cGhKZEZ3QmNDeHhKaE5VT2JSRWlXdkszcnBnT3R4dmRGcjBwbzN3ZW1Wc0ZPaVVVSndqT2Qyd1dGU3p1U1FKcFdDUWZoVEloX0tIYlFhWVB4UTZLMjJsdFI4aw",
+      "source": "X @swyx",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-13T07:26:42+08:00",
+      "summary": "NVIDIA just posted the first agentic AI benchmark results where GB300 NVL72 runs up to 20x more coding agents per megawatt than H200. Older inference benchmarks mostly ask how fast a system can produce tokens after one prompt. AgentPerf from Artifici&nbsp;&nbsp;x.com",
       "body_text": "",
       "event_type": "earnings",
+      "publisher": "Google News",
       "tickers": [
         "NVDA"
       ],
@@ -364,32 +422,515 @@
       "guidance_direction": null
     },
     {
-      "title": "RT LMSYS Org: The DeepSeek V4 garbled output bug in open source inference engine is fixed in SGLang. To everyone affected over the weekend, sorry for ...",
-      "link": "https://x.com/ollama/status/2048617799829131473",
-      "source": "X @ollama",
+      "title": "Today we're releasing the first results for AA-AgentPerf, our new agentic inference benchmark: initially covering DeepSeek V4 Pro across NVIDIA Blackwell, Hopper, and AMD. AA-AgentPerf is the first benchmark built for agentic inference. We use real, long-co - x.com",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ja1ByNkFqN1hyVDRQeWt4ejZtZlpCUXUxVHRfay1yZldTOWVHM1VlTEhVenZENEtwcExMUFNrcHpZSTVtUnhtYmZvU1dfZXJlU2JoT3JTQUlpVGdhX1lDWXVLNHo1SktfNlNab3Z0WndJQQ",
+      "source": "X @vllm_project",
       "category": "🔥 X 社群熱議",
-      "published": "2026-04-27T10:36:23+08:00",
-      "summary": "RT LMSYS OrgThe DeepSeek V4 garbled output bug in open source inference engine is fixed in SGLang.To everyone affected over the weekend, sorry for the trouble.Huge thanks to @Ant_Group for landing the fix PR. It was a cross-company, cross-timezone, sub-48-hour marathon. @ollama and @humansand surfaced it first; @nvidia, @AIatMeta, and @FireworksAI_HQ raised the same signal soon after. @deepseek_ai replied in seconds at every hour. @FireworksAI_HQ stayed up late with us until it shipped. @SemiAna",
+      "published": "2026-06-13T06:20:12+08:00",
+      "summary": "Today we're releasing the first results for AA-AgentPerf, our new agentic inference benchmark: initially covering DeepSeek V4 Pro across NVIDIA Blackwell, Hopper, and AMD. AA-AgentPerf is the first benchmark built for agentic inference. We use real, long-co&nbsp;&nbsp;x.com",
       "body_text": "",
       "event_type": "earnings",
+      "publisher": "Google News",
+      "tickers": [
+        "NVDA"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Nvidia preps to sell its Vera CPUs into China as its GPU sales stay frozen — customers encouraged to place orders for CPU shipments as early as August",
+      "link": "https://www.tomshardware.com/pc-components/cpus/nvidia-offers-china-early-access-to-vera-cpus-as-h200-sales-stay-frozen",
+      "source": "Tom's Hardware",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-13T00:17:42+08:00",
+      "summary": "Nvidia has told Chinese clients that its Arm-based Vera server CPUs could be available as soon as August.",
+      "body_text": "Chinese cloud firms are reportedly testing more than 300 Vera servers overseas.\nWhen you purchase through links on our site, we may earn an affiliate commission. Here’s how it works .\nNvidia has told Chinese clients that its Arm-based Vera server CPUs could be available as soon as August and that orders can be placed now, Reuters reports , citing three sources familiar with the matter. Meanwhile, ",
+      "event_type": "earnings",
+      "publisher": "Tom's Hardware",
       "tickers": [
         "NVDA"
       ],
       "companies": [
         "NVIDIA",
-        "Meta"
+        "Google"
       ],
       "guidance_direction": null
     },
     {
-      "title": "費半連18紅 台積 ADR 創高 本周科技巨擘財報、Fed 會議聚焦",
-      "link": "https://money.udn.com/money/story/123398/9464497",
-      "source": "經濟日報 產經",
-      "category": "💰 財經與總經",
-      "published": "2026-04-26T02:15:45+08:00",
-      "summary": "英特爾（Intel）24日領軍暴衝之下，激勵輝達（NVIDIA）和台積電ADR同創新高，為費城半導體指數締造連18日漲勢，也帶動標普500指數和那斯達克指數再創歷史新高。",
+      "title": "Marvell、NVIDIA訂單在握　封測大廠日月光、京元電迎結構性成長",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000758370_FV62XDRJ8T0CN9LL6RAK3",
+      "source": "DIGITIMES 半導體",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-12T03:00:00+08:00",
+      "summary": "「Foundry 2.0」時代來臨，隨著先進封測產能市場供需陷入吃緊，加速晶圓代工大廠釋放外溢訂單，帶動全球封測代工（OSAT）產業進入高速成長週期。業界分析，台廠中，日月光投控及旗下矽品，測試代工龍頭京元電...",
+      "body_text": "「Foundry 2.0」時代來臨，隨著先進封測產能市場供需陷入吃緊，加速晶圓代工大廠釋放外溢訂單，帶動全球封測代工（OSAT）產業進入高速成長週期。\n業界分析，台廠中，日月光投控及旗下矽品，測試代工龍頭京元電等為關鍵受惠對象，2026年5月亮眼業績再推升第2季營運熱度，也確立今年營運逐季成長趨勢。\n業界人士觀察，AI、高效運算（HPC）相關晶片需求爆發，驅動全球半導體產業同步成長，研調如IDC近期上修2026年OSAT產值預測，年增幅將進一步達到16%，延續2025年的強勁擴張動能，預期為Foundry 2.0市場貢獻約25%的產值，僅次於晶圓代工所貢獻的59%比重。\n日月光投控2026年5月合併營收新台幣（單位下同）630.33億元，月增1.26%、年增28.57%，改寫單月營收歷史第四高，也是43個月以來新高，2026年累計前5個月營收2,989.43億元，較2025年同期增加19.",
+      "event_type": "earnings",
+      "publisher": "DIGITIMES Inc.",
+      "tickers": [
+        "NVDA"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Nvidia denies Latin America role in chip smuggling as US-China AI rivalry reaches Brazil",
+      "link": "https://www.scmp.com/news/china/article/3356811/nvidia-denies-latin-america-role-chip-smuggling-us-china-ai-rivalry-reaches-brazil",
+      "source": "南華早報 科技",
+      "category": "🌏 地緣政治與科技政策",
+      "published": "2026-06-12T02:09:17+08:00",
+      "summary": "Nvidia’s top executive for Latin America denied on Wednesday that the region has served as a corridor for restricted chips into China, weeks after Anthropic, the American maker of the Claude AI models, alleged that Chinese labs had relied partly on smuggled processors to drive recent advances. Speaking at Web Summit Rio at a moment of intensifying rivalry between Washington and Beijing over artificial intelligence, Marcio Aguiar acknowledged that the pressure on export controls is real enough to",
+      "body_text": "",
+      "event_type": "policy",
+      "publisher": "",
+      "tickers": [
+        "NVDA"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Save Big and Play Bigger: GeForce NOW Summer Sale Brings Major Membership Savings",
+      "link": "https://blogs.nvidia.com/blog/geforce-now-thursday-summer-sale-2026",
+      "source": "NVIDIA Newsroom",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-11T21:00:17+08:00",
+      "summary": "The GeForce NOW summer sale kicked off today with limited-time savings of up to $70 off a 12-month membership, making now the perfect time to upgrade to get the best of the cloud and see just how far Ultimate gaming can go. PC gamers are driven by one thing: the love of the game. But […]",
+      "body_text": "Share This Article\nX\nFacebook\nLinkedIn\nCopy link\nThe GeForce NOW summer sale kicked off today with limited-time savings of up to $70 off a 12-month membership, making now the perfect time to upgrade to get the best of the cloud and see just how far Ultimate gaming can go.\nPC gamers are driven by one thing: the love of the game. But getting there can be complicated — setups take space, hardware tak",
+      "event_type": "earnings",
+      "publisher": "NVIDIA Blog",
+      "tickers": [
+        "4080",
+        "5080",
+        "NVDA"
+      ],
+      "companies": [
+        "NVIDIA",
+        "Amazon"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "NVDA Drives TTEQ and TGRW to Top ETF Returns",
+      "link": "https://www.etftrends.com/active-etf-content-hub/nvda-drives-tteq-tgrw-top-etf-returns",
+      "source": "ETF Trends",
+      "category": "📉 融券與資金流",
+      "published": "2026-06-11T03:19:15+08:00",
+      "summary": "Three T. Rowe Price Group, Inc. (TROW) ETFs cleared 8% returns last month, according to ETF Database. Out front was the T. Rowe Price Technology ETF (TTEQ), which posted a 19.7% return. Key Takeaways TTEQ led T. Rowe Price ETFs with a 19.67% return last month, posting the top gain in the lineup. NVDA was [...] The post NVDA Drives TTEQ and TGRW to Top ETF Returns appeared first on ETF Trends.",
+      "body_text": "Three T. Rowe Price Group, Inc. (TROW) ETFs cleared 8% returns last month, according to ETF Database. Out front was the T. Rowe Price Technology ETF (TTEQ) , which posted a 19.7% return.\nNvidia Corp. (NVDA) sat at the top of the holdings list in each of those three funds: at 10.1% in TTEQ, 14.1% in the T. Rowe Price Growth Stock ETF (TGRW) , and 7.7% in the T. Rowe Price Innovation Leaders ETF (TN",
+      "event_type": "earnings",
+      "publisher": "ETF Trends",
+      "tickers": [
+        "NVDA"
+      ],
+      "companies": [
+        "NVIDIA",
+        "Apple",
+        "Microsoft"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "For Robotaxis, Safety Must Be Built In, Not Bolted On",
+      "link": "https://blogs.nvidia.com/blog/halos-os-robotaxi-safety",
+      "source": "NVIDIA Newsroom",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-11T03:00:12+08:00",
+      "summary": "A car pulls up to the curb. The app says, “Your ride is here.” No one’s in the driver’s seat. For people who live in one of the dozens of cities now hosting robotaxi services, this is already a reality. The robotaxi industry has moved from prototype milestones to commercial operations, with an expanding ecosystem […]",
+      "body_text": "Share This Article\nX\nFacebook\nLinkedIn\nCopy link\nA car pulls up to the curb. The app says, “Your ride is here.” No one’s in the driver’s seat. For people who live in one of the dozens of cities now hosting robotaxi services, this is already a reality.\nThe robotaxi industry has moved from prototype milestones to commercial operations, with an expanding ecosystem accelerating the pace of deployment.",
+      "event_type": "earnings",
+      "publisher": "NVIDIA Blog",
+      "tickers": [
+        "NVDA"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "【動物農莊】SK海力士美國營收暴增　靠NVIDIA賺飽飽、神秘大客戶也敲門",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000756013_IJA1E2HU0S36PN4D20X3E",
+      "source": "DIGITIMES 半導體",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-11T02:24:57+08:00",
+      "summary": "SK海力士（SK Hynix）2026年第1季繳出亮眼成績單，整體營收達52.6兆韓元（約348.7億美元），其中，美國市場佔比更是將近65%，年增逾21兆韓元，凸顯AI基礎建設熱潮帶動高頻寬記憶體（HBM）需求爆發成為最大...",
       "body_text": "",
       "event_type": "earnings",
+      "publisher": "",
+      "tickers": [
+        "NVDA"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "黃仁勳婉拒出席國會聽證 華倫開轟：赴川普晚宴、見習近平都有空？",
+      "link": "https://money.udn.com/money/story/5599/9554229",
+      "source": "經濟日報 產經",
+      "category": "💰 財經與總經",
+      "published": "2026-06-09T07:35:36+08:00",
+      "summary": "輝達（Nvidia）執行長黃仁勳婉拒出席美國參議院銀行委員會6月11日舉行的聽證會。這場聽證會將聚焦人工智慧（AI）、創新發展、美國科技領導地位與中國相關議題，民主黨參議員華倫（Elizabeth Warren）原本希望邀請黃仁勳，就輝達在中國的業務及其對美國出口管制政策的立場公開作證。",
+      "body_text": "",
+      "event_type": "policy",
+      "publisher": "",
+      "tickers": [
+        "NVDA"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "SK集團綁定NVIDIA力壓三星、美光？　記憶體三大原廠2Q26業績皆創高",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000758115_YWO0G4H225I8EQ4AEH15T",
+      "source": "DIGITIMES 半導體",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-09T03:00:00+08:00",
+      "summary": "記憶體成為AI發展的戰略性資源，NVIDIA與SK海力士（SK Hynix）聯合宣布簽署多年期技術合作協議，透過雙方互惠採購的策略，成為供應鏈綁定、應用出海口銷售的雙重商業結合。據悉，未來在出貨時程能順利配合...",
+      "body_text": "記憶體成為AI發展的戰略性資源，NVIDIA與SK海力士（SK Hynix）聯合宣布簽署多年期技術合作協議，透過雙方互惠採購的策略，成為供應鏈綁定、應用出海口銷售的雙重商業結合。據悉，未來在出貨時程能順利配合下，NVIDIA將優先採購SK海力士的記憶體。\n業界人士分析，這意味著，SK海力士將長期穩固NVIDIA的最大高頻寬記憶體（HBM）供應商地位，透過雙方關鍵戰略鎖定，可能進一步對三星電子（Samsung Electronics）、美光（Micron）的未來供貨佔比造成壓力。\n據DIGITIMES Research統計，2026年第1季三星電子、SK海力士、美光等三大業者，記憶體事業合計營收達1,149億美元，季增77%，年增超過240%，這也反映2026年初整體記憶體平均銷售單價（ASP）大增，並預期第2季營收可望延續季增情勢，上看1,700億美元，相當於成長近5成。\n值得注意的是，通",
+      "event_type": "earnings",
+      "publisher": "DIGITIMES Inc.",
+      "tickers": [
+        "NVDA"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Google Buys Compute From SpaceX, Broadcom’s Outlook, Apple’s AI Politics",
+      "link": "https://stratechery.com/2026/google-buys-compute-from-spacex-broadcoms-outlook-apples-ai-politics",
+      "source": "Stratechery",
+      "category": "🧭 深度觀點與分析",
+      "published": "2026-06-08T18:00:00+08:00",
+      "summary": "Google's deal with SpaceX, and Broadcom's earnings, both seem bullish for Nvidia. Then, what I'm looking for at WWDC.",
+      "body_text": "Google’s deal with SpaceX, and Broadcom’s earnings, both seem bullish for Nvidia. Then, what I’m looking for at WWDC.\nSubscribe to Stratechery Plus for full access.\nWith Stratechery Plus you get access to the subscriber-only Stratechery Update and Stratechery Interviews , and the Sharp Tech, Sharp China, Dithering, Greatest of All Talk, and Asianometry podcasts.\nStratechery Update Substantial anal",
+      "event_type": "earnings",
+      "publisher": "Stratechery by Ben Thompson",
+      "tickers": [
+        "GOOGL",
+        "AAPL",
+        "NVDA"
+      ],
+      "companies": [
+        "Google",
+        "Apple",
+        "NVIDIA"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "How the UK Is Turning Sovereign AI Ambition Into Action With NVIDIA Technologies",
+      "link": "https://blogs.nvidia.com/blog/uk-sovereign-ai-advancements",
+      "source": "NVIDIA Newsroom",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-08T14:00:57+08:00",
+      "summary": "A year ago at London Tech Week, NVIDIA founder and CEO Jensen Huang and U.K. Prime Minister Keir Starmer made a declaration: the U.K. would be an AI maker, not an AI taker. At this year’s event, NVIDIA and its partners are showcasing how that commitment is producing real momentum across the nation’s infrastructure, startups […]",
+      "body_text": "Share This Article\nX\nFacebook\nLinkedIn\nCopy link\nA year ago at London Tech Week, NVIDIA founder and CEO Jensen Huang and U.K. Prime Minister Keir Starmer made a declaration : the U.K. would be an AI maker, not an AI taker.\nAt this year’s event, NVIDIA and its partners are showcasing how that commitment is producing real momentum across the nation’s infrastructure, startups and enterprises.\nU.K. te",
+      "event_type": "earnings",
+      "publisher": "NVIDIA Blog",
+      "tickers": [
+        "NVDA"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "NVIDIA and SK hynix Announce Multiyear Technology Partnership to Advance Memory for AI Factories",
+      "link": "https://nvidianews.nvidia.com/news/sk-hynix-ai-factory",
+      "source": "NVIDIA Newsroom",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-08T07:00:00+08:00",
+      "summary": "NVIDIA and SK hynix today announced a multiyear technology partnership to advance next-generation memory for the global AI factory buildout and accelerate semiconductor design and manufacturing.",
+      "body_text": "NVIDIA and SK hynix today announced a multiyear technology partnership to advance next-generation memory for the global AI factory buildout and accelerate semiconductor design and manufacturing. The agreement builds on years of deep co-engineering collaboration that has powered some of the world’s most advanced AI computing platforms.\n“AI factories are the engines of the next industrial revolution",
+      "event_type": "earnings",
+      "publisher": "NVIDIA Newsroom",
+      "tickers": [
+        "NVDA"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Google signs $920M monthly compute deal with SpaceX — company’s projected annual data center revenue to exceed its combined proceeds from Starlink, launch services, and AI in 2025",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/google-signs-usd920m-monthly-compute-deal-with-spacex-companys-projected-annual-data-center-revenue-to-exceed-its-combined-proceeds-from-starlink-launch-services-and-ai-in-2025",
+      "source": "Tom's Hardware",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-07T20:45:00+08:00",
+      "summary": "Google's $920-million-a-month deal with SpaceX will let it secure 110,000 Nvidia GPUs starting October 2026. This is the second data center deal that SpaceX has secured in a matter of weeks, especially as it's quickly approaching its IPO on June 12, 2026.",
+      "body_text": "",
+      "event_type": "earnings",
+      "publisher": "",
+      "tickers": [
+        "GOOGL",
+        "NVDA"
+      ],
+      "companies": [
+        "Google",
+        "NVIDIA"
+      ],
+      "guidance_direction": null
+    }
+  ],
+  "general_news": [
+    {
+      "title": "AI巨額投資有無回報？黃仁勳霸氣給答案",
+      "link": "https://ec.ltn.com.tw/article/breakingnews/5483198",
+      "source": "自由時報 財經",
+      "category": "💰 財經與總經",
+      "published": "2026-06-25T11:27:18+08:00",
+      "summary": "〔財經頻道／綜合報導〕AI龍頭輝達（NVIDIAA）週四凌晨召開股東大會，執行長黃仁勳在會上直言市場先前對人工智慧（AI）投資報酬率（ROI）的質疑「已經得到答案」，他強調，AI已開始創造真正的...…",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "NVDA"
+      ],
+      "companies": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "title": "Agility拚美掛牌上市　鴻海先行布局續領投私募",
+      "link": "https://money.udn.com/money/story/5599/9587429",
+      "source": "經濟日報 產經",
+      "category": "💰 財經與總經",
+      "published": "2026-06-25T11:21:29+08:00",
+      "summary": "美國人型機器人公司Agility Robotics將在美國那斯達克掛牌上市，Agility已獲得輝達（NVIDIA）、亞...",
+      "event_type": "news",
+      "publisher": "經濟日報",
+      "tickers": [
+        "2317",
+        "NVDA"
+      ],
+      "companies": [
+        "鴻海",
+        "NVIDIA",
+        "Amazon",
+        "Tesla",
+        "Meta",
+        "Apple"
+      ]
+    },
+    {
+      "title": "CNBC Daily Open: Nvidia may still be tech’s king, but Micron just stole a scene - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ydHdaTUZjYm9XVWMzbWx2Tk5ZRWttODhBa0FyZk9tZjM4d19DVGUwNXgzT2x1Z1d1TXFkcjJJaWJsWHZNNktjZTV2RmJhVWlfSWtfUTJMVko",
+      "source": "X @NVIDIA",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-25T09:52:50+08:00",
+      "summary": "CNBC Daily Open: Nvidia may still be tech’s king, but Micron just stole a scene&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "NVDA"
+      ],
+      "companies": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "title": "At #BIO2026, NVIDIA’s Kimberly Powell joined @genentech CEO Ashley Magargee and @katiecouric to discuss AI’s role in medicine. Secure, scalable AI infrastructure is becoming critical to the next era of discovery. - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE82RWdEeGZTSDZ5QW9UYzZHdTAzSGhXX3UxbTkxSVEtMnI2djVlcnlwaElsUTZwU1pOd1JFODRTMGlsT1JFSW1hR3dyNlVyMUhhVVdLb1AwbXhvSmpmZlo4MkQwcnRfUQ",
+      "source": "X @NVIDIA",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-25T09:29:34+08:00",
+      "summary": "At #BIO2026, NVIDIA’s Kimberly Powell joined @genentech CEO Ashley Magargee and @katiecouric to discuss AI’s role in medicine. Secure, scalable AI infrastructure is becoming critical to the next era of discovery.&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "NVDA"
+      ],
+      "companies": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "title": "Nvidia's coolant, a recirculated liquid mixture that includes water and propylene glycol similar to automotive antifreeze, can run at 113 degrees Fahrenheit. Read more: - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fMlQ0NGRTNTJBYWtZV0NGVWNOcE1qYk9fXzhuQU5hSUtiLVM5RDZHQjlQQ25PQ3dyYmxqOXJxN0FKNC1XM25ZZ2hfQVQ5VF9oNnQyT3pHVjB1d1lCbzROZEFoOFZNdw?oc=5",
+      "source": "X @NVIDIA",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-25T08:58:00+08:00",
+      "summary": "Nvidia's coolant, a recirculated liquid mixture that includes water and propylene glycol similar to automotive antifreeze, can run at 113 degrees Fahrenheit. Read more:&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "NVDA"
+      ],
+      "companies": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "title": "Nvidia: China Optionality Adds To An Already Strong Story",
+      "link": "https://seekingalpha.com/article/4917530-nvidia-china-optionality-adds-to-an-already-strong-story?source=feed_all_articles",
+      "source": "Seeking Alpha Top Ideas",
+      "category": "📊 券商與分析師研究",
+      "published": "2026-06-25T08:44:12+08:00",
+      "summary": "",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "NVDA"
+      ],
+      "companies": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "title": "NVIDIA CEO Jensen Huang said the debate over AI returns is effectively over, telling shareholders that “useful AI has arrived, and it is profitable.” He said AI data centers are “token factories,” with every token representing a unit of profit, while NVIDIA’s systems - x.com",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxSXVUNWdtbVlLblpydktDZHFrZnpBcW5VSW5oWWhRTGpnSVRJMnNZamoyWlVCb256OERuTWJzWHRCVU4xa3FYVFhMYThMaWdkR1FXcEttYXhST0N5STlacXRHTjhqWjVlOC1n?oc=5",
+      "source": "X @NVIDIA",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-25T08:38:53+08:00",
+      "summary": "NVIDIA CEO Jensen Huang said the debate over AI returns is effectively over, telling shareholders that “useful AI has arrived, and it is profitable.” He said AI data centers are “token factories,” with every token representing a unit of profit, while NVIDIA’s systems&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "NVDA"
+      ],
+      "companies": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "title": "Qualcomm pushes into data center chips with Dragonfly lineup and Meta deal, taking aim at Nvidia - digitimes",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORDJGbGpQT3pzN2ItWHhjMm95WGFESy1PTjE5VlFrYW1OdG1GeEVHVnREdk9YVDcyYl8xa0ozV1FLb0Y3NGg5a0FGajk4U2JmMlJ4S1FrWVFpUHE2LThubFNUWTFSdG85QjVZUnVkQWlCWkVYdE9tbVVDQ09Fdzk0V2xUOHBRZVdiR3YzVU9YOG45UUk?oc=5",
+      "source": "Qualcomm/Arm",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-25T08:09:21+08:00",
+      "summary": "Qualcomm pushes into data center chips with Dragonfly lineup and Meta deal, taking aim at Nvidia&nbsp;&nbsp;digitimes",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "META",
+        "NVDA"
+      ],
+      "companies": [
+        "Meta",
+        "NVIDIA"
+      ]
+    },
+    {
+      "title": "How did Jensen Huang—an immigrant from working class roots in Taiwan—build @NVIDIA into what it is today? Could he have done it anywhere other than the US? He shares his story with @CondoleezzaRice in the first episode of Hoover's Only in America - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE93QkZmSmtjRjdjZHpIVlZHU0NrWHlVdnd6OHJteWtUOG1lOGdkNHBxTXhxT293YlBvSjFrOGItLVRTM0gtQ0RyNHgzOVZ6YkR6b29NY2NwRUhfWUhBbXVUWQ",
+      "source": "X @NVIDIA",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-25T08:00:01+08:00",
+      "summary": "How did Jensen Huang—an immigrant from working class roots in Taiwan—build @NVIDIA into what it is today? Could he have done it anywhere other than the US? He shares his story with @CondoleezzaRice in the first episode of Hoover's Only in America&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "NVDA"
+      ],
+      "companies": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "title": "Nvidia CEO: There are a lot of things in life that I think you can learn and you just have to be given the opportunity to learn it. Do not give up on people. Demanding excellence from others is easy work. Developing excellence in others is hard work. - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KdjFOWEViV195VFZSMlUzam9wNXZXc2pGOUh6ZFlxVUMtekstdHcyUncwakZXMkUyNlU0MXE0bjBoQWlUbEs2d0R6dUZtWkI5dXNUVFdiVzBkUFJhRjRTdg",
+      "source": "X @NVIDIA",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-25T06:58:01+08:00",
+      "summary": "Nvidia CEO: There are a lot of things in life that I think you can learn and you just have to be given the opportunity to learn it. Do not give up on people. Demanding excellence from others is easy work. Developing excellence in others is hard work.&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "NVDA"
+      ],
+      "companies": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "title": "Key partner to Nvidia, ASML and TSMC brings next-gen RAM and NAND replacements even closer - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4eF8wXy1Bak1JWEszSXVuZWNOR2prcXp5Y2xLYVhQaVhGb09Gc1djZ3pGTkVUNHlnV2dJaXJtSFdhT1htQkYteHVnWnVxeUZBU0Fsc2FHZUtremxDYjdN",
+      "source": "X @NVIDIA",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-25T06:44:18+08:00",
+      "summary": "Key partner to Nvidia, ASML and TSMC brings next-gen RAM and NAND replacements even closer&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "NVDA"
+      ],
+      "companies": [
+        "NVIDIA",
+        "TSMC"
+      ]
+    },
+    {
+      "title": "Micron is tech's new margin king as memory crisis pushes company past Nvidia and Meta - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HUzJPd05USnhFRFh0a0k1V0dhOFFiU3N3VHZpVlg3bEFVdnRXbG93R0ZFVDJHN3FSblFXcmxWeDFuYV85eFBLdjdzOHowM3JOS0VJVDBRV1Q?oc=5",
+      "source": "X @NVIDIA",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-25T06:44:08+08:00",
+      "summary": "Micron is tech's new margin king as memory crisis pushes company past Nvidia and Meta&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "NVDA",
+        "META"
+      ],
+      "companies": [
+        "NVIDIA",
+        "Meta"
+      ]
+    },
+    {
+      "title": "NVIDIA just released an NVFP4-quantized MiniMax-M3 on Hugging Face A 428B parameter multimodal MoE model with a 1M-token context window, now compressed to 4-bit precision for 2x memory savings on Blackwell GPUs. - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tamdaN18zY2RiOHFiQXVrUDJGUUtKU0FPcTM2bTFQOHJtR1FhTVRmZU1leV9PbVdvc3FhM1E2aDFILVczd2JSa2hpcVNiYndFRWhkSVEtZzVWdVQ1aVF0eUppYmc?oc=5",
+      "source": "X @NVIDIA",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-25T06:36:01+08:00",
+      "summary": "NVIDIA just released an NVFP4-quantized MiniMax-M3 on Hugging Face A 428B parameter multimodal MoE model with a 1M-token context window, now compressed to 4-bit precision for 2x memory savings on Blackwell GPUs.&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "NVDA"
+      ],
+      "companies": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "title": "Qualcomm unveils data center chip to counter Nvidia GPU and HBM - Nikkei Asia",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZ1dKSmRmTElZd2dXNHFQRHl0NkVGV2c1STFWYzk4eDNVbG9BN19PeGczNE1qSWp4RVR5Y1FXU0ViaFIyS3hEMmpIanpMTEx2QmhiSnVZX05vaFpyVElBalB3TGxoNDdoZjJLZFgyRXdoamZNX1JzZnFaelBILWp5T2lVNWhRQ01RVmV3MlBLM0RfWmh0eU1oeVpScVJvRVZMZy0zczlzRzV6aEFlblMzWFh4SXc3YVM4aFNfZ3dJOXQ4WVpENktHVFRaNA?oc=5",
+      "source": "HBM/先進封裝",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-25T04:11:00+08:00",
+      "summary": "Qualcomm unveils data center chip to counter Nvidia GPU and HBM&nbsp;&nbsp;Nikkei Asia",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "NVDA"
+      ],
+      "companies": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "title": "NVIDIA CPO產品藍圖確立　台積電COUPE助攻「下一個兆美元」AI戰場",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000759844_08U9SAN53BG34P5NKUE88",
+      "source": "DIGITIMES 半導體",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-25T03:00:00+08:00",
+      "summary": "共同封裝光學（CPO）正逐步成為AI基礎設施的核心架構。隨著NVIDIA最新Scale-Up CPO交換器發展藍圖確立，從Blackwell、Rubin、Rubin Ultra到Feynman世代，單一AI機櫃頻寬將從130TB/s，一路提升至突破...",
+      "event_type": "news",
+      "publisher": "DIGITIMES Inc.",
       "tickers": [
         "NVDA",
         "2330"
@@ -397,647 +938,221 @@
       "companies": [
         "NVIDIA",
         "台積電"
-      ],
-      "guidance_direction": null
+      ]
     },
     {
-      "title": "RT Michael Dell 🇺🇸: We've got all the models here: https://dell.huggingface.co/authenticated/models Kimi K2.5, Mistral, Cohere, Arcee AI Trinity...",
-      "link": "https://x.com/nvidia/status/2048108968539832336",
+      "title": "Hedge Fund and Insider Trading News: Seth Klarman, Ken Griffin, Ray Dalio, Bill Ackman, Saba Capital, Greenlight Capital, Berkshire Hathaway, Crowdstrike Holdings Inc (CRWD), NVIDIA Corp (NVDA), and More - Insider Monkey",
+      "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPdk5QMWNaZHVJTld6LXBNRjVsaW9DN2tFRVJQeXVwRHJyRDE5MUJMZEg5VUZNanVYNVdYQ3pWa2JuOGNwTmNDaXJaeC1mZjJHdjdQTnNRMXdPSW1ra2VZT1VzdnZyOXpISGlCY2VBU2NmTEtoZ2JvbFVfTTVfUVFoazNlTXBvczdNbUpMRG5nWGVKM3NfYWEtRVBmYnFnSXFxaVFQaWNzaWpLOHRwUDR5YmZVVVBwcWlVTndMalo3RXF3QXlPT0VnbFFIWEJNU1VpSlhqeVJ0R0hFaFpCcWV4WUV2QU50REpxMm9odl9TeXBVMFplWnR1cTE1MTdoVGV0ZWlVOUVnOUp5ay04Q0RnLS15V1p6bGVmVmtjYl9ic0ozYmZqWHZkaW52Q2IxOUhrVVJJNlQ2SDFEZHZEUzdKOENqUWhjNWt6Yi1jelBlSQ?oc=5",
+      "source": "Bridgewater 13F (Google News)",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-06-25T02:06:56+08:00",
+      "summary": "Hedge Fund and Insider Trading News: Seth Klarman, Ken Griffin, Ray Dalio, Bill Ackman, Saba Capital, Greenlight Capital, Berkshire Hathaway, Crowdstrike Holdings Inc (CRWD), NVIDIA Corp (NVDA), and More&nbsp;&nbsp;Insider Monkey",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "NVDA"
+      ],
+      "companies": [
+        "Berkshire",
+        "NVIDIA"
+      ]
+    },
+    {
+      "title": "Broadcom's Custom AI Empire: OpenAI Deal Validates Its Indispensable Role Against Nvidia - Kavout | AI",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObERtSzNXdzJZRG5KSGljMmRSNTBnWkxNNlZPdEFacHlzMHB4RlRxNzg2Qk9IdURIblBQdnA5MHAwVkprbzFFQWwzZVFSVjdBN0tQWlFlelVEMFdVampIQURDblE4ZUFtT0w5cC0xX1hXb0FaRFdOR1UtSndBc1oyYnpZTktxZjJyQ08tNTVOZjVsM1BqQW01MEcxazgxd0ZnTklXdURMbFpJclU1SDlSejFhV1NoWWNaUVBIdENpOA?oc=5",
+      "source": "Broadcom News",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-25T01:14:45+08:00",
+      "summary": "Broadcom's Custom AI Empire: OpenAI Deal Validates Its Indispensable Role Against Nvidia&nbsp;&nbsp;Kavout | AI",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "NVDA"
+      ],
+      "companies": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "title": "Nvidia AI chip prices doubled in China following high demand - Huawei Central",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONXhGc3lPWWxrTm80eUVOcFlCUlNwcmIyTzZlMURUOVpFY0lVVjNVRTVyRFdFQ3RUY3JNMjM4aTVXRFk2djZnU2ctWmhFR1lJVkdTZ3VEX20yX3ZMaGdENDFROUhoWjBqVjZkLS1QRVQtMkVGNGlsb3RCZDk3YjJTMTBkY0c1ZkhHQ2dRY0EtSzltMDhVYWfSAZsBQVVfeXFMT1NYX3I4UDdsdXg5b283V25wRXBUakRQd0xmXzl4blhJakxITEw4QlI2Qy12YjdQVkp2c3ROWFZXRUhKN2EySmdsREtkejdZQzFUVlhUdEJoZmlPVlRsc3lhYXZVUlVmcUFTMEpFWi1PVFlMa3ptVUxWeWtHeUNOdDE1bmNrSHpwbFBrSTBOVmk0SWN6WEdSZEZPaEU",
+      "source": "中美科技戰",
+      "category": "🌏 地緣政治與科技政策",
+      "published": "2026-06-24T17:45:00+08:00",
+      "summary": "Nvidia AI chip prices doubled in China following high demand&nbsp;&nbsp;Huawei Central",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "NVDA"
+      ],
+      "companies": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "title": "Nvidia bets on agentic AI to turbocharge biotech discovery - SiliconANGLE",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTVJIVTFhaFhUbEJvOVVqVE1TYmxaWTFRR3lpVC0tQlRkUUE0TTBEb3YxZmJSRVlWWERxVmR6Q0VCczJqbUtDS2NwX3ZhMlduWGdMQ0kybWR6R2xjMFJjbjYtQ1FaOWlBZ3Q5c1JzamFJVURkSnhaQmozNkp2VnhNQVJ4R3JKLXBmX3pvWlRwakJmMDg?oc=5",
+      "source": "LLM 應用與商用化",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-06-24T07:52:28+08:00",
+      "summary": "Nvidia bets on agentic AI to turbocharge biotech discovery&nbsp;&nbsp;SiliconANGLE",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "NVDA"
+      ],
+      "companies": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "title": "Qualcomm paying $4 billion for Modular tells you where AI is going. Not bigger clouds. Smaller devices. The real war is who owns the software that runs models on the chip in your phone, your car, your factory floor. Nvidia won the training race. The inference r - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9fOG0tNnFzYXN5d3BVS0NCMUt5Rm9Qd1B1NktwNHloUUdjNmdpa3F3bU5vOUxHek9NYlhIeUJQMkpVaUtpeFNFaU5DTE90aTZVQXJVNEZLS1VlZWZIbmIwNA",
+      "source": "X @vllm_project",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-24T06:31:24+08:00",
+      "summary": "Qualcomm paying $4 billion for Modular tells you where AI is going. Not bigger clouds. Smaller devices. The real war is who owns the software that runs models on the chip in your phone, your car, your factory floor. Nvidia won the training race. The inference r&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "NVDA"
+      ],
+      "companies": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "title": "Nvidia, Micron and AMD weakness raises AI memory-chip worry - TechStock²",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRkFVbXFHM2FQQzhyeXpUSExNcjBDTFdDRDNybU1PaVhYcDZfS0xfRkFZTHpLckJMdWJJQmF4T28tM1dqV1ZIeDNlaUl6Z3FqcnNjT0JSNnhJX2o2ZEZIamdyNVVta2hJZ1dqTXlqVkxqWnpJVE1aTnVUY0tyVHZ0eGhSQ1Z2dw?oc=5",
+      "source": "記憶體產業",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-24T06:30:01+08:00",
+      "summary": "Nvidia, Micron and AMD weakness raises AI memory-chip worry&nbsp;&nbsp;TechStock²",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "NVDA"
+      ],
+      "companies": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "title": "Brilliant 🫡 NVIDIA’s Rubin AI servers can now cool every chip and networking part with 45°C water-glycol coolant instead of cold air. The big deal with this is that cooling water use can drop from about 2.6M gallons per MW per year to near zero in suitable clim - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE01WUo3TlpZSkJCN3JNZVc5MXIzUFdYX0hHVXpwdHBNUDQ4OHFUaG0tTTdLVU0wSmFISGctekhsVnRudVpBeDk4dU1pc1E2VnE1MUpKNHdyNUo0RFVfWUZpM3BYWQ",
       "source": "X @NVIDIA",
       "category": "🔥 X 社群熱議",
-      "published": "2026-04-25T21:57:40+08:00",
-      "summary": "RT Michael Dell 🇺🇸We've got all the models here: https://dell.huggingface.co/authenticated/models Kimi K2.5, Mistral, Cohere, Arcee AI Trinity Large, Google Gemma, Meta/Llama, Qwen, Nvidia Nemotron, Grok, GPT OSS, Deepseek, Phi and many more",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "GOOGL",
-        "META",
-        "NVDA"
-      ],
-      "companies": [
-        "Google",
-        "Meta",
-        "NVIDIA"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Nvidia stock closes at record, pushing market cap past $5 trillion",
-      "link": "https://www.cnbc.com/2026/04/24/nvidia-stock-closes-at-record-pushing-market-cap-past-5-trillion.html",
-      "source": "CNBC Top News",
-      "category": "💰 財經與總經",
-      "published": "2026-04-25T06:40:51+08:00",
-      "summary": "Nvidia's stock closed at its first record since October, as a rally in Intel pushed chipmakers higher.",
-      "body_text": "Nvidia shares closed at a record on Friday for the first time since October, pushing the company's market cap past $5 trillion, as investors piled into the AI chip trade ahead of earnings next week from tech's hyperscalers.\nThe stock rose 4.3% to close at $208.27. Nvidia is up more than 14-fold since the end of 2022, driven by soaring demand for artificial intelligence services and models. Nvidia'",
-      "event_type": "earnings",
-      "tickers": [
-        "1987",
-        "NVDA"
-      ],
-      "companies": [
-        "NVIDIA",
-        "Google",
-        "Microsoft",
-        "Meta",
-        "Amazon",
-        "Alphabet"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "US-China AI Race Heats Up As DeepSeek’s V4 Lands With Huawei Chips, Not Nvidia - Republic World",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTUdEcjUxMkcxeDl5Z2t6RXpPZ1BjWVNwcDNUdlhIVjc3VEJrX3duMUFHV3RycFdxNTVmRHRPQkdsNzVvNUtLdC1ycWhTcmRSVXhEM1VfdFI4YkZDeVhEM3I0Q1NjVzY3dUlvZlg4UHJrVkhXTGJVQWpXbDNIOUN3QzJoUlotWkFjbXBzd3BLLU42MmZuMnZwTzl1V0VNRVByeW5JMXMzbHY3emRlTHJpRNIBtgFBVV95cUxPVUR0cnEwejluVzBGUzlYb1h1UTZCSzBidFBBU1pPd19uUDNXaEFrVU5oTXJPdFZzMDFjcG1VNGNmWWVXVm14RVNCV1kyUjA1alZvbDB2ZWlqVmdrLVRnUzZfbUpVZ0pZOUlxaUdwVUdoR2FvclhYaWs2R09XV195SXp5R1pKRE1objFoMEpXcXFPVWVSOFNGU2kxdGplSXpUTXR3Vl9LLVVzUEN0Szcxa1Vjakpydw",
-      "source": "中美科技戰",
-      "category": "🌏 地緣政治與科技政策",
-      "published": "2026-04-25T00:32:55+08:00",
-      "summary": "US-China AI Race Heats Up As DeepSeek’s V4 Lands With Huawei Chips, Not Nvidia&nbsp;&nbsp;Republic World",
-      "body_text": "",
-      "event_type": "earnings",
+      "published": "2026-06-24T06:00:20+08:00",
+      "summary": "Brilliant 🫡 NVIDIA’s Rubin AI servers can now cool every chip and networking part with 45°C water-glycol coolant instead of cold air. The big deal with this is that cooling water use can drop from about 2.6M gallons per MW per year to near zero in suitable clim&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "Google News",
       "tickers": [
         "NVDA"
       ],
       "companies": [
         "NVIDIA"
-      ],
-      "guidance_direction": null
+      ]
     },
     {
-      "title": "OpenAI’s New GPT-5.5 Powers Codex on NVIDIA Infrastructure — and NVIDIA Is Already Putting It to Work",
-      "link": "https://blogs.nvidia.com/blog/openai-codex-gpt-5-5-ai-agents",
-      "source": "NVIDIA Newsroom",
-      "category": "🏢 科技廠動態",
-      "published": "2026-04-24T02:57:55+08:00",
-      "summary": "AI agents have revolutionized developer workflows, and their next frontier is knowledge work: processing information, solving complex problems, coming up with new ideas and driving innovation. Codex, OpenAI’s agentic coding application, is enabling this new frontier. It’s now powered by GPT-5.5, OpenAI’s latest frontier model, which runs on NVIDIA GB200 NVL72 rack-scale systems. Over 10,000 […]",
-      "body_text": "Share This Article\nX\nFacebook\nLinkedIn\nCopy link\nAI agents have revolutionized developer workflows, and their next frontier is knowledge work: processing information, solving complex problems, coming up with new ideas and driving innovation.\nCodex, OpenAI’s agentic coding application, is enabling this new frontier. It’s now powered by GPT-5.5, OpenAI’s latest frontier model, which runs on NVIDIA G",
-      "event_type": "earnings",
-      "tickers": [
-        "NVDA"
-      ],
-      "companies": [
-        "NVIDIA"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "NVIDIA對供應鏈稽核更趨嚴格　美超微高層走私案暫先「殺雞儆猴」？",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000752911_UZ68SHE92QA30C0BUJFZ2",
-      "source": "DIGITIMES 半導體",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-04-23T03:00:00+08:00",
-      "summary": "受先前美超微（Supermicro）共同創辦人廖益賢等三人走私案衝擊，據供應鏈人士透露，NVIDIA近月已全面升級全球供應鏈的「監控等級」，原本對於客戶名單掌握度就相當高，現下對出貨、轉運等流程更為嚴謹，多家業者也擴編法務團隊，以因應NVIDIA嚴密稽核。美國政府於2025年底放行NVIDIA的H200銷往中國，黃仁勳也...",
-      "body_text": "受先前美超微（Supermicro）共同創辦人廖益賢等三人走私案衝擊，據供應鏈人士透露，NVIDIA近月已全面升級全球供應鏈的「監控等級」，原本對於客戶名單掌握度就相當高，現下對出貨、轉運等流程更為嚴謹，多家業者也擴編法務團隊，以因應NVIDIA嚴密稽核。\n美國政府於2025年底放行NVIDIA的H200銷往中國，黃仁勳也在3月GTC大會證實，已取得H200許可，並重新啟動對中國市場出貨。然在美方有條件限制下，以及中國政府自身也陷入扶植本土晶片業及希望AI產業快速發展兩難，至今H200出貨進度仍不明，也使得中國AI業者仍渴求NVIDIA GPU，一直以來頻傳各式走私途徑。\n3月GTC落幕同時，美國司法部突宣布起訴伺服器大廠Supermicro共同創辦人廖益賢等人，指控其透過東南亞轉運體系，將搭載NVIDIA高階GPU的AI伺服器「非法輸往中國」，此案也讓AI晶片出口管制與需求失衡的情況浮上",
-      "event_type": "earnings",
-      "tickers": [
-        "NVDA"
-      ],
-      "companies": [
-        "NVIDIA"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "「矽通膨」世代到來！　台積、NVIDIA供應鏈點亮AI驚奇秀",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000752744_2U36EII85Z96TR3H2PJU0",
-      "source": "DIGITIMES 半導體",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-04-21T03:00:00+08:00",
-      "summary": "「矽通膨」已反應到火熱的台灣資本市場當中，台積電、NVIDIA持續引領電子業上下游營運起飛。總體經濟與國際局勢不穩，台灣資本市場卻上演驚奇秀。信驊、穎崴屢屢創下資本市場中的驚人紀錄，迎來「萬金世代」。「千金俱樂部」業者也達40多家，曾經的大立光，在現階段觀察，也已不足為奇。半導體人士表示，表面上是資本......",
-      "body_text": "「矽通膨」已反應到火熱的台灣資本市場當中，台積電、NVIDIA持續引領電子業上下游營運起飛。\n總體經濟與國際局勢不穩，台灣資本市場卻上演驚奇秀。信驊、穎崴屢屢創下資本市場中的驚人紀錄，迎來「萬金世代」。「千金俱樂部」業者也達40多家，曾經的大立光，在現階段觀察，也已不足為奇。\n半導體人士表示，表面上是資本市場價格飆升，然此情勢，其實可看作是圍繞AI算力的全球產業權力與版圖重分配。\n業者表示，這一波「大千金時代」並非單純資金行情，而是台灣供應鏈在AI基礎建設中掌握關鍵技術後，所引發的結構性重估，「跟對大哥」很重要。所有業者都與NVIDIA、台積，或是Google等緊密合作。\n回顧約1年前，在資本市場中的高價公司，主要集中在大立光、力旺、世芯、創意、祥碩、緯穎等業者，且多半分布於特定利基市場。\n短短1年後，AI浪潮全面引爆，除了台積電或是既有的IC設計業者，千金範圍擴大至設備、測試、散熱與電力",
-      "event_type": "capex",
-      "tickers": [
-        "NVDA",
-        "2330"
-      ],
-      "companies": [
-        "NVIDIA",
-        "台積電",
-        "Google",
-        "Apple"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Accelerating Industrial Robotics with NVIDIA Jetson, EverFocus, and EyePick",
-      "link": "https://www.eetimes.com/accelerating-industrial-robotics-with-nvidia-jetson-everfocus-and-eyepick",
-      "source": "EE Times",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-04-20T21:00:00+08:00",
-      "summary": "Built on NVIDIA Jetson, and powered by EverFocus EAC-30N with EyePick Maestro OS, this edge AI solution delivers a unified deployment architecture from sensing to device control. The post Accelerating Industrial Robotics with NVIDIA Jetson, EverFocus, and EyePick appeared first on EE Times.",
-      "body_text": "Let’s see How EverFocus EAC-30N​ ​Powered by ​​NVIDIA® Jetson ™​​ and EyePick Maestro OS Close the Last Mile from Edge AI to Autonomous Factory Operations –\nThe industrial robotics industry does not have an AI problem. It has a deployment problem.\nThe International Federation of Robotics reports 542,000 industrial robots installed worldwide in 2024. The hardware exists. The algorithms exist. Open-",
-      "event_type": "earnings",
-      "tickers": [
-        "NVDA"
-      ],
-      "companies": [
-        "NVIDIA"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "TSMC Earnings, New N3 Fabs, The Nvidia Ramp",
-      "link": "https://stratechery.com/2026/tsmc-earnings-new-n3-fabs-the-nvidia-ramp",
-      "source": "Stratechery",
-      "category": "🧭 深度觀點與分析",
-      "published": "2026-04-20T18:00:00+08:00",
-      "summary": "TSMC's earnings suggest that the company's leadership is not truly bought into the AI growth story.",
-      "body_text": "TSMC’s earnings suggest that the company’s leadership is not truly bought into the AI growth story.\nSubscribe to Stratechery Plus for full access.\nWith Stratechery Plus you get access to the subscriber-only Stratechery Update and Stratechery Interviews , and the Sharp Tech, Sharp China, Dithering, Greatest of All Talk, and Asianometry podcasts.\nStratechery Update Substantial analysis of the news o",
-      "event_type": "earnings",
-      "tickers": [
-        "NVDA"
-      ],
-      "companies": [
-        "TSMC",
-        "NVIDIA"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "NVIDIA and Partners Showcase the Future of AI-Driven Manufacturing at Hannover Messe 2026",
-      "link": "https://blogs.nvidia.com/blog/ai-manufacturing-hannover-messe",
-      "source": "NVIDIA Newsroom",
-      "category": "🏢 科技廠動態",
-      "published": "2026-04-20T16:30:55+08:00",
-      "summary": "Manufacturing is at an inflection point. Across every major industrial economy, the pressure to do more with less — due to faster design cycles, leaner operations and strain on skilled labor pools — is accelerating the shift to AI-driven production. The question is no longer whether to adopt AI, but how fast and at what […]",
-      "body_text": "Share This Article\nX\nFacebook\nLinkedIn\nCopy link\nManufacturing is at an inflection point. Across every major industrial economy, the pressure to do more with less — due to faster design cycles, leaner operations and strain on skilled labor pools — is accelerating the shift to AI-driven production.\nThe question is no longer whether to adopt AI, but how fast and at what scale.\nAt Hannover Messe 2026",
-      "event_type": "earnings",
-      "tickers": [
-        "NVDA"
-      ],
-      "companies": [
-        "NVIDIA",
-        "Meta",
-        "Microsoft"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "每日椽真：台灣奇蹟再度耀眼國際 | 戰爭風險催生更多獨角獸 |張雪如何成為中國重機版「DeepSeek」？",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000752657_YUM7HXES4R36ZN82HHCVT",
-      "source": "DIGITIMES 半導體",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-04-20T05:36:53+08:00",
-      "summary": "受惠於AI相關應用晶片需求維持強勁，使高階ABF載板供需缺口擴大，未來3年產業有望進入「超級擴張循環」。台系IC載板三雄欣興、景碩、南電傳出，2026年底前可開出的ABF載板產能，幾乎已被NVIDIA等主要客戶搶購一空，帶動訂單能見度延伸至2027年後。2026年關鍵材料供應面臨漲價、缺貨和地緣政治等挑戰，包括卡達......",
-      "body_text": "受惠於AI相關應用晶片需求維持強勁，使高階ABF載板供需缺口擴大，未來3年產業有望進入「超級擴張循環」。台系IC載板三雄欣興、景碩、南電傳出，2026年底前可開出的ABF載板產能，幾乎已被NVIDIA等主要客戶搶購一空，帶動訂單能見度 延伸至2027年後 。\n2026年關鍵材料供應面臨漲價、缺貨和地緣政治等挑戰，包括卡達氦氣供應風險增加，積層陶瓷電容（MLCC）與功率元件交期拉長。崇越科技技術長丁彥伶表示，長約鎖定和彈性議價、戰備儲存和風險採購成為關鍵能力，另也需動態追蹤成本 並和客戶協調 。\n供應鏈業者分析，中國阻堵HJT設備及相關專業人才、材料輸美，核心動力可能源自於美、中太空太陽能布局的策略分歧。過往，美國太空總署（NASA）採政府資源，幾乎是不計成本地發射衛星；然而，崛起的SpaceX以低成本發射人造衛星，徹底改變了太空發展賽局，Starlink在烏、俄戰爭中，扮演連網最重要的工具",
-      "event_type": "earnings",
-      "tickers": [
-        "NVDA"
-      ],
-      "companies": [
-        "NVIDIA"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "‘Horrible’ for US if DeepSeek AI models run on Huawei chips: Nvidia CEO - South China Morning Post",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUG85UkFSaTlaZ05ONi0tZWJsLXdBMzlaZTNLSVA5eTU4MVpfQTJ5enVCNUhYVkdHbVVEOWUxUlF1MWczcTRmUDdiUEgzVnRPOGgwX1RWd2pFWjZpa0Rma3g0M3hYVV9HRDVIWG9HRzBwTDZjM1VmenNzTTA1cVVwTUY5UjQ5eXNRMlR1d3pUNGRURS05MGh3b0ZMNzBHNlJuRDNtUXhlRU4xRVZRSDZ0cHRVMDFPTTlXaGNHU1Jn0gG-AUFVX3lxTFA2eDFZaF9qalhhRDN6Zzk3aXYzc2lEWFZVVEo1eUQ1RkduNDA5YVIwdzJkRVRZMzM0eUlsVHlZZmQ5LVBjTlg5OVliY09BRk42R3J4SGdhbldhanpwX1gwQlEwMndYX0dOUko3Nm11YXZMMEpBTnNqVjZINnVFRVZBRDYzQUxsbnNEbVFUdFJxSFhqQ19GM0pyWFJwVFp4bV9MdGlWRWl6b0YxaHc3M1dyWkI5UXg1UFFhR21jVlE",
-      "source": "中美科技戰",
-      "category": "🌏 地緣政治與科技政策",
-      "published": "2026-04-17T18:00:14+08:00",
-      "summary": "‘Horrible’ for US if DeepSeek AI models run on Huawei chips: Nvidia CEO&nbsp;&nbsp;South China Morning Post",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "NVDA"
-      ],
-      "companies": [
-        "NVIDIA"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "每日椽真：蘋果透露MacBook Neo成功關鍵 | 紡織業者鎖定高機能材料轉型 | 中國電動車也「去NVIDIA化」？",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000752473_1IY3DN5X875UF82QD55TS",
-      "source": "DIGITIMES 半導體",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-04-17T05:39:09+08:00",
-      "summary": "ASML日前在2026年第1季財報會議上，除了證實記憶體晶片客戶的需求，可說是第1季業績超出預期的重要支撐，也進一步透露EUV曝光機分別在低數值孔徑（Low NA）與高數值孔徑（High...",
-      "body_text": "ASML日前在2026年第1季財報會議上，除了證實記憶體晶片客戶的需求，可說是第1季業績超出預期的重要支撐，也進一步透露EUV曝光機分別在低數值孔徑（Low NA）與高數值孔徑（High NA）機種方面的 最新路線圖 。\n台積電董事長魏哲家4月16日於2026年第1季法說會上首度表示，台積電目前正與客戶合作，進行下一代LPU產品開發，產品名稱目前尚未確定。若按目前NVIDIA與台積電關係密切，當評估製程技術、良率與代工報價等條件後，下世代LPU也就有相當大的機率轉單至 台積電 。\n另外，台積電跟ASML相繼公布最新財報，如何從兩家公司財報看到外來趨勢，請見文末編輯手記分享。\n李政昊分析，從LCD、LED到OLED，乃至於Micro LED，顯示技術的演進本質皆在追求更高亮度、更鮮豔色彩與更佳動態表現。然而，這種以規格為導向的發展模式，在過去十多年來，雖然仍推動產業成長，但也逐漸逼近邊際效益",
-      "event_type": "earnings",
-      "tickers": [
-        "NVDA",
-        "2330",
-        "AAPL"
-      ],
-      "companies": [
-        "NVIDIA",
-        "台積電",
-        "Apple"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "RT NVIDIA Data Center: Re @lmsysorg @sgl_project @vllm_project @CoreWeave @nebiusai @nscale @togethercompute @Togethercompute enables AI labs and ente...",
-      "link": "https://x.com/togethercompute/status/2044544020400226483",
+      "title": "The fourth China International Supply Chain Expo kicked off this week in Beijing and features its first-ever AI zone, bringing together companies such as Nvidia, Intel and Alibaba, alongside displays of robots, processors and AI-powered consumer products - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFeHFOSndFREc0Y2xyZWdxQ2lKQVZQa2llRGtnQnBUUlFYaTJwb0lwS2loSUphOEVBckRMZkI2QWZlN1VNODBPNWFmRDdqUkIyQ0RxX1NHZzRlZVdF?oc=5",
       "source": "X @togethercompute",
       "category": "🔥 X 社群熱議",
-      "published": "2026-04-16T04:32:58+08:00",
-      "summary": "RT NVIDIA Data CenterRe @lmsysorg @sgl_project @vllm_project @CoreWeave @nebiusai @nscale @togethercompute @Togethercompute enables AI labs and enterprises to run frontier models and agents on the NVIDIA Blackwell platform—generating the lowest cost tokens and increasing AI factory revenue.",
-      "body_text": "",
-      "event_type": "earnings",
+      "published": "2026-06-24T06:00:00+08:00",
+      "summary": "The fourth China International Supply Chain Expo kicked off this week in Beijing and features its first-ever AI zone, bringing together companies such as Nvidia, Intel and Alibaba, alongside displays of robots, processors and AI-powered consumer products&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "",
       "tickers": [
         "NVDA"
       ],
       "companies": [
         "NVIDIA"
-      ],
-      "guidance_direction": null
+      ]
     },
     {
-      "title": "Rethinking AI TCO: Why Cost per Token Is the Only Metric That Matters",
-      "link": "https://blogs.nvidia.com/blog/lowest-token-cost-ai-factories",
-      "source": "NVIDIA Newsroom",
-      "category": "🏢 科技廠動態",
-      "published": "2026-04-15T23:00:26+08:00",
-      "summary": "Traditional data centers only stored, retrieved and processed data. In the generative and agentic AI era, these facilities have evolved into AI token factories. With AI inference becoming their primary workload, their primary output is intelligence manufactured in the form of tokens. This transformation demands a corresponding shift in how the economics of AI infrastructure, […]",
-      "body_text": "Share This Article\nX\nFacebook\nLinkedIn\nCopy link\nTraditional data centers only stored, retrieved and processed data. In the generative and agentic AI era, these facilities have evolved into AI token factories. With AI inference becoming their primary workload, their primary output is intelligence manufactured in the form of tokens.\nThis transformation demands a corresponding shift in how the econo",
-      "event_type": "earnings",
+      "title": "🚨 UPDATE: Nvidia’s market cap has fallen below $5 trillion after shares dropped more than 4% today. - x.com",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE11Vm1peEN6Y1dHU0tTb2ZRRVhNZDZlTlFZVnpaemEyWjE0QkhCTGtDYUFBcHhwdExadXJIN3BhbzZwWEowYnhQbnNfRkduSmpZdTFiZkYxRjlOZ3NWZGxFZ2lEc01vdGxPbjNrc3V1bw",
+      "source": "X @NVIDIA",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-24T05:20:31+08:00",
+      "summary": "🚨 UPDATE: Nvidia’s market cap has fallen below $5 trillion after shares dropped more than 4% today.&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "Google News",
       "tickers": [
         "NVDA"
       ],
       "companies": [
         "NVIDIA"
-      ],
-      "guidance_direction": null
+      ]
     },
     {
-      "title": "New Adobe Premiere Color Grading Mode Accelerated on NVIDIA GPUs",
-      "link": "https://blogs.nvidia.com/blog/rtx-ai-garage-nab-adobe-premiere-color-mode",
-      "source": "NVIDIA Newsroom",
-      "category": "🏢 科技廠動態",
-      "published": "2026-04-15T21:00:38+08:00",
-      "summary": "The NAB Show 2026 trade show, running April 18-22 in Las Vegas, is set to showcase a wave of new features and optimizations for top video editing applications. Bringing together over 60,000 content professionals from across the broadcast and media and entertainment industries, the event highlights how video editors, livestreamers and professional creators are exploring […]",
-      "body_text": "Share This Article\nX\nFacebook\nLinkedIn\nCopy link\nThe NAB Show 2026 trade show , running April 18-22 in Las Vegas, is set to showcase a wave of new features and optimizations for top video editing applications. Bringing together over 60,000 content professionals from across the broadcast and media and entertainment industries, the event highlights how video editors, livestreamers and professional c",
-      "event_type": "earnings",
+      "title": "Cerebras, the newly public chipmaker competing with Nvidia in AI components, issued an annual sales forecast that disappointed investors hoping for faster market gains - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mcGhfRV94ZEtLa2NLdHR3TUNfV0Fla0ljM3BXUUhoZy03OXVnbnpXYW9hTFY2SnoyVWhGdUw3UElGZW1WY0ZEbzNzOFFPWWhNN2hZdEFYV0hhYWNjMEE",
+      "source": "X @NVIDIA",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-24T05:14:48+08:00",
+      "summary": "Cerebras, the newly public chipmaker competing with Nvidia in AI components, issued an annual sales forecast that disappointed investors hoping for faster market gains&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "Google News",
       "tickers": [
         "NVDA"
       ],
       "companies": [
-        "NVIDIA",
-        "Google"
+        "NVIDIA"
+      ]
+    },
+    {
+      "title": "For the past two years, an NVIDIA AI infrastructure contribution to the NAIRR pilot has helped power over 700 U.S. research projects. With DGX reference architecture providing dedicated resources, researchers have uncovered groundbreaking technologies th - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uWmdlVUZBMXhLNTdvdGl4d05rU0NqXzliYVg5XzlrZUtHTFBIaFZhLVk2WmgyMEVJbXViYWNtNE1tdnQ0UWxMT0lsQ1lWWGYyWnNRMUNlcGlVUmNYNmhKRS1PcDlmdw?oc=5",
+      "source": "X @NVIDIA",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-24T05:00:01+08:00",
+      "summary": "For the past two years, an NVIDIA AI infrastructure contribution to the NAIRR pilot has helped power over 700 U.S. research projects. With DGX reference architecture providing dedicated resources, researchers have uncovered groundbreaking technologies th&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "NVDA"
       ],
-      "guidance_direction": null
-    }
-  ],
-  "general_news": [
-    {
-      "title": "AI 晶片沒得談？黃仁勳傳未隨川普訪中 沒在企業領袖邀請名單內",
-      "link": "https://money.udn.com/money/story/5599/9496587",
-      "source": "經濟日報 產經",
-      "category": "💰 財經與總經",
-      "published": "2026-05-12T08:29:40+08:00",
-      "summary": "路透、彭博等主要媒體周一（11日）都引述未具名的消息人士報導，輝達（NVIDIA）執行長黃仁勳這次不會隨美國總統川普訪問中國大陸，因為他並不在川普邀請的企業高層名單之中。",
-      "event_type": "news",
-      "tickers": [
-        "NVDA"
+      "companies": [
+        "NVIDIA"
       ]
     },
     {
-      "title": "Nvidia, Lumentum, Intel, Micron, Qualcomm, Tesla, Moderna, Circle Internet, and More Movers - Barron's",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93YUxyN2J0MWdTNnJid2RyVDZQcGt1OVFvODZFTGwtMHd1dVY1Y1Q1aDhuT0w5YzRfbXRKZzlibVN0LW9MdF9XX203VTl2THpQTmp1cjhUUml3YTdqRXNsQk9SUTY?oc=5",
-      "source": "Qualcomm/Arm",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-12T04:40:00+08:00",
-      "summary": "Nvidia, Lumentum, Intel, Micron, Qualcomm, Tesla, Moderna, Circle Internet, and More Movers&nbsp;&nbsp;Barron's",
-      "event_type": "news",
-      "tickers": [
-        "NVDA",
-        "TSLA"
-      ]
-    },
-    {
-      "title": "Elon Musk, Tim Cook among CEOs to join Trump on China visit, Nvidia’s Jensen Huang not included: Report - The Tech Portal",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSFBMT2o2ZjdUcHgxQ25haUxza3ZNaE9sR00wdUhVLThqcjlKMXY5YnVsendGNW5KOXF5QXNiSTV0UzFnSjdQTS1GdTR3eUNSUEJsajR4QTR1cTZMbHpKN1E5Vy1OZVN3T0o3dVZZald2cnhzbEEyM0tIWWJDNm5ScGhaZnlRWkp5NUR4enpnNldicC0xb1QzQkR3MmtnWlE0LXU3M3lYQ1NiNTRhTVZCSzhCQzlqdEF2OVhQUFM1Wk1ITW5lcWpwMXVsRnQyUkZYV1JB0gHYAUFVX3lxTFBZdndMWWtkem55Q2c5Z25KN0ZrbThPUGF4X3pqb1lway1ZeXRjZW1IUXFHYmRrZzJPS1pLOU01Z1JtT09NU2p4SnpIYTdpbVREbE1wMUw1cnBMRjZDM1lxbzJMUUxWZV9SMVktRHNZb0NfeW4zLWpGS2lWOVg2ci1ZWWhkU1FNMkNiRE9qSXVnelV6U0JVaXI0MjVVVE5VekthMksyQllzQW1HbHhOOTBLaENwSTdhVHBEVEVWWXdTZ0liY3hhTHh6SGlkNFdaNWducjBlTjdSTA",
-      "source": "中美科技戰",
-      "category": "🌏 地緣政治與科技政策",
-      "published": "2026-05-12T03:21:20+08:00",
-      "summary": "Elon Musk, Tim Cook among CEOs to join Trump on China visit, Nvidia’s Jensen Huang not included: Report&nbsp;&nbsp;The Tech Portal",
-      "event_type": "news",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "生態系策略奏效　Alphabet市值距NVIDIA僅差4千億美元",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000754929_YSBL1P4S1HW6VQLUF6S80",
-      "source": "DIGITIMES AI應用",
+      "title": "Argentum AI secures $4.1bn AI cloud contract with unnamed customer",
+      "link": "https://www.datacenterdynamics.com/en/news/argentum-ai-secures-41bn-ai-cloud-contract-with-unnamed-customer",
+      "source": "Data Center Dynamics",
       "category": "🔬 半導體與硬體",
-      "published": "2026-05-12T02:52:06+08:00",
-      "summary": "Alphabet憑藉生態系優勢，成功縮小與NVIDIA的市值差距，在短暫超越後雖有回落，目前差距已收窄至4,000億美元。綜合彭博、CNBC報導，Alphabet過去1年來累計漲幅達160%，截至上週5收盤，Alphabet市值為4.8兆美元，NVIDIA則為5....",
+      "published": "2026-06-24T00:40:27+08:00",
+      "summary": "Will cover 27,000 Nvidia GB300 GPUs",
       "event_type": "news",
-      "tickers": [
-        "GOOGL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Arm AGI CPU需求大爆發　然供應鏈瓶頸成量產關鍵變數",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000754627_98Q7WKK9125TOM8DT1PUE",
-      "source": "DIGITIMES 半導體",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-05-12T02:52:05+08:00",
-      "summary": "從2016年軟銀（SoftBank）以320億美元收購，到2020年NVIDIA提出400億美元收購案最終破局，再到2023年以545億美元重新上市，IP大廠Arm的每一次身分轉變，都伴隨市場高度關注與質疑。如今Arm選擇親自下場做晶片，正式跨入原本客戶所在的戰場。自2026年起，Arm將由單純IP供應商，轉變為同時兼具...",
-      "event_type": "news",
+      "publisher": "",
       "tickers": [
         "NVDA"
-      ]
-    },
-    {
-      "title": "晶圓代工第二名之爭　英特爾接單蘋果恐讓三星腹背受敵",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000754927_FO0LT3GJ1TML9D8W6KR85",
-      "source": "DIGITIMES 半導體",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-05-12T02:26:38+08:00",
-      "summary": "英特爾（Intel）在晶圓代工市場相繼掌握NVIDIA、蘋果（Apple）等核心科技大廠客戶，業務逐漸步入軌道。相對地，一直被視為台積電唯一替代方案、長期維持全球代工第二名地位的三星電子（Samsung...",
-      "event_type": "news",
-      "tickers": [
-        "NVDA",
-        "AAPL",
-        "2330"
-      ]
-    },
-    {
-      "title": "RT NVIDIA GTC: Taipei, are you ready? 🌏 NVIDIA CEO Jensen Huang is taking the stage at Taipei Music Center to unveil the breakthroughs driving the ...",
-      "link": "https://x.com/nvidia/status/2053940394917003332",
-      "source": "X @NVIDIA",
-      "category": "🔥 X 社群熱議",
-      "published": "2026-05-12T01:00:00+08:00",
-      "summary": "RT NVIDIA GTCTaipei, are you ready? 🌏NVIDIA CEO Jensen Huang is taking the stage at Taipei Music Center to unveil the breakthroughs driving the next generation of AI.📍 Monday, June 1 | 11 a.m. Taipei Time🎥 Streaming worldwide: https://nvda.ws/4exill1#NVIDIAGTC",
-      "event_type": "news",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "RT NVIDIA Robotics: The next chapter of space computing is here 🛰️ Together with our ecosystem, we're advancing AI from Earth to space across: ✔...",
-      "link": "https://x.com/nvidia/status/2053973682213773784",
-      "source": "X @NVIDIA",
-      "category": "🔥 X 社群熱議",
-      "published": "2026-05-12T00:00:01+08:00",
-      "summary": "RT NVIDIA RoboticsThe next chapter of space computing is here 🛰️Together with our ecosystem, we're advancing AI from Earth to space across: ✔️ Earth orbit and infrared imagery✔️ Radio frequency and synthetic aperture radar✔️ Autonomous space operations🧵 Here’s a look at commercial space companies scheduling deployments of NVIDIA Jetson Orin, IGX Thor, and testing of the Vera Rubin Space-1 module.Learn more ➡️ https://nvda.ws/4ddGWsD",
-      "event_type": "news",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "產學研AI盛會！ 臺東大學邀鴻海、NVIDIA專家探討智慧製造 - Yahoo新聞",
-      "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQRUJ5c2RfS1EwTDh6YkF3anVLODcwbTlzRS0ySEVRSndJY01SZzNxalVQLTRoS2RnUzRRWDRQaTNSY2Zhem9CUGZueklWcVUxa3RnOHBaRVdVTTJsN1J0dnV4RFhsNTc5MkZqRmFYN2pQTGNpRjNkUno2bnhpZGNBNHlMT1Q4TjU1T2VrTWVJYjhGNVdxbHhZZEYzcTNNZUNkc0JjOGpzeTY0VW81aTFiSVBZN1dveVhTSktTTmhWVEJ4TS1JTDNUanZjUy1WVEpTMWgzVjM5NmFqcVN4Wm9aRDFJUXU4WEZiNWlZd3prM1I1dnBxR2U4dUU4Y3hsMDE1M3BFdFhoc05wZnA2TFdRNmFRbm5DUVJKMGpISS1HVmVZZmx6N1hvci1DcW9nSDZvY3d1VTI1THRUek1yY0Y5MGwzMG9JazBCd01rYjVDeTI?oc=5",
-      "source": "鴻海/Foxconn",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-11T22:56:58+08:00",
-      "summary": "產學研AI盛會！ 臺東大學邀鴻海、NVIDIA專家探討智慧製造&nbsp;&nbsp;Yahoo新聞",
-      "event_type": "news",
-      "tickers": [
-        "2317",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "OpenAI 攜手業界夥伴提出 MRC 協定，解決 AI 運算網路瓶頸",
-      "link": "https://technews.tw/2026/05/11/resilient-ai-supercomputer-networking-using-mrc-and-srv6",
-      "source": "科技新報",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-05-11T18:49:51+08:00",
-      "summary": "OpenAI 與來自 AMD、博通、英特爾、微軟、NVIDIA 的研究人員近日聯手發表一篇新論文，揭露 Ope [&#8230;]",
-      "event_type": "news",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "CUDA Proves Nvidia Is a Software Company",
-      "link": "https://www.wired.com/story/cuda-proves-nvidia-is-a-software-company",
-      "source": "Wired AI",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-05-11T18:00:00+08:00",
-      "summary": "There’s a deep, forbidding moat that surrounds Nvidia—and it has nothing to do with hardware.",
-      "event_type": "news",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "AI 光纖市場「量價齊揚」！輝達攜康寧布局，中國光通訊供應鏈同步受惠",
-      "link": "https://technews.tw/2026/05/11/nvidia-corning-china-fibre-supply",
-      "source": "科技新報",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-05-11T16:57:58+08:00",
-      "summary": "NVIDIA 與美國光纖大廠康寧（Corning）近期宣布合作，將攜手擴充美國用於 AI 資料中心的光學連接產 [&#8230;]",
-      "event_type": "news",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "OPINION: Nvidia and the Illusion of Control in the US–China Chip War - Capital FM Kenya",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVnp0ZEkzbkhZaHpBTXcycHRnU0ZxSnFjY3FkNFROUzhDQ0JCa0pVRlZQV2xsZkd5QllMUF8tYTNDOWlaNEJzYzFrc2NGeDhNOExOVVFQcjlWWkttMG55b2xCYnFiUF9rX3lTUWdSOVh6NnV3OG5qZ2lZTVpiRlVyWlpXVnEzamU2QjI0TWFGeTRNcE00R2pDb3BfT0FqTzRCVFdmNndsQ1dYZFhzb0E?oc=5",
-      "source": "中美科技戰",
-      "category": "🌏 地緣政治與科技政策",
-      "published": "2026-05-11T11:34:27+08:00",
-      "summary": "OPINION: Nvidia and the Illusion of Control in the US–China Chip War&nbsp;&nbsp;Capital FM Kenya",
-      "event_type": "news",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "‘Your Career Starts at the Beginning of the AI Revolution,’ NVIDIA CEO Tells Graduates",
-      "link": "https://blogs.nvidia.com/blog/nvidia-ceo-carnegie-mellon-commencement-address",
-      "source": "NVIDIA Newsroom",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-11T06:00:50+08:00",
-      "summary": "Delivering the commencement address to Carnegie Mellon University’s Class of 2026, NVIDIA founder and CEO Jensen Huang said, ‘I cannot imagine a more exciting time to begin your life’s work.’ “You are entering the world at an extraordinary moment,” NVIDIA founder and CEO Jensen Huang told graduates as he delivered the keynote address at Carnegie […]",
-      "event_type": "news",
-      "tickers": [
-        "1979",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "OpenAI攜五大科技廠開發MRC協議　化解AI訓練效率瓶頸",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000754591_VO54Y2L1LFA2CP0EGHMPG",
-      "source": "DIGITIMES AI應用",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-05-11T02:40:03+08:00",
-      "summary": "OpenAI攜手超微（AMD）、博通（Broadcom）、英特爾（Intel）、微軟（Microsoft）及NVIDIA，歷時2年共同開發超級電腦網路「多路徑可靠連線」（Multipath Reliable Connection；MRC）協議，透過開放運...",
-      "event_type": "news",
-      "tickers": [
-        "MSFT",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "RT Carnegie Mellon University: This morning, Jensen Huang, Founder and CEO of @NVIDIA, met with Carnegie Mellon students ahead of Commencement. The vi...",
-      "link": "https://x.com/nvidia/status/2053475923861893511",
-      "source": "X @NVIDIA",
-      "category": "🔥 X 社群熱議",
-      "published": "2026-05-10T21:56:03+08:00",
-      "summary": "RT Carnegie Mellon UniversityThis morning, Jensen Huang, Founder and CEO of @NVIDIA, met with Carnegie Mellon students ahead of Commencement. The visit created an opportunity for students to connect and share their work. Watch his 2026 remarks: https://www.cmu.edu/commencement/",
-      "event_type": "news",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Ryzen 9800X3D and NVIDIA RTX 5080 PC deal knocks $300 off the MSRP on Newegg right now - PC Guide",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZHdNenNKTnU3Ty1aRjJUeGpyWU84YTc4SzBZa2R0Q3otWVVsa2RVOWd1S3pDekszd1NzZEpyeC1xM2dTSFRDRno3ejZfZTgzYUdHb1MwYlItYU5OOXRjQUFwbEZ2UDdBWTl6MWljMk1XOGVUWWVDTEU3dEFzRUk0NWVRMENaVjhhSlFNUnFGaUt5TXRNTjZGZjZVRXFhSkZJRkVNQ28zVF9vOEtnc2owSWdkTEdTRHc?oc=5",
-      "source": "AMD News",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-10T19:47:32+08:00",
-      "summary": "Ryzen 9800X3D and NVIDIA RTX 5080 PC deal knocks $300 off the MSRP on Newegg right now&nbsp;&nbsp;PC Guide",
-      "event_type": "news",
-      "tickers": [
-        "5080",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "What Coherent (COHR)'s NVIDIA Alliance and AI Wafer Expansion Means For Shareholders - simplywall.st",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbGl6elMxMjBCbTQzbUV3OGd3cHJlOTBUVnZKZkhDZTJQbC0xeHlwMGFSV3RtTHVhbnpFdUlLS2FHNl9WNTRfRHFqbmRnaVBIT2JXa3Y3VUFDVjFSTnhWaTJGRUNmYzR0V0lIcHptV3k1RGZoMW95ODNtNUpvQWlxOUljT1JrVzF0Z1dlSFJaRm1PeTB4dlFnQ2t3QzZhWDRmMlNHdjljekMzUm50NGlBcTNzWlkwV1pjc1ZlTTl6NGVUUDjSAcMBQVVfeXFMT2xpenpTMTIwQm00M21Fdzhnd3ByZTkwVFZ2SmZIQ2UyUGwtMXh5cDBhUld0bUx1YW56RXVJS0thRzZfVjU0X0Rxam5kZ2lQSE9iV2t2N1VBQ1YxUk54VmkyRkVDZmM0dFdJSHB6bVd5NURmaDFveTgzbTVKb0FpcTlJY09Sa1cxdGdXZUhSWkZtT3kweHZRZ0Nrd0M2YVg0ZjJTR3Y5Y3pDM1JudDRpQXEzc1pZMFdaY3NWZU05ejRlVFA4",
-      "source": "半導體設備與產能",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-05-10T13:03:15+08:00",
-      "summary": "What Coherent (COHR)'s NVIDIA Alliance and AI Wafer Expansion Means For Shareholders&nbsp;&nbsp;simplywall.st",
-      "event_type": "news",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "This Gigabyte gaming Copilot+ laptop deal packs AMD Ryzen 7, Nvidia 5060, 16GB RAM, 1TB SSD - Neowin",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR3o3Z1drdlBTMUhLSW4zREM1clEtSlg2aE9VdXlEUWVXWXBTazVUUkp6R2Rzc3VUdm54OEowOFAyVS1MT2ZBQ2hLaEVaSzcwWmFSSFd6MHVFWUt2S1EzZVZSRkNoU1dwS3B2S0tOZGlZeWR2dTJ0VWUyTENGN19MajY1MF9kTDIxSks5eEh4SnYza1FMak5GcmFtRTJxOWU5UTNUMWJkVlZEVnJBSVFQemk1NENFaWhU0gG2AUFVX3lxTE93SHZac1FQRjZQV2ZBUWFlUXFoaGFScWlvU2pDLVJtb1F0dklYNER1S0dqMmFjbTJNbXo5akd1QjE3WmpSV1VuZElOa3hNMmRRZEd2bDZHVl9LMnBfc2t0dndjV0VLNlE0Tk5raFN6VGVlYVhOd2lLN1QxZExOd3dtSHFkZEJ0TDhtNmlsVDcxd2dyUzJLR1QtVW83cG1lMHlYd1J5MFdzZFRySTlUa0d2ZExMVENB",
-      "source": "AMD News",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-10T02:16:00+08:00",
-      "summary": "This Gigabyte gaming Copilot+ laptop deal packs AMD Ryzen 7, Nvidia 5060, 16GB RAM, 1TB SSD&nbsp;&nbsp;Neowin",
-      "event_type": "news",
-      "tickers": [
-        "5060",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Nvidia embraces role of AI investor, pushing past $40 billion in equity bets this year",
-      "link": "https://www.cnbc.com/2026/05/09/nvidia-embraces-ai-investor-topping-40-billion-in-equity-bets-2026.html",
-      "source": "CNBC Top News",
-      "category": "💰 財經與總經",
-      "published": "2026-05-10T00:41:22+08:00",
-      "summary": "Nvidia is pouring billions of dollars at a time into companies across the AI infrastructure stack, while also signing commercial deals with them.",
-      "event_type": "news",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Nvidia has already committed $40B to equity AI deals this year",
-      "link": "https://techcrunch.com/2026/05/09/nvidia-has-already-committed-40b-to-equity-ai-deals-this-year",
-      "source": "TechCrunch Venture",
-      "category": "💰 財經與總經",
-      "published": "2026-05-09T22:43:30+08:00",
-      "summary": "Nvidia continues to be a big investor in the AI ecosystem.",
-      "event_type": "news",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Testing Nvidia's RTX Mega Geometry tech — VRAM-reducing tech a leap forward for path-traced rendering",
-      "link": "https://www.tomshardware.com/pc-components/gpus/testing-nvidias-rtx-mega-geometry-tech-vram-reducing-tech-a-leap-forward-for-path-traced-rendering",
-      "source": "Tom's Hardware",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-05-09T21:00:38+08:00",
-      "summary": "We took Nvidia's RTX Mega Geometry technology through a series of tests in Alan Wake 2 and the RTX Bonsai Diorama Demo to see how this tech reduces VRAM consumption and eliminates visual artifacts, thus helping pave the way to photorealistic real-time graphics.",
-      "event_type": "news",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Supermicro-tied execs used Thailand government entity to ship Nvidia AI GPUs to China — report alleges Chinese web giant Alibaba received restricted servers",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/supermicro-tied-execs-used-thailand-government-entity-to-ship-nvidia-ai-gpus-to-china-report-alleges-chinese-web-giant-alibaba-received-restricted-servers",
-      "source": "Tom's Hardware",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-05-09T18:40:00+08:00",
-      "summary": "A network to smuggle restricted Nvidia AI hardware has been found: it shipped to Alibaba, among other destinations.",
-      "event_type": "news",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Qualcomm Eyes Nvidia’s Crown in AI Data Centre Chip Battle - outlookbusiness.com",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRTF3M2hKeGpzeDNMeHVrOHJsM21VRHRlZ3F0ZVVHRE5qVV9SamtUUjZacVFjWWRfOHVIOWdnZUNtUUNsRkR1UEY4a3RwYUZUQ21HLTk0My1oNHdTZDhVblgtTkhCZUE5Zm1LSVdWTG5kUFI2QkJiY3gzMHNzMndCY3BEYnYxdzN2Z01YREExU2VtOS01VHVWNHJMbk05aTTSAawBQVVfeXFMTXVPQ09UYUYtVVNUTWxhSW96LXN1VnhueGhEU3FRZ0JnT01jSjRJd3RjUmtXOXI1U1RsOGVyYWdrMzJuZE5QMkhZb3oyMV9NZGlmcEY4OHFXSm51TUhLaFBDdjFUSXFaVVNvRldGYUZFWFpucmNOdE9oSURjMmZJb25EUWF0T1IzdnJLbG41V2o5MnhMTjdGcDRLUDRXQUhNcWNKVFJxbG1BQU8yRQ?oc=5",
-      "source": "Qualcomm/Arm",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-09T12:35:38+08:00",
-      "summary": "Qualcomm Eyes Nvidia’s Crown in AI Data Centre Chip Battle&nbsp;&nbsp;outlookbusiness.com",
-      "event_type": "news",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Elon Musk Called Claude 'Evil' — Now Anthropic Runs On His Nvidia Supercomputer - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSWozMXNZVW5vQTQ0SjdabHJPdExnT0g3NzJUeXhxejhoc3VtWkd2elM4blNLLTdPUzk1dFlyTEhjVjhfbUlWMEpkLWZMSk9UQmxhQzdkMU0zZktWNHNpRXdKUVYtZkJaNEF1MEZHN3pEODh5VnFEN0R6MlVyazFUTkNiUElVQ2pEeUhRMm5PZVN0ZUpiNFdGRE9KLTBzUQ",
-      "source": "Anthropic News",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-05-09T11:31:00+08:00",
-      "summary": "Elon Musk Called Claude 'Evil' — Now Anthropic Runs On His Nvidia Supercomputer&nbsp;&nbsp;Yahoo Finance",
-      "event_type": "news",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Qualcomm builds data center CPUs and accelerators to challenge NVIDIA - NewsBytes",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa2JmVVdhMkx2ZTd0RWxmS2JrRmF6TThLWkRHTnZCVW5WSFlzSnQtb1R4Vy1JOUN3Q1AyQk4wS0w2cEdKd2tFbDNLRDlTZDRXZi0zTm5xY1hfLWlubkJYaDRIeXlJQUJod2hHWEFldi1QWXNjZDc5bXNaeTdnb05WdFAwTXhkMGVEcGhwanNvdmVOV2NTQW15VVp1NndjX2RpM1czTS03eDQtbXJQY1ROQ1hrTE1HVFlI?oc=5",
-      "source": "Qualcomm/Arm",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-09T07:48:42+08:00",
-      "summary": "Qualcomm builds data center CPUs and accelerators to challenge NVIDIA&nbsp;&nbsp;NewsBytes",
-      "event_type": "news",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Qualcomm bets on custom AI chips, targets Nvidia-led data centre market - The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNYUJvMXpJbnJuS3d1MFZxT1JkUWlYaWlSXzJQbDRpVmUwTGRBMFlMQVJESUV6WjVnd1NmbDByeVJXclJPUDFrWUctclllRG1OUjBRbTREWEhnZ2hHX3lSTmxfZmhmS2NCMTNFUFFLMDhmclFydmdOc0pXeGJQcWtjbVozVnJ5Rnh0MUhLMVEyVXFDZ1QyS1l6djczbDlFNTV3aVcwRmdGMmRvOFNLbjN1UFhFZDVtMThHLWt6aDhuTUI3MnMxblVLQWJGTlQ2SENFalptdUQzUXdpeFFGV0tQQ3pDMU4zeHVTTTB3Vnc4aEfSAfYBQVVfeXFMTlF4TTRra2pUQ01OUUFSVUZFaTRWMFVSNXBSek11dThFTmRVM2Q0MThRYkE4M2llVzJpT3BPRDlTTmRTSUp3WkpWQXdsNzN4MmdkTERLSTJYOFBSQXZWOXBIZHY3NGo3blYzbkRfTG81YVdGdXRCWGVWanBNcnJUMFBFOFkzSTlvbVZWY1FjemE3ZTl6UjdPY0FVNnlNUE5vdUVkaWp4VnQxM2d0QWt1TEt4ZmZRb3B1VEgtX3F4TFRyN3UyTzAtOUt0a2xzZjU4azBBc1lGWVlwY1NwcExDYmVMWHA5eDhKdVlNSkwtVThiSFFyS0Fn?oc=5",
-      "source": "Qualcomm/Arm",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-09T07:30:00+08:00",
-      "summary": "Qualcomm bets on custom AI chips, targets Nvidia-led data centre market&nbsp;&nbsp;The Economic Times",
-      "event_type": "news",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "At #Knowledge26, our CEO Jensen Huang and @ServiceNow Chairman and CEO Bill McDermott unveiled the next chapter of enterprise AI. Through Project Arc ...",
-      "link": "https://x.com/nvidia/status/2052892173910098053",
-      "source": "X @NVIDIA",
-      "category": "🔥 X 社群熱議",
-      "published": "2026-05-09T07:23:29+08:00",
-      "summary": "At #Knowledge26, our CEO Jensen Huang and @ServiceNow Chairman and CEO Bill McDermott unveiled the next chapter of enterprise AI. Through Project Arc and Vibe Coding, we are integrating the NVIDIA AI Factory into the ServiceNow platform to turn complex intent into seamless action.",
-      "event_type": "news",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "NVIDIA Names Suzanne Nora Johnson to Board of Directors",
-      "link": "https://nvidianews.nvidia.com/news/nvidia-names-suzanne-nora-johnson-to-board-of-directors",
-      "source": "NVIDIA Newsroom",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-09T04:30:00+08:00",
-      "summary": "NVIDIA today announced that it has named to its board of directors Suzanne Nora Johnson, effective July 13, 2026.",
-      "event_type": "news",
-      "tickers": [
-        "NVDA"
+      ],
+      "companies": [
+        "NVIDIA"
       ]
     }
   ],
   "history": [
+    {
+      "fiscal_year": 2027,
+      "fiscal_period": "Q1",
+      "period_end": "2026-04-26",
+      "filed_at": "2026-05-20",
+      "source_type": "sec-companyfacts",
+      "form_type": "10-Q",
+      "revenue": 81615000000.0,
+      "monthly_revenue": null,
+      "net_income": 58321000000.0,
+      "operating_income": 53536000000.0,
+      "gross_profit": 61157000000.0,
+      "eps_diluted": 2.39,
+      "operating_cash_flow": 50344000000.0,
+      "capex": 1100000000.0,
+      "free_cash_flow": 49244000000.0,
+      "guidance_summary": ""
+    },
     {
       "fiscal_year": 2026,
       "fiscal_period": "Q3",
@@ -1062,29 +1177,42 @@
     "market": "us",
     "company_name": "NVIDIA CORP",
     "latest": {
-      "fiscal_year": 2026,
-      "fiscal_period": "Q3",
-      "revenue": 147811000000.0,
-      "gross_profit": 102370000000.0,
-      "operating_income": 86088000000.0,
-      "net_income": 77107000000.0,
-      "eps": 3.14,
-      "fcf": 65740000000.0,
-      "ocf": 66530000000.0,
-      "capex": 790000000.0,
-      "gross_margin": 0.692573624425787,
-      "op_margin": 0.5824194410429535,
-      "net_margin": 0.5216594164169108,
-      "fcf_margin": 0.44475715609799,
-      "capex_intensity": 0.005344663117088715,
+      "fiscal_year": 2027,
+      "fiscal_period": "Q1",
+      "revenue": 81615000000.0,
+      "gross_profit": 61157000000.0,
+      "operating_income": 53536000000.0,
+      "net_income": 58321000000.0,
+      "eps": 2.39,
+      "fcf": 49244000000.0,
+      "ocf": 50344000000.0,
+      "capex": 1100000000.0,
+      "gross_margin": 0.749335293757275,
+      "op_margin": 0.6559578508852539,
+      "net_margin": 0.7145867793910433,
+      "fcf_margin": 0.603369478649758,
+      "capex_intensity": 0.013477914599032042,
       "rev_yoy": null,
       "eps_yoy": null,
       "op_income_yoy": null,
-      "rev_qoq": null,
+      "rev_qoq": -44.78421768339298,
       "prior_rev_yoy": null,
       "rev_yoy_accel": null
     },
     "history": [
+      {
+        "fiscal_year": 2027,
+        "fiscal_period": "Q1",
+        "revenue": 81615000000.0,
+        "gross_profit": 61157000000.0,
+        "operating_income": 53536000000.0,
+        "net_income": 58321000000.0,
+        "eps_diluted": 2.39,
+        "fcf": 49244000000.0,
+        "ocf": 50344000000.0,
+        "capex": 1100000000.0,
+        "company_name": "NVIDIA CORP"
+      },
       {
         "fiscal_year": 2026,
         "fiscal_period": "Q3",
@@ -1102,26 +1230,38 @@
     "health": {
       "tier": "steady",
       "label": "穩健",
-      "summary": "營益率 58% 業界頂尖・FCF margin 44% 現金力強",
+      "summary": "營益率 66% 業界頂尖・FCF margin 60% 現金力強",
       "icon": "🔵",
       "score": 3
     }
   },
   "co_mentions": [
     {
-      "ticker": "2330",
-      "count": 3
-    },
-    {
-      "ticker": "1933",
+      "ticker": "GOOGL",
       "count": 2
     },
     {
-      "ticker": "1934",
-      "count": 2
+      "ticker": "MU",
+      "count": 1
     },
     {
-      "ticker": "IREN",
+      "ticker": "4500",
+      "count": 1
+    },
+    {
+      "ticker": "AMZN",
+      "count": 1
+    },
+    {
+      "ticker": "CBRS",
+      "count": 1
+    },
+    {
+      "ticker": "6000",
+      "count": 1
+    },
+    {
+      "ticker": "4080",
       "count": 1
     },
     {
@@ -1129,25 +1269,9 @@
       "count": 1
     },
     {
-      "ticker": "GLW",
-      "count": 1
-    },
-    {
-      "ticker": "GOOGL",
-      "count": 1
-    },
-    {
-      "ticker": "META",
-      "count": 1
-    },
-    {
-      "ticker": "1987",
-      "count": 1
-    },
-    {
       "ticker": "AAPL",
       "count": 1
     }
   ],
-  "generated_at": "2026-05-12T03:24:37Z"
+  "generated_at": "2026-06-25T04:13:05Z"
 }

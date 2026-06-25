@@ -1,0 +1,171 @@
+{
+  "ticker": "TGT",
+  "market": "us",
+  "bundle": {
+    "market": "us",
+    "ticker": "TGT",
+    "company_name": "TARGET CORP",
+    "quarterly": {
+      "market": "us",
+      "ticker": "TGT",
+      "company_name": "TARGET CORP",
+      "cik": "0000027419",
+      "source_type": "sec-companyfacts",
+      "source_confidence": "official",
+      "form_type": "10-Q",
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-05-02",
+      "filed_at": "2026-05-29",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000022/tgt-20260502.htm",
+      "report_kind": "quarterly",
+      "revenue": 25443000000.0,
+      "monthly_revenue": null,
+      "net_income": 781000000.0,
+      "operating_income": 1135000000.0,
+      "gross_profit": 14783000000.0,
+      "gross_margin": 0.5810242502849506,
+      "operating_margin": 0.04460951931769053,
+      "eps_diluted": 1.71,
+      "operating_cash_flow": 716000000.0,
+      "capex": 1035000000.0,
+      "free_cash_flow": -319000000.0,
+      "guidance_summary": "",
+      "filing_excerpt": "",
+      "payload_json": "{\"submissions\": {\"form_type\": \"10-Q\", \"filed_at\": \"2026-05-29\", \"period_end\": \"2026-05-02\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/27419/000002741926000022/tgt-20260502.htm\"}, \"anchor_fact\": {\"start\": \"2026-02-01\", \"end\": \"2026-05-02\", \"val\": 25443000000, \"accn\": \"0000027419-26-000022\", \"fy\": 2026, \"fp\": \"Q1\", \"form\": \"10-Q\", \"filed\": \"2026-05-29\", \"frame\": \"CY2026Q1\"}}"
+    },
+    "monthly_revenue": null,
+    "latest_transcript": null,
+    "recent_insider_summary": null,
+    "latest_13f": null,
+    "short_interest": null
+  },
+  "transcripts": [],
+  "insider": [],
+  "short_interest": [],
+  "holdings": [],
+  "recent_news": [
+    {
+      "title": "NVIDIA $NVDA reports quarterly results after tomorrow's close, but first, Analog Devices $ADI, Lowe's $LOW, and Target $TGT report before the open. - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hWXZ1eWJ0b0ZzcHlFMW9selRTU1o2al9rbmJld0N5ZHF3WTZ3eHZsZVc4OUZ5SW1Cb2pkR3U4OHBvclB2enJfUzFNa0J6QmNuQ3JCdU9rcDhveXJwcXFGOHRXZjk?oc=5",
+      "source": "X @NVIDIA",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-05-20T05:30:30+08:00",
+      "summary": "NVIDIA $NVDA reports quarterly results after tomorrow's close, but first, Analog Devices $ADI, Lowe's $LOW, and Target $TGT report before the open.&nbsp;&nbsp;x.com",
+      "body_text": "",
+      "event_type": "earnings",
+      "publisher": "",
+      "tickers": [
+        "NVDA",
+        "ADI",
+        "LOW",
+        "TGT"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "guidance_direction": null
+    }
+  ],
+  "general_news": [
+    {
+      "title": "Target Corporation (TGT) Shows Why Store-Based Fulfillment Still Matters in Digital Retail",
+      "link": "https://www.insidermonkey.com/blog/target-corporation-tgt-shows-why-store-based-fulfillment-still-matters-in-digital-retail-1781665",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-06-15T04:03:53+08:00",
+      "summary": "Target Corporation (NYSE:TGT) is one of the best e-commerce stocks to buy as global sales hit records. The retailer’s e-commerce story is tied to its store-based fulfillment network, which lets Target combine online ordering with same-day, next-day, pickup, and Drive Up options. On June 1, Target said it was expanding next-day delivery to more than [&#8230;]",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "TGT"
+      ],
+      "companies": []
+    }
+  ],
+  "history": [
+    {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-05-02",
+      "filed_at": "2026-05-29",
+      "source_type": "sec-companyfacts",
+      "form_type": "10-Q",
+      "revenue": 25443000000.0,
+      "monthly_revenue": null,
+      "net_income": 781000000.0,
+      "operating_income": 1135000000.0,
+      "gross_profit": 14783000000.0,
+      "eps_diluted": 1.71,
+      "operating_cash_flow": 716000000.0,
+      "capex": 1035000000.0,
+      "free_cash_flow": -319000000.0,
+      "guidance_summary": ""
+    }
+  ],
+  "fundamentals": {
+    "ticker": "TGT",
+    "market": "us",
+    "company_name": "TARGET CORP",
+    "latest": {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "revenue": 25443000000.0,
+      "gross_profit": 14783000000.0,
+      "operating_income": 1135000000.0,
+      "net_income": 781000000.0,
+      "eps": 1.71,
+      "fcf": -319000000.0,
+      "ocf": 716000000.0,
+      "capex": 1035000000.0,
+      "gross_margin": 0.5810242502849506,
+      "op_margin": 0.04460951931769053,
+      "net_margin": 0.030696065715520967,
+      "fcf_margin": -0.012537829658452227,
+      "capex_intensity": 0.04067916519278387,
+      "rev_yoy": null,
+      "eps_yoy": null,
+      "op_income_yoy": null,
+      "rev_qoq": null,
+      "prior_rev_yoy": null,
+      "rev_yoy_accel": null
+    },
+    "history": [
+      {
+        "fiscal_year": 2026,
+        "fiscal_period": "Q1",
+        "revenue": 25443000000.0,
+        "gross_profit": 14783000000.0,
+        "operating_income": 1135000000.0,
+        "net_income": 781000000.0,
+        "eps_diluted": 1.71,
+        "fcf": -319000000.0,
+        "ocf": 716000000.0,
+        "capex": 1035000000.0,
+        "company_name": "TARGET CORP"
+      }
+    ],
+    "health": {
+      "tier": "warn",
+      "label": "警示",
+      "summary": "營益率 4% 偏弱・FCF margin -1% 燒錢中",
+      "icon": "🔴",
+      "score": -2
+    }
+  },
+  "co_mentions": [
+    {
+      "ticker": "NVDA",
+      "count": 1
+    },
+    {
+      "ticker": "ADI",
+      "count": 1
+    },
+    {
+      "ticker": "LOW",
+      "count": 1
+    }
+  ],
+  "generated_at": "2026-06-25T04:13:07Z"
+}

@@ -46,54 +46,35 @@
   "holdings": [],
   "recent_news": [
     {
-      "title": "Trump heads to China with Musk, Cook and top CEOs for Xi talks",
-      "link": "https://www.scmp.com/news/china/article/3353199/trump-heads-china-musk-cook-and-top-ceos-xi-talks",
-      "source": "南華早報 科技",
+      "title": "高通新晶片「Dragonfly」簽訂 Meta！併購 AI 新創 Modular 揮軍資料中心",
+      "link": "https://finance.technews.tw/2026/06/25/dragonfly",
+      "source": "科技新報",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-25T07:27:14+08:00",
+      "summary": "高通今日發布一款名為 Dragonfly C1000 的資料中心 CPU（中央處理器），專為代理型 AI 設計 [&#8230;]",
+      "body_text": "高通今日發布一款名為 Dragonfly C1000 的資料中心 CPU（中央處理器），專為代理型 AI 設計，主要是提供計算效能，並能不耗費過多功耗，更簽訂 Meta 成為頭號買家，預計 2028 年開始生產，宣示高通積極邁向資料中心發展的決心。\n高通近年來的主要業務是智慧型手機，截至今年 3 月的季度中，智慧型手機占產品營收的三分之二，但高通正尋求多元化，進軍汽車、機器人，現在還有資料中心，這些領域在晶片領域成長速度快於智慧型手機，因為據估計智慧型手機出貨量已在 2017 年達到高峰。\n高通表示，目前針對資料中心的發展已有一套完整藍圖，並將對於快速成長的市場推出多款產品，包括一款人工智慧晶片，以及一款將多顆晶片串聯的產品，這款新晶片專為代理式 AI 設計，專注於提供計算效能，並能不耗費過多功耗。\n高通執行長克里斯蒂亞諾·阿蒙（Cristiano Amon）在投資者日表示，高通一直在執行",
+      "event_type": "earnings",
+      "publisher": "TechNews 科技新報",
+      "tickers": [
+        "META"
+      ],
+      "companies": [
+        "Meta",
+        "NVIDIA",
+        "Google"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "WhatsApp to be led by Indian start-up founder as Will Cathcart steps back",
+      "link": "https://www.bbc.com/news/articles/c8e2195k5j2o?at_campaign=rss&at_medium=RSS",
+      "source": "BBC World",
       "category": "🌏 地緣政治與科技政策",
-      "published": "2026-05-12T05:49:13+08:00",
-      "summary": "US President Donald Trump is expected to be accompanied by more than a dozen business leaders, including Tesla Chief Executive Elon Musk and Tim Cook of Apple, during his trip to China this week. The White House on Monday released the list of leaders set to travel to China alongside Musk and Cook, including Larry Fink of BlackRock, Kelly Ortberg of Boeing, Dina Powell McCormick of Meta and Ryan McInerney of Visa. The delegation spans key industries, including aviation, technology, banking and...",
-      "body_text": "Business delegation spanning tech, aviation and finance joins Beijing trip as trade, investment and supply chains top agenda\nUS President Donald Trump is expected to be accompanied by more than a dozen business leaders, including Tesla Chief Executive Elon Musk and Tim Cook of Apple, during his trip to China this week.\nThe White House on Monday released the list of leaders set to travel to China a",
-      "event_type": "earnings",
-      "tickers": [
-        "TSLA",
-        "AAPL",
-        "META"
-      ],
-      "companies": [
-        "Tesla",
-        "Apple",
-        "Meta",
-        "NVIDIA"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Meta’s Position on Canada’s Bill C-22",
-      "link": "https://about.fb.com/news/2026/05/metas-position-on-canadas-bill-c-22",
-      "source": "Meta Newsroom",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-08T06:46:00+08:00",
-      "summary": "Today, Meta appeared in front of the Standing Committee on Public Safety and National Security, where a version of this post was delivered as speaking remarks. We are grateful to the Standing Committee for inviting us to share our perspective with committee members and Canadians. &#160; Delivered by Rachel Curran, Director of Public Policy, Canada, Meta &#160; Thank you, M. Chair. Good afternoon and thank you for the opportunity to appear before the Committee today. My name is Rachel Curran and ",
-      "body_text": "Today, Meta appeared in front of the Standing Committee on Public Safety and National Security, where a version of this post was delivered as speaking remarks. We are grateful to the Standing Committee for inviting us to share our perspective with committee members and Canadians.\nDelivered by Rachel Curran, Director of Public Policy, Canada, Meta\nThank you, M. Chair.\nGood afternoon and thank you f",
-      "event_type": "earnings",
-      "tickers": [
-        "META"
-      ],
-      "companies": [
-        "Meta",
-        "Apple"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Why Meta (META) Is Down 8.4% After Massive AI Capex Hike And $25 Billion Bond Sale - simplywall.st",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWlE2X3lZRm5fZndLTEprOWJlNzFOREZoVHNsdWF1UDB2WEVsZzFqc1BRVTI4QUdjRjFBaXhXWmJ5amFCUHlrVV9ZMnRGWlpWb0wzYVFhR1V6d21CUzdVbDhEWk9UZzFGODJZYWpub183TFduaUN6c0U5Tzlsa0ZGOFMyVGVuTkNMV1pOUDBTME5mcVBDNVBMcUpZRDdtOEtyTm8yUFh5RjdfQTd2NWxWdnVqR25Pay1ZMFctSFhLRkhNNmhJdUcwWNIBzgFBVV95cUxPQlgxSDd4MHU3b2dsTkl4T1lLakRvWEszQlB6SFBGZ0F3QnllV0hUNWlDbEZBSnJlZzhvZjVWTFc2MklBQzZ0WnkyeDVqR1NhSDNweTFsdXZzNWk5QTFkU3dwSmRDRWZCNjI5T1pjS1VqN1BzSVdFUUo4NUQxUlNqZWQzS0c0NEVjTUhjbFFCQkZrRnlQWk1HY095dzljRGZRU0hySzkxQkpYU0F2ZUJrX0J2SWtEVVBhdXFSa2prMzBxSkNnaTFYbWlfbmNrZw",
-      "source": "AI 產業化與投資信號",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-05-08T04:01:31+08:00",
-      "summary": "Why Meta (META) Is Down 8.4% After Massive AI Capex Hike And $25 Billion Bond Sale&nbsp;&nbsp;simplywall.st",
+      "published": "2026-06-22T23:57:46+08:00",
+      "summary": "WhatsApp's leadership shake-up comes as Meta looks to strengthen its app's already booming presence in India.",
       "body_text": "",
-      "event_type": "capex",
+      "event_type": "earnings",
+      "publisher": "",
       "tickers": [
         "META"
       ],
@@ -103,230 +84,140 @@
       "guidance_direction": null
     },
     {
-      "title": "North American AI Data Center Expansion Drives 2026 CapEx of Top Nine CSPs to US$830 Billion, Says TrendForce",
-      "link": "https://www.trendforce.com/presscenter/news/20260506-13033.html",
-      "source": "TrendForce 半導體",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-05-06T17:02:29+08:00",
-      "summary": "TrendForce’s latest findings on the AI industry highlight that several major North American CSPs have recently raised their 2026 capital expenditure (CapEx) guidance in response to strong AI demand. As a result, TrendForce has revised its forecast for the combined CapEx of the world’s top nine CSPs—Google, AWS, Meta, Microsoft, Oracle, ByteDance, Tencent, Alibaba, and Baidu—up to approximately US$830 billion in 2026, with the annual growth rate raised from 61% to 79%.",
-      "body_text": "TrendForce’s latest findings on the AI industry highlight that several major North American CSPs have recently raised their 2026 capital expenditure (CapEx) guidance in response to strong AI demand. As a result, TrendForce has revised its forecast for the combined CapEx of the world’s top nine CSPs—Google, AWS, Meta, Microsoft, Oracle, ByteDance, Tencent, Alibaba, and Baidu—up to approximately US$",
+      "title": "Zhipu's latest model feels like another DeepSeek moment.... and looking back at this clip from Jan 2025, it was inevitable there would be another. @AravSrinivas explains why the US couldn't afford to cede open source. Yet Meta turned away from it & only a fe - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfVm05Y0hZX2dRVHNpc05xX1p2NW42YWtrOEtpUW1mdERrTWlnNFFacmhFS3BDdnZrLUdMQ1hoNGstdEZJZk4wUHFVeEIyRXlNNDh3dzJLekU3dlgzbGc?oc=5",
+      "source": "X @perplexity_ai",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-21T03:49:15+08:00",
+      "summary": "Zhipu's latest model feels like another DeepSeek moment.... and looking back at this clip from Jan 2025, it was inevitable there would be another. @AravSrinivas explains why the US couldn't afford to cede open source. Yet Meta turned away from it & only a fe&nbsp;&nbsp;x.com",
+      "body_text": "",
       "event_type": "earnings",
+      "publisher": "",
       "tickers": [
-        "GOOGL",
-        "META",
-        "MSFT"
+        "META"
       ],
       "companies": [
+        "Meta"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "模型已商品化，算力不再是萬靈丹：a16z 前合夥人曝 AI 新創的真正護城河",
+      "link": "https://technews.tw/2026/06/20/enterprises-spend-400-billion-ai-most-rarely-use-former-a16z-partner-highlights-true-pmf-threshold-startups",
+      "source": "科技新報",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-20T11:00:12+08:00",
+      "summary": "Meta、Google、Microsoft、亞馬遜（Amazon），2025 年的 AI 基礎建設資本支出合計 [&#8230;]",
+      "body_text": "",
+      "event_type": "capex",
+      "publisher": "",
+      "tickers": [
+        "META",
+        "GOOGL",
+        "MSFT",
+        "AMZN"
+      ],
+      "companies": [
+        "Meta",
         "Google",
+        "Microsoft",
+        "Amazon"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "The Pulse: Big implications of US banning Anthropic’s new model, Fable",
+      "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-big-implications-of-us",
+      "source": "The Pragmatic Engineer",
+      "category": "🧭 深度觀點與分析",
+      "published": "2026-06-19T01:11:03+08:00",
+      "summary": "Also: a follow-up on Meta destroying its own engineering culture, the SpaceX IPO, SpaceX buys Cursor, Cursor&#8217;s GitHub competitor, and more.",
+      "body_text": "The Pulse is a series covering events, insights, and trends within Big Tech and startups. Notice an interesting event or trend? Hit reply and share it with me.\nToday, we cover:\nMeta follow-up. A follow-up on Tuesday’s deepdive into Meta’s ongoing demolition of its own engineering org. Non-engineering teams lost more than 10% of their staff, while Integrity teams were already stretched before the c",
+      "event_type": "earnings",
+      "publisher": "The Pragmatic Engineer",
+      "tickers": [
+        "META"
+      ],
+      "companies": [
         "Meta",
         "Microsoft"
       ],
       "guidance_direction": null
     },
     {
-      "title": "Meta raises AI capex forecast, stock drops despite Q1 earnings beat - AOL.com",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJLVFidlhrb0pZNXZ5VWpUY2xRRkRUdUdBeWh4SWg1M2J6dVhHaExuS3ViTGpzR2NpeG5WNlQ2R2l6QXljOFpURjJPXzEtQTh2NXNXV3F6Wk1sbHhyQzNfUDRxeDFmNnozaVY4LWhGbHN0dEpzOVgtdlk3RQ?oc=5",
-      "source": "AI 產業化與投資信號",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-05-05T20:42:02+08:00",
-      "summary": "Meta raises AI capex forecast, stock drops despite Q1 earnings beat&nbsp;&nbsp;AOL.com",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "META"
-      ],
-      "companies": [
-        "Meta"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Big Tech AI Capex Frenzy: Meta, Alphabet Lead 2026 Spend - Gotrade",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaGZrRlRpN3R5Z0g3bHFZYjEtYWRLcmYxU0t0emF4Wmo3eThHaTRsMkp6LTN1NFNYclY5cmxEV0hzaUZib191M2twc2YwWlpKM253dVpsWHRoVjkyQ01sV2tmaG5yLVNjLVFnbE4zZ1FHRy1INVk0YmNzc0haaEZjYWtQSQ?oc=5",
-      "source": "AI 產業化與投資信號",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-05-05T17:35:31+08:00",
-      "summary": "Big Tech AI Capex Frenzy: Meta, Alphabet Lead 2026 Spend&nbsp;&nbsp;Gotrade",
-      "body_text": "",
-      "event_type": "capex",
+      "title": "每日椽真：無人機認證與在地化要求升溫 | 中油估卡達LNG最快9月抵台 | 中國矽光子布局分野",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000759142_HA82NGTJ3IVT583EK9ZXK",
+      "source": "DIGITIMES 半導體",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-18T05:26:55+08:00",
+      "summary": "美國總統川普（Donald Trump）出席七大工業國集團（G7）峰會期間揚言，若晶片製造商未將產能遷回美國，將課徵最高200%關稅，並宣稱在他2029年卸任時，美國將掌握全球晶片業50%市佔率。AI眼鏡經由Meta、Rokid、RayNeo、XREAL、VITURE、宏達電等多家業者力拱，加上Google、三星電子(...",
+      "body_text": "美國總統川普（Donald Trump）出席七大工業國集團（G7）峰會期間揚言，若晶片製造商未將產能遷回美國，將課徵最高200%關稅，並宣稱在他2029年卸任時， 美國將掌握全球晶片業50%市佔率 。\nAI眼鏡經由Meta、Rokid、RayNeo、XREAL、VITURE、宏達電等多家業者力拱，加上Google、三星電子(Samsung Electronics)計畫下半年加入戰局，已讓AI眼鏡需求看漲，且其可望繼手機之後，成為消費者必備的行動裝置產品之一。市場也多預期，今年全球AI眼鏡出貨量可達近2,000萬副左右，且伴隨光波導技術逐漸成熟，2027年起包括Google等業者推出搭載顯示器使用的AI眼鏡搶市，預期可替AI眼鏡銷售增添動能， 同時開啟AI眼鏡多樣創新應用 。\n南韓業界消息指出，三星電子（Samsung Electronics）正在檢視投資現代汽車集團（Hyundai Mot",
+      "event_type": "policy",
+      "publisher": "DIGITIMES Inc.",
       "tickers": [
         "META",
         "GOOGL"
       ],
       "companies": [
         "Meta",
-        "Alphabet"
+        "Google"
       ],
       "guidance_direction": null
     },
     {
-      "title": "Meta AI capex (up 7%) is a bad surprise -- could this be the next metaverse? - MSN",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPazRoUUV4azI3eWRwamtQZEVMVVBNVEdUNF94N3VoWldDY2ZYWU5lN3N0V1hCdFRRUUZUSjJ2TTA3Z0lGY1ZwZFQtR1A2MnlNc2ZOZ3VKRTdUcW5KdFFoR0IzRVFNLXRrNzFCdE5mTTV2OGNDRUFKbm8zQ0VnVW1XTHZYWWVKY1h6eWtPV2hxeUtuQnE5QmM3MHk1b3VtdlVoRG9EQnE2bXJsQ19DZXlvdTV3TWtYNW9BbXE3NkZ6bGpmTlEwVmNfZ2pxcGN2VXRpOC1qOU8tMk9YVmFxdE1oeFhwYVFpdWpMdTZGNjZudw",
-      "source": "AI 產業化與投資信號",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-05-04T21:23:00+08:00",
-      "summary": "Meta AI capex (up 7%) is a bad surprise -- could this be the next metaverse?&nbsp;&nbsp;MSN",
-      "body_text": "",
-      "event_type": "capex",
-      "tickers": [
-        "META"
-      ],
-      "companies": [
-        "Meta"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Google Earnings, Meta Earnings",
-      "link": "https://stratechery.com/2026/google-earnings-meta-earnings",
-      "source": "Stratechery",
+      "title": "Why is Meta destroying its engineering organization?",
+      "link": "https://newsletter.pragmaticengineer.com/p/why-is-meta-destroying-its-engineering",
+      "source": "The Pragmatic Engineer",
       "category": "🧭 深度觀點與分析",
-      "published": "2026-05-04T18:00:00+08:00",
-      "summary": "Wall Street loved Google's earnings, and hated Meta's, even though the latter's core business was more impressive. The difference is that Google is monetizing its investments now (and it might be all Anthropic).",
-      "body_text": "Wall Street loved Google’s earnings, and hated Meta’s, even though the latter’s core business was more impressive. The difference is that Google is monetizing its investments now (and it might be all Anthropic).\nSubscribe to Stratechery Plus for full access.\nWith Stratechery Plus you get access to the subscriber-only Stratechery Update and Stratechery Interviews , and the Sharp Tech, Sharp China, ",
+      "published": "2026-06-17T00:27:43+08:00",
+      "summary": "Leadership at the social media giant has been on an AI-fueled rampage through its engineering org. We report what&#8217;s happened",
+      "body_text": "Hi – this is Gergely with a free issue of the Pragmatic Engineer Newsletter. In every issue, I cover challenges at Big Tech and startups through the lens of senior engineers and engineering leaders. Subscribe to get deepdives like this in your inbox, weekly:\nMany subscribers expense this newsletter to their learning and development budget. If you have such a budget, here’s an email you could send ",
       "event_type": "earnings",
-      "tickers": [
-        "GOOGL",
-        "META"
-      ],
-      "companies": [
-        "Google",
-        "Meta"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Meta裁員以縮減資本支出　Mark Zuckerberg稱不排除再裁員",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000754092_4LR1W9WX8D12A43OO26OK",
-      "source": "DIGITIMES AI應用",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-05-04T11:58:35+08:00",
-      "summary": "Meta執行長Mark Zuckerberg在日前舉辦的公司大會上向全體員工表示，Meta計劃裁員的原因在於人工智慧（AI）領域的資本支出增加，且未來可能再進一步裁員。這是Meta繼2026年3月被報導將進行大規模裁員以來...",
-      "body_text": "",
-      "event_type": "capex",
+      "publisher": "The Pragmatic Engineer",
       "tickers": [
         "META"
       ],
       "companies": [
-        "Meta"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Weekend Round-Up: Apple's Record Quarter, Meta's Q1 Beat, Microsoft's AI Revenue Surge, Alphabet's Earnings Triumph And Spotify's Selloff. - x.com",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9mLXBHSTdGWXBCQXBMQTZ0YkZXTmRCdkRfNlZOaFFmcUVjUGkzNEVwa0xKNlYzcVZ4WTdfUDNEM3ZHQnJMT2lDUlpGMDVzb2lWWGNyTnFPcHhoYXE3eHc?oc=5",
-      "source": "X @satyanadella",
-      "category": "🔥 X 社群熱議",
-      "published": "2026-05-04T05:00:01+08:00",
-      "summary": "Weekend Round-Up: Apple's Record Quarter, Meta's Q1 Beat, Microsoft's AI Revenue Surge, Alphabet's Earnings Triumph And Spotify's Selloff.&nbsp;&nbsp;x.com",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "AAPL",
-        "META",
-        "MSFT",
-        "GOOGL"
-      ],
-      "companies": [
-        "Apple",
         "Meta",
-        "Microsoft",
-        "Alphabet"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "🔎 Broadcom's latest moves in AI chip deals are making waves across the market. The stock surged from $314 to over $350, driven by expanded partnerships with Google, Meta, and Anthropic. Their AI revenue leaped 106% year-over-year, underlining the skyr - x.com",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85SjV6aXBnbWVDMS1rWS1ibkZkaC1Fd0g1LUFpM01paEJvdDA0YUxjR0lEVGRZV2NicGEya1oteXZaT3NnVjJ6RU1lNVlZSDk1OVNKNTByeDVXQi1hR0FfX2hqM3JiLW8?oc=5",
-      "source": "X @sundarpichai",
-      "category": "🔥 X 社群熱議",
-      "published": "2026-05-04T04:53:33+08:00",
-      "summary": "🔎 Broadcom's latest moves in AI chip deals are making waves across the market. The stock surged from $314 to over $350, driven by expanded partnerships with Google, Meta, and Anthropic. Their AI revenue leaped 106% year-over-year, underlining the skyr&nbsp;&nbsp;x.com",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "GOOGL",
-        "META"
-      ],
-      "companies": [
-        "Google",
-        "Meta"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Jim Chanos Warns AI Capex To Boost S&P 500 EPS Estimates - Meta Platforms (NASDAQ:META) - Benzinga",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZlZWZnZISUwxMmRUTk90SUNQb0RXQmEzWUJ3ampZT081VExNY1djZG1kQXBvbEI3QWw4Q1Q4VlNPdV9PWWktY09qTWVTX05sNzhnNWNwNFEtRzkzdVJJZlVUSWlVc094ZHRRVHk5bmRmbXdVSGZxaWhoWFJISzZjQ0JFcm1rT2NUV2tMakVqSHBockdRMDk3TDVYSUc0dWFqWVB4aGRUYlBkM0RWQk04",
-      "source": "AI 產業化與投資信號",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-05-04T03:00:34+08:00",
-      "summary": "Jim Chanos Warns AI Capex To Boost S&amp;P 500 EPS Estimates - Meta Platforms (NASDAQ:META)&nbsp;&nbsp;Benzinga",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "META"
-      ],
-      "companies": [
-        "Meta"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Skyrocketing component prices push Big Tech capex to record $725 billion — Microsoft alone attributes $25 billion of AI budget to increased memory and chip costs",
-      "link": "https://www.tomshardware.com/tech-industry/big-tech/microsoft-attributed-25-billion-of-its-record-ai-budget-to-memory-chip-costs",
-      "source": "Tom's Hardware",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-05-01T23:49:09+08:00",
-      "summary": "Google, Amazon, Microsoft, and Meta plan to spend a combined $725 billion on capital expenditure in 2026, a 77% increase over last year's record $410 billion.",
-      "body_text": "Meta cited the same pressure, raising its spending forecast by $10 billion. Google Cloud grew 63%.\nWhen you purchase through links on our site, we may earn an affiliate commission. Here’s how it works .\nGoogle , Amazon , Microsoft , and Meta plan to spend a combined $725 billion on capital expenditure in 2026, a 77% increase over last year's record $410 billion, according to first-quarter earnings",
-      "event_type": "earnings",
-      "tickers": [
-        "MSFT",
-        "META",
-        "GOOGL",
-        "AMZN"
-      ],
-      "companies": [
-        "Microsoft",
-        "Meta",
-        "Google",
         "Amazon",
-        "Alphabet",
-        "NVIDIA",
-        "TSMC"
+        "Google",
+        "Microsoft",
+        "Apple"
       ],
       "guidance_direction": null
     },
     {
-      "title": "Meta sinks, Alphabet jumps as AI capex gap widens - MSN",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZjVuTUJTdjlfMmJuLURqUGNBcjRPUlBkeEZvNHZWMG93Z040YXgtYXNCYnpWbG5NNG96aG5uSmVHWDd0S0NhQ0ZaZDFELTk3UUpiUnNpMmxCMDZfXzZ5SUgzUE1qQkotZkpuSlFpaEFlaXM3MzJTcTMwSWV0VThCQzlYM01ZMjlCSkFxMTZtRHZHVVQ1MWQxYVJneUVQOEFyUkRPVlRGRnpfYzJESkhSazU4S2l4VDcyMWpGQTBvOHltNkYtWGc4T0s4Tnlia1NoNVNTQ25iQ3pXQUdvcFlZZHV3YXQ",
-      "source": "AI 產業化與投資信號",
+      "title": "Facebook’s new AI Mode search gets its info from public posts",
+      "link": "https://www.theverge.com/tech/950264/meta-ai-mode-search-facebook",
+      "source": "The Verge AI",
       "category": "🧠 AI 研究與突破",
-      "published": "2026-05-01T18:49:34+08:00",
-      "summary": "Meta sinks, Alphabet jumps as AI capex gap widens&nbsp;&nbsp;MSN",
-      "body_text": "",
-      "event_type": "capex",
+      "published": "2026-06-16T05:15:08+08:00",
+      "summary": "Your public Facebook posts could help inform AI-generated results in Meta's new AI Mode. When you search on Facebook, the \"AI Mode\" option will appear alongside the usual search modes like \"People\" and \"Marketplace.\" It's one of several new AI features Meta is rolling out starting today, including photo presets that swap sports jerseys onto [&#8230;]",
+      "body_text": "Posts from this topic will be added to your daily email digest and your homepage feed.\nSee All Tech\nPosts from this topic will be added to your daily email digest and your homepage feed.\nSee All AI\nPosts from this topic will be added to your daily email digest and your homepage feed.\nSee All News\n﻿Meta’s Muse Spark AI answers questions based on what it’s learned from the social network.\n﻿Meta’s Mu",
+      "event_type": "earnings",
+      "publisher": "The Verge",
       "tickers": [
-        "META",
-        "GOOGL"
+        "META"
       ],
       "companies": [
         "Meta",
-        "Alphabet"
+        "Google"
       ],
       "guidance_direction": null
     },
     {
-      "title": "Stock Market Today, April 30: Meta Falls as Higher AI Capex Outlook Overshadows Strong Q1 Results - The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQemRXY2lvenc5eTA2WVFBLWVrNWZXUVpxRy1Zcm5xa1RqWlVNa2ZERUQ4RmpHUy1UbWZhQ1VPWGgxaWdhTzlNTVMyekstcmZWbGIzWjNzVXB5TTNaZERMbU9ybGsyb1VkM1RtQkZjQU9rNDIwOGE0S3l3NzFJWnNjTnNLQ1RmTU5XOFg3QVdVYWVBLWV2MF9zdHBsazZrUVpJQ3lGYzJsWDZ2YXZuNGhQcFZTSVJIT3pMUGFnaE9XYmtUczBEMmpsVWp2b2RHV3lCdFUwRmRKaGlydkJmZ0pRODdMNVY2dDU0VW1wcg",
-      "source": "AI 產業化與投資信號",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-05-01T05:56:36+08:00",
-      "summary": "Stock Market Today, April 30: Meta Falls as Higher AI Capex Outlook Overshadows Strong Q1 Results&nbsp;&nbsp;The Motley Fool",
+      "title": "$META $METU Under my guidance i dn't let my traders sell earlier or at least i keep saying that live! That is why traders growing account consistently. As tweeted in morning super bullish on $META (open source AI) Two concepts 600 MAGNET RIPSTER MTF - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pak1CSnhZNzJ3Y1VWSzNSN1ZsbFlVRjNlR0hJTWJxdFR0amZHTmtzSUVGdVUweG5oYUhnR21GQXVLaFpzSF9va2R1VHVZcUxIcTJfdlRUZDBma1N3Rk9F?oc=5",
+      "source": "X @ylecun",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-16T02:43:52+08:00",
+      "summary": "$META $METU Under my guidance i dn't let my traders sell earlier or at least i keep saying that live! That is why traders growing account consistently. As tweeted in morning super bullish on $META (open source AI) Two concepts 600 MAGNET RIPSTER MTF&nbsp;&nbsp;x.com",
       "body_text": "",
       "event_type": "earnings",
+      "publisher": "",
       "tickers": [
-        "META"
+        "META",
+        "METU"
       ],
       "companies": [
         "Meta"
@@ -334,31 +225,34 @@
       "guidance_direction": null
     },
     {
-      "title": "Meta CEO Zuckerberg blames layoffs on capital spending, won't rule out more job cuts - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQd0VMdWRDTV9zanF6TC1venRyaHQtZk1hUTR3U0E2YjFRN3dfbWFzNmRtcGFsR0xKUjRtT05RWVVDTUQ0aTJMallnemltMzhKTTlySkxzRDRIUHVFb2h6ZEhTOEZTcWRUMm05bkhvN2FtS3VFN1p1M2ZOcExqeVFRSWt1MUp1MG1sS3pzLTFOUUlRYnI1Wno2cDZHYU54T2VBUW1FemVHNl9TNkFSTjRUZFdIYlBGajFLYktuRzhzT2s3cUVDOXpB?oc=5",
-      "source": "Reuters (Google News)",
-      "category": "🌏 地緣政治與科技政策",
-      "published": "2026-05-01T05:33:55+08:00",
-      "summary": "Meta CEO Zuckerberg blames layoffs on capital spending, won't rule out more job cuts&nbsp;&nbsp;Reuters",
-      "body_text": "",
-      "event_type": "capex",
-      "tickers": [
-        "META"
-      ],
-      "companies": [
-        "Meta"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Meta cuts contractors who reported seeing Ray-Ban Meta users have sex",
-      "link": "https://arstechnica.com/gadgets/2026/04/meta-cuts-contractors-who-reported-seeing-ray-ban-meta-users-have-sex",
-      "source": "Ars Technica AI",
-      "category": "🛠️ AI 工具與實戰",
-      "published": "2026-05-01T03:55:18+08:00",
-      "summary": "Meta said the Kenyan workers didn't \"meet our standards.\"",
-      "body_text": "Meta said the Kenyan workers didn’t “meet our standards.”\nIn February, numerous workers from a company that Meta contracted to perform data annotation for Ray-Ban Meta reported viewing sensitive, embarrassing, and seemingly private footage recorded by the smart glasses. About two months later, Meta ended its contract with the firm.\nAccording to a BBC report today, “less than two months” after a re",
+      "title": "Meta’s new ‘AI Mode’ on Facebook pulls from public info across its platforms",
+      "link": "https://techcrunch.com/2026/06/15/metas-new-ai-mode-on-facebook-pulls-from-public-info-across-its-platforms",
+      "source": "TechCrunch AI",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-06-16T02:30:58+08:00",
+      "summary": "Meta announced Monday that it's rolling out a wave of new AI features on Facebook, the latest sign of the company's effort to catch up in the AI race and keep users more engaged on the platform.",
+      "body_text": "As Meta tries to catch up in the AI race and boost engagement with its AI bot, the company announced Monday that it’s rolling out new AI features on Facebook that aim to change how users find information, create content, and interact with the platform.\nThe headline update is “AI Mode,” a new way to search Facebook that uses Meta AI to surface answers pulled from public posts across the platform, i",
       "event_type": "earnings",
+      "publisher": "TechCrunch",
+      "tickers": [
+        "META"
+      ],
+      "companies": [
+        "Meta",
+        "Google"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "New AI Tools to Help You Make Things Happen on Facebook",
+      "link": "https://about.fb.com/news/2026/06/new-ai-tools-to-help-you-make-things-happen-on-facebook",
+      "source": "Meta Newsroom",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-16T00:00:23+08:00",
+      "summary": "We’re introducing new AI-powered Facebook features to help you connect, create, and find what you’re looking for. The post New AI Tools to Help You Make Things Happen on Facebook appeared first on Meta Newsroom.",
+      "body_text": "Today we’re rolling out new features on Facebook to help you find answers to your questions, create fun photos and videos, and make things happen with the help of AI. They can help you get more done with less effort, whether that’s finding real answers from real people, creating content that’s ready to share, or turning a quick idea into something bigger.\nAI Mode is a new way to get answers to you",
+      "event_type": "earnings",
+      "publisher": "Meta Newsroom",
       "tickers": [
         "META"
       ],
@@ -368,14 +262,160 @@
       "guidance_direction": null
     },
     {
-      "title": "JPMorgan Downgrades Meta to Neutral: Are AI CapEx Concerns Finally Catching Up? - 24/7 Wall St.",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORGRld1ZybkMycGpsclZvZlBkNkhVWWtRSEgtdmFybThRY2F2UXBXd3RtUDJIaHBhTW5qa1BCR2tfb19Fa1BiVnA2OUFUNzF1dDJlTjR3LUVqZFN2OUs1ZnlQcUJ6aXVzNWlYaDVzejRzSVNDOGF2WF8ySE9QMFNzd3pZVVBmRUxtcUVwMEFKSHhjVVJJTncwLVZWVnJFRTdlM1YzVUs1c3lKeEpGSWV2Rk5WMmxuUEV5SnZVWjJB?oc=5",
+      "title": "A year after Meta tapped Alexandr Wang to build a new AI model, Zuckerberg has to sell it",
+      "link": "https://www.cnbc.com/2026/06/14/meta-hired-alexandr-wang-to-build-ai-its-zuckerbergs-job-to-sell-it.html",
+      "source": "CNBC Top News",
+      "category": "💰 財經與總經",
+      "published": "2026-06-14T23:02:35+08:00",
+      "summary": "Mark Zuckerberg's mega spending spree began a year ago, when he lured Alexandr Wang to oversee a new AI strategy. The results so far are underwhelming.",
+      "body_text": "",
+      "event_type": "earnings",
+      "publisher": "",
+      "tickers": [
+        "META"
+      ],
+      "companies": [
+        "Meta"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Meta reportedly moves to unwind $2B Manus deal after Beijing’s demand",
+      "link": "https://techcrunch.com/2026/06/13/meta-reportedly-moves-to-unwind-2b-manus-deal-after-beijings-demand",
+      "source": "TechCrunch AI",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-06-14T08:03:49+08:00",
+      "summary": "Meta starts dismantling its $2 billion Manus acquisition after Beijing ordered the deal reversed.",
+      "body_text": "Meta has begun dismantling its $2 billion acquisition of Manus, completing an operational separation from the Chinese-founded AI startup and halting data sharing between the two companies. This is the most concrete step yet toward complying with a divestiture order Beijing issued roughly two months ago on national security grounds.\nMeta has cut Manus off from its internal systems, Bloomberg report",
+      "event_type": "policy",
+      "publisher": "TechCrunch",
+      "tickers": [
+        "META"
+      ],
+      "companies": [
+        "Meta"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Harvard University Likes Meta (META) Stock Despite AI CapEx Fears - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQlFmaXhLS3p1SE4ySmxpc3U1aG1OeHIxTXVMQk1RQjRmb1E3NVVjRGZ6Z1VaVjdwRWt5aFZ1UEJhcFFBaThjS09HX3B3VDRRQmtSUkN6Z3NGZzR2cXljMGpibDFyMzdpWTFtSWpBNzNCRktDUnZSaUE1TFFyUVhEMHZGU3N6VDY1ZDhzc0c4SnRobnN5UUVncng2Q0hvWWlE",
       "source": "AI 產業化與投資信號",
       "category": "🧠 AI 研究與突破",
-      "published": "2026-05-01T00:45:24+08:00",
-      "summary": "JPMorgan Downgrades Meta to Neutral: Are AI CapEx Concerns Finally Catching Up?&nbsp;&nbsp;24/7 Wall St.",
+      "published": "2026-06-13T21:41:04+08:00",
+      "summary": "Harvard University Likes Meta (META) Stock Despite AI CapEx Fears&nbsp;&nbsp;Yahoo Finance",
       "body_text": "",
       "event_type": "capex",
+      "publisher": "Google News",
+      "tickers": [
+        "META"
+      ],
+      "companies": [
+        "Meta"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Big Tech Q1 2026: $630B AI Capex, Azure Constrained, Meta +31% - abhs.in",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOXJDV2ZxVWJDeEo2RDJMSHg4S1o0dDJ4SmhOSXY0VDZNMlpkd0dOQ0VCZ1BtZkIwY2lpWlNNcl9rZjNVLUltYTNGQ0s0d1Zmbi11YUtETG1yeEE3UDRoS3AtOFRMamNLbGQ1VDh4Tm9Sc3AtYk93V0wtcHVWMGxnU2d4dHBVVkVrLTVPazd3RnB3alkzZ1dQNHZfVGM0RElu?oc=5",
+      "source": "AI 產業化與投資信號",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-06-13T15:20:36+08:00",
+      "summary": "Big Tech Q1 2026: $630B AI Capex, Azure Constrained, Meta +31%&nbsp;&nbsp;abhs.in",
+      "body_text": "",
+      "event_type": "capex",
+      "publisher": "",
+      "tickers": [
+        "META"
+      ],
+      "companies": [
+        "Meta"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "The AI tool landscape is overwhelming. Instead of testing everything, know which category you need and pick the best tool for it. Here is the complete map: 1. AI CHATBOTS -ChatGPT -Claude -DeepSeek -Gemini -Grok -Meta AI -MS Copilot -Perplexity -Plus -P - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tdldyd2hCZzNabTJMV2dPaDRQS3FBamtUV0s0UUg1RFZFSlRlX1FrREl5NEJuYms1eUVWQlRYYUJxRlFWWjBTTlpTblZZUGVpWlNFcVhfUkxsSG9SVVo2ZUItOVlVQQ",
+      "source": "X @perplexity_ai",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-12T06:57:39+08:00",
+      "summary": "The AI tool landscape is overwhelming. Instead of testing everything, know which category you need and pick the best tool for it. Here is the complete map: 1. AI CHATBOTS -ChatGPT -Claude -DeepSeek -Gemini -Grok -Meta AI -MS Copilot -Perplexity -Plus -P&nbsp;&nbsp;x.com",
+      "body_text": "",
+      "event_type": "earnings",
+      "publisher": "Google News",
+      "tickers": [
+        "META"
+      ],
+      "companies": [
+        "Meta"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Going All in for Global Football Fans Across Meta Apps",
+      "link": "https://about.fb.com/news/2026/06/going-all-in-for-global-football-fans-across-meta-apps",
+      "source": "Meta Newsroom",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-11T20:00:40+08:00",
+      "summary": "We’re bringing new football features and experiences to Threads, Instagram, Facebook, and WhatsApp, including athlete content, match content, and in-product activations. The post Going All in for Global Football Fans Across Meta Apps appeared first on Meta Newsroom.",
+      "body_text": "This summer, the world’s biggest football tournament is coming to North America, and will be discussed in real time by billions of people across our platforms. We’re partnering with creators, athletes, and teams to highlight the conversation and culture around every match — from pre-game hype to post-game debate.\nWe’re working with broadcasters, national teams, commentators, creators, and players ",
+      "event_type": "earnings",
+      "publisher": "Meta Newsroom",
+      "tickers": [
+        "META"
+      ],
+      "companies": [
+        "Meta"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Meta: The Market's Perception On AI CapEx Seems Misplaced (NASDAQ:META) - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcGN5VFYwZVNiMG5idTFHT3Y4LXJNMVJoYVdBN3g3bFo2bjNOLXhTOFpCVGVHbnRnZm1lOUhRcEtxWXk1dE1lWTVpckdxczBHeUJXZUJXM0ptZVR1VGo5RXNkaGI1ZHRVRG9EVUdoaW5fNV9SRFp6TFZ1UmZXaVA1cVI0a3IxV2tiamhTRGhlUmN3S2FaNVFJ",
+      "source": "AI 產業化與投資信號",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-06-11T04:16:58+08:00",
+      "summary": "Meta: The Market's Perception On AI CapEx Seems Misplaced (NASDAQ:META)&nbsp;&nbsp;Seeking Alpha",
+      "body_text": "",
+      "event_type": "capex",
+      "publisher": "Google News",
+      "tickers": [
+        "META"
+      ],
+      "companies": [
+        "Meta"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Infrastructure Explained: Compute Power",
+      "link": "https://about.fb.com/news/2026/06/what-is-compute-power-meta-ai-infrastructure",
+      "source": "Meta Newsroom",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-10T22:30:04+08:00",
+      "summary": "We're explaining what compute power is and how GPUs, CPUs, and MTIA custom silicon help us meet our AI innovation and computing needs. The post Infrastructure Explained: Compute Power appeared first on Meta Newsroom.",
+      "body_text": "Imagine you’re visiting a new city and want to find a restaurant that impresses your vegan in-laws. Using voice conversations on the Meta AI app, you ask, “Hey Meta, what are the best vegan options around?”\nWithin seconds, Meta AI — powered by Muse Spark — responds with a list of local vegan restaurants, a short description of each restaurant’s vibe, and a map showing you exactly where the restaur",
+      "event_type": "earnings",
+      "publisher": "Meta Newsroom",
+      "tickers": [
+        "META"
+      ],
+      "companies": [
+        "Meta",
+        "NVIDIA"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "JPMorgan Downgrades Meta to Neutral: Are AI CapEx Concerns Finally Catching Up? - AOL.com",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZGswZEdQNFdkZUpLQnNvWjlFcEpDSDdOMEJjaUZHdnh0Njktb1QzMXVmVW91QmxYZFpMU0xXMmR6Mk8wRkpXV3BDaFByb21zOFBWR0plS1p2bGMwX1lPNWp1cnNqRkdjbnlhRGZlcDBhNWNpQXZIREJYRU5tWWdCMUw2UnhWUQ",
+      "source": "AI 產業化與投資信號",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-06-07T05:48:06+08:00",
+      "summary": "JPMorgan Downgrades Meta to Neutral: Are AI CapEx Concerns Finally Catching Up?&nbsp;&nbsp;AOL.com",
+      "body_text": "",
+      "event_type": "capex",
+      "publisher": "Google News",
       "tickers": [
         "META"
       ],
@@ -386,659 +426,728 @@
       "guidance_direction": null
     },
     {
-      "title": "Google, Microsoft, Meta, and Amazon capex spending to hit $725 billion in 2026, up 77% from last year — analyst says bear thesis is 'garbage'",
-      "link": "https://www.tomshardware.com/tech-industry/big-tech/big-techs-ai-spending-plans-reach-725-billion",
-      "source": "Tom's Hardware",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-04-30T21:18:23+08:00",
-      "summary": "Google, Amazon, Microsoft, and Meta collectively plan to spend $725 billion on capex in 2026, up 77% from last year's record $410 billion.",
+      "title": "Meta is paying creators in Stablecoins. Spending them is someone else's problem",
+      "link": "https://www.coindesk.com/opinion/2026/06/06/meta-is-paying-creators-in-stablecoins-spending-them-is-someone-else-s-problem",
+      "source": "CoinDesk",
+      "category": "💰 財經與總經",
+      "published": "2026-06-07T00:30:00+08:00",
+      "summary": "",
+      "body_text": "In March, when Meta announced plans to begin paying creators in USDC across Colombia and the Philippines, with expansion to more than 160 countries expected by the end of the year, the move was widely interpreted as another milestone for stablecoins entering the financial mainstream. A company responsible for nearly $3 billion in annual creator payouts choosing onchain settlement over traditional ",
+      "event_type": "earnings",
+      "publisher": "CoinDesk",
+      "tickers": [
+        "META"
+      ],
+      "companies": [
+        "Meta"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Meta Keeps Delaying the Release of Its New AI Model to Developers",
+      "link": "https://www.wsj.com/tech/ai/meta-keeps-delaying-the-release-of-its-new-ai-model-to-developers-f8569c8c",
+      "source": "Hacker News AI",
+      "category": "🛠️ AI 工具與實戰",
+      "published": "2026-06-06T20:15:59+08:00",
+      "summary": "Article URL: https://www.wsj.com/tech/ai/meta-keeps-delaying-the-release-of-its-new-ai-model-to-developers-f8569c8c Comments URL: https://news.ycombinator.com/item?id=48424252 Points: 61 # Comments: 22",
       "body_text": "",
+      "event_type": "earnings",
+      "publisher": "",
+      "tickers": [
+        "META"
+      ],
+      "companies": [
+        "Meta"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Meta steals a tactic from Tesla and builds data centers in tents",
+      "link": "https://techcrunch.com/2026/06/04/meta-steals-a-tactic-from-tesla-and-builds-data-centers-in-tents",
+      "source": "TechCrunch AI",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-06-05T03:33:09+08:00",
+      "summary": "Meta may have found one way to slash its massive data center bill: tents.",
+      "body_text": "Just when you thought the AI data center boom couldn’t get any crazier, Meta has gone and built data centers in tents. The strategy appears to borrow in equal parts from Tesla and xAI.\nIn a bid to cut construction time in half, Meta has built six tents — or “rapid deployment structures” as the company describes them — outside of New Albany, Ohio, according to Michael Thomas, founder of Cleanview ,",
       "event_type": "capex",
+      "publisher": "TechCrunch",
+      "tickers": [
+        "META",
+        "TSLA"
+      ],
+      "companies": [
+        "Meta",
+        "Tesla"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Leading Tech Companies and Law Enforcement Join Forces to Disrupt Criminal Scam Networks in Southeast Asia",
+      "link": "https://about.fb.com/news/2026/06/leading-tech-companies-law-enforcement-disrupt-criminal-scam-networks-in-southeast-asia",
+      "source": "Meta Newsroom",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-04T04:15:00+08:00",
+      "summary": "The operation was the first of its kind to include companies from across the industry in the fight to protect people from online scammers. The post Leading Tech Companies and Law Enforcement Join Forces to Disrupt Criminal Scam Networks in Southeast Asia appeared first on Meta Newsroom.",
+      "body_text": "Today, leading tech companies announced the results of a major joint operation with law enforcement to disrupt criminal scam networks in Southeast Asia. The operation — the first of its kind to include companies from across the industry in the fight to protect people from online scammers — yielded significant enforcement actions by directly tying online activity to real-world criminals.\nResults of",
+      "event_type": "earnings",
+      "publisher": "Meta Newsroom",
+      "tickers": [
+        "META"
+      ],
+      "companies": [
+        "Meta",
+        "Microsoft"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Inside Meta's attempts to play catch-up with AI",
+      "link": "https://www.ft.com/content/d26faf9d-6ef0-4480-ab80-bac6a36fe173?syn-25a6b1a6=1",
+      "source": "Ars Technica AI",
+      "category": "🛠️ AI 工具與實戰",
+      "published": "2026-06-03T21:35:58+08:00",
+      "summary": "Doubts linger over whether Meta can close the gap with rivals.",
+      "body_text": "Doubts linger over whether Meta can close the gap with rivals.\nA year after Mark Zuckerberg installed Alexandr Wang to jolt Meta’s artificial intelligence efforts into wartime mode, the $1.5 trillion company has produced Muse Spark, its most credible AI model yet.\nBy handing responsibility for Meta’s AI revival to a then-28-year-old start-up founder rather than a veteran researcher, Zuckerberg bet",
+      "event_type": "earnings",
+      "publisher": "Ars Technica",
+      "tickers": [
+        "META"
+      ],
+      "companies": [
+        "Meta",
+        "Google",
+        "Apple"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "擺脫廣告依賴　Meta押寶訂閱制與AI變現",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000757238_69737BL42UDQ6N9FNCH9D",
+      "source": "DIGITIMES AI應用",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-03T02:28:47+08:00",
+      "summary": "儘管過去在硬體、加密貨幣及企業軟體領域的多元化嘗試多以失敗告終，長期高度依賴數位廣告營收的Meta，將手上籌碼全數押在AI技術，期盼藉此扭轉歷史宿命。據CNBC報導，Meta本週宣布將在新加坡、瓜地馬拉與玻利維亞等地，率先測試其Meta AI應用程式與網站的付費訂閱服務，每月收費7.99~19....",
+      "body_text": "儘管過去在硬體、加密貨幣及企業軟體領域的多元化嘗試多以失敗告終，長期高度依賴數位廣告營收的Meta，將手上籌碼全數押在AI技術，期盼藉此扭轉歷史宿命。據CNBC報導，Meta本週宣布將在新加坡、瓜地馬拉與玻利維亞等地... 會員登入 【範例：user@company.com】 忘記密碼 | 重寄啟用信 記住帳號密碼 登入 ★ 若您是第一次使用會員資料庫，請先點選 【帳號啟用】 會員服務申請/試用 試用申請 產業研究諮詢 會員服務介紹 常見問題 申請專線： +886-02-87125398。 (週一至週五工作日9:00~18:00) 會員信箱： member@digitimes.com (一個工作日內將回覆您的來信) 訂閱DIGITIMES 行動版 會員服務申請/試用 申請專線： +886-02-87125398。 (週一至週五工作日9:00~18:00) 會員信箱： member@digi",
+      "event_type": "earnings",
+      "publisher": "DIGITIMES Inc.",
+      "tickers": [
+        "META"
+      ],
+      "companies": [
+        "Meta"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Google進軍AI眼鏡戰局　2026年全球出貨上看1,750萬副",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000757267_OME1BY7M7VV45H6JSEAOV",
+      "source": "DIGITIMES AI應用",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-03T02:08:12+08:00",
+      "summary": "Google日前正式對外宣布推展新AI眼鏡相關規劃與布局後，可望帶動整體AI眼鏡需求上揚，加上Meta、宏達電、Rokid等業者驅動，DIGITIMES Research分析師方覺民預估，2026年全球AI眼鏡出貨總量，可望達1...",
+      "body_text": "",
+      "event_type": "news",
+      "publisher": "",
       "tickers": [
         "GOOGL",
-        "MSFT",
-        "META",
-        "AMZN"
+        "META"
       ],
       "companies": [
         "Google",
-        "Microsoft",
+        "Meta"
+      ],
+      "guidance_direction": "up"
+    },
+    {
+      "title": "New 13+ Content Settings for Teen Accounts Expanding Globally on Instagram, Facebook, and Messenger",
+      "link": "https://about.fb.com/news/2026/06/new-13-plus-content-settings-for-teen-accounts-expanding-globally-on-instagram-facebook-messenger",
+      "source": "Meta Newsroom",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-02T19:00:31+08:00",
+      "summary": "Inspired by movie ratings criteria and parent feedback, this setting is designed to help teens see age-appropriate content by default. The post New 13+ Content Settings for Teen Accounts Expanding Globally on Instagram, Facebook, and Messenger appeared first on Meta Newsroom.",
+      "body_text": "Last October, we updated Instagram Teen Accounts in the US, UK, Australia, and Canada, defaulting teens into a new 13+ content setting. Inspired by movie ratings criteria and parent feedback, this setting is designed to help teens see age-appropriate content by default, and 9 out of 10 teens have remained in this setting since its launch. We also introduced a stricter setting called Limited Conten",
+      "event_type": "earnings",
+      "publisher": "Meta Newsroom",
+      "tickers": [
+        "META"
+      ],
+      "companies": [
+        "Meta"
+      ],
+      "guidance_direction": null
+    },
+    {
+      "title": "Nvidia, Meta and SLB rank among top companies in adopting AI, new study says",
+      "link": "https://www.cnbc.com/2026/06/01/nvidia-meta-walmart-among-top-companies-adopting-ai.html",
+      "source": "CNBC Finance",
+      "category": "💰 財經與總經",
+      "published": "2026-06-02T01:58:25+08:00",
+      "summary": "The AI-Driven Enterprise Institute released new research that breaks down the degree to which S&amp;P 500 companies are adopting AI compared with their peers.",
+      "body_text": "It seems every company is obsessed with artificial intelligence these days, whether it's how the technology is transforming their industry or its effects on employees and customers.\nBut the degree to which companies are using AI tools internally and adapting to a rapidly changing reality varies dramatically. A new study from AI-Driven Enterprise Institute , or AIDE, breaks down the extent to which",
+      "event_type": "earnings",
+      "publisher": "CNBC",
+      "tickers": [
+        "NVDA",
+        "META"
+      ],
+      "companies": [
+        "NVIDIA",
         "Meta",
         "Amazon"
       ],
       "guidance_direction": null
     },
     {
-      "title": "The 'Prove It' Quarter: How Meta, Microsoft, Amazon, And Alphabet Backed AI Capex With Real Run Rates - Benzinga",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNa2tsNkFRSGVnRnZWTlZtaWhheG5KWkF1SjRTTFlLWGpnUDhiaHB2VmhVLVNvWjlNYzhfbkdPbUFkOEUzYUFRZjJ5R0RGUWFNdHNLQWE0Z2VXbjhlcXQ1MDdTWkctNnAxTEdPc2Z6U24xNGp3dy1CTVFvRWFHRm1PS0dkc1lobXVXbDAwVlVOdDR2UllqTE16SkVyQ2JrM19kSzdEYlQxMGNQbXhjMnFTVnRsdHFrQWJrV2JKNWg5eDVsMnNMMlFmcG9MdVBYNDl0ZV9wS0wtVVVpVnBxWFhJbFM5Rzl5djg?oc=5",
+      "title": "Meta Platforms' Rising AI Capex Offers an Opportunity Amid Rising Global Entrepreneurialism, RBC Says - Moomoo",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMVVHUHFCajE4bkFCN2dfdExGcFBlOVItM0VUTEhYdWhuY2t6b0RuTmxfZENmYlNtTEdOb01HV0g3bnFhdTZlMEROaG9ySFJ0ckFzdlYzYk8tSXVTdE1KVEhoTUNHOGlBTmQ3aUcybG5QaDRlZzhWSkZCXzJtLVJNNTNGUFduM2pzZVNGLWVJV2pEMlNsaFJuMVZLMjBRRjJhS1g0SkpQWEVWUQ",
       "source": "AI 產業化與投資信號",
       "category": "🧠 AI 研究與突破",
-      "published": "2026-04-30T21:05:09+08:00",
-      "summary": "The 'Prove It' Quarter: How Meta, Microsoft, Amazon, And Alphabet Backed AI Capex With Real Run Rates&nbsp;&nbsp;Benzinga",
+      "published": "2026-06-01T23:53:47+08:00",
+      "summary": "Meta Platforms' Rising AI Capex Offers an Opportunity Amid Rising Global Entrepreneurialism, RBC Says&nbsp;&nbsp;Moomoo",
       "body_text": "",
-      "event_type": "earnings",
+      "event_type": "capex",
+      "publisher": "Google News",
       "tickers": [
-        "META",
-        "MSFT",
-        "AMZN",
-        "GOOGL"
+        "META"
       ],
       "companies": [
-        "Meta",
-        "Microsoft",
-        "Amazon",
-        "Alphabet"
+        "Meta"
       ],
       "guidance_direction": null
     },
     {
-      "title": "Tech Earnings Show AI Is Driving A Massive Spending Race",
-      "link": "https://www.bloomberg.com/news/videos/2026-04-30/tech-earnings-show-ai-is-driving-a-massive-spending-race-video",
-      "source": "Bloomberg Markets",
-      "category": "💰 財經與總經",
-      "published": "2026-04-30T08:38:14+08:00",
-      "summary": "Amazon, Meta, Microsoft and Google's quarterly earnings all tell the same story. AI demand is exploding, and it’s driving a massive spending race. Ed Ludlow reports. (Source: Bloomberg)",
-      "body_text": "",
+      "title": "衝刺穿戴式裝置市場，Meta 傳開發 AI 吊墜和四款智慧眼鏡",
+      "link": "https://technews.tw/2026/06/01/meta-is-reportedly-working-on-an-ai-pendant-and-more-smart-glasses-read-more-httpswww-engadget-com2184224meta-developing-ai-pendant-more-smart-glass-models",
+      "source": "科技新報",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-01T18:44:58+08:00",
+      "summary": "外媒 The Information 報導，Meta 正在開發一款 AI 吊墜，將從明年展開測試。Meta 還 [&#8230;]",
+      "body_text": "外媒 The Information 報導，Meta 正在開發一款 AI 吊墜，將從明年展開測試。Meta 還準備今年底前再推出多答 4 款智慧眼鏡進行銷售，以彌補 Reality Labs 部門的虧損。\n雖然 Meta 未證實 The Information 報導是否屬實，但該公司在 2025 年收購 Limitless 之後，著手研發 AI 吊墜一事似乎可以預料。Limitless 是一款名為「Pendant」AI 裝置的開發商，它是一款夾在身上的藍牙麥克風，可聆聽並錄製使用者一整天中所說的或所聽的一切內容，並提供摘要、逐字稿，以及一個包含對話內容和為自己錄製內容的搜尋資料庫。「Meta 近期宣布一項全新願景，要為每個人帶來個人化超級智慧。而打造令人驚豔、可搭配 AI 使用的穿戴式裝置，正是這項願景中的關鍵一環」，Limitless 執行長 Dan Siroker 當時這麼說。\nThe",
       "event_type": "earnings",
+      "publisher": "TechNews 科技新報",
       "tickers": [
-        "AMZN",
-        "META",
-        "MSFT",
-        "GOOGL"
+        "META"
       ],
       "companies": [
-        "Amazon",
         "Meta",
-        "Microsoft",
         "Google"
       ],
       "guidance_direction": null
     },
     {
-      "title": "Meta Shares Fall as Investors Weigh Tech Prospects",
-      "link": "https://www.bloomberg.com/news/videos/2026-04-30/meta-shares-fall-as-investors-weigh-tech-prospects-video",
-      "source": "Bloomberg Markets",
-      "category": "💰 財經與總經",
-      "published": "2026-04-30T08:00:07+08:00",
-      "summary": "Meta Platforms Inc. raised its spending outlook for the year, projecting full-year capital expenditures of $125 billion to $145 billion, driven by its AI strategy and higher component pricing. Bloomberg's Sandeep Singh has the latest. (Source: Bloomberg)",
-      "body_text": "",
-      "event_type": "capex",
-      "tickers": [
-        "META"
-      ],
-      "companies": [
-        "Meta"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Meta is still burning money on AR/VR",
-      "link": "https://techcrunch.com/2026/04/29/meta-is-still-burning-money-on-ar-vr",
-      "source": "TechCrunch AI",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-04-30T07:58:26+08:00",
-      "summary": "Meta is losing billions on Reality Labs each quarter, and its AI expenditures are only going to increase its spending.",
-      "body_text": "The first StrictlyVC of 2026 hits SF on April 30. Tickets are going fast. Register now.\nThe first StrictlyVC of 2026 hits SF on April 30. Tickets are going fast. Register now.\nWhen Meta released its quarterly earnings report on Wednesday evening, a colleague pointed out how Meta lost $4 billion on Reality Labs, the division responsible for its AR glasses, VR headsets, and VR software.\nI yawned at ",
-      "event_type": "earnings",
-      "tickers": [
-        "META"
-      ],
-      "companies": [
-        "Meta"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Why investors didn't give Meta a pass on increased spending despite a great quarter",
-      "link": "https://www.cnbc.com/2026/04/29/why-investors-didnt-give-meta-a-pass-on-increased-spending-despite-a-great-quarter.html",
-      "source": "CNBC Business",
-      "category": "💰 財經與總經",
-      "published": "2026-04-30T07:33:41+08:00",
-      "summary": "Higher capital expenditure guidance knocked Meta shares down roughly 6.5% in after-hours trading.",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "META"
-      ],
-      "companies": [
-        "Meta"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Meta Raises AI Capex Forecast, Shares Fall - Let's Data Science",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTE5kVllzczVkSjZ3TG5OUHBWRElkRFJqcXhodXF5NC01NGFHNjZZaU9Ed1ZHTGNZOGJaQXpzVThTaXVDMFRaMEV2NG1mYWt0VHRYNm1HYVVoVS1zVDRudU1vZFFxdEpkUmx5ZTJWU01VVFZCSEpJUDZDRjFpQU9VUUZPTzRvb0stSy1F",
-      "source": "AI 產業化與投資信號",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-04-30T07:27:51+08:00",
-      "summary": "Meta Raises AI Capex Forecast, Shares Fall&nbsp;&nbsp;Let's Data Science",
-      "body_text": "",
-      "event_type": "capex",
-      "tickers": [
-        "META"
-      ],
-      "companies": [
-        "Meta"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Meta’s Reality Labs lost over $4 billion in first quarter",
-      "link": "https://www.cnbc.com/2026/04/29/metas-reality-labs-lost-over-4-billion-in-first-quarter.html",
-      "source": "CNBC Business",
-      "category": "💰 財經與總經",
-      "published": "2026-04-30T07:11:42+08:00",
-      "summary": "In Meta's first-quarter earnings report, the company said Reality Labs recorded an operating loss of over $4 billion while bringing in $402 million in sales.",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "META"
-      ],
-      "companies": [
-        "Meta"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Meta Stock Slumps After Earnings Top Expectations. Here’s the Bump in the Beat. - Barron's",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBYSlpZQVRHOVhuXzN0Rk4ybTRoYld2Nzh1SUV6QWxKRWJJUkhidFZLZmFra0k3M2hicVEtYlJLTWxuZkNaTjBsWExHeWZUWmVkc2NEWXpPdWd1Wk16aVFkOExCd0VLUWNaSlQ1MXZhQ1hPQ3BXQ2c",
-      "source": "Barron's (Google News)",
-      "category": "💰 財經與總經",
-      "published": "2026-04-30T06:25:00+08:00",
-      "summary": "Meta Stock Slumps After Earnings Top Expectations. Here’s the Bump in the Beat.&nbsp;&nbsp;Barron's",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "META"
-      ],
-      "companies": [
-        "Meta"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Meta Q1 2026 earnings: AI capex raised to $145B - qz.com",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05eHl6alp2S1oyOXFhQ1JjMlR4YUpiTXJRLXJGSXJjbWMxUDJJWERTZ0RKYnVmRDgzY29JTTRESWI5cUo3bjVjdmZ5Yk02Z3VCTWhCVUptWTZOblRMSnliZWJUMG1BeExwZkIySTJ1ZW1TcU40M0E?oc=5",
-      "source": "AI 產業化與投資信號",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-04-30T05:20:26+08:00",
-      "summary": "Meta Q1 2026 earnings: AI capex raised to $145B&nbsp;&nbsp;qz.com",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "META"
-      ],
-      "companies": [
-        "Meta"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Traders brace for $800 billion in earnings-related stock movement",
-      "link": "https://www.cnbc.com/2026/04/29/traders-brace-for-800-billion-in-earnings-related-stock-movement.html",
-      "source": "CNBC Finance",
-      "category": "💰 財經與總經",
-      "published": "2026-04-30T01:24:27+08:00",
-      "summary": "Wenesday night is the main event for earnings season, with Alphabet, Amazon, Meta and Microsoft – four of the \"Magnificent Seven\" — set to report.",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "GOOGL",
-        "AMZN",
-        "META",
-        "MSFT"
-      ],
-      "companies": [
-        "Alphabet",
-        "Amazon",
-        "Meta",
-        "Microsoft"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Bringing Prepaid Mobile Recharges to WhatsApp Users in India",
-      "link": "https://about.fb.com/news/2026/04/bringing-prepaid-mobile-recharges-to-whatsapp-users-in-india",
-      "source": "Meta Newsroom",
-      "category": "🏢 科技廠動態",
-      "published": "2026-04-29T18:02:32+08:00",
-      "summary": "We're introducing the ability for people in India to complete prepaid mobile recharges directly within WhatsApp, making it easier to stay connected by getting an everyday essential done within the app they already use. The post Bringing Prepaid Mobile Recharges to WhatsApp Users in India appeared first on Meta Newsroom.",
-      "body_text": "Today, we’re introducing the ability for people in India to complete prepaid mobile recharges directly within WhatsApp, making it easier to stay connected by getting an everyday essential done within the app they already use.\nPeople can recharge their own number or that of friends and family in just a few simple steps, without switching between multiple apps. Users with prepaid mobile connections ",
-      "event_type": "earnings",
-      "tickers": [
-        "META"
-      ],
-      "companies": [
-        "Meta"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Meta's new AI model shows early promise, but investors want to see Zuckerberg's strategy",
-      "link": "https://www.cnbc.com/2026/04/28/meta-muse-spark-has-promise-wall-street-wants-zuckerberg-ai-strategy.html",
-      "source": "CNBC Business",
-      "category": "💰 財經與總經",
-      "published": "2026-04-29T04:04:57+08:00",
-      "summary": "Meta introduced its new AI model at the beginning of the second quarter, so Mark Zuckerberg's commentary about the future will be key during earnings.",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "META"
-      ],
-      "companies": [
-        "Meta"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Meta Platforms (META) Faces High Stakes Earnings Test. AI Capex Will be Key - TipRanks",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWWpmX21XZWl2eHFxbC1GZkNWb2xhTWYzWndOellhMm9xQ1VoMGVXVUpBc2tVQVNwdU12c2RwMl9CMkxrSElwQVJPdmRhZVJSdEZZN1R3Tk9UbkN3dDhibk1WN0RwVFdLTEMwb3daZ2JIcjc4eHRjVjVLUWZrUFdUTTctY3gta2VFeWRxVmZtWHlEdFpOcTM4Y1ZiMDJ6UnlDZi1uQg",
-      "source": "AI 產業化與投資信號",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-04-29T04:01:48+08:00",
-      "summary": "Meta Platforms (META) Faces High Stakes Earnings Test. AI Capex Will be Key&nbsp;&nbsp;TipRanks",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "META"
-      ],
-      "companies": [
-        "Meta"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Meta shares look 'iffy' into earnings. How to trade it",
-      "link": "https://www.cnbc.com/2026/04/28/meta-shares-look-iffy-into-earnings-how-to-trade-it.html",
-      "source": "CNBC Finance",
-      "category": "💰 財經與總經",
-      "published": "2026-04-28T23:53:55+08:00",
-      "summary": "Meta heads into earnings Wednesday after the bell with the fundamentals case largely intact. But the technicals are a bit shaky.",
-      "body_text": "",
-      "event_type": "earnings",
-      "tickers": [
-        "META"
-      ],
-      "companies": [
-        "Meta"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "How we're shaking up Platformer for the AI era",
-      "link": "https://www.platformer.news/platformer-schedule-changes-ai-automation",
-      "source": "Platformer",
+      "title": "The Pulse: Antigravity 2.0 takes ‘IDE’ out of its new IDE",
+      "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-antigravity-20-takes-ide",
+      "source": "The Pragmatic Engineer",
       "category": "🧭 深度觀點與分析",
-      "published": "2026-04-28T08:27:26+08:00",
-      "summary": "On newsletters in the age of AI automation. PLUS: Musk and OpenAI in court, and China blocks Meta's Manus acquisition",
-      "body_text": "On newsletters in the age of AI automation. PLUS: Musk and OpenAI in court, and China blocks Meta's Manus acquisition\nThis column touches on AI. My fiancé works at Anthropic. See my full ethics disclosure here .\nI.\nAs I do most mornings, I began work yesterday by checking my Signal messages. Along with the usual unwanted PR pitches and messages from people in the middle stages of AI psychosis, I h",
+      "published": "2026-05-22T01:01:39+08:00",
+      "summary": "Negative feedback greets Google&#8217;s redesigned AI IDE, why Google&#8217;s product ecosystem is so chaotic, Meta cuts 10% of staff as it hits record revenue and profits, and more",
+      "body_text": "The Pulse is a series covering events, insights, and trends within Big Tech and startups. Notice an interesting event or trend? Hit reply and share it with me.\nToday, we cover:\nAntigravity 2.0 takes the ‘IDE’ out of its new IDE. Feedback about the redesigned IDE is overwhelmingly negative due to bugs, poor UX & model support, and eating through Gemini token quotas. Also: a clue that Antigravity’s ",
       "event_type": "earnings",
-      "tickers": [
-        "META"
-      ],
-      "companies": [
-        "Meta"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "聯發科還有好消息！ 外資傳擁Meta眼鏡+Open AI手機SoC 目標價上看2850元 - 太報 TaiSounds",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE40cFYzWEthanppTnEtbXBUQ2FWY2FiSHdDcFhleUVDUmRwSmZQRWt4R1pTTnJ6MFVUVlpZTHJhdDZLcjA4WkRzTHR2MjUySVhkc1pMSkxEdTRocWIx?oc=5",
-      "source": "聯發科/MediaTek",
-      "category": "🏢 科技廠動態",
-      "published": "2026-04-28T00:15:00+08:00",
-      "summary": "聯發科還有好消息！ 外資傳擁Meta眼鏡+Open AI手機SoC 目標價上看2850元&nbsp;&nbsp;太報 TaiSounds",
-      "body_text": "",
-      "event_type": "news",
-      "tickers": [
-        "2454",
-        "META"
-      ],
-      "companies": [
-        "聯發科",
-        "Meta"
-      ],
-      "guidance_direction": "up"
-    },
-    {
-      "title": "China blocks Meta’s $2B Manus deal after months-long probe",
-      "link": "https://techcrunch.com/2026/04/27/china-vetoes-metas-2b-manus-deal-after-months-long-probe",
-      "source": "TechCrunch AI",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-04-27T21:16:55+08:00",
-      "summary": "China has ordered Meta to unwind its multibillion-dollar Manus acquisition, dealing a potential setback to Zuckerberg’s push into AI agents.",
-      "body_text": "The first StrictlyVC of 2026 hits SF on April 30. Tickets are going fast. Register now.\nThe first StrictlyVC of 2026 hits SF on April 30. Tickets are going fast. Register now.\nChina’s top economic planner, the National Development and Reform Commission (NDRC), said on Monday it has blocked Meta’s $2 billion acquisition of Manus, an agentic AI startup founded by Chinese engineers that relocated to ",
-      "event_type": "earnings",
-      "tickers": [
-        "META"
-      ],
-      "companies": [
-        "Meta"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "RT Michael Dell 🇺🇸: We've got all the models here: https://dell.huggingface.co/authenticated/models Kimi K2.5, Mistral, Cohere, Arcee AI Trinity...",
-      "link": "https://x.com/nvidia/status/2048108968539832336",
-      "source": "X @NVIDIA",
-      "category": "🔥 X 社群熱議",
-      "published": "2026-04-25T21:57:40+08:00",
-      "summary": "RT Michael Dell 🇺🇸We've got all the models here: https://dell.huggingface.co/authenticated/models Kimi K2.5, Mistral, Cohere, Arcee AI Trinity Large, Google Gemma, Meta/Llama, Qwen, Nvidia Nemotron, Grok, GPT OSS, Deepseek, Phi and many more",
-      "body_text": "",
-      "event_type": "earnings",
+      "publisher": "The Pragmatic Engineer",
       "tickers": [
         "GOOGL",
-        "META",
-        "NVDA"
+        "META"
       ],
       "companies": [
         "Google",
-        "Meta",
-        "NVIDIA"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "The week that Meta employees became training data",
-      "link": "https://www.platformer.news/meta-mci-monitoring-layoffs-knowledge-work",
-      "source": "Platformer",
-      "category": "🧭 深度觀點與分析",
-      "published": "2026-04-24T08:47:42+08:00",
-      "summary": "Invasive monitoring and a fresh round of layoffs have workers I spoke to on edge. Is this the future of knowledge work?",
-      "body_text": "Invasive monitoring and a fresh round of layoffs have workers I spoke to on edge. Is this the future of knowledge work?\nThis is a column about AI. My fiancé works at Anthropic. See my full ethics disclosure here .\nHaving your every click, tap, pause, and scroll monitored has long been part of the bargain of using Facebook and Instagram. Now it’s part of the bargain of working there, too.\nReuters r",
-      "event_type": "earnings",
-      "tickers": [
-        "META"
-      ],
-      "companies": [
-        "Meta",
-        "Amazon",
-        "Apple",
-        "Google",
-        "Microsoft",
-        "NVIDIA"
-      ],
-      "guidance_direction": null
-    },
-    {
-      "title": "Meta is laying off 10 percent of its staff",
-      "link": "https://www.theverge.com/tech/917690/meta-is-laying-off-10-percent-of-its-staff",
-      "source": "The Verge AI",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-04-24T03:41:07+08:00",
-      "summary": "Meta is planning to layoff around 10 percent of employees in May, according to a memo from the company's chief people officer, Janelle Gale, published by Bloomberg. That means approximately 8,000 people will see their jobs cut. Meta will also be closing around 6,000 open roles, according to Gale. The cuts follow Meta's significant investments [&#8230;]",
-      "body_text": "Posts from this topic will be added to your daily email digest and your homepage feed.\nSee All Tech\nPosts from this topic will be added to your daily email digest and your homepage feed.\nSee All AI\nPosts from this topic will be added to your daily email digest and your homepage feed.\nSee All News\n﻿Meta is making the cuts to help ‘offset the other investments we’re making.’\n﻿Meta is making the cuts",
-      "event_type": "capex",
-      "tickers": [
-        "META"
-      ],
-      "companies": [
         "Meta"
       ],
       "guidance_direction": null
     },
     {
-      "title": "Greenhouse gases from data center boom could outpace entire nations",
-      "link": "https://www.wired.com/story/new-gas-powered-data-centers-could-emit-more-greenhouse-gases-than-entire-nations",
-      "source": "Ars Technica AI",
-      "category": "🛠️ AI 工具與實戰",
-      "published": "2026-04-23T22:51:16+08:00",
-      "summary": "Plants from OpenAI, Meta, xAI, and Microsoft could emit more than 129M tons annually.",
-      "body_text": "Plants from OpenAI, Meta, xAI, and Microsoft could emit more than 129M tons annually.\nNew gas projects linked to just 11 data center campuses around the US have the potential to create more greenhouse gases than the country of Morocco emitted in 2024. Emissions estimates from air permit documents examined by WIRED show that these natural gas projects—which are being built to power data centers to ",
-      "event_type": "earnings",
+      "title": "Meta begins laying off 8,000 workers, including data center staff",
+      "link": "https://www.datacenterdynamics.com/en/news/meta-begins-laying-off-8000-workers-including-data-center-staff",
+      "source": "Data Center Dynamics",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-05-21T06:53:00+08:00",
+      "summary": "Even as the job cuts look to help fund more AI data centers",
+      "body_text": "Even as the job cuts look to help fund more AI data centers\nMeta has begun laying off 8,000 employees around the world.\nThe company plans to cut around 10 percent of its staff, as it looks to free up cash flow for increased data center spend. Plans to hire 6,000 workers have been canceled, while another 7,000 employees are set to be reassigned to new AI initiatives. Employees will see their work k",
+      "event_type": "capex",
+      "publisher": "",
       "tickers": [
-        "META",
-        "MSFT"
+        "META"
       ],
       "companies": [
-        "Meta",
-        "Microsoft"
+        "Meta"
       ],
       "guidance_direction": null
     }
   ],
   "general_news": [
     {
-      "title": "California county sues Meta over scam ads",
-      "link": "https://www.investing.com/news/stock-market-news/california-county-sues-meta-over-scam-ads-4677183",
-      "source": "Investing.com",
-      "category": "💰 財經與總經",
-      "published": "2026-05-12T10:06:27+08:00",
-      "summary": "",
-      "event_type": "news",
-      "tickers": [
-        "META"
-      ]
-    },
-    {
-      "title": "Meta at The Cannes Film Festival 2026",
-      "link": "https://about.fb.com/news/2026/05/meta-at-the-cannes-film-festival-2026",
-      "source": "Meta Newsroom",
+      "title": "Qualcomm targets AI data centers, wins Meta and Microsoft with low-power chips - CHOSUNBIZ - Chosunbiz",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9fY2I1RmZzUU92b291LUxkVHFMdFZicXlqbmdQN1BzU25UQi12UUdMZVR3WEE3UXFQYWRobVpnRGFuWHpJdlpBSjZhVC0zdzBYdlZCX2RfblNuaU84RWZ6N3RaVjBIQWFiU1h3OXJzYVJhdDMxZ0RLUExB0gGOAUFVX3lxTE9nRzdyZ3gzZDRzNXRvZVdoY0lXTE5YVTdUbmdFZTcyU3JMM3FvUmpHLW5Bay0xdFVGdFJSLXpqRktfZDFwNXQwZmR1eThkNWFxVEoxOTl5WUpxcG8xbXhGY3liaFl4WTZPRlJYeXZkS01TSXRsczRSTDRBYkdsdXFyR2RuRzAtRUlQb2NRNEE?oc=5",
+      "source": "Qualcomm/Arm",
       "category": "🏢 科技廠動態",
-      "published": "2026-05-11T18:00:03+08:00",
-      "summary": "Meta is proud to be an Official Partner of the Festival de Cannes in a new multi-year strategic partnership. The post Meta at The Cannes Film Festival 2026 appeared first on Meta Newsroom.",
+      "published": "2026-06-25T11:20:00+08:00",
+      "summary": "Qualcomm targets AI data centers, wins Meta and Microsoft with low-power chips - CHOSUNBIZ&nbsp;&nbsp;Chosunbiz",
       "event_type": "news",
-      "tickers": [
-        "META"
-      ]
-    },
-    {
-      "title": "Hackable Robot Lawn Mower Unlocks a New Nightmare",
-      "link": "https://www.wired.com/story/security-news-this-week-hackable-robot-lawnmower-unlocks-a-new-nightmare",
-      "source": "Wired AI",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-05-09T18:30:00+08:00",
-      "summary": "Plus: Meta officially kills encrypted Instagram DMs, the Trump administration targets “violent left wing extremists,” leaked documents reveal Russia's school for elite hackers, and more.",
-      "event_type": "news",
-      "tickers": [
-        "META"
-      ]
-    },
-    {
-      "title": "Elizabeth Warren Wants Meta to Spill All on Stablecoin Plans Ahead of Clarity Act Votes",
-      "link": "https://decrypt.co/367314/elizabeth-warren-meta-stablecoin-plans-clarity-act-votes",
-      "source": "Decrypt",
-      "category": "💰 財經與總經",
-      "published": "2026-05-09T03:38:44+08:00",
-      "summary": "The Senate Democrat said Meta’s reported plans to partner with a third-party stablecoin issuer could undermine “competition, privacy… and financial stability.”",
-      "event_type": "news",
-      "tickers": [
-        "META"
-      ]
-    },
-    {
-      "title": "Which AI Glasses Are Right For You?",
-      "link": "https://about.fb.com/news/2026/05/which-meta-ai-glasses-are-right-for-you",
-      "source": "Meta Newsroom",
-      "category": "🏢 科技廠動態",
-      "published": "2026-05-09T03:00:21+08:00",
-      "summary": "From capturing hands-free content to tracking workouts and staying connected on the go, find the AI glasses that fit your lifestyle. The post Which AI Glasses Are Right For You? appeared first on Meta Newsroom.",
-      "event_type": "news",
-      "tickers": [
-        "META"
-      ]
-    },
-    {
-      "title": "US Senator questions Mark Zuckerberg on Meta’s stablecoin plans",
-      "link": "https://cointelegraph.com/news/us-senator-mark-zuckerberg-meta-stablecoin",
-      "source": "Cointelegraph",
-      "category": "💰 財經與總經",
-      "published": "2026-05-09T02:16:01+08:00",
-      "summary": "Elizabeth Warren asked the Meta CEO to provide details on a stablecoin integration to the platform, a week after a small rollout to creators in Colombia and the Philippines.",
-      "event_type": "news",
-      "tickers": [
-        "META"
-      ]
-    },
-    {
-      "title": "Meta U-turns on encryption push for Instagram as DMs go plaintext",
-      "link": "https://www.theregister.com/security/2026/05/08/meta-u-turns-on-encryption-push-for-instagram-as-dms-go-plaintext/5235705",
-      "source": "The Register",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-05-08T20:42:00+08:00",
-      "summary": "After years of insisting end-to-end encryption was the future of online comms, Zuckcorp has handed itself full visibility into user chats once again",
-      "event_type": "news",
-      "tickers": [
-        "META"
-      ]
-    },
-    {
-      "title": "公司用你的滑鼠與鍵盤紀錄訓練 AI 沒有問題嗎？",
-      "link": "https://infosecu.technews.tw/2026/05/08/meta-to-track-workers-clicks-and-keystrokes-to-train-ai",
-      "source": "科技新報",
-      "category": "🔬 半導體與硬體",
-      "published": "2026-05-08T08:00:02+08:00",
-      "summary": "Meta 近期揭露以軟體記錄員工的滑鼠移動、鍵盤輸入甚至螢幕畫面，用來訓練人工智慧。表面是提升效率，但也讓人擔 [&#8230;]",
-      "event_type": "news",
-      "tickers": [
-        "META"
-      ]
-    },
-    {
-      "title": "Corning CEO to Cramer: Deals with 2 unnamed hyperscalers 'larger' than $6B Meta pact",
-      "link": "https://www.cnbc.com/2026/05/07/corning-ceo-to-cramer-deals-with-2-unnamed-hyperscalers-larger-than-6b-meta-pact.html",
-      "source": "CNBC Top News",
-      "category": "💰 財經與總經",
-      "published": "2026-05-08T07:01:50+08:00",
-      "summary": "The investment story for Corning looks even sweeter in the wake of Jim Cramer's sit-down with CEO Wendell Weeks.",
-      "event_type": "news",
-      "tickers": [
-        "META"
-      ]
-    },
-    {
-      "title": "Your AI Chatbot May Be Leaking Your Chats to Meta, TikTok and Google",
-      "link": "https://decrypt.co/367164/your-ai-chatbot-leaking-chats-meta-tiktok-google",
-      "source": "Decrypt",
-      "category": "💰 財經與總經",
-      "published": "2026-05-08T03:06:46+08:00",
-      "summary": "A new study finds ChatGPT, Claude, Grok, and Perplexity all share user data with third-party ad trackers—sometimes even when you say no to cookies.",
-      "event_type": "news",
+      "publisher": "",
       "tickers": [
         "META",
-        "GOOGL"
+        "MSFT"
+      ],
+      "companies": [
+        "Meta",
+        "Microsoft"
       ]
     },
     {
-      "title": "The Pulse: Did capacity shortages turn Anthropic hostile to devs?",
-      "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-did-capacity-shortages",
-      "source": "The Pragmatic Engineer",
-      "category": "🧭 深度觀點與分析",
-      "published": "2026-05-08T00:45:31+08:00",
-      "summary": "Also: Amazon finally allows engineers to use Claude Code and Codex, Meta forcefully assigns engineers to data labelling work ahead of layoffs, more small &#8220;AI-forward&#8221; teams, and more",
+      "title": "高通獲Meta資料中心訂單　聯電南亞科有望受惠",
+      "link": "https://www.cna.com.tw/news/afe/202606250059.aspx",
+      "source": "中央社 財經",
+      "category": "💰 財經與總經",
+      "published": "2026-06-25T10:32:12+08:00",
+      "summary": "（中央社記者張建中新竹25日電）手機晶片廠高通（Qualcomm）搶攻AI資料中心市場，成功取得Meta訂單，晶圓代工廠聯電與記憶體廠南亞科躋身高通供應鏈合作夥伴，營運可望受惠。",
       "event_type": "news",
+      "publisher": "中央社 CNA",
+      "tickers": [
+        "META"
+      ],
+      "companies": [
+        "Meta"
+      ]
+    },
+    {
+      "title": "US Stock Market Trends (June 25): Micron Surges Over 13% After Hours; Qualcomm Secures Order from Meta, Chip Stocks Reverse Three-Day Decline - 深潮TechFlow",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uZzBoQ0I0X0pzeXBRQXA4SGZ2Vnpva2FudjdncTVzOXAzZ3YwSGRGRUpOelFXaDc2eElNWWNPMkdJWWowM2FXVjZQaFhXbWxJVTRtS0RLU09rdw?oc=5",
+      "source": "Qualcomm/Arm",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-25T10:18:36+08:00",
+      "summary": "US Stock Market Trends (June 25): Micron Surges Over 13% After Hours; Qualcomm Secures Order from Meta, Chip Stocks Reverse Three-Day Decline&nbsp;&nbsp;深潮TechFlow",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "META"
+      ],
+      "companies": [
+        "Meta"
+      ]
+    },
+    {
+      "title": "Micron Surpasses Expectations, Qualcomm Secures Meta Orders, Chip Stocks Rebound - KuCoin",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaEFJbXlLNk1Xa2Q2T0JJbDFMZUNrUk1PZ0toLUNwajZ6NFJFc2l5V25HVUxWanNZcUJqajNsX0JxX0hjem5Pa1Z3c1ZDTEs2NmNTMVNnYU5faXZXMmtNakExcHhfZEJpSmZfdlhUSEZRQ0Zsa3FQbUF2NFI5c0c2cUE1THZVbFhfQnFVVThOelJCY3R6cjRDNFVSTUM2dndoQllLRVV1OGdMenBsNXVn?oc=5",
+      "source": "Qualcomm/Arm",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-25T09:57:13+08:00",
+      "summary": "Micron Surpasses Expectations, Qualcomm Secures Meta Orders, Chip Stocks Rebound&nbsp;&nbsp;KuCoin",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "META"
+      ],
+      "companies": [
+        "Meta"
+      ]
+    },
+    {
+      "title": "Qualcomm unveils AI data center CPU, names Meta as first major customer - Anadolu Ajansı",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRjlrVHBLa2tMeHBVTnRTdEpxSUpuc3pGSlZJVDlqTWxQVTZzeFZvdllfanBmakl2QjRKTWEySFg0MXl6aFdGalZyRzFPa0JNNWxoVUpaNTIwLWRIQXpEZ2tENUpacUJSLUVubHZpS1ZqbXFXNkYyTS1UcVJRTE9rRXFHUmFrZl8xTkJOMGJ0d0s1UE9ZSW5fZW1qT2NDa2hBZU84TjdUZHJwd3Y5MVhTTE5GQ08xOE1mWnpMNmRldw?oc=5",
+      "source": "Qualcomm/Arm",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-25T09:24:56+08:00",
+      "summary": "Qualcomm unveils AI data center CPU, names Meta as first major customer&nbsp;&nbsp;Anadolu Ajansı",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "META"
+      ],
+      "companies": [
+        "Meta"
+      ]
+    },
+    {
+      "title": "Qualcomm pushes into data center chips with Dragonfly lineup and Meta deal, taking aim at Nvidia - digitimes",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORDJGbGpQT3pzN2ItWHhjMm95WGFESy1PTjE5VlFrYW1OdG1GeEVHVnREdk9YVDcyYl8xa0ozV1FLb0Y3NGg5a0FGajk4U2JmMlJ4S1FrWVFpUHE2LThubFNUWTFSdG85QjVZUnVkQWlCWkVYdE9tbVVDQ09Fdzk0V2xUOHBRZVdiR3YzVU9YOG45UUk?oc=5",
+      "source": "Qualcomm/Arm",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-25T08:09:21+08:00",
+      "summary": "Qualcomm pushes into data center chips with Dragonfly lineup and Meta deal, taking aim at Nvidia&nbsp;&nbsp;digitimes",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "META",
+        "NVDA"
+      ],
+      "companies": [
+        "Meta",
+        "NVIDIA"
+      ]
+    },
+    {
+      "title": "AI Data Centers: Power Has Become the Biggest External Bottleneck Hyperscale cloud providers have dramatically expanded their data center leasing commitments, with companies such as Meta and Microsoft continuing to increase their investments in AI dat - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rd3dtQXZqSDQ3TWpfTFYxZkZMcGJ6Q2NwSHNWY29SOU9UWGhjc3RHYlk2LVoxN19SRGtKTnY3c0ZPSmlDYkwxTTd5X1lNZzVxYmt6dXhCcTFZVmZxV1RLZTM2Y2M",
+      "source": "X @satyanadella",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-25T08:04:53+08:00",
+      "summary": "AI Data Centers: Power Has Become the Biggest External Bottleneck Hyperscale cloud providers have dramatically expanded their data center leasing commitments, with companies such as Meta and Microsoft continuing to increase their investments in AI dat&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "META",
+        "MSFT"
+      ],
+      "companies": [
+        "Meta",
+        "Microsoft"
+      ]
+    },
+    {
+      "title": "U.S. Stocks Move | Qualcomm surges over 13% after hours, set to supply latest AI chips to Microsoft and Meta - 富途牛牛",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOGJsRTJ1Wl93RXd2NUxINUNxWFJTYVNZdURta1pzelViVVJ2MHdOLU9obzBBVWVVZ2JoRnFuZFlGSDhOcGFsbnh2TXFqVl9uOGx6R1lOZEVGZUw2NXJqWl8xUlZIV2d5RlZCZHRZRGY0YXBaTkZQMjV6MVM1WjFRM1dvVnVsXzM4M1BkXzFvWkxEUnB3TzgzX0hVaw?oc=5",
+      "source": "Qualcomm/Arm",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-25T08:04:49+08:00",
+      "summary": "U.S. Stocks Move | Qualcomm surges over 13% after hours, set to supply latest AI chips to Microsoft and Meta&nbsp;&nbsp;富途牛牛",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "MSFT",
+        "META"
+      ],
+      "companies": [
+        "Microsoft",
+        "Meta"
+      ]
+    },
+    {
+      "title": "Qualcomm says Microsoft, Meta will use its new AI chips - The Star",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRnRTWWxDUzQ3UnBIWWR3THdiVHhOQUxyajVra2JVTG10U0hFVV96T0pjVXRTMEJhMUM3aFVrM0Q0cHRHbzl5MUZxOXd3cUtxa3NId2dFdDIxelpwa2twcm9jWlZfTjZRQWhPN090cEtYMFJlZUtuZ0x6SlBoYzZkWi1CVFRKTS1JRkFPSkNpWFlHUnpxTFR5MmkzaHE5VXI3eURaaDlrMDBUOUU?oc=5",
+      "source": "Qualcomm/Arm",
+      "category": "🏢 科技廠動態",
+      "published": "2026-06-25T07:55:00+08:00",
+      "summary": "Qualcomm says Microsoft, Meta will use its new AI chips&nbsp;&nbsp;The Star",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "MSFT",
+        "META"
+      ],
+      "companies": [
+        "Microsoft",
+        "Meta"
+      ]
+    },
+    {
+      "title": "Right sure but would you describe Amazon google meta or Microsoft as “young growth companies”? - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE51NFlRXzY3UU9jUXc4WW9neWJJaVJwRWRpWE50Ymd2d2ZaOHdndUdEUEx5X1dHcnU5aFdUa2MxVkhYRldKYWVaYTB2YjVHc0ZINVlyWHlSN1ZsT1cwdnc",
+      "source": "X @satyanadella",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-25T06:46:25+08:00",
+      "summary": "Right sure but would you describe Amazon google meta or Microsoft as “young growth companies”?&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "Google News",
       "tickers": [
         "AMZN",
-        "META"
+        "GOOGL",
+        "META",
+        "MSFT"
+      ],
+      "companies": [
+        "Amazon",
+        "Google",
+        "Meta",
+        "Microsoft"
       ]
     },
     {
-      "title": "五大出版商告Meta侵權　Mark Zuckerberg遭點名助長盜用風氣",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000754377_CGF20HC88JDEYS6IKZK2N",
+      "title": "Micron is tech's new margin king as memory crisis pushes company past Nvidia and Meta - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HUzJPd05USnhFRFh0a0k1V0dhOFFiU3N3VHZpVlg3bEFVdnRXbG93R0ZFVDJHN3FSblFXcmxWeDFuYV85eFBLdjdzOHowM3JOS0VJVDBRV1Q?oc=5",
+      "source": "X @NVIDIA",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-25T06:44:08+08:00",
+      "summary": "Micron is tech's new margin king as memory crisis pushes company past Nvidia and Meta&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "NVDA",
+        "META"
+      ],
+      "companies": [
+        "NVIDIA",
+        "Meta"
+      ]
+    },
+    {
+      "title": "Meta推299美元自有品牌智慧眼鏡　搶攻AI穿戴市場",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000759777_PRH6NC4V8BZJZ86YR4KS2",
       "source": "DIGITIMES AI應用",
       "category": "🔬 半導體與硬體",
-      "published": "2026-05-07T02:06:38+08:00",
-      "summary": "Meta遭作家與五大出版商指控，從盜版網站取得數百萬本書籍與期刊訓練Llama人工智慧（AI）模型，為史上規模最大著作權侵權案之一。綜合金融時報（FT）、華爾街日報（WSJ）與路透（Reuters）報導，由Hachette、Macmillan、McGraw Hill、Elsevier、Cengage等五家出版商及暢銷作家Scott...",
+      "published": "2026-06-25T02:48:28+08:00",
+      "summary": "Meta Platforms正式發表全新智慧眼鏡Meta Glasses系列，售價自299美元起，不僅較第二代Meta Ray-Ban入門款低了至少80美元，也成為Meta首款未採用Ray-Ban或Oakley品牌、改以自有品牌銷售的智慧眼鏡產品...",
       "event_type": "news",
+      "publisher": "DIGITIMES Inc.",
       "tickers": [
         "META"
+      ],
+      "companies": [
+        "Meta"
       ]
     },
     {
-      "title": "Broadcom Stock: Google, Meta and Anthropic Make June 3 the Real AVGO Test - Techi",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcUFzY2FkZ3NScDI5Q3JGUmdoUDFldGVRQ0NxWVpWZkVST0tJWWlCTU1hZ1c0THhBXzVVN0MyWTBVUGtNZGMxdWVoVUxLRTVMWXdsbUF1aksxQkVUQ25ZUlhpNk1LSDI3WlQtdWRpb1cyX2pOOWJXWmt1a0xwY0tCOXFxLTUxc1ZqLVBOZXlGZ3I",
-      "source": "Broadcom News",
+      "title": "合聖 6/26 每股 120 元登興櫃，首條自主 FAU 封裝產線 Q4 試產",
+      "link": "https://technews.tw/2026/06/24/authenx-ipo",
+      "source": "科技新報",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-24T20:25:21+08:00",
+      "summary": "高速光學互連解決方案領導廠商合聖科技今（24 日）舉辦媒體交流會，董事長伍茂仁表示，自主 Meta Lens [&#8230;]",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "META"
+      ],
+      "companies": [
+        "Meta"
+      ]
+    },
+    {
+      "title": "Why Ex-Meta CTO Mike Schroepfer Says It’s A Great Time To Build A Hard Tech Company: ‘Infrastructure Is The Moat’",
+      "link": "https://news.crunchbase.com/venture/hard-tech-infrastructure-moat-schroepfer-gigascale",
+      "source": "Crunchbase News",
+      "category": "💰 財經與總經",
+      "published": "2026-06-24T19:00:37+08:00",
+      "summary": "In this Crunchbase News Q&#038;A, Gigascale Capital founder Mike Schroepfer discusses the coming power crunch, why infrastructure has become a strategic moat, and how breakthroughs in everything from batteries to robotics could reshape the economy over the next decade.",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "META"
+      ],
+      "companies": [
+        "Meta"
+      ]
+    },
+    {
+      "title": "ha meta copied the grok analysis feature for Instagram - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBickh5bEI5Q0MyOTg4Y1dFWWN1NTY2OVpXMGJCc0EtNDlfeVpSbDEtSXpNaVhQMVJHT0Q2ZTQtWDdUdW85dEFJY1FtQ3VKUTZ2SXp0SmJsY084SFNHcU1qRURoMG1JQQ",
+      "source": "X @xai",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-24T07:36:01+08:00",
+      "summary": "ha meta copied the grok analysis feature for Instagram&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "META"
+      ],
+      "companies": [
+        "Meta"
+      ]
+    },
+    {
+      "title": "U.S. Presses Meta to Agree to A.I. Reviews as Security Concerns Rise - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcXpJZXF2TDlaNjM2WkZqSVFnWjZCaEdlOUpFWmJfVnlTdkUwcUZhaUpKNTV3TUVvMTFRSnlZYUJCZ3llZ0RIXzI1aXNsWjBkb1hSTDBqNklSTWRIdU9PMEpRalpuZHJsTnZIY2puN2hueVhpQ3lQOU1WX3djN2I1N2o4OXlMZzlIOFYxcA",
+      "source": "Anthropic News",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-06-24T05:45:20+08:00",
+      "summary": "U.S. Presses Meta to Agree to A.I. Reviews as Security Concerns Rise&nbsp;&nbsp;The New York Times",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "META"
+      ],
+      "companies": [
+        "Meta"
+      ]
+    },
+    {
+      "title": "$META is being pressed by the Trump administration to submit its AI models for voluntary government safety reviews. NYT says Meta is the only major U.S. AI developer that has not reached an agreement to share models with the government’s AI safety group, - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0tbnk4OEFhOG5KcmhybzJJZHFWVnI2R3FQQjZsX2NWcXlhVDFfTUNxb3FOMGx5d0FTS0tobzNmSENKWk0wTjJIcHVjM29MbHlfam5xZUFpT0N4Q1ZQYUNkc0l3Zw",
+      "source": "X @satyanadella",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-24T05:35:54+08:00",
+      "summary": "$META is being pressed by the Trump administration to submit its AI models for voluntary government safety reviews. NYT says Meta is the only major U.S. AI developer that has not reached an agreement to share models with the government’s AI safety group,&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "META"
+      ],
+      "companies": [
+        "Meta"
+      ]
+    },
+    {
+      "title": "Mark Zuckerberg ordered Meta staff to develop moneyless prediction market: NYT",
+      "link": "https://cointelegraph.com/news/mark-zuckerberg-meta-prediction-markets",
+      "source": "Cointelegraph",
+      "category": "💰 財經與總經",
+      "published": "2026-06-24T05:01:32+08:00",
+      "summary": "The Meta CEO reportedly plans for the company to launch a prediction market independent of its other apps allowing users to place wagers using a points system rather than money.",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "META"
+      ],
+      "companies": [
+        "Meta"
+      ]
+    },
+    {
+      "title": "Meta is building a prediction markets app. These stocks fell in response",
+      "link": "https://www.cnbc.com/2026/06/23/nyt-says-meta-builds-prediction-market-these-stocks-are-falling.html",
+      "source": "CNBC Finance",
+      "category": "💰 財經與總經",
+      "published": "2026-06-24T04:09:00+08:00",
+      "summary": "The report said that CEO Mark Zuckerberg directed staff to develop a prediction markets platform, internally known as \"Arena.\"",
+      "event_type": "news",
+      "publisher": "CNBC",
+      "tickers": [
+        "META"
+      ],
+      "companies": [
+        "Meta"
+      ]
+    },
+    {
+      "title": "Meta is developing a prediction market app called ‘Arena’ as sector booms: NYT",
+      "link": "https://www.coindesk.com/markets/2026/06/23/meta-is-developing-a-prediction-market-app-called-arena-as-sector-booms-nyt",
+      "source": "CoinDesk",
+      "category": "💰 財經與總經",
+      "published": "2026-06-24T01:54:32+08:00",
+      "summary": "",
+      "event_type": "news",
+      "publisher": "CoinDesk",
+      "tickers": [
+        "META"
+      ],
+      "companies": [
+        "Meta",
+        "Apple"
+      ]
+    },
+    {
+      "title": "Meta’s Zuckerberg wants to build prediction market app like Polymarket and Kalshi: NYT",
+      "link": "https://www.theblock.co/post/405838/meta-zuckerberg-to-build-prediction-market-app-polymarket-kalshi-nyt",
+      "source": "The Block",
+      "category": "💰 財經與總經",
+      "published": "2026-06-24T01:20:55+08:00",
+      "summary": "Prediction markets have swelled into a multi-billion-dollar business with users from all around the world betting billions of dollars.",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "META"
+      ],
+      "companies": [
+        "Meta"
+      ]
+    },
+    {
+      "title": "We’re Partnering With EssilorLuxottica to Launch Meta Glasses",
+      "link": "https://about.fb.com/news/2026/06/meta-essilorluxottica-partner-launch-meta-glasses",
+      "source": "Meta Newsroom",
       "category": "🏢 科技廠動態",
-      "published": "2026-05-06T17:36:19+08:00",
-      "summary": "Broadcom Stock: Google, Meta and Anthropic Make June 3 the Real AVGO Test&nbsp;&nbsp;Techi",
+      "published": "2026-06-23T21:00:32+08:00",
+      "summary": "We're launching Meta Glasses with 26 styles across a range of colors, lenses, and frames, so there's a pair for just about any style. The post We’re Partnering With EssilorLuxottica to Launch Meta Glasses appeared first on Meta Newsroom.",
       "event_type": "news",
+      "publisher": "Meta Newsroom",
       "tickers": [
-        "GOOGL",
         "META"
+      ],
+      "companies": [
+        "Meta",
+        "Amazon"
       ]
     },
     {
-      "title": "Meta plans advanced 'agentic' AI assistant for users, FT reports - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNd3ZtblEwZm16d2hyNkcwMjRjTUtwVkd6bzJYQ1N4QnJvRXBZY3ZPeWo2WkpmSXpDY2xEZi1ZeVN5Q0lOeHF5TzllM05fZ19jLUtiT1A4SWZoNnV2U3lyUzY3OFQ4eVh3MDdiLWxLai1VbDI3LXRTOERqaWVhb3c2eVJXSjBMSHR4YklZdW5KQUM4SnYyV1hibkZzTnAwVzMyeHhRbw?oc=5",
-      "source": "LLM 應用與商用化",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-05-06T07:10:54+08:00",
-      "summary": "Meta plans advanced 'agentic' AI assistant for users, FT reports&nbsp;&nbsp;Reuters",
-      "event_type": "news",
-      "tickers": [
-        "META"
-      ]
-    },
-    {
-      "title": "Meta said to develop agentic AI assistant - Breakingthenews.net",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQm51WUdUT0hOLVNyWnV0b09WTmYxSG10bUtxM0duZy1YN2RoTFVZaHhVVzhaNG9IMzNYTkszTVVOQ2M2dktfMzJEVGNZd2lIZjJzQkJYb1VLMnFFU3ZRc3dkbDFNd3NFc09fTkZrbTJZNXlSZHhHcU9meS1QSU5zNlpCVERlMThkeHY5ckJEbw?oc=5",
-      "source": "LLM 應用與商用化",
-      "category": "🧠 AI 研究與突破",
-      "published": "2026-05-06T04:07:00+08:00",
-      "summary": "Meta said to develop agentic AI assistant&nbsp;&nbsp;Breakingthenews.net",
-      "event_type": "news",
-      "tickers": [
-        "META"
-      ]
-    },
-    {
-      "title": "Book publishers sue Meta over AI&#8217;s &#8216;word-for-word&#8217; copying",
-      "link": "https://www.theverge.com/tech/924230/meta-publishers-lawsuit-ai-copyright",
+      "title": "Meta launches cheaper smart glasses without Ray-Ban",
+      "link": "https://www.theverge.com/tech/954052/meta-glasses-hands-on-kylie-jenner-smart-glasses-price-battery-privacy",
       "source": "The Verge AI",
       "category": "🧠 AI 研究與突破",
-      "published": "2026-05-06T00:52:38+08:00",
-      "summary": "Meta is facing a class action lawsuit filed by five major book publishers and one author over claims the company \"engaged in one of the most massive infringements of copyrighted materials in history\" when training its Llama AI models, as reported earlier by The New York Times. In their suit, Macmillan, McGraw Hill, Elsevier, Hachette, [&#8230;]",
+      "published": "2026-06-23T21:00:00+08:00",
+      "summary": "For the past three years, \"Meta\" and \"Ray-Ban\" have been synonymous in the smart glasses space. Not anymore. Yesterday, I slipped on several pairs of Meta Glasses - no Ray-Bans - in three different styles and seven colors. One style, I was told several times by various enthusiastic Meta spokespeople, is a collaboration with socialite [&#8230;]",
       "event_type": "news",
+      "publisher": "",
       "tickers": [
         "META"
+      ],
+      "companies": [
+        "Meta"
       ]
     },
     {
-      "title": "Meta will use AI to analyze height and bone structure to identify if users are underage",
-      "link": "https://techcrunch.com/2026/05/05/meta-will-use-ai-to-analyze-height-and-bone-structure-to-identify-if-users-are-underage",
-      "source": "TechCrunch AI",
+      "title": "🇺🇸 Markets overnight #DowJones +0.29%, led by a nearly 4% gain in Caterpillar #Nasdaq -1.3% S&P500 -0.37% Rotation out of the Mag 7 continues: • Alphabet -5% amid concerns over AI talent departures • Amazon -4.8% • Microsoft -3% • Meta -2.3% Temp - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1lVF9LcFdYVmtRYjJfTEIwT2w4VkJTOHp2aWcyWUcyb3F3WUh3NXpOMFlaWXRKdHJVS1psRmJxVTBaZHdEdWJnb3lrQ2IwV0YyV2EtUjN3dFJocWltMjdFeDY4bzM",
+      "source": "X @satyanadella",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-06-23T08:18:00+08:00",
+      "summary": "🇺🇸 Markets overnight #DowJones +0.29%, led by a nearly 4% gain in Caterpillar #Nasdaq -1.3% S&amp;P500 -0.37% Rotation out of the Mag 7 continues: • Alphabet -5% amid concerns over AI talent departures • Amazon -4.8% • Microsoft -3% • Meta -2.3% Temp&nbsp;&nbsp;x.com",
+      "event_type": "news",
+      "publisher": "Google News",
+      "tickers": [
+        "GOOGL",
+        "AMZN",
+        "MSFT",
+        "META"
+      ],
+      "companies": [
+        "Alphabet",
+        "Amazon",
+        "Microsoft",
+        "Meta"
+      ]
+    },
+    {
+      "title": "Meta Pauses Employee-Tracking Program Following Internal Data Leak",
+      "link": "https://www.wired.com/story/meta-pauses-employee-tracking-program-following-internal-security-breach",
+      "source": "Wired AI",
       "category": "🧠 AI 研究與突破",
-      "published": "2026-05-05T22:27:00+08:00",
-      "summary": "The visual analysis system is now operating in select countries, but Meta says it's working toward a broader rollout.",
+      "published": "2026-06-23T05:08:09+08:00",
+      "summary": "The move comes after the company left potentially sensitive data from the initiative exposed internally.",
       "event_type": "news",
+      "publisher": "",
       "tickers": [
         "META"
+      ],
+      "companies": [
+        "Meta"
       ]
     },
     {
-      "title": "China blocks US funding for AI startups amid Meta acquisition tensions - Crypto Briefing",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc2VhcEtrcl8tX1B0WkVGX3lVRlN5WjdFZy03Z09TTVV6ejRWTjZWdmxmRl9GMEdEY1FRMHRKUEFVUlloWEVpXzd5NEgzME5FU2FlVHdyT09KbWVmSGpweEZPZ0REaDh1SFFlVm1ORDdPRGpmVDZCVmRCQ0NHdE1NZ05Gamd5RHZBTEFxZVR0UGljYnAzeVdCemsxZENWZ1U",
-      "source": "中美科技戰",
-      "category": "🌏 地緣政治與科技政策",
-      "published": "2026-05-05T13:41:42+08:00",
-      "summary": "China blocks US funding for AI startups amid Meta acquisition tensions&nbsp;&nbsp;Crypto Briefing",
+      "title": "Meta Exposed Data Internally From Its Controversial Employee-Tracking Program",
+      "link": "https://www.wired.com/story/meta-accidentally-let-employees-access-each-others-keystroke-data",
+      "source": "Wired AI",
+      "category": "🧠 AI 研究與突破",
+      "published": "2026-06-23T04:28:53+08:00",
+      "summary": "Employees had previously raised concerns about the initiative, which involves collecting workers’ keystroke data to train AI models.",
       "event_type": "news",
+      "publisher": "",
       "tickers": [
         "META"
+      ],
+      "companies": [
+        "Meta"
       ]
     },
     {
-      "title": "They finally launched an official Meta Ads MCP for Claude Cowork. My frustration with Meta Ads is 90% solved. - x.com",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16Mm45eE5JVEFZeHVsZGVzLTB2T3lJRGJLS1dySWtZYmlmOHBLdzFOOC02UUwyc2FXUmh3NjdsS1ljSElVVG52aGJDN2VZYTRGT2RmaDI3QnJNdmIw",
-      "source": "X @AnthropicAI",
-      "category": "🔥 X 社群熱議",
-      "published": "2026-05-04T05:54:39+08:00",
-      "summary": "They finally launched an official Meta Ads MCP for Claude Cowork. My frustration with Meta Ads is 90% solved.&nbsp;&nbsp;x.com",
+      "title": "智慧眼鏡需求升溫　1Q26出貨量逼近2024全年水準",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000759538_CB14Y4AF4XRUM37KUKL2L",
+      "source": "DIGITIMES AI應用",
+      "category": "🔬 半導體與硬體",
+      "published": "2026-06-23T02:31:05+08:00",
+      "summary": "隨著Meta、三星電子（Samsung Electronics）等科技巨頭積極投入，智慧眼鏡市場已呈現急速擴張態勢，最新市調結果也指出，2026年第1季全球智慧眼鏡出貨量已接近2024全年水準。據韓媒Financial News援引市調...",
       "event_type": "news",
+      "publisher": "DIGITIMES Inc.",
       "tickers": [
         "META"
+      ],
+      "companies": [
+        "Meta"
       ]
     },
     {
-      "title": "I have to say offline models it's not a model problem, or a harness problem, it's a harness + inference stack + model meta problem most of the time. - x.com",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBlTlBrckxaYzJIWmlSdlE1MlZZQ2N2MXQ0a3JYX0ZVckQ1Nk14NUlBb3R2cXdvbmxWbUpiTDhfbFV0ZVpvSVBlV3RZTUItM1NIajdBY1JhSW1TdElhOXlOT01obw",
-      "source": "X @vllm_project",
-      "category": "🔥 X 社群熱議",
-      "published": "2026-05-04T05:20:25+08:00",
-      "summary": "I have to say offline models it's not a model problem, or a harness problem, it's a harness + inference stack + model meta problem most of the time.&nbsp;&nbsp;x.com",
+      "title": "Can anyone join Musk in the trillionaire club? Zuckerberg has best shot, according to prediction markets",
+      "link": "https://www.cnbc.com/2026/06/22/zuckerberg-seen-as-next-to-join-trillionaire-club-say-kalshi-traders.html",
+      "source": "CNBC Finance",
+      "category": "💰 財經與總經",
+      "published": "2026-06-23T00:45:37+08:00",
+      "summary": "The Meta CEO is seen as next to join the Tesla and SpaceX CEO. Nvidia CEO Jensen Huang is seen as the second-most-likely.",
       "event_type": "news",
+      "publisher": "CNBC",
       "tickers": [
-        "META"
+        "META",
+        "NVDA"
+      ],
+      "companies": [
+        "Meta",
+        "NVIDIA"
       ]
     }
   ],
@@ -1146,26 +1255,22 @@
   "co_mentions": [
     {
       "ticker": "GOOGL",
-      "count": 12
+      "count": 4
     },
     {
       "ticker": "MSFT",
-      "count": 8
-    },
-    {
-      "ticker": "AMZN",
-      "count": 5
-    },
-    {
-      "ticker": "AAPL",
-      "count": 2
-    },
-    {
-      "ticker": "TSLA",
       "count": 1
     },
     {
-      "ticker": "2454",
+      "ticker": "AMZN",
+      "count": 1
+    },
+    {
+      "ticker": "METU",
+      "count": 1
+    },
+    {
+      "ticker": "TSLA",
       "count": 1
     },
     {
@@ -1173,5 +1278,5 @@
       "count": 1
     }
   ],
-  "generated_at": "2026-05-12T03:24:36Z"
+  "generated_at": "2026-06-25T04:13:05Z"
 }

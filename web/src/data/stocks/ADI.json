@@ -1,0 +1,171 @@
+{
+  "ticker": "ADI",
+  "market": "us",
+  "bundle": {
+    "market": "us",
+    "ticker": "ADI",
+    "company_name": "ANALOG DEVICES INC",
+    "quarterly": {
+      "market": "us",
+      "ticker": "ADI",
+      "company_name": "ANALOG DEVICES INC",
+      "cik": "0000006281",
+      "source_type": "sec-companyfacts",
+      "source_confidence": "official",
+      "form_type": "10-Q",
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-01-31",
+      "filed_at": "2026-02-18",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000016/adi-20260131.htm",
+      "report_kind": "quarterly",
+      "revenue": 3160263000.0,
+      "monthly_revenue": null,
+      "net_income": 830826000.0,
+      "operating_income": 997026000.0,
+      "gross_profit": 2044976000.0,
+      "gross_margin": 0.6470904478519668,
+      "operating_margin": 0.31548829954975266,
+      "eps_diluted": 1.69,
+      "operating_cash_flow": 1368515000.0,
+      "capex": 109313000.0,
+      "free_cash_flow": 1259202000.0,
+      "guidance_summary": "",
+      "filing_excerpt": "",
+      "payload_json": "{\"submissions\": {\"form_type\": \"10-Q\", \"filed_at\": \"2026-02-18\", \"period_end\": \"2026-01-31\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/6281/000000628126000016/adi-20260131.htm\"}, \"anchor_fact\": {\"start\": \"2025-11-02\", \"end\": \"2026-01-31\", \"val\": 3160263000, \"accn\": \"0000006281-26-000016\", \"fy\": 2026, \"fp\": \"Q1\", \"form\": \"10-Q\", \"filed\": \"2026-02-18\", \"frame\": \"CY2025Q4\"}}"
+    },
+    "monthly_revenue": null,
+    "latest_transcript": null,
+    "recent_insider_summary": null,
+    "latest_13f": null,
+    "short_interest": null
+  },
+  "transcripts": [],
+  "insider": [],
+  "short_interest": [],
+  "holdings": [],
+  "recent_news": [
+    {
+      "title": "NVIDIA $NVDA reports quarterly results after tomorrow's close, but first, Analog Devices $ADI, Lowe's $LOW, and Target $TGT report before the open. - x.com",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hWXZ1eWJ0b0ZzcHlFMW9selRTU1o2al9rbmJld0N5ZHF3WTZ3eHZsZVc4OUZ5SW1Cb2pkR3U4OHBvclB2enJfUzFNa0J6QmNuQ3JCdU9rcDhveXJwcXFGOHRXZjk?oc=5",
+      "source": "X @NVIDIA",
+      "category": "🔥 X 社群熱議",
+      "published": "2026-05-20T05:30:30+08:00",
+      "summary": "NVIDIA $NVDA reports quarterly results after tomorrow's close, but first, Analog Devices $ADI, Lowe's $LOW, and Target $TGT report before the open.&nbsp;&nbsp;x.com",
+      "body_text": "",
+      "event_type": "earnings",
+      "publisher": "",
+      "tickers": [
+        "NVDA",
+        "ADI",
+        "LOW",
+        "TGT"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "guidance_direction": null
+    }
+  ],
+  "general_news": [
+    {
+      "title": "Analog Devices (ADI): The Best Electric Vehicle Supply Chain Stock to Invest In",
+      "link": "https://www.insidermonkey.com/blog/analog-devices-adi-the-best-electric-vehicle-supply-chain-stock-to-invest-in-1762439",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-05-15T07:13:36+08:00",
+      "summary": "Analog Devices, Inc. (NASDAQ:ADI) is one of the 10 Best Electric Vehicle Supply Chain Stocks to Invest In. On May 13, 2026, Cantor Fitzgerald raised the firm’s price target on Analog Devices, Inc. (NASDAQ:ADI) to $510 from $400 while maintaining an Overweight rating on the shares. The firm said the analog semiconductor cycle turned higher [&#8230;]",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "ADI"
+      ],
+      "companies": []
+    }
+  ],
+  "history": [
+    {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-01-31",
+      "filed_at": "2026-02-18",
+      "source_type": "sec-companyfacts",
+      "form_type": "10-Q",
+      "revenue": 3160263000.0,
+      "monthly_revenue": null,
+      "net_income": 830826000.0,
+      "operating_income": 997026000.0,
+      "gross_profit": 2044976000.0,
+      "eps_diluted": 1.69,
+      "operating_cash_flow": 1368515000.0,
+      "capex": 109313000.0,
+      "free_cash_flow": 1259202000.0,
+      "guidance_summary": ""
+    }
+  ],
+  "fundamentals": {
+    "ticker": "ADI",
+    "market": "us",
+    "company_name": "ANALOG DEVICES INC",
+    "latest": {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "revenue": 3160263000.0,
+      "gross_profit": 2044976000.0,
+      "operating_income": 997026000.0,
+      "net_income": 830826000.0,
+      "eps": 1.69,
+      "fcf": 1259202000.0,
+      "ocf": 1368515000.0,
+      "capex": 109313000.0,
+      "gross_margin": 0.6470904478519668,
+      "op_margin": 0.31548829954975266,
+      "net_margin": 0.26289773984000697,
+      "fcf_margin": 0.3984484835597544,
+      "capex_intensity": 0.03458984268081486,
+      "rev_yoy": null,
+      "eps_yoy": null,
+      "op_income_yoy": null,
+      "rev_qoq": null,
+      "prior_rev_yoy": null,
+      "rev_yoy_accel": null
+    },
+    "history": [
+      {
+        "fiscal_year": 2026,
+        "fiscal_period": "Q1",
+        "revenue": 3160263000.0,
+        "gross_profit": 2044976000.0,
+        "operating_income": 997026000.0,
+        "net_income": 830826000.0,
+        "eps_diluted": 1.69,
+        "fcf": 1259202000.0,
+        "ocf": 1368515000.0,
+        "capex": 109313000.0,
+        "company_name": "ANALOG DEVICES INC"
+      }
+    ],
+    "health": {
+      "tier": "steady",
+      "label": "穩健",
+      "summary": "營益率 32% 業界頂尖・FCF margin 40% 現金力強",
+      "icon": "🔵",
+      "score": 3
+    }
+  },
+  "co_mentions": [
+    {
+      "ticker": "NVDA",
+      "count": 1
+    },
+    {
+      "ticker": "LOW",
+      "count": 1
+    },
+    {
+      "ticker": "TGT",
+      "count": 1
+    }
+  ],
+  "generated_at": "2026-06-25T04:13:06Z"
+}

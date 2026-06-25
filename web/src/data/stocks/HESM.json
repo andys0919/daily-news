@@ -1,0 +1,136 @@
+{
+  "ticker": "HESM",
+  "market": "us",
+  "bundle": {
+    "market": "us",
+    "ticker": "HESM",
+    "company_name": "Hess Midstream LP",
+    "quarterly": {
+      "market": "us",
+      "ticker": "HESM",
+      "company_name": "Hess Midstream LP",
+      "cik": "0001789832",
+      "source_type": "sec-companyfacts",
+      "source_confidence": "official",
+      "form_type": "10-Q",
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-03-31",
+      "filed_at": "2026-05-07",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1789832/000119312526211991/hesm-20260331.htm",
+      "report_kind": "quarterly",
+      "revenue": 390100000.0,
+      "monthly_revenue": null,
+      "net_income": 87600000.0,
+      "operating_income": 238100000.0,
+      "gross_profit": null,
+      "gross_margin": null,
+      "operating_margin": 0.6103563188925917,
+      "eps_diluted": null,
+      "operating_cash_flow": 253300000.0,
+      "capex": 28800000.0,
+      "free_cash_flow": 224500000.0,
+      "guidance_summary": "",
+      "filing_excerpt": "",
+      "payload_json": "{\"submissions\": {\"form_type\": \"10-Q\", \"filed_at\": \"2026-05-07\", \"period_end\": \"2026-03-31\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1789832/000119312526211991/hesm-20260331.htm\"}, \"anchor_fact\": {\"start\": \"2026-01-01\", \"end\": \"2026-03-31\", \"val\": 390100000, \"accn\": \"0001193125-26-211991\", \"fy\": 2026, \"fp\": \"Q1\", \"form\": \"10-Q\", \"filed\": \"2026-05-07\", \"frame\": \"CY2026Q1\"}}"
+    },
+    "monthly_revenue": null,
+    "latest_transcript": null,
+    "recent_insider_summary": null,
+    "latest_13f": null,
+    "short_interest": null
+  },
+  "transcripts": [],
+  "insider": [],
+  "short_interest": [],
+  "holdings": [],
+  "recent_news": [],
+  "general_news": [
+    {
+      "title": "5 Stocks with Highest Dividend to Invest In Now",
+      "link": "https://www.insidermonkey.com/blog/5-stocks-with-highest-dividend-to-invest-in-now-1783067",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-06-17T07:32:01+08:00",
+      "summary": "In this article, we will take a look at the 5 Stocks with Highest Dividend to Invest In Now. For deeper discussion and analysis, read 12 Stocks with Highest Dividend to Invest In Now. 5. Hess Midstream LP (NYSE:HESM) Dividend Yield as of June 16: 8.17% On June 10, Morgan Stanley downgraded Hess Midstream LP [&#8230;]",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "HESM"
+      ],
+      "companies": []
+    }
+  ],
+  "history": [
+    {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-03-31",
+      "filed_at": "2026-05-07",
+      "source_type": "sec-companyfacts",
+      "form_type": "10-Q",
+      "revenue": 390100000.0,
+      "monthly_revenue": null,
+      "net_income": 87600000.0,
+      "operating_income": 238100000.0,
+      "gross_profit": null,
+      "eps_diluted": null,
+      "operating_cash_flow": 253300000.0,
+      "capex": 28800000.0,
+      "free_cash_flow": 224500000.0,
+      "guidance_summary": ""
+    }
+  ],
+  "fundamentals": {
+    "ticker": "HESM",
+    "market": "us",
+    "company_name": "Hess Midstream LP",
+    "latest": {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "revenue": 390100000.0,
+      "gross_profit": null,
+      "operating_income": 238100000.0,
+      "net_income": 87600000.0,
+      "eps": null,
+      "fcf": 224500000.0,
+      "ocf": 253300000.0,
+      "capex": 28800000.0,
+      "gross_margin": null,
+      "op_margin": 0.6103563188925917,
+      "net_margin": 0.2245578056908485,
+      "fcf_margin": 0.5754934632145604,
+      "capex_intensity": 0.07382722378877211,
+      "rev_yoy": null,
+      "eps_yoy": null,
+      "op_income_yoy": null,
+      "rev_qoq": null,
+      "prior_rev_yoy": null,
+      "rev_yoy_accel": null
+    },
+    "history": [
+      {
+        "fiscal_year": 2026,
+        "fiscal_period": "Q1",
+        "revenue": 390100000.0,
+        "gross_profit": null,
+        "operating_income": 238100000.0,
+        "net_income": 87600000.0,
+        "eps_diluted": null,
+        "fcf": 224500000.0,
+        "ocf": 253300000.0,
+        "capex": 28800000.0,
+        "company_name": "Hess Midstream LP"
+      }
+    ],
+    "health": {
+      "tier": "steady",
+      "label": "穩健",
+      "summary": "營益率 61% 業界頂尖・FCF margin 58% 現金力強",
+      "icon": "🔵",
+      "score": 3
+    }
+  },
+  "co_mentions": [],
+  "generated_at": "2026-06-25T04:13:10Z"
+}

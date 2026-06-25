@@ -1,0 +1,150 @@
+{
+  "ticker": "PFE",
+  "market": "us",
+  "bundle": {
+    "market": "us",
+    "ticker": "PFE",
+    "company_name": "PFIZER INC",
+    "quarterly": {
+      "market": "us",
+      "ticker": "PFE",
+      "company_name": "PFIZER INC",
+      "cik": "0000078003",
+      "source_type": "sec-companyfacts",
+      "source_confidence": "official",
+      "form_type": "10-Q",
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-03-29",
+      "filed_at": "2026-05-05",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000054/pfe-20260329.htm",
+      "report_kind": "quarterly",
+      "revenue": 14451000000.0,
+      "monthly_revenue": null,
+      "net_income": 2687000000.0,
+      "operating_income": null,
+      "gross_profit": null,
+      "gross_margin": null,
+      "operating_margin": null,
+      "eps_diluted": 0.47,
+      "operating_cash_flow": 2615000000.0,
+      "capex": 436000000.0,
+      "free_cash_flow": 2179000000.0,
+      "guidance_summary": "",
+      "filing_excerpt": "",
+      "payload_json": "{\"submissions\": {\"form_type\": \"10-Q\", \"filed_at\": \"2026-05-05\", \"period_end\": \"2026-03-29\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/78003/000007800326000054/pfe-20260329.htm\"}, \"anchor_fact\": {\"start\": \"2026-01-01\", \"end\": \"2026-03-29\", \"val\": 14451000000, \"accn\": \"0000078003-26-000054\", \"fy\": 2026, \"fp\": \"Q1\", \"form\": \"10-Q\", \"filed\": \"2026-05-05\", \"frame\": \"CY2026Q1\"}}"
+    },
+    "monthly_revenue": null,
+    "latest_transcript": null,
+    "recent_insider_summary": null,
+    "latest_13f": null,
+    "short_interest": null
+  },
+  "transcripts": [],
+  "insider": [],
+  "short_interest": [],
+  "holdings": [],
+  "recent_news": [],
+  "general_news": [
+    {
+      "title": "CEO Albert Bourla’s Take on Pfizer Inc. (PFE)",
+      "link": "https://www.insidermonkey.com/blog/ceo-albert-bourlas-take-on-pfizer-inc-pfe-1787769",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-06-24T03:54:52+08:00",
+      "summary": "Pfizer Inc. (NYSE:PFE) is one of the 12 Best AI Drug Discovery Stocks Hedge Funds Are Loading Up On. On May 20, 2026, Pfizer Inc. (NYSE:PFE) CEO Albert Bourla said on “In Good Company” that pandemic-era urgency allowed an eight-month COVID vaccine timeline. He said that regulators and governments “reverted to more conservative” approaches afterward. [&#8230;]",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "PFE"
+      ],
+      "companies": []
+    },
+    {
+      "title": "5 Best Dividend Stocks with 5%+ Yields and Growing Cash Flows",
+      "link": "https://www.insidermonkey.com/blog/5-best-dividend-stocks-with-5-yields-and-growing-cash-flows-1763038",
+      "source": "Insider Monkey",
+      "category": "👁️ 內部人與機構持股",
+      "published": "2026-05-16T05:03:59+08:00",
+      "summary": "In this article, we will take a look at the 5 Best Dividend Stocks with 5%+ Yields and Growing Cash Flows. For deeper discussion and analysis, read 10 Best Dividend Stocks with 5%+ Yields and Growing Cash Flows. 5. Pfizer Inc. (NYSE:PFE) Short Percentage of Float: 2.34% Dividend Yield as of May 14: 6.68% Levered Free [&#8230;]",
+      "event_type": "news",
+      "publisher": "",
+      "tickers": [
+        "PFE"
+      ],
+      "companies": []
+    }
+  ],
+  "history": [
+    {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "period_end": "2026-03-29",
+      "filed_at": "2026-05-05",
+      "source_type": "sec-companyfacts",
+      "form_type": "10-Q",
+      "revenue": 14451000000.0,
+      "monthly_revenue": null,
+      "net_income": 2687000000.0,
+      "operating_income": null,
+      "gross_profit": null,
+      "eps_diluted": 0.47,
+      "operating_cash_flow": 2615000000.0,
+      "capex": 436000000.0,
+      "free_cash_flow": 2179000000.0,
+      "guidance_summary": ""
+    }
+  ],
+  "fundamentals": {
+    "ticker": "PFE",
+    "market": "us",
+    "company_name": "PFIZER INC",
+    "latest": {
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "revenue": 14451000000.0,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 2687000000.0,
+      "eps": 0.47,
+      "fcf": 2179000000.0,
+      "ocf": 2615000000.0,
+      "capex": 436000000.0,
+      "gross_margin": null,
+      "op_margin": null,
+      "net_margin": 0.18593868936405786,
+      "fcf_margin": 0.1507854127742025,
+      "capex_intensity": 0.030170922427513666,
+      "rev_yoy": null,
+      "eps_yoy": null,
+      "op_income_yoy": null,
+      "rev_qoq": null,
+      "prior_rev_yoy": null,
+      "rev_yoy_accel": null
+    },
+    "history": [
+      {
+        "fiscal_year": 2026,
+        "fiscal_period": "Q1",
+        "revenue": 14451000000.0,
+        "gross_profit": null,
+        "operating_income": null,
+        "net_income": 2687000000.0,
+        "eps_diluted": 0.47,
+        "fcf": 2179000000.0,
+        "ocf": 2615000000.0,
+        "capex": 436000000.0,
+        "company_name": "PFIZER INC"
+      }
+    ],
+    "health": {
+      "tier": "watch",
+      "label": "觀望",
+      "summary": "資料不足",
+      "icon": "🟡",
+      "score": 0
+    }
+  },
+  "co_mentions": [],
+  "generated_at": "2026-06-25T04:13:11Z"
+}

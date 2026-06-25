@@ -54,9 +54,9 @@
       "summary": "Acadia Healthcare Company, Inc. (NASDAQ:ACHC) is one of the best performing healthcare stocks so far in 2026. Acadia Healthcare Company, Inc. (NASDAQ:ACHC) received a rating update from RBC Capital on May 4, with the firm lifting the price target on the stock to $31 from $28 and reiterating an Outperform rating on the shares. The [&#8230;]",
       "body_text": "Acadia Healthcare Company, Inc. (NASDAQ: ACHC ) is one of the best performing healthcare stocks so far in 2026 . Acadia Healthcare Company, Inc. (NASDAQ:ACHC) received a rating update from RBC Capital on May 4, with the firm lifting the price target on the stock to $31 from $28 and reiterating an Outperform rating on the shares. The rating update came after the company delivered its fiscal Q1 earn",
       "event_type": "earnings",
+      "publisher": "Insider Monkey",
       "tickers": [
-        "ACHC",
-        "BRK-B"
+        "ACHC"
       ],
       "companies": [
         "Google",
@@ -136,11 +136,6 @@
       "score": 0
     }
   },
-  "co_mentions": [
-    {
-      "ticker": "BRK-B",
-      "count": 1
-    }
-  ],
-  "generated_at": "2026-05-12T03:24:37Z"
+  "co_mentions": [],
+  "generated_at": "2026-06-25T04:13:07Z"
 }
