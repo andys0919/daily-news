@@ -346,7 +346,7 @@ const sourceTiles = [
       <span class="portal-kicker">即時個股資訊入口 · {generated.slice(0, 10)} · {ago(generated)} ago</span>
       <h1>個股快搜</h1>
       <p>
-        這裡不再把所有網站丟成一條流水帳。idea-generation 先把個股資料整理成研究指引、法說時間、法人預估與新聞索引，讓你一眼知道哪一檔要查、下一步要看什麼、證據在哪裡。
+        把資料收斂成重點 — 先看下方 <strong>Ideas / Screener</strong> 的多空訊號、動能與主題，再用搜尋進個股頁查核。
       </p>
 
       <div class="stock-command">
@@ -484,7 +484,7 @@ const sourceTiles = [
 
     {researchQueue.length > 0 ? (
       <div class="action-grid">
-        {researchQueue.slice(0, 3).map((item) => (
+        {researchQueue.slice(0, 2).map((item) => (
           <article class="action-card">
             <header>
               <a class="ticker-name" href={tickerHref(item.ticker)}>
@@ -520,18 +520,19 @@ const sourceTiles = [
     )}
   </section>
 
-      <section id="estimates" class="workbench-panel estimates-panel">
-    <div class="section-title compact">
+      <details id="estimates" class="workbench-panel estimates-panel collapse-panel">
+    <summary class="section-title compact">
       <span>03</span>
       <div>
-        <h2>法人預估</h2>
-        <p>只收斂到法人、分析師、目標價、預估或財測變動，避免混進一般新聞雜訊。</p>
+        <h2>法人預估 <em class="collapse-count">{analystEstimates.length}</em></h2>
+        <p>只收斂到法人、分析師、目標價、預估或財測變動 — 點此展開。</p>
       </div>
-    </div>
+      <span class="collapse-caret" aria-hidden="true"><Icon name="trend-down" /></span>
+    </summary>
 
     {analystEstimates.length > 0 ? (
       <div class="estimate-grid">
-        {analystEstimates.slice(0, 12).map((item) => (
+        {analystEstimates.slice(0, 6).map((item) => (
           <a class={`estimate-card ${item.direction ?? "neutral"}`} href={itemHref(item)} target={item.link ? "_blank" : undefined} rel={item.link ? "noopener" : undefined}>
             <header>
               <span class="ticker-name">
@@ -548,20 +549,21 @@ const sourceTiles = [
     ) : (
       <p class="empty-state">目前沒有法人預估或目標價更新。</p>
     )}
-  </section>
+  </details>
 
-      <section id="news-index" class="workbench-panel news-index-panel">
-    <div class="section-title compact">
+      <details id="news-index" class="workbench-panel news-index-panel collapse-panel">
+    <summary class="section-title compact">
       <span>04</span>
       <div>
-        <h2>新聞索引</h2>
-        <p>每個 ticker 集中顯示對應新聞，先看同一檔股票的證據密度，再進個股頁查核。</p>
+        <h2>新聞索引 <em class="collapse-count">{newsIndex.length}</em></h2>
+        <p>每個 ticker 集中顯示對應新聞 — 點此展開。</p>
       </div>
-    </div>
+      <span class="collapse-caret" aria-hidden="true"><Icon name="trend-down" /></span>
+    </summary>
 
     {newsIndex.length > 0 ? (
       <div class="news-index-grid">
-        {newsIndex.slice(0, 12).map((item) => (
+        {newsIndex.slice(0, 6).map((item) => (
           <article class="news-index-card">
             <header>
               <a class="ticker-name" href={tickerHref(item.ticker)}>
@@ -585,7 +587,7 @@ const sourceTiles = [
     ) : (
       <p class="empty-state">目前沒有足夠的對應新聞索引。</p>
     )}
-      </section>
+      </details>
     </div>
 
     <aside id="calls" class="calendar-rail">
@@ -726,34 +728,6 @@ const sourceTiles = [
         )}
       </div>
     </aside>
-  </section>
-
-  <section class="quick-ticker-grid" aria-label="stock shortcuts">
-    {hotTickers.map((item) => (
-      <a href={`/stocks/${item.ticker}/`} class="quick-ticker-card">
-        <div>
-          <strong>{item.ticker}</strong>
-          <span>{marketLabel(item.market)}</span>
-        </div>
-        <p>{item.name || item.label}</p>
-        <footer>
-          <span>{item.articles} 篇新聞</span>
-          <span>{item.reports} 份財報</span>
-          <span>{item.momentum ? `熱度 +${item.momentum.delta}` : "熱度持平"}</span>
-        </footer>
-      </a>
-    ))}
-  </section>
-
-  <section class="filing-strip">
-    <span>公司原文</span>
-    {filings.slice(0, 5).map((item) => (
-      <a href={`/stocks/${item.ticker}/`}>
-        <strong>{item.ticker}</strong>
-        <em>{item.form_type} · {item.fiscal_year}{item.fiscal_period}</em>
-      </a>
-    ))}
-    <span>{stockNews.length + internalStockFeed.length} 筆個股資料已索引</span>
   </section>
 
   <p class="disclaimer">

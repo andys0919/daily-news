@@ -3202,3 +3202,26 @@ details.guide > summary .meta {
 
 @media (max-width: 1024px) { .ideas-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 640px) { .ideas-grid { grid-template-columns: 1fr; } .ideas-head { flex-direction: column; } }
+
+/* Collapsible secondary panels — page leads with highlights, details on demand */
+.collapse-panel > summary {
+  cursor: pointer; list-style: none; display: flex; align-items: flex-start;
+  gap: var(--s-3); margin: 0;
+}
+.collapse-panel > summary::-webkit-details-marker { display: none; }
+.collapse-panel > summary:hover h2 { color: var(--accent-strong); }
+.collapse-count {
+  font-style: normal; font-size: 11px; color: var(--accent-strong);
+  background: var(--accent-bg); border: 1px solid var(--border-base);
+  border-radius: 5px; padding: 0 7px; margin-left: 6px; vertical-align: 2px;
+  font-family: "Fira Code", ui-monospace, monospace;
+}
+.collapse-caret { margin-left: auto; width: 16px; height: 16px; position: relative; flex: none; align-self: center; }
+.collapse-caret .ico-svg { display: none; }
+.collapse-caret::before {
+  content: ""; position: absolute; top: 3px; left: 4px;
+  width: 7px; height: 7px;
+  border-right: 2px solid var(--fg-400); border-bottom: 2px solid var(--fg-400);
+  transform: rotate(45deg); transition: transform var(--duration-base) var(--ease);
+}
+.collapse-panel[open] .collapse-caret::before { transform: rotate(-135deg); top: 6px; }
