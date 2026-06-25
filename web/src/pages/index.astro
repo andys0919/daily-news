@@ -1,5 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
+import Icon from "../components/Icon.astro";
 import overview from "../data/overview.json";
 import screens from "../data/screens.json";
 import newsData from "../data/news.json";
@@ -129,6 +130,47 @@ const marketCalendarSignalCount = marketCalendar.length;
 
 const momentumByTicker: Record<string, MomentumRow> = {};
 for (const row of momentumRows) momentumByTicker[row.ticker] = row;
+
+// ── Ideas / Screener data (idea-generation surface from existing JSON) ──
+interface GuidanceItem { title: string; link: string | null; source: string | null; published: string | null; publisher?: string; tickers?: string[]; breaking?: boolean; }
+interface ThemeRow { theme: string; count: number; examples?: Array<{ title?: string; tickers?: string[] }>; }
+interface TakeawayRow { kind: string; headline: string; detail: string; }
+interface MarketIndex { name: string; symbol: string; price: number; change_pct: number | null; group?: string; }
+
+const takeaways = ((overview as any).takeaways ?? []) as TakeawayRow[];
+const guidanceUp = ((overview as any).guidance_up ?? []) as GuidanceItem[];
+const guidanceDown = ((overview as any).guidance_down ?? []) as GuidanceItem[];
+const themes = ((overview as any).themes ?? (screens as any).themes ?? []) as ThemeRow[];
+const marketIndices = (((overview as any).market_indices ?? {}).indices ?? []) as MarketIndex[];
+const momentumSorted = [...momentumRows]
+  .sort((a, b) => (b.pct_change ?? 0) - (a.pct_change ?? 0) || (b.delta ?? 0) - (a.delta ?? 0))
+  .slice(0, 8);
+const momentumMaxDelta = Math.max(1, ...momentumSorted.map((m) => Math.abs(m.delta ?? 0)));
+
+function firstTicker(item: { tickers?: string[] }): string {
+  return (item.tickers && item.tickers[0]) || "";
+}
+function pctClass(v: number | null | undefined): string {
+  if (v == null) return "flat";
+  return v > 0 ? "up" : v < 0 ? "down" : "flat";
+}
+function fmtPct(v: number | null | undefined): string {
+  if (v == null) return "—";
+  return `${v > 0 ? "+" : ""}${v.toFixed(2)}%`;
+}
+function fmtPx(v: number | null | undefined): string {
+  if (v == null) return "—";
+  return v.toLocaleString("en-US", { maximumFractionDigits: v >= 100 ? 0 : 2 });
+}
+function themeTickers(t: ThemeRow): string[] {
+  const out: string[] = [];
+  for (const ex of t.examples ?? []) {
+    for (const tk of ex.tickers ?? []) {
+      if (!out.includes(tk) && out.length < 4) out.push(tk);
+    }
+  }
+  return out;
+}
 
 function isStockSurfaceArticle(item: Article): boolean {
   if (!(item.tickers ?? []).length) return false;
@@ -308,7 +350,7 @@ const sourceTiles = [
       </p>
 
       <div class="stock-command">
-        <span class="command-icon">⌕</span>
+        <span class="command-icon"><Icon name="search" /></span>
         <input
           id="stock-command-input"
           type="text"
@@ -336,6 +378,89 @@ const sourceTiles = [
           <em>{tile.sub}</em>
         </a>
       ))}
+    </div>
+  </section>
+
+  <section class="ideas-hero" aria-label="Ideas / Screener">
+    {marketIndices.length > 0 && (
+      <div class="market-strip" aria-label="市場指數">
+        {marketIndices.slice(0, 10).map((m) => (
+          <span class="mkt">
+            <span class="mkt-name">{m.name}</span>
+            <span class="mono mkt-px">{fmtPx(m.price)}</span>
+            <span class={`mono mkt-chg ${pctClass(m.change_pct)}`}>{fmtPct(m.change_pct)}</span>
+          </span>
+        ))}
+      </div>
+    )}
+
+    <div class="ideas-head">
+      <div class="section-title compact">
+        <span class="ico-wrap accent"><Icon name="target" /></span>
+        <div>
+          <h2>Ideas / Screener</h2>
+          <p>用既有資料把多空訊號、注意力動能與熱門主題直接排出來 — 先看哪裡有訊號，再進個股頁查核。</p>
+        </div>
+      </div>
+      {takeaways.length > 0 && (
+        <div class="takeaway-row">
+          {takeaways.slice(0, 3).map((t) => (
+            <span class={`takeaway ${t.kind}`}>
+              <b>{t.headline}</b>
+              <em>{t.detail}</em>
+            </span>
+          ))}
+        </div>
+      )}
+    </div>
+
+    <div class="ideas-grid">
+      <article class="idea-col long">
+        <header><span class="ico-wrap up"><Icon name="trend-up" /></span>多方訊號<em class="mono">{guidanceUp.length}</em></header>
+        {guidanceUp.length > 0 ? guidanceUp.slice(0, 6).map((g) => (
+          <a class="idea-row" href={firstTicker(g) ? `/stocks/${firstTicker(g)}/` : (g.link || "#")} target={!firstTicker(g) && g.link ? "_blank" : undefined} rel={g.link ? "noopener" : undefined}>
+            {firstTicker(g) && <span class="mono tk">{firstTicker(g)}</span>}
+            <span class="idea-title">{plainTitle(g.title)}</span>
+            <em>{g.source} · {ago(g.published)}</em>
+          </a>
+        )) : <p class="empty-state sm">近期沒有上修 / 偏多 guidance 訊號。</p>}
+      </article>
+
+      <article class="idea-col short">
+        <header><span class="ico-wrap down"><Icon name="trend-down" /></span>空方 / 觀察<em class="mono">{guidanceDown.length}</em></header>
+        {guidanceDown.length > 0 ? guidanceDown.slice(0, 6).map((g) => (
+          <a class="idea-row" href={firstTicker(g) ? `/stocks/${firstTicker(g)}/` : (g.link || "#")} target={!firstTicker(g) && g.link ? "_blank" : undefined} rel={g.link ? "noopener" : undefined}>
+            {g.breaking && <span class="dot-breaking" title="Breaking"><Icon name="alert" /></span>}
+            {firstTicker(g) && <span class="mono tk">{firstTicker(g)}</span>}
+            <span class="idea-title">{plainTitle(g.title)}</span>
+            <em>{g.source} · {ago(g.published)}</em>
+          </a>
+        )) : <p class="empty-state sm">近期沒有下修 / 偏空 guidance 訊號。</p>}
+      </article>
+
+      <article class="idea-col mom">
+        <header><span class="ico-wrap accent"><Icon name="zap" /></span>動能榜<em class="mono">7d</em></header>
+        {momentumSorted.length > 0 ? momentumSorted.map((m) => (
+          <a class="idea-row mom-row" href={`/stocks/${m.ticker}/`}>
+            <span class="mono tk">{m.ticker}</span>
+            <span class="mom-bar"><i class={(m.delta ?? 0) >= 0 ? "up" : "down"} style={`width:${Math.round((Math.abs(m.delta ?? 0) / momentumMaxDelta) * 100)}%`}></i></span>
+            <span class={`mono mom-delta ${(m.delta ?? 0) >= 0 ? "up" : "down"}`}>{(m.delta ?? 0) >= 0 ? "+" : ""}{m.delta}</span>
+          </a>
+        )) : <p class="empty-state sm">沒有足夠的注意力動能資料。</p>}
+      </article>
+
+      <article class="idea-col themes">
+        <header><span class="ico-wrap accent"><Icon name="layers" /></span>熱門主題<em class="mono">{themes.length}</em></header>
+        {themes.length > 0 ? themes.slice(0, 6).map((t) => (
+          <div class="theme-row">
+            <span class="theme-name">{t.theme}</span>
+            <span class="mono theme-count">{t.count}</span>
+            <span class="theme-tks">
+              {themeTickers(t).map((tk) => <a class="mono" href={`/stocks/${tk}/`}>{tk}</a>)}
+            </span>
+          </div>
+        )) : <p class="empty-state sm">沒有偵測到集中主題。</p>}
+      </article>
     </div>
   </section>
 
@@ -482,7 +607,7 @@ const sourceTiles = [
               </header>
               <div class="calendar-toolbar">
                 <label class="calendar-search-wrap">
-                  <span class="calendar-search-icon" aria-hidden="true">⌕</span>
+                  <span class="calendar-search-icon" aria-hidden="true"><Icon name="search" /></span>
                   <input
                     id="calendar-search-input"
                     class="calendar-search-input"

@@ -1,12 +1,16 @@
 ---
 // Breaking-event + source-credibility chips for a news item.
 // Shared by the news-card and timeline sections of the stock page.
+import Icon from "./Icon.astro";
 const { n } = Astro.props;
 const risk = n?.source_risk;
 ---
-{n?.breaking && <span class="chip-mini chip-breaking">🔴 Breaking</span>}
+{n?.breaking && (
+  <span class="chip-mini chip-breaking"><Icon name="alert" /> Breaking</span>
+)}
 {risk && (
   <span class={`chip-mini chip-risk-${risk.risk}`} title={risk.note}>
-    {risk.state_affiliated ? `🏛 官媒·${risk.state_affiliated}` : "⚠ 高風險"}
+    <Icon name={risk.state_affiliated ? "building" : "alert"} />
+    {risk.state_affiliated ? `官媒·${risk.state_affiliated}` : "高風險"}
   </span>
 )}

@@ -5,30 +5,35 @@
    ─────────────────────────────────────────────────────────────── */
 :root {
   color-scheme: dark;
-  --bg-950: #05070b;
-  --bg-900: #090d14;
-  --bg-880: #0f1722;
-  --bg-800: #141f2c;
-  --bg-700: #1f2d3d;
+  /* OLED-dark terminal: true-black base with a faint blue cast */
+  --bg-950: #04060b;
+  --bg-900: #080c13;
+  --bg-880: #0e1420;
+  --bg-800: #131d2b;
+  --bg-700: #1e2a3b;
 
-  --border-base: rgba(157, 176, 200, 0.16);
-  --border-strong: rgba(181, 203, 230, 0.28);
+  --border-base: rgba(148, 170, 198, 0.15);
+  --border-strong: rgba(176, 200, 230, 0.27);
 
-  --fg-100: #f5f8fc;
-  --fg-200: #d7e1ee;
-  --fg-300: #aebed0;
-  --fg-400: #7f91a6;
-  --fg-500: #536579;
+  --fg-100: #f4f7fc;
+  --fg-200: #d6e1ef;
+  --fg-300: #aabbd0;
+  --fg-400: #7c8ea6;
+  --fg-500: #51637a;
 
-  --accent: #33b4ff;
-  --accent-strong: #8ed8ff;
-  --accent-bg: rgba(51, 180, 255, 0.13);
-  --ok: #33d69f;
-  --bad: #ff6477;
-  --warn: #ffb15c;
-  --paper: #0b111a;
+  /* Data-blue primary + amber highlight (ui-ux-pro-max OLED recommendation) */
+  --accent: #3b82f6;
+  --accent-strong: #7cb0ff;
+  --accent-bg: rgba(59, 130, 246, 0.14);
+  --amber: #f5a524;
+  --amber-strong: #ffc869;
+  --amber-bg: rgba(245, 165, 36, 0.13);
+  --ok: #34d39a;
+  --bad: #f76b7e;
+  --warn: #f5a524;
+  --paper: #0a0f18;
   --ink: #f8fbff;
-  --rule: #33475f;
+  --rule: #2e4360;
   --shell-max-width: 1680px;
   --shell-gutter: clamp(16px, 2vw, 34px);
 
@@ -67,7 +72,7 @@ html, body {
   background:
     linear-gradient(180deg, #02040a 0%, var(--bg-950) 44%, #080d14 100%);
   color: var(--fg-100);
-  font-family: "IBM Plex Sans", "SF Pro Text", system-ui, -apple-system, "Noto Sans TC", sans-serif;
+  font-family: "Fira Sans", "SF Pro Text", system-ui, -apple-system, "Noto Sans TC", sans-serif;
   font-feature-settings: "ss01", "cv11";
   -webkit-font-smoothing: antialiased;
   letter-spacing: 0;
@@ -85,10 +90,20 @@ a:hover { color: var(--fg-100); }
   border-radius: 6px;
 }
 
-::selection { background: rgba(51, 180, 255, 0.35); color: white; }
+::selection { background: rgba(59, 130, 246, 0.38); color: white; }
+
+/* Inline SVG icons inside icon slots inherit size + color from the slot */
+.search-icon svg,
+.command-icon svg,
+.calendar-search-icon svg,
+.ico svg { width: 1em; height: 1em; display: block; }
+.ico {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 1em; height: 1em; flex: none; vertical-align: -0.14em;
+}
 
 .mono {
-  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-family: "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace;
   font-feature-settings: "tnum", "zero", "ss01";
   letter-spacing: 0;
 }
@@ -186,7 +201,7 @@ a:hover { color: var(--fg-100); }
   .topnav-search { display: none; }
 }
 .kbd {
-  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-family: "Fira Code", ui-monospace, monospace;
   font-size: 11px; padding: 1px 6px;
   border: 1px solid var(--border-strong); border-radius: 4px;
   color: var(--fg-200); background: var(--bg-800);
@@ -238,7 +253,7 @@ a:hover { color: var(--fg-100); }
   display: flex; gap: var(--s-6); margin-top: var(--s-3);
   font-size: var(--t-label); color: var(--fg-400);
 }
-.page-h .meta strong { color: var(--fg-100); font-weight: 500; font-family: "JetBrains Mono", monospace; }
+.page-h .meta strong { color: var(--fg-100); font-weight: 500; font-family: "Fira Code", monospace; }
 
 /* ─── Master guide (one collapsible card at top, replaces multiple howto's) */
 details.guide {
@@ -290,7 +305,7 @@ details.guide > summary .meta {
 .guide-body ul { margin: 0; padding-left: var(--s-5); }
 .guide-body strong { color: var(--fg-100); font-weight: 500; }
 .guide-body .kbd {
-  font-family: "JetBrains Mono", monospace; font-size: 10px;
+  font-family: "Fira Code", monospace; font-size: 10px;
   padding: 1px 5px; border-radius: 3px;
   background: var(--bg-700); color: var(--fg-200);
   border: 1px solid var(--border-base);
@@ -396,11 +411,11 @@ details.guide > summary .meta {
 .kpi:hover { border-color: var(--border-strong); }
 .kpi-symbol { font-size: 11px; color: var(--fg-300); letter-spacing: 0.08em; }
 .kpi-price {
-  font-size: 22px; font-weight: 500; font-family: "JetBrains Mono", monospace;
+  font-size: 22px; font-weight: 500; font-family: "Fira Code", monospace;
   letter-spacing: 0; font-feature-settings: "tnum";
 }
 .kpi-delta {
-  font-size: 12px; font-family: "JetBrains Mono", monospace;
+  font-size: 12px; font-family: "Fira Code", monospace;
   display: inline-flex; align-items: center; gap: 4px;
 }
 .kpi-delta-pill {
@@ -437,7 +452,7 @@ details.guide > summary .meta {
 .signal-tag.holdings { color: var(--ok); border-color: rgba(61, 220, 151, 0.3); background: rgba(61, 220, 151, 0.06); }
 .signal-body { font-size: 13px; color: var(--fg-200); line-height: 1.45; }
 .signal-body .meta { font-size: 11px; color: var(--fg-400); margin-top: 2px; line-height: 1.4; }
-.signal-meta { font-size: 11px; color: var(--fg-400); white-space: nowrap; font-family: "JetBrains Mono", monospace; }
+.signal-meta { font-size: 11px; color: var(--fg-400); white-space: nowrap; font-family: "Fira Code", monospace; }
 
 /* ───────────────────────────────────────────────────────────────
    Watchlist grid
@@ -458,7 +473,7 @@ details.guide > summary .meta {
   transform: translateY(-1px);
 }
 .watchcell .t {
-  font-family: "JetBrains Mono", monospace; font-weight: 500;
+  font-family: "Fira Code", monospace; font-weight: 500;
   font-size: 13px; letter-spacing: 0;
 }
 .watchcell .m { font-size: 10px; color: var(--fg-400); letter-spacing: 0.06em; text-transform: uppercase; }
@@ -469,7 +484,7 @@ details.guide > summary .meta {
 .trx { display: flex; flex-direction: column; gap: 14px; }
 .trx-item { display: grid; grid-template-columns: 56px 1fr; gap: 12px; }
 .trx-stamp {
-  font-family: "JetBrains Mono", monospace; font-size: 11px;
+  font-family: "Fira Code", monospace; font-size: 11px;
   color: var(--fg-400); padding-top: 2px; line-height: 1.3;
 }
 .trx-body { font-size: 13px; line-height: 1.5; }
@@ -489,7 +504,7 @@ details.guide > summary .meta {
 .insider-name { font-size: 12.5px; color: var(--fg-200); }
 .insider-meta { font-size: 11px; color: var(--fg-400); margin-top: 2px; line-height: 1.4; }
 .insider-amount {
-  font-family: "JetBrains Mono", monospace; font-size: 12px;
+  font-family: "Fira Code", monospace; font-size: 12px;
   text-align: right;
 }
 
@@ -531,7 +546,7 @@ details.guide > summary .meta {
   color: var(--fg-400);
 }
 .stat-value {
-  font-family: "JetBrains Mono", monospace;
+  font-family: "Fira Code", monospace;
   font-size: 20px; font-weight: 500; margin-top: 4px;
   letter-spacing: 0; font-feature-settings: "tnum";
   color: var(--fg-100);
@@ -556,7 +571,7 @@ details.guide > summary .meta {
   color: var(--fg-100);
 }
 .theme-chip .n {
-  font-family: "JetBrains Mono", monospace;
+  font-family: "Fira Code", monospace;
   font-size: 11px; color: var(--accent-strong);
   font-feature-settings: "tnum";
 }
@@ -574,7 +589,7 @@ details.guide > summary .meta {
 .bars rect { fill: rgba(51, 180, 255, 0.35); transition: fill var(--duration-fast) var(--ease); }
 .bars rect:hover { fill: var(--accent-strong); }
 .bars .axis { stroke: var(--border-base); stroke-width: 1; }
-.bars text.label { fill: var(--fg-400); font-size: 9px; font-family: "JetBrains Mono", monospace; }
+.bars text.label { fill: var(--fg-400); font-size: 9px; font-family: "Fira Code", monospace; }
 
 /* ───────────────────────────────────────────────────────────────
    Mention leaderboard table
@@ -589,17 +604,17 @@ details.guide > summary .meta {
 .lb-row + .lb-row { border-top: 1px solid var(--border-base); }
 .lb-row:hover { background: rgba(255, 255, 255, 0.025); }
 .lb-row .rank {
-  font-family: "JetBrains Mono", monospace; font-size: 10px;
+  font-family: "Fira Code", monospace; font-size: 10px;
   color: var(--fg-500); width: 20px; text-align: right;
 }
 .lb-row .name { font-size: 13px; }
 .lb-row .name strong { font-weight: 500; }
 .lb-row .v {
-  font-family: "JetBrains Mono", monospace; font-size: 12px;
+  font-family: "Fira Code", monospace; font-size: 12px;
   font-feature-settings: "tnum"; color: var(--fg-200);
 }
 .lb-row .delta {
-  font-family: "JetBrains Mono", monospace; font-size: 11px;
+  font-family: "Fira Code", monospace; font-size: 11px;
   font-feature-settings: "tnum";
   padding: 2px 6px; border-radius: 4px;
   min-width: 50px; text-align: right;
@@ -632,7 +647,7 @@ details.guide > summary .meta {
   color: var(--fg-200);
 }
 .cat-row .v {
-  font-family: "JetBrains Mono", monospace; font-size: 11px;
+  font-family: "Fira Code", monospace; font-size: 11px;
   color: var(--fg-300); font-feature-settings: "tnum";
 }
 
@@ -649,7 +664,7 @@ details.guide > summary .meta {
 .tl-item:hover { background: rgba(255, 255, 255, 0.025); }
 .tl-item + .tl-item { border-top: 1px solid var(--border-base); }
 .tl-stamp {
-  font-family: "JetBrains Mono", monospace; font-size: 11px;
+  font-family: "Fira Code", monospace; font-size: 11px;
   color: var(--fg-400); padding-top: 1px;
 }
 .tl-body { font-size: 13px; line-height: 1.5; }
@@ -717,12 +732,12 @@ details.guide > summary .meta {
   background: rgba(51, 180, 255, 0.04);
 }
 .cov-cell .t {
-  font-family: "JetBrains Mono", monospace; font-size: 13px;
+  font-family: "Fira Code", monospace; font-size: 13px;
   font-weight: 500; color: var(--fg-100);
 }
 .cov-cell .meta {
   font-size: 10px; color: var(--fg-400);
-  font-family: "JetBrains Mono", monospace;
+  font-family: "Fira Code", monospace;
   font-feature-settings: "tnum";
 }
 .cov-cell .meta .dot {
@@ -737,7 +752,7 @@ details.guide > summary .meta {
    ─────────────────────────────────────────────────────────────── */
 .fintable {
   width: 100%; border-collapse: collapse; font-size: 12px;
-  font-family: "JetBrains Mono", monospace; font-feature-settings: "tnum";
+  font-family: "Fira Code", monospace; font-feature-settings: "tnum";
 }
 .fintable th, .fintable td {
   text-align: right; padding: 8px 10px;
@@ -824,7 +839,7 @@ details.guide > summary .meta {
   font-size: 16px; font-weight: 500;
 }
 .verdict-head .t {
-  font-family: "JetBrains Mono", monospace;
+  font-family: "Fira Code", monospace;
   color: var(--fg-100); font-weight: 600; font-size: 16px;
   letter-spacing: 0;
 }
@@ -842,7 +857,7 @@ details.guide > summary .meta {
   line-height: 1.5;
 }
 .verdict-meta {
-  font-family: "JetBrains Mono", monospace;
+  font-family: "Fira Code", monospace;
   font-size: 11px; color: var(--fg-400);
   text-align: right; line-height: 1.5;
   display: flex; flex-direction: column; gap: 3px;
@@ -875,13 +890,13 @@ details.guide > summary .meta {
 .flash-arrow.mixed { color: var(--warn); }
 .flash-text { font-size: 13.5px; line-height: 1.5; color: var(--fg-100); }
 .flash-text .ticker {
-  color: var(--accent-strong); font-family: "JetBrains Mono", monospace;
+  color: var(--accent-strong); font-family: "Fira Code", monospace;
   font-weight: 500; font-size: 12.5px;
   padding: 1px 6px; border-radius: 4px; background: var(--accent-bg);
   margin-right: 6px;
 }
 .flash-time {
-  font-family: "JetBrains Mono", monospace;
+  font-family: "Fira Code", monospace;
   font-size: 11px; color: var(--fg-400);
   white-space: nowrap;
 }
@@ -981,18 +996,18 @@ details.guide > summary .meta {
   margin-bottom: var(--s-1);
 }
 .score-card-m .head .t {
-  font-family: "JetBrains Mono", monospace; font-weight: 600;
+  font-family: "Fira Code", monospace; font-weight: 600;
   font-size: var(--t-h3); color: var(--fg-100);
 }
 .score-card-m .head .name { font-size: var(--t-label); color: var(--fg-400); }
 .score-card-m .stats {
-  font-family: "JetBrains Mono", monospace; font-size: var(--t-label);
+  font-family: "Fira Code", monospace; font-size: var(--t-label);
   color: var(--fg-300); font-feature-settings: "tnum";
 }
 .score-card-m .stats .delta-up { color: var(--ok); }
 .score-card-m .stats .delta-down { color: var(--bad); }
 .score-card-m .right {
-  text-align: right; font-family: "JetBrains Mono", monospace;
+  text-align: right; font-family: "Fira Code", monospace;
   font-size: var(--t-label);
 }
 
@@ -1025,14 +1040,14 @@ details.guide > summary .meta {
   padding: var(--s-3) var(--s-4);
   border-bottom: 1px solid var(--border-base);
   text-align: right;
-  font-family: "JetBrains Mono", monospace;
+  font-family: "Fira Code", monospace;
   font-feature-settings: "tnum";
   color: var(--fg-200);
   vertical-align: middle;
 }
 .scorecard tbody td.left {
   text-align: left;
-  font-family: "IBM Plex Sans", sans-serif;
+  font-family: "Fira Sans", sans-serif;
 }
 .scorecard tbody tr:last-child td { border-bottom: none; }
 .scorecard tbody tr { transition: background-color var(--duration-fast) var(--ease); }
@@ -1045,19 +1060,19 @@ details.guide > summary .meta {
   width: 28px; text-align: center;
 }
 .scorecard .ticker-cell .t {
-  font-family: "JetBrains Mono", monospace; font-weight: 600;
+  font-family: "Fira Code", monospace; font-weight: 600;
   font-size: var(--t-h3); color: var(--fg-100);
   letter-spacing: 0;
 }
 .scorecard .ticker-cell .name {
-  font-family: "IBM Plex Sans", sans-serif;
+  font-family: "Fira Sans", sans-serif;
   font-size: var(--t-label); color: var(--fg-400);
   font-weight: 400;
 }
 .scorecard .tier {
   font-size: var(--t-caption); letter-spacing: 0.08em; text-transform: uppercase;
   padding: 2px 8px; border-radius: 999px; font-weight: 500;
-  font-family: "IBM Plex Sans", sans-serif;
+  font-family: "Fira Sans", sans-serif;
 }
 .scorecard .tier.strong { color: var(--ok); background: rgba(61, 220, 151, 0.08); }
 .scorecard .tier.steady { color: var(--accent-strong); background: var(--accent-bg); }
@@ -1068,7 +1083,7 @@ details.guide > summary .meta {
 .scorecard .delta-down { color: var(--bad); }
 .scorecard .delta-flat { color: var(--fg-400); }
 .scorecard .latest-event {
-  font-family: "IBM Plex Sans", sans-serif;
+  font-family: "Fira Sans", sans-serif;
   text-align: left;
   color: var(--fg-300); font-size: var(--t-label);
   max-width: 240px;
@@ -1095,7 +1110,7 @@ details.guide > summary .meta {
   letter-spacing: 0;
 }
 .pulse-head .count {
-  font-family: "JetBrains Mono", monospace;
+  font-family: "Fira Code", monospace;
   font-size: var(--t-label); color: var(--fg-400);
   margin-left: auto;
 }
@@ -1110,7 +1125,7 @@ details.guide > summary .meta {
 .pulse-row:hover { background: rgba(255, 255, 255, 0.025); }
 .pulse-row .arrow {
   font-size: 13px; line-height: 1.5;
-  font-family: "JetBrains Mono", monospace;
+  font-family: "Fira Code", monospace;
   text-align: center;
 }
 .pulse-row .arrow.up { color: var(--ok); }
@@ -1121,7 +1136,7 @@ details.guide > summary .meta {
 }
 .pulse-row .body .ticker {
   display: inline-block;
-  font-family: "JetBrains Mono", monospace; font-weight: 500;
+  font-family: "Fira Code", monospace; font-weight: 500;
   font-size: var(--t-label);
   color: var(--accent-strong); background: var(--accent-bg);
   padding: 1px 7px; border-radius: 4px;
@@ -1133,7 +1148,7 @@ details.guide > summary .meta {
   margin-top: 2px;
 }
 .pulse-row .time {
-  font-family: "JetBrains Mono", monospace;
+  font-family: "Fira Code", monospace;
   font-size: var(--t-label); color: var(--fg-400);
   white-space: nowrap;
 }
@@ -1152,11 +1167,11 @@ details.guide > summary .meta {
   border-bottom: 1px solid var(--border-base);
 }
 .filing-card-head .t {
-  font-family: "JetBrains Mono", monospace; font-weight: 600;
+  font-family: "Fira Code", monospace; font-weight: 600;
   color: var(--accent-strong); font-size: var(--t-h3);
 }
 .filing-card-head .meta {
-  font-family: "JetBrains Mono", monospace;
+  font-family: "Fira Code", monospace;
   font-size: var(--t-label); color: var(--fg-400);
 }
 .filing-card .name {
@@ -1191,7 +1206,7 @@ details.guide > summary .meta {
   border-bottom-color: var(--accent);
 }
 .tab .count {
-  font-family: "JetBrains Mono", monospace;
+  font-family: "Fira Code", monospace;
   font-size: var(--t-label);
   color: var(--fg-400);
   margin-left: 6px;
@@ -1220,7 +1235,7 @@ details.guide > summary .meta {
 .desk-eyebrow,
 .section-kicker {
   color: var(--accent-strong);
-  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-family: "Fira Code", ui-monospace, monospace;
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 0;
@@ -1258,7 +1273,7 @@ details.guide > summary .meta {
 .desk-metrics span {
   display: block;
   color: var(--ink);
-  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-family: "Fira Code", ui-monospace, monospace;
   font-size: 24px;
   font-weight: 700;
 }
@@ -1292,7 +1307,7 @@ details.guide > summary .meta {
 }
 .hero-ticket strong {
   color: var(--ink);
-  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-family: "Fira Code", ui-monospace, monospace;
   font-size: 42px;
   line-height: 1;
 }
@@ -1314,7 +1329,7 @@ details.guide > summary .meta {
 }
 .ticket-score b {
   color: var(--accent-strong);
-  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-family: "Fira Code", ui-monospace, monospace;
   font-size: 26px;
 }
 .sec-index {
@@ -1375,7 +1390,7 @@ details.guide > summary .meta {
   border-radius: 8px;
   color: var(--rule);
   background: var(--paper);
-  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-family: "Fira Code", ui-monospace, monospace;
   font-size: 13px;
   font-weight: 700;
 }
@@ -1451,7 +1466,7 @@ details.guide > summary .meta {
 .research-top strong,
 .ticker-lockup strong {
   color: var(--ink);
-  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-family: "Fira Code", ui-monospace, monospace;
   font-size: 18px;
   font-weight: 700;
 }
@@ -1482,7 +1497,7 @@ details.guide > summary .meta {
   border-radius: 6px;
   color: var(--fg-300);
   background: var(--bg-950);
-  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-family: "Fira Code", ui-monospace, monospace;
   font-size: 11px;
 }
 .research-next {
@@ -1580,7 +1595,7 @@ details.guide > summary .meta {
   display: grid;
   gap: 4px;
   min-width: 140px;
-  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-family: "Fira Code", ui-monospace, monospace;
   font-size: 12px;
 }
 .metric-cell span:first-child {
@@ -1624,7 +1639,7 @@ details.guide > summary .meta {
 .evidence-rail header b,
 .source-panel header b {
   color: var(--ink);
-  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-family: "Fira Code", ui-monospace, monospace;
 }
 .evidence-rail.positive header { border-top: 4px solid var(--ok); }
 .evidence-rail.negative header { border-top: 4px solid var(--bad); }
@@ -1648,7 +1663,7 @@ details.guide > summary .meta {
 .source-row strong,
 .source-panel article a {
   color: var(--accent-strong);
-  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-family: "Fira Code", ui-monospace, monospace;
   font-size: 12px;
 }
 .evidence-rail span,
@@ -1680,7 +1695,7 @@ details.guide > summary .meta {
 }
 .source-panel article div span {
   color: var(--fg-400);
-  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-family: "Fira Code", ui-monospace, monospace;
   font-size: 11px;
 }
 .source-panel article p {
@@ -1719,7 +1734,7 @@ details.guide > summary .meta {
 }
 .decision-strip strong {
   color: var(--ink);
-  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-family: "Fira Code", ui-monospace, monospace;
 }
 .decision-strip p {
   margin: 0;
@@ -1807,7 +1822,7 @@ details.guide > summary .meta {
 }
 .portal-kicker {
   color: var(--accent-strong);
-  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-family: "Fira Code", ui-monospace, monospace;
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0;
@@ -1888,7 +1903,7 @@ details.guide > summary .meta {
 }
 .ticker-result-list strong {
   color: var(--accent-strong);
-  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-family: "Fira Code", ui-monospace, monospace;
 }
 .ticker-result-list span {
   color: var(--fg-200);
@@ -1923,7 +1938,7 @@ details.guide > summary .meta {
   border-radius: 999px;
   background: var(--paper);
   color: var(--accent-strong);
-  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-family: "Fira Code", ui-monospace, monospace;
   font-size: 12px;
   font-weight: 700;
 }
@@ -1960,7 +1975,7 @@ details.guide > summary .meta {
 }
 .coverage-card strong {
   color: var(--ink);
-  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-family: "Fira Code", ui-monospace, monospace;
   font-size: 34px;
   line-height: 1;
 }
@@ -2084,7 +2099,7 @@ details.guide > summary .meta {
 }
 .quick-ticker-card strong {
   color: var(--ink);
-  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-family: "Fira Code", ui-monospace, monospace;
   font-size: 20px;
 }
 .quick-ticker-card div span {
@@ -2114,7 +2129,7 @@ details.guide > summary .meta {
   border-radius: 6px;
   color: var(--fg-400);
   background: var(--bg-950);
-  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-family: "Fira Code", ui-monospace, monospace;
   font-size: 10px;
 }
 .ticker-rank-list {
@@ -2137,7 +2152,7 @@ details.guide > summary .meta {
 }
 .ticker-rank-list b,
 .ticker-rank-list strong {
-  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-family: "Fira Code", ui-monospace, monospace;
 }
 .ticker-rank-list b {
   color: var(--fg-500);
@@ -2184,7 +2199,7 @@ details.guide > summary .meta {
 }
 .source-lane header b {
   color: var(--ink);
-  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-family: "Fira Code", ui-monospace, monospace;
 }
 .source-lane a {
   display: grid;
@@ -2202,7 +2217,7 @@ details.guide > summary .meta {
 }
 .source-lane strong {
   color: var(--accent-strong);
-  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-family: "Fira Code", ui-monospace, monospace;
   font-size: 12px;
 }
 .source-lane span {
@@ -2240,7 +2255,7 @@ details.guide > summary .meta {
 }
 .latest-feed time,
 .latest-feed strong {
-  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-family: "Fira Code", ui-monospace, monospace;
   font-size: 12px;
 }
 .latest-feed time,
@@ -2288,7 +2303,7 @@ details.guide > summary .meta {
 }
 .ticker-name strong {
   color: var(--accent-strong);
-  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-family: "Fira Code", ui-monospace, monospace;
   font-weight: 800;
 }
 .ticker-name span {
@@ -2403,7 +2418,7 @@ details.guide > summary .meta {
 }
 .call-calendar header strong {
   color: var(--fg-100);
-  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-family: "Fira Code", ui-monospace, monospace;
   font-size: 13px;
 }
 .calendar-legend {
@@ -2467,7 +2482,7 @@ details.guide > summary .meta {
 }
 .calendar-day time {
   color: var(--fg-400);
-  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-family: "Fira Code", ui-monospace, monospace;
   font-size: 11px;
   font-weight: 800;
 }
@@ -2524,7 +2539,7 @@ details.guide > summary .meta {
   min-width: 0;
   overflow: hidden;
   color: var(--accent-strong);
-  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-family: "Fira Code", ui-monospace, monospace;
   font-size: 11px;
   text-overflow: ellipsis;
   white-space: nowrap;
@@ -2726,7 +2741,7 @@ details.guide > summary .meta {
 .calendar-day-dialog-head strong {
   flex: 1 1 auto;
   color: var(--accent-strong);
-  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-family: "Fira Code", ui-monospace, monospace;
   font-size: 14px;
 }
 .calendar-dialog-count {
@@ -2822,7 +2837,7 @@ details.guide > summary .meta {
 }
 .event-row time,
 .event-row > strong {
-  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-family: "Fira Code", ui-monospace, monospace;
   font-size: 12px;
 }
 .event-row time,
@@ -2974,7 +2989,7 @@ details.guide > summary .meta {
 }
 .filing-strip strong {
   color: var(--accent-strong);
-  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-family: "Fira Code", ui-monospace, monospace;
   font-size: 12px;
 }
 .filing-strip em {
@@ -3074,3 +3089,116 @@ details.guide > summary .meta {
     min-height: 116px;
   }
 }
+
+/* ───────────────────────────────────────────────────────────────
+   Icons (SVG) + Ideas / Screener hero
+   ─────────────────────────────────────────────────────────────── */
+.ico-svg { width: 1em; height: 1em; display: inline-block; vertical-align: -0.14em; flex: none; }
+.ico-wrap {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 26px; height: 26px; border-radius: 7px; flex: none;
+  background: var(--accent-bg); color: var(--accent-strong);
+  border: 1px solid var(--border-base);
+}
+.ico-wrap .ico-svg { width: 15px; height: 15px; }
+.ico-wrap.up { background: rgba(52, 211, 154, 0.12); color: var(--ok); }
+.ico-wrap.down { background: rgba(247, 107, 126, 0.12); color: var(--bad); }
+.ico-wrap.accent { background: var(--accent-bg); color: var(--accent-strong); }
+.bento-title .ico-wrap { width: 22px; height: 22px; vertical-align: -6px; margin-right: 6px; }
+.bento-title .ico-wrap .ico-svg { width: 13px; height: 13px; }
+
+.ideas-hero {
+  margin: 0 auto var(--s-8); max-width: var(--shell-max-width);
+  padding: 0 var(--shell-gutter);
+  display: flex; flex-direction: column; gap: var(--s-5);
+}
+.market-strip {
+  display: flex; gap: var(--s-2); overflow-x: auto; padding: 8px 6px;
+  background: linear-gradient(180deg, var(--bg-880), var(--bg-900));
+  border: 1px solid var(--border-base); border-radius: var(--radius-md);
+  scrollbar-width: thin;
+}
+.market-strip .mkt {
+  display: inline-flex; align-items: baseline; gap: 6px; white-space: nowrap;
+  padding: 2px 12px; border-right: 1px solid var(--border-base);
+}
+.market-strip .mkt:last-child { border-right: 0; }
+.mkt-name { color: var(--fg-300); font-size: 11px; }
+.mkt-px { color: var(--fg-100); font-size: 12px; font-weight: 500; }
+.mkt-chg { font-size: 11px; }
+.mkt-chg.up, .mom-delta.up, .takeaway.positive b { color: var(--ok); }
+.mkt-chg.down, .mom-delta.down, .takeaway.negative b { color: var(--bad); }
+.mkt-chg.flat { color: var(--fg-400); }
+
+.ideas-head { display: flex; flex-wrap: wrap; gap: var(--s-4); align-items: flex-start; justify-content: space-between; }
+.ideas-head .section-title.compact { margin: 0; }
+.takeaway-row { display: flex; flex-wrap: wrap; gap: var(--s-2); max-width: 780px; }
+.takeaway {
+  display: flex; flex-direction: column; gap: 2px; min-width: 200px; flex: 1 1 200px;
+  padding: 8px 12px; border-radius: var(--radius-md);
+  background: var(--bg-880); border: 1px solid var(--border-base);
+  border-left: 3px solid var(--fg-500);
+}
+.takeaway.positive { border-left-color: var(--ok); }
+.takeaway.negative { border-left-color: var(--bad); }
+.takeaway.neutral { border-left-color: var(--amber); }
+.takeaway b { font-size: 12px; color: var(--fg-100); font-weight: 600; line-height: 1.35; }
+.takeaway em { font-size: 10.5px; color: var(--fg-400); font-style: normal; }
+
+.ideas-grid { display: grid; gap: var(--s-3); grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.idea-col {
+  background: linear-gradient(180deg, var(--bg-880), var(--bg-900));
+  border: 1px solid var(--border-base); border-radius: var(--radius-md);
+  padding: var(--s-3); display: flex; flex-direction: column; min-height: 220px;
+}
+.idea-col > header {
+  display: flex; align-items: center; gap: 8px;
+  font-size: 12px; font-weight: 600; color: var(--fg-100);
+  padding-bottom: 8px; margin-bottom: 4px; border-bottom: 1px solid var(--border-base);
+}
+.idea-col > header em { margin-left: auto; color: var(--fg-400); font-size: 11px; font-style: normal; }
+.idea-col.long { border-top: 2px solid var(--ok); }
+.idea-col.short { border-top: 2px solid var(--bad); }
+.idea-col.mom { border-top: 2px solid var(--accent); }
+.idea-col.themes { border-top: 2px solid var(--amber); }
+
+.idea-row {
+  display: grid; grid-template-columns: auto 1fr; gap: 2px 8px; align-items: baseline;
+  padding: 7px 4px; border-bottom: 1px solid rgba(157, 176, 200, 0.07);
+  transition: background var(--duration-fast) var(--ease);
+}
+.idea-row:last-child { border-bottom: 0; }
+.idea-row:hover { background: var(--accent-bg); }
+.idea-row .tk {
+  grid-row: span 2; align-self: center;
+  font-size: 11px; font-weight: 600; color: var(--accent-strong);
+  background: var(--accent-bg); border: 1px solid var(--border-base);
+  padding: 2px 6px; border-radius: 5px; min-width: 46px; text-align: center;
+}
+.idea-row .idea-title {
+  font-size: 12px; color: var(--fg-200); line-height: 1.35;
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}
+.idea-row em { grid-column: 2; font-size: 10px; color: var(--fg-500); font-style: normal; }
+.idea-row .dot-breaking { grid-row: span 2; align-self: center; color: var(--bad); display: inline-flex; }
+.idea-row .dot-breaking .ico-svg { width: 13px; height: 13px; }
+
+.mom-row { grid-template-columns: auto 1fr auto; align-items: center; }
+.mom-bar { height: 6px; border-radius: 3px; background: var(--bg-800); overflow: hidden; }
+.mom-bar i { display: block; height: 100%; border-radius: 3px; }
+.mom-bar i.up { background: linear-gradient(90deg, var(--accent), var(--ok)); }
+.mom-bar i.down { background: var(--bad); }
+.mom-delta { font-size: 11px; font-weight: 600; }
+
+.theme-row { display: grid; grid-template-columns: 1fr auto; gap: 2px 8px; align-items: center; padding: 7px 4px; border-bottom: 1px solid rgba(157, 176, 200, 0.07); }
+.theme-row:last-child { border-bottom: 0; }
+.theme-name { font-size: 12.5px; color: var(--fg-100); font-weight: 500; }
+.theme-count { font-size: 11px; color: var(--amber-strong); }
+.theme-tks { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 4px; margin-top: 2px; }
+.theme-tks a { font-size: 10px; color: var(--fg-300); background: var(--bg-800); border: 1px solid var(--border-base); padding: 1px 6px; border-radius: 4px; }
+.theme-tks a:hover { color: var(--accent-strong); border-color: var(--accent); }
+
+.empty-state.sm { font-size: 11.5px; padding: 16px 4px; color: var(--fg-500); }
+
+@media (max-width: 1024px) { .ideas-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .ideas-grid { grid-template-columns: 1fr; } .ideas-head { flex-direction: column; } }
