@@ -373,6 +373,94 @@ class DashboardExportTests(unittest.TestCase):
 
         self.assertEqual(json.loads(path.read_text()), {"value": None})
 
+    def test_recent_news_annotates_source_risk_and_breaking(self):
+        _create_articles_table(self.db)
+        conn = sqlite3.connect(self.db)
+        try:
+            conn.executemany(
+                """
+                INSERT INTO articles (
+                    title, summary, link, source, category, published, crawled_at,
+                    tickers_json, companies_json, event_type, publisher, author, body_text
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, '[]', '[]', 'news', ?, '', '')
+                """,
+                [
+                    ("China growth update", "", "https://e.com/1", "SCMP feed",
+                     "💰 財經與總經", "2026-06-24T10:00:00+08:00", "2026-06-24T10:00:00+08:00",
+                     "South China Morning Post"),
+                    ("Acme issues profit warning", "", "https://e.com/2", "Reuters",
+                     "💰 財經與總經", "2026-06-24T09:00:00+08:00", "2026-06-24T09:00:00+08:00",
+                     "Reuters"),
+                    ("Apple unveils new iPhone", "", "https://e.com/3", "TechCrunch",
+                     "🏢 科技廠動態", "2026-06-24T08:00:00+08:00", "2026-06-24T08:00:00+08:00",
+                     "TechCrunch"),
+                ],
+            )
+            conn.commit()
+        finally:
+            conn.close()
+
+        conn = dashboard_export._connect(self.db)
+        try:
+            by_title = {n["title"]: n for n in dashboard_export._recent_news(conn)}
+        finally:
+            conn.close()
+
+        scmp = by_title["China growth update"]
+        self.assertEqual(scmp["source_risk"]["state_affiliated"], "China")
+        self.assertNotIn("breaking", scmp)
+
+        warning = by_title["Acme issues profit warning"]
+        self.assertTrue(warning["breaking"])
+        self.assertNotIn("source_risk", warning)
+
+        benign = by_title["Apple unveils new iPhone"]
+        self.assertNotIn("source_risk", benign)
+        self.assertNotIn("breaking", benign)
+
+    def test_per_ticker_news_is_annotated(self):
+        _create_articles_table(self.db)
+        conn = sqlite3.connect(self.db)
+        try:
+            conn.executemany(
+                """
+                INSERT INTO articles (
+                    title, summary, link, source, category, published, crawled_at,
+                    tickers_json, companies_json, event_type, publisher, author, body_text
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, '["NVIDIA"]', ?, ?, '', '')
+                """,
+                [
+                    ("NVDA posts record quarterly earnings", "", "https://e.com/a",
+                     "Reuters", "💰 財經與總經", "2026-06-24T10:00:00+08:00",
+                     "2026-06-24T10:00:00+08:00", '["NVDA"]', "earnings",
+                     "South China Morning Post"),
+                    ("NVDA supplier issues profit warning", "", "https://e.com/b",
+                     "Reuters", "💰 財經與總經", "2026-06-24T09:00:00+08:00",
+                     "2026-06-24T09:00:00+08:00", '["NVDA"]', "earnings", "Bloomberg"),
+                ],
+            )
+            conn.commit()
+        finally:
+            conn.close()
+
+        related = {
+            n["title"]: n
+            for n in dashboard_export._meaningful_news_for_ticker(self.db, "NVDA")
+        }
+        self.assertEqual(
+            related["NVDA posts record quarterly earnings"]["source_risk"]["state_affiliated"],
+            "China",
+        )
+        self.assertTrue(related["NVDA supplier issues profit warning"]["breaking"])
+
+        general = dashboard_export._finance_news_for_ticker(self.db, "NVDA")
+        # finding 0: general-news records must also carry a 'companies' key
+        self.assertTrue(all("companies" in n for n in general))
+        general_by_title = {n["title"]: n for n in general}
+        self.assertTrue(
+            general_by_title["NVDA supplier issues profit warning"]["breaking"]
+        )
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -787,6 +787,79 @@ feeds:
         max_articles: 8
         quality: "medium"
         summary_prompt: "news"
+      # ── 財經事件型查詢（worldmonitor 啟發；Google News 主題查詢）──
+      - name: "Earnings Reports (Google News)"
+        url: "https://news.google.com/rss/search?q=when:1d+(%22earnings+beat%22+OR+%22earnings+miss%22+OR+%22quarterly+results%22+OR+%22raises+guidance%22+OR+%22cuts+guidance%22)&hl=en-US&gl=US&ceid=US:en"
+        active: true
+        priority: 8
+        region: "global"
+        topics: ["finance", "earnings"]
+        max_articles: 10
+        quality: "high"
+        summary_prompt: "news"
+      - name: "M&A News (Google News)"
+        url: "https://news.google.com/rss/search?q=when:2d+(merger+OR+acquisition+OR+takeover+OR+buyout+OR+併購+OR+收購)&hl=en-US&gl=US&ceid=US:en"
+        active: true
+        priority: 7
+        region: "global"
+        topics: ["finance", "ma"]
+        max_articles: 8
+        quality: "high"
+        summary_prompt: "news"
+      - name: "Profit Warning / 財測下修 (Google News)"
+        url: "https://news.google.com/rss/search?q=when:2d+(%22profit+warning%22+OR+%22guidance+cut%22+OR+財測下修+OR+獲利預警)&hl=en-US&gl=US&ceid=US:en"
+        active: true
+        priority: 9
+        region: "global"
+        topics: ["finance", "alert"]
+        max_articles: 8
+        quality: "high"
+        summary_prompt: "news"
+      - name: "SEC Enforcement (Google News)"
+        url: "https://news.google.com/rss/search?q=when:3d+(%22SEC+charges%22+OR+%22SEC+probe%22+OR+%22SEC+investigation%22+OR+%22securities+fraud%22)&hl=en-US&gl=US&ceid=US:en"
+        active: true
+        priority: 8
+        region: "us"
+        topics: ["finance", "regulation"]
+        max_articles: 8
+        quality: "high"
+        summary_prompt: "news"
+      - name: "Credit Downgrade (Google News)"
+        url: "https://news.google.com/rss/search?q=when:3d+(%22credit+downgrade%22+OR+%22rating+downgrade%22+OR+%22cut+to+junk%22+OR+信評調降+OR+評等調降)&hl=en-US&gl=US&ceid=US:en"
+        active: true
+        priority: 7
+        region: "global"
+        topics: ["finance", "credit"]
+        max_articles: 8
+        quality: "high"
+        summary_prompt: "news"
+      - name: "BoJ Watch (Google News)"
+        url: "https://news.google.com/rss/search?q=when:3d+(%22Bank+of+Japan%22+OR+BOJ+OR+日本央行)+(rate+OR+policy+OR+yield+OR+利率)&hl=en-US&gl=US&ceid=US:en"
+        active: true
+        priority: 6
+        region: "global"
+        topics: ["macro", "centralbank"]
+        max_articles: 6
+        quality: "high"
+        summary_prompt: "news"
+      - name: "PBoC Watch (Google News)"
+        url: "https://news.google.com/rss/search?q=when:3d+(%22People%27s+Bank+of+China%22+OR+PBOC+OR+中國人民銀行)+(rate+OR+policy+OR+利率)&hl=en-US&gl=US&ceid=US:en"
+        active: true
+        priority: 6
+        region: "global"
+        topics: ["macro", "centralbank"]
+        max_articles: 6
+        quality: "high"
+        summary_prompt: "news"
+      - name: "MarketWatch (Google News)"
+        url: "https://news.google.com/rss/search?q=when:24h+allinurl:marketwatch.com&hl=en-US&gl=US&ceid=US:en"
+        active: true
+        priority: 7
+        region: "us"
+        topics: ["finance", "markets"]
+        max_articles: 10
+        quality: "high"
+        summary_prompt: "news"
 
   # ── 🌏 地緣政治與科技政策 ──
   geopolitics:

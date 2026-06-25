@@ -669,6 +669,10 @@ details.guide > summary .meta {
 .chip-mini.evt-earnings { color: var(--warn); border-color: rgba(255, 174, 92, 0.3); background: rgba(255, 174, 92, 0.06); }
 .chip-mini.evt-capex { color: var(--ok); border-color: rgba(61, 220, 151, 0.3); background: rgba(61, 220, 151, 0.06); }
 .chip-mini.evt-policy { color: var(--accent); border-color: rgba(51, 180, 255, 0.3); background: var(--accent-bg); }
+.chip-mini.chip-breaking,
+.chip-mini.chip-risk-high { color: #ff5d6c; border-color: rgba(255, 93, 108, 0.38); background: rgba(255, 93, 108, 0.07); }
+.chip-mini.chip-breaking { font-weight: 600; }
+.chip-mini.chip-risk-medium { color: var(--warn); border-color: rgba(255, 174, 92, 0.3); background: rgba(255, 174, 92, 0.06); }
 
 /* ───────────────────────────────────────────────────────────────
    Filter buttons

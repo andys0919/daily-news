@@ -21,6 +21,8 @@ from typing import Any, Iterable
 
 import financial_reports as fr
 from external_calendar_feeds import fetch_all_external_calendar_events
+from news_enrichment import FINANCE_GUIDANCE_ALERT_PHRASES, classify_finance_alert
+from source_risk import resolve_source_risk
 
 
 DEFAULT_DB = Path(__file__).resolve().parent / "data" / "news.db"
@@ -49,9 +51,11 @@ GUIDANCE_UP_PHRASES = [
     "目標價上調", "獲利上修", "財測上修", "上修全年", "獲利優於預期",
     "毛利率上修", "outperform 評等",
 ]
+# The adverse-guidance phrases shared with the breaking detector live in
+# news_enrichment.FINANCE_GUIDANCE_ALERT_PHRASES (single source of truth); the
+# rest are guidance-direction-only phrases that don't imply a "breaking" event.
 GUIDANCE_DOWN_PHRASES = [
-    "cuts guidance", "cut guidance", "cutting guidance", "lowers guidance",
-    "lowered guidance", "slashes guidance", "trimmed guidance",
+    "cutting guidance", "trimmed guidance",
     "cuts forecast", "lowers forecast", "lowered forecast",
     "cuts outlook", "lowers outlook", "trimmed outlook",
     "cuts target", "lowers target", "lowered target", "slashes target",
@@ -62,11 +66,12 @@ GUIDANCE_DOWN_PHRASES = [
     "misses eps", "missed eps", "missed by $", "missed by 0",
     "below estimates", "fell short of",
     "weaker than expected", "worse than expected", "disappointing",
-    "guidance cut", "profit warning", "warns on", "warned of",
+    "warns on", "warned of",
     "plummets", "plummeted", "tumbles", "tumbled",
     "下修財測", "下修目標價", "下修評等", "下修預估", "下修獲利",
-    "目標價下調", "獲利下修", "財測下修", "下修全年", "獲利不如預期",
+    "目標價下調", "獲利下修", "下修全年", "獲利不如預期",
     "毛利率下修", "砍單", "砍價", "下砍", "獲利衰退",
+    *FINANCE_GUIDANCE_ALERT_PHRASES,
 ]
 GUIDANCE_NEUTRAL_PHRASES = [
     "reaffirms guidance", "reaffirmed guidance", "maintains guidance",
@@ -348,6 +353,21 @@ def _safe_count(conn: sqlite3.Connection, table: str, where: str = "1=1", params
         return 0
 
 
+def _annotate_news_item(rec: dict) -> dict:
+    """Attach source-credibility and breaking-event signals to a news record.
+
+    Both are additive and only set when there is a signal, so the JSON payload
+    stays lean for the common (unrated, non-breaking) case.
+    """
+    profile = resolve_source_risk(rec.get("publisher"))
+    if profile:
+        rec["source_risk"] = profile
+    body = rec.get("summary") or rec.get("excerpt") or ""
+    if classify_finance_alert(f"{rec.get('title', '')} {body}"):
+        rec["breaking"] = True
+    return rec
+
+
 def _recent_news(conn: sqlite3.Connection, limit: int = 300) -> list[dict]:
     try:
         rows = conn.execute(
@@ -367,6 +387,7 @@ def _recent_news(conn: sqlite3.Connection, limit: int = 300) -> list[dict]:
         record = dict(row)
         record["tickers"] = _parse_tickers(record.pop("tickers_json", None))
         record["companies"] = _parse_companies(record.pop("companies_json", None))
+        _annotate_news_item(record)
         out.append(record)
     return out
 
@@ -565,18 +586,23 @@ def _bundle_to_dict(bundle: fr.FinancialSnapshotBundle | None) -> dict | None:
     }
 
 
-def _meaningful_news_for_ticker(db_path: Path, ticker: str, limit: int = 40) -> list[dict]:
+def _meaningful_news_for_ticker(
+    db_path: Path, ticker: str, limit: int = 40, conn: sqlite3.Connection | None = None
+) -> list[dict]:
     """Pull only news with investment substance for a ticker.
 
     Substance = (a) event_type is set, OR (b) title contains a guidance phrase.
-    Plain ticker-mention noise is dropped.
+    Plain ticker-mention noise is dropped. Pass an open ``conn`` to reuse a
+    single connection across the per-stock news queries.
     """
-    conn = _connect(db_path)
+    own_conn = conn is None
+    if own_conn:
+        conn = _connect(db_path)
     try:
         rows = conn.execute(
             """
             SELECT title, link, source, category, published, summary, body_text,
-                   tickers_json, companies_json, event_type
+                   tickers_json, companies_json, event_type, publisher
             FROM articles
             WHERE tickers_json LIKE ?
             ORDER BY published DESC
@@ -587,7 +613,8 @@ def _meaningful_news_for_ticker(db_path: Path, ticker: str, limit: int = 40) -> 
     except sqlite3.OperationalError:
         return []
     finally:
-        conn.close()
+        if own_conn:
+            conn.close()
     NOISY_SOURCE_SUBSTR = DASHBOARD_NOISY_SOURCE_SUBSTR
     NOISY_TITLE_PATTERNS = (
         "arxiv:",
@@ -633,6 +660,7 @@ def _meaningful_news_for_ticker(db_path: Path, ticker: str, limit: int = 40) -> 
         rec["companies"] = _parse_companies(rec.pop("companies_json", None))
         rec["guidance_direction"] = guidance_dir
         rec["body_text"] = (rec.get("body_text") or "")[:400]
+        _annotate_news_item(rec)
         out.append(rec)
         if len(out) >= limit:
             break
@@ -642,14 +670,21 @@ def _meaningful_news_for_ticker(db_path: Path, ticker: str, limit: int = 40) -> 
 _NOISY_SRC_SUBSTR = DASHBOARD_NOISY_SOURCE_SUBSTR
 
 
-def _finance_news_for_ticker(db_path: Path, ticker: str, limit: int = 25) -> list[dict]:
-    """Recent news (any tag) for ticker, but filtered to drop dev/academic sources."""
-    conn = _connect(db_path)
+def _finance_news_for_ticker(
+    db_path: Path, ticker: str, limit: int = 25, conn: sqlite3.Connection | None = None
+) -> list[dict]:
+    """Recent news (any tag) for ticker, but filtered to drop dev/academic sources.
+
+    Pass an open ``conn`` to reuse a single connection across per-stock queries.
+    """
+    own_conn = conn is None
+    if own_conn:
+        conn = _connect(db_path)
     try:
         rows = conn.execute(
             """
             SELECT title, link, source, category, published, summary,
-                   tickers_json, event_type
+                   tickers_json, companies_json, event_type, publisher
             FROM articles
             WHERE tickers_json LIKE ?
             ORDER BY published DESC
@@ -660,7 +695,8 @@ def _finance_news_for_ticker(db_path: Path, ticker: str, limit: int = 25) -> lis
     except sqlite3.OperationalError:
         return []
     finally:
-        conn.close()
+        if own_conn:
+            conn.close()
     out: list[dict] = []
     seen: set[str] = set()
     for r in rows:
@@ -679,6 +715,8 @@ def _finance_news_for_ticker(db_path: Path, ticker: str, limit: int = 25) -> lis
         rec["tickers"] = _sanitize_dashboard_tickers(rec)
         if ticker.upper() not in rec["tickers"]:
             continue
+        rec["companies"] = _parse_companies(rec.pop("companies_json", None))
+        _annotate_news_item(rec)
         out.append(rec)
         if len(out) >= limit:
             break
@@ -712,8 +750,12 @@ def _per_stock(
     # Two-tier news lists:
     #   meaningful_news: strict (earnings/capex/policy/filing OR guidance phrase)
     #   recent_news: finance-source-filtered general news (drops arxiv/dev/etc)
-    related = _meaningful_news_for_ticker(db_path, ticker, limit=40)
-    general = _finance_news_for_ticker(db_path, ticker, limit=30)
+    news_conn = _connect(db_path)
+    try:
+        related = _meaningful_news_for_ticker(db_path, ticker, limit=40, conn=news_conn)
+        general = _finance_news_for_ticker(db_path, ticker, limit=30, conn=news_conn)
+    finally:
+        news_conn.close()
     # Drop articles already in `related` from general to avoid dupes
     related_links = {n.get("link") for n in related if n.get("link")}
     general = [n for n in general if n.get("link") not in related_links]
@@ -840,7 +882,7 @@ def _guidance_feed(
         rows = conn.execute(
             """
             SELECT title, link, source, category, published, summary,
-                   body_text, tickers_json, companies_json, event_type
+                   body_text, tickers_json, companies_json, event_type, publisher
             FROM articles
             WHERE published >= ?
             ORDER BY published DESC
@@ -879,18 +921,19 @@ def _guidance_feed(
         excerpt = summary.strip() or body[:240].strip()
         raw_tickers = _parse_tickers(row["tickers_json"])
         augmented = _augment_tickers_from_title(title, raw_tickers)
-        out.append({
+        out.append(_annotate_news_item({
             "title": title,
             "link": row["link"],
             "source": row["source"],
             "category": row["category"],
             "published": row["published"],
+            "publisher": row["publisher"],
             "direction": direction,
             "excerpt": excerpt,
             "tickers": augmented,
             "companies": _parse_companies(row["companies_json"]),
             "event_type": row["event_type"],
-        })
+        }))
         if len(out) >= limit:
             break
     return out
@@ -1404,7 +1447,7 @@ def _analyst_views(db_path: Path, since_iso: str, limit: int = 80) -> list[dict]
         rows = conn.execute(
             """
             SELECT title, link, source, category, published, summary,
-                   tickers_json, companies_json, event_type
+                   tickers_json, companies_json, event_type, publisher
             FROM articles
             WHERE published >= ?
             ORDER BY published DESC
@@ -1435,15 +1478,16 @@ def _analyst_views(db_path: Path, since_iso: str, limit: int = 80) -> list[dict]
         seen.add(norm)
         direction = _classify_guidance(title)
         raw = _parse_tickers(row["tickers_json"])
-        out.append({
+        out.append(_annotate_news_item({
             "title": title,
             "link": row["link"],
             "source": row["source"],
             "published": row["published"],
+            "publisher": row["publisher"],
             "tickers": _augment_tickers_from_title(title, raw),
             "direction": direction,
             "summary": (row["summary"] or "")[:240],
-        })
+        }))
         if len(out) >= limit:
             break
     return out
@@ -1593,7 +1637,7 @@ def _internal_data_feed(db_path: Path, since_iso: str, limit: int = 30) -> list[
     try:
         rows = conn.execute(
             """
-            SELECT title, link, source, published, summary, tickers_json, event_type
+            SELECT title, link, source, published, summary, tickers_json, event_type, publisher
             FROM articles
             WHERE published >= ?
               AND (event_type IN ('capex', 'filing')
@@ -1645,15 +1689,16 @@ def _internal_data_feed(db_path: Path, since_iso: str, limit: int = 30) -> list[
         if norm in seen:
             continue
         seen.add(norm)
-        out.append({
+        out.append(_annotate_news_item({
             "title": title,
             "link": row["link"],
             "source": row["source"],
             "published": row["published"],
+            "publisher": row["publisher"],
             "event_type": row["event_type"],
             "tickers": tickers,
             "summary": (row["summary"] or "")[:240],
-        })
+        }))
         if len(out) >= limit:
             break
     return out

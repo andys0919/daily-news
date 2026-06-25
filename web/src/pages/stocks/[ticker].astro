@@ -1,5 +1,6 @@
 ---
 import Base from "../../layouts/Base.astro";
+import NewsChips from "../../components/NewsChips.astro";
 import tickerIndex from "../../data/tickers.json";
 
 export async function getStaticPaths() {
@@ -244,6 +245,7 @@ const epsSpark = svgPath(epsPoints);
             </div>
             {n.summary && <p class="summary line-clamp-2">{n.summary}</p>}
             <div class="tags">
+              <NewsChips n={n} />
               {n.event_type && n.event_type !== "news" && <span class={`chip-mini evt-${n.event_type}`}>{n.event_type}</span>}
               {n.guidance_direction && <span class="chip-mini">{n.guidance_direction.toUpperCase()}</span>}
               {n.category && <span class="chip-mini">{n.category}</span>}
@@ -271,6 +273,7 @@ const epsSpark = svgPath(epsPoints);
             </div>
             <div class="tl-body">
               <div class="h">
+                <NewsChips n={n} />
                 <a href={n.link} target="_blank" rel="noopener">{n.title}</a>
                 <span class="muted-2 mono" style="font-size:11px;">· {n.source}</span>
               </div>

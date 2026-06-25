@@ -32,6 +32,61 @@ _EARNINGS_KEYWORDS = (
 )
 _CAPEX_KEYWORDS = ("capex", "capital expenditure", "capital spending", "資本支出")
 _POLICY_KEYWORDS = ("tariff", "sanction", "export control", "關稅", "出口管制", "制裁")
+# Adverse-guidance phrases that double as "breaking" signals. These are the
+# SINGLE source of truth shared with dashboard_export.GUIDANCE_DOWN_PHRASES so the
+# two detectors can never silently diverge (that module imports this tuple).
+FINANCE_GUIDANCE_ALERT_PHRASES = (
+    "profit warning",
+    "guidance cut",
+    "cuts guidance",
+    "cut guidance",
+    "lowers guidance",
+    "lowered guidance",
+    "slashes guidance",
+    "財測下修",
+)
+# Crisis-grade adverse events (distinct from guidance direction) that warrant a
+# "breaking" badge. Concept borrowed from worldmonitor's ALERT_KEYWORDS, re-scoped
+# to corporate finance and kept specific to limit false positives.
+_FINANCE_ALERT_CRISIS_KEYWORDS = (
+    "profit alert",
+    "credit downgrade",
+    "rating downgrade",
+    "cuts rating",
+    "files for bankruptcy",
+    "chapter 11",
+    "debt default",
+    "bond default",
+    "going concern",
+    "restatement",
+    "accounting fraud",
+    "sec probe",
+    "sec investigation",
+    "sec charges",
+    "delisting",
+    "trading halt",
+    "halts trading",
+    "獲利預警",
+    "財測調降",
+    "評等調降",
+    "信評調降",
+    "違約",
+    "破產",
+    "停牌",
+    "下市",
+    "減資彌補虧損",
+)
+_FINANCE_ALERT_KEYWORDS = _FINANCE_ALERT_CRISIS_KEYWORDS + FINANCE_GUIDANCE_ALERT_PHRASES
+# Negation cues that flip an alert keyword's meaning ("denies any restatement",
+# "avoids delisting", "SEC probe found no wrongdoing"). A keyword hit is ignored
+# when a negator sits within this many characters of it on either side.
+_FINANCE_ALERT_NEGATORS = (
+    "deny", "denies", "denied", "avoid", "avoids", "avoided",
+    "resolve", "resolves", "resolved", "cleared", "dismiss", "dismissed",
+    "rejects", "rejected", "ruled out", "no wrongdoing", "without merit",
+    "否認", "避免", "化解", "解除", "駁回", "排除",
+)
+_FINANCE_ALERT_NEG_WINDOW = 48
 _BODY_MIN_CHARS = 120
 
 
@@ -195,6 +250,28 @@ def _classify_event_type(text: str) -> str:
     if "10-q" in text_lc or "10-k" in text_lc or "8-k" in text_lc:
         return "filing"
     return "news"
+
+
+def classify_finance_alert(text: str) -> bool:
+    """Return True when *text* signals an adverse, market-moving event.
+
+    Lightweight, display-only breaking-news detector. Computed on demand (e.g.
+    at dashboard export) so it needs no DB column or re-enrichment pass. A
+    keyword hit is ignored when a negation cue sits next to it, so exculpatory
+    headlines ("denies any restatement", "avoids delisting") are not flagged.
+    """
+    text_lc = (text or "").lower()
+    for keyword in _FINANCE_ALERT_KEYWORDS:
+        start = text_lc.find(keyword)
+        while start != -1:
+            window = text_lc[
+                max(0, start - _FINANCE_ALERT_NEG_WINDOW):
+                start + len(keyword) + _FINANCE_ALERT_NEG_WINDOW
+            ]
+            if not any(neg in window for neg in _FINANCE_ALERT_NEGATORS):
+                return True
+            start = text_lc.find(keyword, start + 1)
+    return False
 
 
 def _extract_period(text: str, published) -> str:
